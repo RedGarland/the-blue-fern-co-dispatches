@@ -1,0 +1,177 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261128T114451-0800",
+  "scheduled_for": "2026-11-28T11:44:51-08:00",
+  "started_at": "2026-11-28T11:47:52-08:00",
+  "completed_at": "2026-11-28T11:49:10-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-28",
+    "start": "2026-11-28T10:47:20-08:00",
+    "end": "2026-11-28T11:49:10-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-28/gaza-source-watch-20261128T104451-0800.json",
+    "basis": "Prior authenticated completion to current research cutoff; bounded discovery, not exhaustive event or publication coverage."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261128-wafa-ar-public-works-winter-shelter-site-rehabilitation",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/11/28/%D8%A7%D9%84%D8%A3%D8%B4%D8%BA%D8%A7%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%AA%D8%AF%D8%AE%D9%84%D8%A7%D8%AA%D9%87%D8%A7-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2",
+      "title": "\"الأشغال العامة\" تواصل تدخلاتها لتعزيز الاستجابة الشتوية وتحسين ظروف الإيواء في قطاع غزة",
+      "publisher": "WAFA Arabic, citing Palestinian Ministry of Public Works and Housing statement",
+      "source_date": "2026-11-28",
+      "publication_date": "2026-11-28",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip, multiple governorates",
+      "affected_population_system": "Displaced households and winter shelter infrastructure. Ministry reports ongoing preparation and improvement of 13 shelter sites with ground grading, drainage and access-road improvements; projects to adapt or rehabilitate 936 partially damaged housing units; and work to identify safer alternative sites. Ministry estimates a $184 million winter response funding gap. These are ongoing projects, not completed deliveries or confirmed relocations.",
+      "exact_supporting_passage": "تتابع الوزارة تنفيذ أعمال تجهيز وتطوير 13 موقع إيواء في مختلف محافظات قطاع غزة",
+      "source_type": "Official Palestinian news agency reporting attributed government ministry statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-28T10:47:20-08:00",
+          "2026-11-28T11:49:10-08:00"
+        ],
+        "method": "OCHA and WHO first, 12 targeted searches, direct Arabic WAFA homepage and article inspection; compared against 23 authenticated prior heartbeats (November 27 12:44 through November 28 10:44).",
+        "caveat": "Newly recovered in this interval, not first published within it; publisher displayed time has no explicit timezone. No production collector comparison.",
+        "novelty": "Specific ministry operational shelter works and housing rehabilitation scope not in the 23 reviewed ledger findings; distinct from UNICEF winter equipment and previously logged flood warnings.",
+        "displayed_publication_time": "10:43 AM, November 28 (timezone not stated)",
+        "translation_note": "Supporting passage: ministry continues preparation and development works at 13 shelter sites across Gaza governorates. Original Arabic retained."
+      }
+    },
+    {
+      "finding_id": "gaza-20261128-wafa-ar-medical-48h-casualty-report",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/11/28/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A5%D9%84%D9%89-74790-%D9%88%D8%A7%D9%84%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A5%D9%84%D9%89",
+      "title": "ارتفاع حصيلة الشهداء إلى 74,790 والإصابات إلى 176,336 منذ بدء العدوان",
+      "publisher": "WAFA Arabic, citing medical sources",
+      "source_date": "2026-11-28",
+      "publication_date": "2026-11-28",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Medical sources reported that hospitals received 18 fatalities (including three recovered bodies) and 38 injured people over the preceding 48 hours. Reported cumulative toll since October 2023 is 74,790 fatalities and 176,336 injuries. Rescue access constraints persist. Aggregate hospital intake overlaps individual incidents already recorded; never add to prior incident counts; civilian status and precise reporting period cutoff unknown.",
+      "exact_supporting_passage": "أن مستشفيات قطاع غزة استقبلت، خلال الساعات الـ48 الماضية، 18 شهيدا (بينهم 3 جرى انتشال جثامنيهم)، 38 مصابا.",
+      "source_type": "Official Palestinian news agency reporting attributed medical-source aggregate",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-28T10:47:20-08:00",
+          "2026-11-28T11:49:10-08:00"
+        ],
+        "method": "OCHA and WHO first, 12 targeted searches, direct Arabic WAFA homepage and article inspection; compared against 23 authenticated prior heartbeats (November 27 12:44 through November 28 10:44).",
+        "caveat": "Newly recovered in this interval, not first published within it; publisher displayed time has no explicit timezone. No production collector comparison.",
+        "novelty": "Updated aggregate medical report not previously logged in reviewed records; not a claim of 18 additional incident fatalities.",
+        "displayed_publication_time": "12:57 PM, November 28 (timezone not stated)",
+        "reporting_period": "Preceding 48 hours, as stated by source; exact start/end unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed November 26 report, opened; no newer report."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Emergency overview and WHO domain search; no new update identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502; regional news endpoint also timed out."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 28 2026 evening latest casualties WAFA Gaza City Khan Younis",
+      "Gaza November 28 2026 latest Anadolu hospital casualties tent",
+      "Gaza November 28 2026 aid access Rafah crossing medical evacuation fuel ambulance",
+      "Gaza November 28 2026 displacement flooding food water infrastructure humanitarian",
+      "Gaza November 28 2026 ceasefire negotiations detention hostages Reuters AP",
+      "Gaza November 28 2026 site:un.org OR site:unrwa.org OR site:unicef.org OR site:wfp.org",
+      "Gaza November 28 2026 Red Cross unsafe shelter ICRC spokesperson Anadolu",
+      "Gaza November 28 2026 clinic hospital ambulance medical aid site:msf.org OR site:icrc.org OR site:palestinercs.org",
+      "site:english.wafa.ps Gaza November 28 2026 evening",
+      "site:aa.com.tr Gaza November 28 2026 displaced Red Cross latest",
+      "Gaza November 28 2026 news latest Al Jazeera BBC Guardian health crossing",
+      "غزة 28 نوفمبر 2026 مساء إصابات قصف مستشفى معبر"
+    ],
+    "direct_source_checks": [
+      "OCHA homepage and November 26 report",
+      "WHO global and two EMRO endpoints",
+      "WAFA English homepage and Nablus candidate",
+      "WAFA Arabic homepage and ministry shelter and medical aggregate reports",
+      "WAFA Nasser hospital video page",
+      "Anadolu Middle East index and articles 4141369, 4141059, 4141596",
+      "MSF November 28 statement via search",
+      "PRCS homepage",
+      "ICRC country page",
+      "UNRWA newsroom",
+      "Middle East Monitor syndicated weather and ICRC reports"
+    ],
+    "prior_heartbeats_reviewed": 23,
+    "prior_heartbeat_range": "November 27 12:44 through November 28 10:44 inclusive, fetched from ops/watch-ledger.",
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Situation report endpoint HTTP 502; news endpoint timeout",
+        "material_new_degradation": false
+      }
+    ],
+    "exclusions": [
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israels-use-of-palestinians-as-human-shields-in-gaza-widespread-encouraged-by-commanders-report/4141059",
+        "reason": "Already logged November 27."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/world/palestinian-killed-5-others-wounded-in-israel-s-ongoing-ceasefire-violations-in-gaza/4141369",
+        "reason": "Previously logged casualty incidents."
+      },
+      {
+        "source_url": "https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city",
+        "reason": "Previously logged strike and closure."
+      },
+      {
+        "source_url": "https://www.middleeastmonitor.com/20261128-gaza-weather-system-threatens-1-3m-palestinians-with-humanitarian-disaster/",
+        "reason": "Syndication of November 27 warning already logged."
+      },
+      {
+        "source_url": "https://www.middleeastmonitor.com/20261128-red-cross-sounds-alarm-about-gaza-winter-as-displaced-face-unsafe-shelter-choices/?amp=",
+        "reason": "Syndication of prior ICRC interview already logged."
+      },
+      {
+        "source_url": "https://www.wafa.ps/video/2026/11/28/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D9%86%D8%A7%D8%B5%D8%B1-%D9%86%D9%82%D8%B5-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%84%D8%B2%D9%85%D8%A7%D8%AA-%D9%88%D8%AA%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9-13094",
+        "reason": "Video headline describes shortages and broken equipment but no specific new capacity change verified."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/football-returns-to-gazas-khan-younis-as-20-teams-compete-amid-rubble-left-by-israeli-attacks/4141596",
+        "reason": "Sports event; no newly verified material infrastructure or displacement change."
+      }
+    ],
+    "limitations": [
+      "Search index returned many older and repeated hits; direct Arabic WAFA inspection supplied new recall candidates.",
+      "WHO EMRO remains inaccessible; other official sources accessible.",
+      "No production collector comparison; no claim of exhaustive coverage."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

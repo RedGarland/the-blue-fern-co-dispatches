@@ -1,0 +1,164 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261128T144451-0800",
+  "scheduled_for": "2026-11-28T14:44:51-08:00",
+  "started_at": "2026-11-28T14:45:35-08:00",
+  "completed_at": "2026-11-28T14:47:24.091-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-28",
+    "start": "2026-11-28T13:51:32.104-08:00",
+    "end": "2026-11-28T14:47:24.091-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-28/gaza-source-watch-20261128T134451-0800.json",
+    "basis": "Prior authenticated completion through current research cutoff; bounded recall, not exhaustive event coverage."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261128-wafa-ar-mental-health-stabilization-capacity",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/11/28/%D8%AD%D8%A8%D8%A7%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D9%85-%D8%AE%D8%B4%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D9%86%D8%B5",
+      "title": "حبال في الخيام .. خشية القنص",
+      "publisher": "WAFA Arabic, citing Gaza mental health official Abdullah al-Jamal and Ministry of Health data",
+      "source_date": "2026-11-28",
+      "publication_date": "2026-11-28",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Central Gaza Strip; Gaza-wide mental health system",
+      "affected_population_system": "Gaza mental health official reports a recently established acute psychiatric stabilization unit in partnership with International Medical Corps, limited to 18 beds in tents and stays of no more than two weeks. WAFA cites Ministry of Health data indicating psychiatric medication availability below half prewar levels. The article documents the impact of inadequate specialized care on displaced families with intellectual or psychosocial disabilities. Exact opening date and current occupancy unknown.",
+      "exact_supporting_passage": "فيما لا تتسع لأكثر من لـ18 سريراً، وتقع في المنطقة الوسطى من قطاع غزة.",
+      "source_type": "Official Palestinian news agency reporting with named health official and attributed health ministry data",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-28T13:51:32.104-08:00",
+          "2026-11-28T14:47:24.091-08:00"
+        ],
+        "method": "OCHA and WHO first; 12 targeted searches; direct Arabic WAFA article and caption inspection via late-day roundup links; compared with 22 authenticated prior heartbeat files (November 27 16:44 through November 28 13:44).",
+        "caveat": "Newly recovered in observation interval, not proven published or begun within it. Publisher displayed time has no explicit timezone. No primary collector comparison.",
+        "novelty": "Specific newly reported acute stabilization unit capacity, stay limit and medication availability not in reviewed ledger; not a claim that 18 beds were added today.",
+        "displayed_publication_time": "November 28 2:51 PM, timezone unstated",
+        "translation_note": "Quoted passage says the unit accommodates no more than 18 beds and is located in central Gaza."
+      }
+    },
+    {
+      "finding_id": "gaza-20261128-wafa-video-13094-nasser-laboratory-disruption",
+      "canonical_source_url": "https://www.wafa.ps/video/2026/11/28/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D9%86%D8%A7%D8%B5%D8%B1-%D9%86%D9%82%D8%B5-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%84%D8%B2%D9%85%D8%A7%D8%AA-%D9%88%D8%AA%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9-13094",
+      "title": "مستشفى ناصر .. نقص المستلزمات وتعطل الأجهزة يضاعفان معاناة المرضى",
+      "publisher": "WAFA Arabic",
+      "source_date": "2026-11-28",
+      "publication_date": "2026-11-28",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Nasser Medical Complex, Khan Younis, Gaza Strip",
+      "affected_population_system": "WAFA video report caption states that supply shortages and malfunctioning diagnostic equipment impede the hospital medical laboratory. Specific tests, duration, clinical impact, remaining throughput and whether linked to earlier strike are unknown; no claim of total laboratory closure.",
+      "exact_supporting_passage": "نقص المستلزمات وتعطل أجهزة الفحص يعيقان عمل المختبر الطبي بمجمع ناصر في خان يونس جنوب قطاع غزة",
+      "source_type": "Official Palestinian news agency video report; publisher caption only inspected",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-28T13:51:32.104-08:00",
+          "2026-11-28T14:47:24.091-08:00"
+        ],
+        "method": "OCHA and WHO first; 12 targeted searches; direct Arabic WAFA article and caption inspection via late-day roundup links; compared with 22 authenticated prior heartbeat files (November 27 16:44 through November 28 13:44).",
+        "caveat": "Newly recovered in observation interval, not proven published or begun within it. Publisher displayed time has no explicit timezone. No primary collector comparison. Embedded video not independently reviewed; only the text caption supports the claim.",
+        "novelty": "Specific Nasser medical laboratory functioning impairment not found in reviewed prior findings; distinguish from prior surgical department damage and generalized supply shortages.",
+        "displayed_publication_time": "November 28 3:08 PM, timezone unstated",
+        "translation_note": "Shortages of supplies and failure of testing devices hinder the medical laboratory at Nasser complex in Khan Younis."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest report November 26; opened."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated Gaza report in overview."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway, recurring."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 28 2026 latest evening casualties Gaza city Khan Younis WAFA Anadolu",
+      "غزة 28 نوفمبر 2026 مساء إصابات قصف خيام",
+      "Gaza November 28 2026 aid access food water fuel crossings humanitarian",
+      "Gaza November 28 2026 hospitals medical evacuation ambulance health PRCS",
+      "Gaza November 28 2026 displacement shelter infrastructure UN UNICEF UNRWA",
+      "Gaza November 28 2026 ceasefire negotiations hostages detention Reuters AP",
+      "site:english.wafa.ps Gaza November 28 2026",
+      "site:aa.com.tr Gaza November 28 2026 latest",
+      "Gaza November 28 2026 Al Jazeera BBC Guardian latest",
+      "Gaza November 28 2026 humanitarian site:reliefweb.int OR site:wfp.org OR site:un.org",
+      "غزة 28 نوفمبر 2026 معبر رفح مستشفى مساعدات وقود",
+      "Gaza November 28 2026 site:msf.org OR site:icrc.org OR site:palestinercs.org"
+    ],
+    "direct_source_checks": [
+      "OCHA latest report",
+      "WHO overview and EMRO",
+      "WAFA English and Arabic homepages, Arabic late-day roundup and linked medical stories",
+      "Anadolu Middle East index and Qatar-Canada article",
+      "UNRWA news listing"
+    ],
+    "prior_heartbeats_reviewed": 22,
+    "prior_heartbeat_range": "November 27 16:44 through November 28 13:44 inclusive",
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177368",
+        "reason": "Previously logged Al-Rimal incident."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177365",
+        "reason": "Previously logged Khan Younis child injury."
+      },
+      {
+        "source_url": "https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city",
+        "reason": "Previously logged fatal strike and planned suspension."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/world/qatar-canada-reaffirm-support-for-syria-s-recovery-palestinian-rights/4141085",
+        "reason": "Diplomatic calls, no newly demonstrated implementation change."
+      },
+      {
+        "source_url": "https://www.wafa.ps/news/2026/11/28/%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B9%D9%85%D8%B1%D9%8A%D9%86-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%86",
+        "reason": "Gaza section repeats known casualty reports; other incidents West Bank."
+      }
+    ],
+    "limitations": [
+      "Sparse indexed search results; direct source inspection added recall.",
+      "WHO EMRO inaccessible.",
+      "Attempt to retrieve all November 27 files in one call exceeded tool call limit; smaller batch of eight verified, in addition to all 14 November 28 prior records.",
+      "No primary collector comparison or independent verification of two new reports."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

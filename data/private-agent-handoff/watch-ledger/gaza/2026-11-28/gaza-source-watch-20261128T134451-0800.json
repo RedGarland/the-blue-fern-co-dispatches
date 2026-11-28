@@ -1,0 +1,119 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261128T134451-0800",
+  "scheduled_for": "2026-11-28T13:44:51-08:00",
+  "started_at": "2026-11-28T13:49:51-08:00",
+  "completed_at": "2026-11-28T13:51:32.104-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-28",
+    "start": "2026-11-28T12:41:29-08:00",
+    "end": "2026-11-28T13:51:32.104-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-28/gaza-source-watch-20261128T124451-0800.json",
+    "basis": "Prior authenticated completion through current research cutoff; bounded recall, not exhaustive coverage."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed report November 26; opened, no newer report identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway; persistent regional access failure."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Official global search and emergency overview accessible; no new dated Gaza report identified."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 28 2026 latest night Gaza city casualties WAFA Anadolu",
+      "غزة 28 نوفمبر 2026 مساء قصف إصابات غزة",
+      "Gaza November 28 2026 aid access crossing fuel water food",
+      "Gaza November 28 2026 hospital ambulance medical evacuation PRCS ICRC",
+      "Gaza November 28 2026 UN humanitarian displacement shelter flooding",
+      "Gaza November 28 2026 ceasefire negotiations detainees hostages Reuters AP",
+      "site:english.wafa.ps Gaza November 28 2026",
+      "site:aa.com.tr Gaza November 28 2026 Palestinians wounded",
+      "Gaza November 28 2026 Al Jazeera BBC Guardian latest",
+      "Gaza November 28 2026 site:unrwa.org OR site:unicef.org OR site:wfp.org OR site:reliefweb.int",
+      "غزة 28 نوفمبر 2026 معبر رفح مستشفى مساعدات وقود",
+      "Gaza November 28 2026 site:msf.org OR site:icrc.org OR site:palestinercs.org"
+    ],
+    "direct_source_checks": [
+      "OCHA updates and November 26 report",
+      "WHO EMRO and global emergency overview",
+      "WAFA English and Arabic homepages and article 177368",
+      "Anadolu Middle East listing and articles 4141369, 4141059, 4140981, 4141072, 4141715",
+      "UNRWA newsroom",
+      "ICRC regional page and November 23 winter rains article"
+    ],
+    "prior_heartbeats_reviewed": 37,
+    "prior_heartbeat_range": "All 24 November 27 and all 13 existing November 28 hourly heartbeats, authenticated via GitHub branch.",
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502 Bad Gateway",
+        "material_new_degradation": false
+      }
+    ],
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177368",
+        "reason": "Previously logged Al-Rimal incident; cached search version predates updated article, not a separate event."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/world/palestinian-killed-5-others-wounded-in-israel-s-ongoing-ceasefire-violations-in-gaza/4141369",
+        "reason": "All three incidents previously logged."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/gaza-weather-system-threatens-13m-palestinians-with-humanitarian-disaster/4141072",
+        "reason": "Previously recorded in November 27 14:44 heartbeat."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/features/red-cross-sounds-alarm-about-gaza-winter-as-displaced-face-unsafe-shelter-choices/4140981",
+        "reason": "Previously recorded in November 27 14:44 heartbeat."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israels-use-of-palestinians-as-human-shields-in-gaza-widespread-encouraged-by-commanders-report/4141059",
+        "reason": "Previously recorded in November 27 14:44 heartbeat."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/un-relief-chief-outraged-by-killing-of-2-doctors-without-borders-workers-in-gaza/4141715",
+        "reason": "Reaction to previously reported MSF deaths and recap of earlier UNRWA incident; no newly established operational change."
+      },
+      {
+        "source_url": "https://www.icrc.org/en/article/gaza-working-alongside-communities-prepare-winter-rains",
+        "reason": "November 23 publication, outside window."
+      },
+      {
+        "source_url": "https://www.wafa.ps/",
+        "reason": "Latest Gaza shelter and hospital-intake reports already logged; other recent stories outside Gaza scope."
+      }
+    ],
+    "limitations": [
+      "Search index returned sparse, duplicate and older material; supplemented by direct source checks.",
+      "WHO regional situation report endpoint remains inaccessible.",
+      "No comparison with primary production collector; no claim of exhaustive coverage."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

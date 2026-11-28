@@ -1,0 +1,118 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261128T154451-0800",
+  "scheduled_for": "2026-11-28T15:44:51-08:00",
+  "started_at": "2026-11-28T15:47:26-08:00",
+  "completed_at": "2026-11-28T15:48:24-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-28",
+    "start": "2026-11-28T14:47:24.091-08:00",
+    "end": "2026-11-28T15:48:24-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-28/gaza-source-watch-20261128T144451-0800.json",
+    "basis": "Prior authenticated completion through current research cutoff; bounded discovery, not exhaustive publication or event coverage."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Homepage and updates listing show latest situation report dated November 26; report inspected."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Timeout fetching; continuing regional source accessibility failure."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated Gaza report established."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 28 2026 latest evening civilian casualties Gaza City Khan Younis",
+      "غزة 28 نوفمبر 2026 مساء إصابات قصف خيام",
+      "Gaza November 28 2026 humanitarian aid water food fuel crossings",
+      "Gaza November 28 2026 hospital ambulance medical evacuation PRCS",
+      "Gaza November 28 2026 displacement shelter flooding infrastructure UN UNICEF UNRWA",
+      "Gaza November 28 2026 ceasefire hostage detention negotiations Reuters AP",
+      "site:english.wafa.ps Gaza November 28 2026 latest",
+      "site:aa.com.tr Gaza November 28 2026 latest",
+      "Gaza November 28 2026 Al Jazeera BBC Guardian latest",
+      "Gaza November 28 2026 site:reliefweb.int OR site:wfp.org OR site:un.org",
+      "غزة 28 نوفمبر 2026 معبر مستشفى مساعدات وقود",
+      "Gaza November 28 2026 site:msf.org OR site:icrc.org OR site:palestinercs.org"
+    ],
+    "direct_source_checks": [
+      "OCHA November 26 report",
+      "WHO global and EMRO",
+      "WAFA Arabic and English homepages and late-day roundup",
+      "Anadolu Middle East index and linked flood, human shields and UN relief chief reports",
+      "UNRWA news listing"
+    ],
+    "prior_heartbeats_reviewed": 27,
+    "prior_heartbeat_range": "November 27 12:44 through November 28 14:44 inclusive",
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Fetch timeout",
+        "material_new_degradation": false
+      }
+    ],
+    "exclusions": [
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/gaza-weather-system-threatens-13m-palestinians-with-humanitarian-disaster/4141072",
+        "reason": "Previously logged November 27 14:44."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israels-use-of-palestinians-as-human-shields-in-gaza-widespread-encouraged-by-commanders-report/4141059",
+        "reason": "Previously logged November 27 14:44."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177365",
+        "reason": "Previously recorded injury."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177368",
+        "reason": "Previously recorded Al-Rimal casualties."
+      },
+      {
+        "source_url": "https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city",
+        "reason": "Previously recorded deaths, exterior damage and planned service suspension."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/un-relief-chief-outraged-by-killing-of-2-doctors-without-borders-workers-in-gaza/4141715",
+        "reason": "Newly surfaced statement of condemnation of already recorded MSF and UNRWA casualties; no new operational change or casualty."
+      },
+      {
+        "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+        "reason": "Previously reviewed report; no new dated update."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177367",
+        "reason": "Jerusalem school, outside Gaza scope."
+      }
+    ],
+    "limitations": [
+      "WHO regional source inaccessible; global overview accessible.",
+      "Sparse indexed results; direct source checks supplement search.",
+      "No comparison with primary daily collector; no claim that absence of new findings establishes absence of incidents."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "food_line_source_based_retrospective_items_v1",
+  "package_type": "source_based_retrospective",
+  "title": "Thanksgiving-week food access",
+  "coverage_notice": "Four reports published November 25–27, 2026. This limited retrospective is not a daily edition or a complete account of food access during that period.",
+  "items": [
+    {
+      "date": "2026-11-25",
+      "headline": "Low inventory in the Texas Panhandle",
+      "summary": "High Plains Food Bank executive director Zack Wilson told The Texas Tribune that the bank was serving more than 14,000 households a month and had unusually low inventory. That is this food bank’s monthly service figure, not statewide demand or holiday turnout.",
+      "location": "Texas Panhandle",
+      "source_publisher": "The Texas Tribune",
+      "source_date": "2026-11-25",
+      "source_url": "https://www.texastribune.org/2026/11/25/texas-food-banks-turkeys-holidays/",
+      "limitations": "Local monthly service count; not a statewide or holiday figure."
+    },
+    {
+      "date": "2026-11-26",
+      "headline": "Record weekly demand at Badger Prairie",
+      "summary": "The director of Wisconsin’s Badger Prairie Needs Network told WMTV that the pantry served nearly 800 families the previous week, above its prior weekly record of fewer than 750. Some staples and turkeys ran short, but she said everyone who came received food. WMTV dates the report November 26 Central time despite its URL.",
+      "location": "Verona, Wisconsin",
+      "source_publisher": "WMTV",
+      "source_date": "2026-11-26",
+      "source_url": "https://www.wmtv15news.com/2026/11/27/badger-prairie-food-pantry-sees-record-demand-families-seek-help-this-thanksgiving/",
+      "limitations": "Operator-reported prior-week service, not a Thanksgiving Day count."
+    },
+    {
+      "date": "2026-11-26",
+      "headline": "A Thanksgiving meal in Columbia, Missouri",
+      "summary": "KMIZ reported that Powerhouse Community Development Corporation and Fifth Street Christian Church served more than 250 people in under an hour. That is a partial count, not final attendance or a measure of unmet need.",
+      "location": "Columbia, Missouri",
+      "source_publisher": "KMIZ",
+      "source_date": "2026-11-26",
+      "source_url": "https://abc17news.com/news/2026/11/26/columbia-church-is-seeing-more-people-needing-food-assistance-than-2025-more-than-5000-fed-this-year/",
+      "limitations": "First-hour estimate; not final attendance."
+    },
+    {
+      "date": "2026-11-27",
+      "headline": "Higher turnout at a Richmond, California, grocery giveaway",
+      "summary": "The Bay Area Rescue Mission told Richmond Confidential that more than 500 families received groceries at its November 24 giveaway, about 200 more than a year earlier. The report was published November 27; the giveaway was November 24.",
+      "location": "Richmond, California",
+      "source_publisher": "Richmond Confidential",
+      "source_date": "2026-11-27",
+      "source_url": "https://richmondconfidential.org/2026/11/27/with-snap-cuts-more-families-relying-on-bay-area-rescue-mission-for-daily-meals-and-holiday-dinners/",
+      "limitations": "Reported November 27; event occurred November 24.",
+      "event_date": "2026-11-24"
+    }
+  ]
+}

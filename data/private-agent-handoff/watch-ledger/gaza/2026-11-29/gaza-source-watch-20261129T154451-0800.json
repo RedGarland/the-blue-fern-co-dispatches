@@ -1,0 +1,163 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T154451-0800",
+  "scheduled_for": "2026-11-29T15:44:51-08:00",
+  "started_at": "2026-11-29T15:45:05-08:00",
+  "completed_at": "2026-11-29T15:45:55-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-29T14:41:26-08:00",
+    "end": "2026-11-29T15:45:55-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-29/gaza-source-watch-20261129T144451-0800.json",
+    "basis": "Authenticated previous research cutoff to current research cutoff; discovery window, not exhaustive publication interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261129-anadolu-4142387-isf-pilot-approval",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/israel-approves-trial-deployment-of-international-stabilization-force-in-gaza/4142387",
+      "title": "Israel approves trial deployment of International Stabilization Force in Gaza",
+      "publisher": "Anadolu",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": null,
+      "event_date": "2026-11-29",
+      "event_timestamp": null,
+      "location": "Gaza Strip; Israeli security cabinet",
+      "affected_population_system": "Ceasefire implementation and civilian reconstruction. Anadolu attributes to the Israeli Foreign Ministry a security cabinet decision approving a pilot international stabilization force deployment to disarm Hamas, and a policy conditioning reconstruction on disarmament and demilitarization. Actual deployment, entry date and changes in civilian services not established.",
+      "exact_supporting_passage": "allow an initial pilot deployment of the International Stabilization Force (ISF) to enter Gaza with one defined mission: disarming Hamas",
+      "source_type": "Established news agency quoting an official Israeli Foreign Ministry statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-29T14:41:26-08:00",
+          "2026-11-29T15:45:55-08:00"
+        ],
+        "method": "Direct Anadolu Middle East index, related latest-news link, full article inspection following OCHA/WHO checks and 12 targeted queries; comparison with all 15 same-day prior authenticated heartbeat findings.",
+        "novelty": "New reported cabinet approval, distinct from earlier reports of planned cabinet discussions; no prior same-day heartbeat logged approval.",
+        "publication_time_caveat": "Article displays November 30 publication/update date, and reports late Sunday November 29 decision. At discovery it was already November 30 in Israel/Türkiye but November 29 Pacific. Exact publication time and timezone unknown; article accessible before current cutoff.",
+        "verification": "Direct Israeli Foreign Ministry landing page had no readable text in retrieval. Official statement independently unfetched; attribution preserved. No inference of actual deployment or reconstruction commencement."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report November 26."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502, persistent prior outage."
+      },
+      {
+        "source": "WHO Global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza operational update in visible latest news."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 29 30 2026 latest casualties strikes WAFA",
+      "Gaza November 29 30 2026 hospital ambulance fuel medical evacuation healthcare",
+      "Gaza November 29 30 2026 aid access crossings food water",
+      "Gaza November 29 30 2026 displaced shelter flood infrastructure",
+      "Gaza November 29 30 2026 ceasefire negotiations hostages detention",
+      "Gaza November 29 30 2026 Red Crescent ICRC MSF medical",
+      "Gaza November 29 30 2026 UNRWA UNICEF WFP humanitarian",
+      "غزة 30 نوفمبر 2026 29 نوفمبر مساء قصف إصابات مساعدات",
+      "Gaza November 29 30 2026 Reuters AP latest",
+      "Gaza November 29 30 2026 Anadolu Al Jazeera latest",
+      "Gaza November 29 30 2026 UN News ReliefWeb humanitarian",
+      "Gaza November 29 30 2026 health ministry civil defence latest"
+    ],
+    "search_batch_results": "Twelve queries submitted with one-day recency; pooled output primarily older OCHA reports. Direct source inspection identified qualifying decision.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "No new Gaza report beyond previously recorded evening injuries; latest item concerns West Bank."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://www.wafa.ps/",
+        "result": "Visible Gaza headlines concern already reviewed casualties, water, flooding, health and UNRWA."
+      },
+      {
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/news-reports",
+        "result": "Situation report #239 remains featured."
+      },
+      {
+        "source": "MSF",
+        "url": "https://www.msf.org/palestine",
+        "result": "Latest Gaza statement remains November 28."
+      },
+      {
+        "source": "Anadolu",
+        "url": "https://www.aa.com.tr/en/middle-east",
+        "result": "Direct article navigation surfaced cabinet decision and duplicate evening injuries."
+      },
+      {
+        "source": "Israeli Foreign Ministry",
+        "url": "https://www.gov.il/en/departments/ministry_of_foreign_affairs/govil-landing-page",
+        "result": "No readable lines; could not independently retrieve quoted statement."
+      }
+    ],
+    "prior_heartbeats_reviewed": 15,
+    "prior_heartbeat_range": "November 29 00:44 through 14:44 inclusive; all authenticated branch reads succeeded.",
+    "exclusions": [
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israeli-drone-strikes-wound-5-palestinians-in-gaza-city/4142396",
+        "reason": "Additional hospital-source reporting corroborates five injuries already logged in 11:44 heartbeat (WAFA 177403); no additional incident or casualty count established."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/hamas-says-board-of-peace-failed-to-secure-gaza-entry-for-technocratic-committee/4141738",
+        "reason": "Reports Saturday statement about longstanding committee-entry obstacle and proposed Sunday meeting, not a new implemented change; superseded by reported cabinet decision."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israeli-military-prosecutors-to-seek-death-penalty-for-palestinian-under-amended-order/4142263",
+        "reason": "West Bank case; no specific Gaza nexus established."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israel-approves-trial-deployment-of-international-stabilization-force-in-gaza/4142387",
+        "reason": "Separate winter-aid truck figures attributed to Gaza Government Media Office lack measurement interval, so no distinct new aid-throughput change established."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177401",
+        "reason": "Previously reviewed recycled water-access figures."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Israeli Foreign Ministry landing page",
+        "error": "No readable lines",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "WHO regional access remains degraded; search indexing sparse; direct ministry statement unverified independently; production collector not compared."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

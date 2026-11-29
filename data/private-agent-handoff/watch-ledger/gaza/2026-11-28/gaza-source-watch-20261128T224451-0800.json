@@ -1,0 +1,109 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261128T224451-0800",
+  "scheduled_for": "2026-11-28T22:44:51-08:00",
+  "started_at": "2026-11-28T22:47:26-08:00",
+  "completed_at": "2026-11-28T22:49:11-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-28",
+    "start": "2026-11-28T21:51:10-08:00",
+    "end": "2026-11-28T22:49:11-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-28/gaza-source-watch-20261128T214451-0800.json",
+    "basis": "Prior authenticated completion to current research cutoff; bounded discovery, not exhaustive event coverage."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest dated situation report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza update on overview."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Retrieval timeout; persistent regional source access issue."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 29 2026 casualties displacement strikes Reuters AP WAFA",
+      "غزة 29 نوفمبر 2026 شهداء إصابات قصف وفا",
+      "Gaza November 29 2026 aid access water food crossings WFP UNRWA UNICEF",
+      "Gaza November 29 2026 hospital ambulance medical evacuation fuel PRCS MSF",
+      "Gaza November 29 2026 ceasefire negotiations hostages detainees crossings",
+      "غزة 29 نوفمبر 2026 مستشفيات مساعدات معابر نزوح وقود مياه",
+      "site:wafa.ps غزة \"29 نوفمبر\" \"2026\" إصابات",
+      "site:english.wafa.ps Gaza November 29 2026",
+      "Gaza November 28 29 2026 latest attacks civilian aid Anadolu Al Jazeera",
+      "Gaza November 29 2026 humanitarian hospital strike site:un.org OR site:msf.org OR site:icrc.org",
+      "Gaza November 29 2026 aid fuel crossings site:unrwa.org OR site:wfp.org OR site:unicef.org",
+      "غزة الأحد 29 نوفمبر 2026 قصف إصابة معبر موقع وفا فلسطين"
+    ],
+    "search_batch_results": "All three search batches returned pooled results; individual-query success counts are not exposed. Results largely stale or duplicate; no repeat of prior complete batch failure.",
+    "direct_source_checks": [
+      "WAFA Arabic and English homepages",
+      "MSF November 28 statement",
+      "Reuters November 28 article",
+      "PRCS homepage and press release listings",
+      "WFP Palestine overview",
+      "UNRWA situation report index",
+      "ICRC regional page",
+      "Anadolu Middle East index and November 29 article"
+    ],
+    "prior_heartbeats_reviewed": 22,
+    "prior_heartbeat_range": "November 28 00:44–21:44 inclusive; authenticated branch reads",
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Timeout fetching",
+        "material_new_degradation": false
+      }
+    ],
+    "exclusions": [
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/hamas-says-board-of-peace-failed-to-secure-gaza-entry-for-technocratic-committee/4141738",
+        "reason": "Newly surfaced November 29 report attributes a renewed accusation and reaffirmed readiness to Hamas; committee reportedly in Cairo for months. No verified change in crossing access, governance transfer, negotiations or implementation. Cabinet meeting reported as planned by other media, not confirmed action."
+      },
+      {
+        "source_url": "https://www.reuters.com/world/middle-east/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says-2026-11-28/",
+        "reason": "Already recorded clinic strike, damage and announced temporary closure; no confirmation suspension implemented."
+      },
+      {
+        "source_url": "https://mobil.aa.com.tr/en/world/palestinian-killed-5-others-wounded-in-israel-s-ongoing-ceasefire-violations-in-gaza/4141369",
+        "reason": "Previously recorded casualty incidents and follow-ups; no new incident."
+      },
+      {
+        "source_url": "https://www.wafa.ps/",
+        "reason": "Latest listings November 29 primarily weather, solidarity and West Bank reporting; older Gaza casualty, laboratory and mental health reporting previously captured."
+      },
+      {
+        "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+        "reason": "Outside window; previously available report."
+      }
+    ],
+    "limitations": [
+      "Regional WHO site remains inaccessible; search results pooled and often stale; direct sources partially compensate.",
+      "No primary production comparison; absence of qualifying findings does not establish absence of events."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

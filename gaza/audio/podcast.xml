@@ -18,7 +18,15 @@
   </itunes:owner>
   <itunes:image href="https://dispatches.thebluefernco.com/gaza/audio/podcast-artwork.png" />
   <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://dispatches.thebluefernco.com/gaza/audio/podcast.xml" rel="self" type="application/rss+xml" />
-  <lastBuildDate>Sat, 28 Nov 2026 16:33:30 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 18:46:53 +0000</lastBuildDate>
+  <item>
+    <title>Gaza Briefing for November 29, 2026</title>
+    <link>https://dispatches.thebluefernco.com/gaza/audio/2026-11-29-transcript.html</link>
+    <guid>https://dispatches.thebluefernco.com/gaza/audio/2026-11-29-transcript.html</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+    <description>2 Palestinians killed, others wounded in Israel's ongoing attacks on Gaza. Anadolu reported that two Palestinians were killed in Gaza on November 29, citing medical sources. Transcript and source links are available from The Blue Fern Co.</description>
+    <enclosure url="https://dispatches.thebluefernco.com/gaza/audio/2026-11-29.mp3" length="802560" type="audio/mpeg" />
+  </item>
   <item>
     <title>Gaza Briefing for November 28, 2026</title>
     <link>https://dispatches.thebluefernco.com/gaza/audio/2026-11-28-transcript.html</link>

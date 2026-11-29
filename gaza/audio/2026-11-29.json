@@ -1,0 +1,56 @@
+{
+  "dispatch_slug": "gaza",
+  "edition_date": "2026-11-29",
+  "generated_at": "2026-11-29T18:46:53.014661Z",
+  "audio_status": "audio_file_ready",
+  "audio_file": "2026-11-29.mp3",
+  "audio_url": "/gaza/audio/2026-11-29.mp3",
+  "audio_mime_type": "audio/mpeg",
+  "tts_provider": "openai",
+  "tts_model": "gpt-4o-mini-tts",
+  "tts_voice": "alloy",
+  "tts_error": null,
+  "voice_mode": "single",
+  "tts_voices_used": [
+    "alloy"
+  ],
+  "segment_voice_map": [
+    {
+      "segment_index": 0,
+      "segment_type": "full",
+      "voice": "alloy"
+    }
+  ],
+  "tts_input_character_count": 766,
+  "tts_input_word_count": 112,
+  "tts_story_count": 2,
+  "tts_segment_count": 1,
+  "audio_duration_seconds": null,
+  "audio_file_size_bytes": 802560,
+  "estimated_cost_usd": null,
+  "estimated_cost_note": "pricing input not configured",
+  "tts_pricing_basis": null,
+  "tts_pricing_model": null,
+  "cost_logged_at": "2026-11-29T18:46:53.014634Z",
+  "segue_chime": "none",
+  "segue_chime_count": 0,
+  "segue_chime_asset": null,
+  "transcript_url": "https://dispatches.thebluefernco.com/gaza/audio/2026-11-29-transcript.html",
+  "edition_url": "https://dispatches.thebluefernco.com/gaza/editions/2026-11-29/",
+  "script_text": "This is the Gaza Dispatch audio briefing for November 29, 2026.\n\nHere are the key source-backed developments from today's edition.\n\n1. 2 Palestinians killed, others wounded in Israel's ongoing attacks on Gaza. Anadolu reported that two Palestinians were killed in Gaza on November 29, citing medical sources. This was reported by Anadolu Agency.\n\n2. Health Ministry calls for urgent international action to save healthcare system. The Palestinian Health Ministry warned that thousands of patients and wounded people still require treatment outside Gaza and that hospitals face shortages of medicines and supplies, WAFA reported. This was reported by WAFA.\n\nFor the full source-backed dispatch, read the November 29, 2026 Gaza edition at dispatches.thebluefernco.com.",
+  "source_count": 2,
+  "sources": [
+    {
+      "source_record_id": "gaza-20261129-anadolu-4141820",
+      "publisher": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/2-palestinians-killed-others-wounded-in-israels-ongoing-attacks-on-gaza/4141820",
+      "title": "2 Palestinians killed, others wounded in Israel's ongoing attacks on Gaza"
+    },
+    {
+      "source_record_id": "gaza-20261129-wafa-177391",
+      "publisher": "WAFA",
+      "url": "https://english.wafa.ps/Pages/Details/177391",
+      "title": "Health Ministry calls for urgent international action to save healthcare system"
+    }
+  ]
+}

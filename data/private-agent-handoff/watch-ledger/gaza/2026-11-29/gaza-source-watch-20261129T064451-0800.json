@@ -1,0 +1,164 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T064451-0800",
+  "scheduled_for": "2026-11-29T06:44:51-08:00",
+  "started_at": "2026-11-29T06:42:05-08:00",
+  "completed_at": "2026-11-29T06:43:01-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-29T05:47:25-08:00",
+    "end": "2026-11-29T06:43:01-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-29/gaza-source-watch-20261129T054451-0800.json",
+    "basis": "Authenticated prior completion through current research cutoff; bounded discovery, not exhaustive publication or event interval. Execution began before nominal slot."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest humanitarian report November 26; outside window."
+      },
+      {
+        "source": "WHO Global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza update on overview."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/index.html",
+        "status": "FAILED",
+        "result": "HTTP 502; persistent regional access issue."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 29 2026 latest casualties wounded WAFA غزة اليوم 29 نوفمبر 2026",
+      "Gaza November 29 2026 medical evacuation ambulance hospital fuel MSF PRCS",
+      "Gaza November 29 2026 humanitarian aid food water crossings WFP UNICEF",
+      "Gaza November 29 2026 displacement flood shelter infrastructure damage",
+      "Gaza November 29 2026 ceasefire negotiations hostages detention Reuters AP",
+      "غزة 29 نوفمبر 2026 قصف إصابات معابر مستشفيات مساعدات",
+      "Gaza November 29 2026 latest site:english.wafa.ps OR site:aa.com.tr",
+      "Gaza November 29 2026 latest site:reuters.com OR site:apnews.com OR site:aljazeera.com",
+      "Gaza November 29 2026 site:un.org OR site:unrwa.org OR site:msf.org OR site:icrc.org",
+      "غزة 29 تشرين الثاني 2026 وفا إصابات نازحين معابر",
+      "Gaza Rafah crossings aid medical evacuation November 29 2026",
+      "Gaza November 29 2026 today civilian casualties hospital aid ceasefire latest"
+    ],
+    "search_batch_results": "Both batches returned pooled results; first heavily stale, second returned relevant but predominantly previously reviewed material. Individual query success not observable.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "Homepage timed out twice; dated English articles returned by search and Arabic index accessible."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://www.wafa.ps/",
+        "result": "Latest news through displayed 16:20 Palestine clock; reviewed Gaza UNRWA protest, funding, detention statement and injury caption."
+      },
+      {
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/news-reports",
+        "result": "Accessible; no verified new operational change in reviewed material."
+      },
+      {
+        "source": "MSF",
+        "url": "https://www.msf.org/palestine",
+        "result": "Accessible; November 28 clinic statement already recorded; no new confirmation of implementation."
+      },
+      {
+        "source": "PRCS",
+        "url": "https://www.palestinercs.org/en",
+        "result": "Latest listed Gaza news November 10."
+      },
+      {
+        "source": "Anadolu",
+        "url": "https://www.aa.com.tr/en/middle-east",
+        "result": "Reviewed committee-entry report, previously excluded."
+      },
+      {
+        "source": "WFP",
+        "url": "https://www.wfp.org/countries/palestine",
+        "result": "Accessible country overview; no newly dated operational finding in reviewed material."
+      }
+    ],
+    "prior_heartbeats_reviewed": 12,
+    "prior_heartbeat_range": "November 28 18:44 through November 29 05:44 inclusive; authenticated branch reads.",
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177393",
+        "reason": "Already recorded daily casualty update."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177382",
+        "reason": "Already recorded wound deaths and injuries."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177391",
+        "reason": "Already recorded ministry healthcare statement."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/2-palestinians-killed-others-wounded-in-israels-ongoing-attacks-on-gaza/4141820",
+        "reason": "Already recorded casualty follow-up."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/hamas-says-board-of-peace-failed-to-secure-gaza-entry-for-technocratic-committee/4141738",
+        "reason": "Previously excluded; reiteration of position, no verified change or cabinet decision."
+      },
+      {
+        "source_url": "https://www.wafa.ps/news/2026/11/29/آلاف-المواطنين-في-غزة-يشاركون-في-مهرجان-رفضا",
+        "reason": "New protest against UNRWA cuts, but article documents advocacy and upcoming December 2 meeting, not newly implemented Gaza service cuts."
+      },
+      {
+        "source_url": "https://www.wafa.ps/news/2026/11/29/قبيل-اجتماع-بروكسل-مطالب-بخطة-تمويل-عاجلة",
+        "reason": "Funding appeal, earlier austerity announcement and non-Gaza hospital closure; no new Gaza service capacity change."
+      },
+      {
+        "source_url": "https://www.wafa.ps/news/2026/11/29/مؤسسات-الأسرى-تطالب-بإنهاء-الاستثناء-الدولي",
+        "reason": "Advocacy statement with historical detention figures, no newly verified Gaza detention event."
+      },
+      {
+        "source_url": "https://www.wafa.ps/video/2026/11/29/إصابات-جراء-استهداف-دراجة-كهربائية-في-غزة-13095",
+        "reason": "Caption published 11:00 Palestine clock (approximately 01:00 PT), outside current window; insufficient location/time details to distinguish from previously logged Gaza City critical injuries. No separate count."
+      },
+      {
+        "source_url": "https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city",
+        "reason": "Previously recorded incident and announced suspension; no fresh implementation update."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "WAFA English homepage",
+        "error": "HTTP 400 timeout on two attempts",
+        "material_new_degradation": false,
+        "mitigation": "Arabic index and English article search results accessible; temporary localized index failure."
+      }
+    ],
+    "limitations": [
+      "Persistent WHO regional retrieval issue.",
+      "English WAFA homepage timeout, partially compensated via Arabic index and indexed articles.",
+      "Pooled and sparse search results; no exhaustive coverage guarantee.",
+      "No primary production collector comparison."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

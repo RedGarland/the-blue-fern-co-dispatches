@@ -1,0 +1,132 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T014451-0800",
+  "scheduled_for": "2026-11-29T01:44:51-08:00",
+  "started_at": "2026-11-29T01:42:33-08:00",
+  "completed_at": "2026-11-29T01:43:33-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-29T00:42:34-08:00",
+    "end": "2026-11-29T01:43:33-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-29/gaza-source-watch-20261129T004451-0800.json",
+    "basis": "Prior authenticated completion to current research cutoff; discovery window, not guaranteed publication or event interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261129-anadolu-4141820-casualty-followup",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/2-palestinians-killed-others-wounded-in-israels-ongoing-attacks-on-gaza/4141820",
+      "title": "2 Palestinians killed, others wounded in Israel's ongoing attacks on Gaza",
+      "publisher": "Anadolu",
+      "source_date": "2026-11-29",
+      "publication_date": "2026-11-29",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Bir al-Naaja, northern Gaza; Deir al-Balah; western Khan Younis",
+      "affected_population_system": "Hospital sources report the previously identified northern Gaza fatality was aged 16, a 17-year-old in Deir al-Balah sustained serious injuries, and several civilians in Bir al-Naaja had minor to moderate injuries. Nasser Hospital source also reports others injured in the previously identified Khan Younis incident. These are follow-up details, not verified additional distinct casualties; overlap and original event dates unresolved.",
+      "exact_supporting_passage": "a medical source at Al-Aqsa Martyrs Hospital said a 17-year-old teenage male was shot in the head by Israeli forces in Deir al-Balah",
+      "source_type": "Established news agency reporting attributed to hospital medical sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-29T00:42:34-08:00",
+          "2026-11-29T01:43:33-08:00"
+        ],
+        "method": "Second targeted search batch, direct article inspection, comparison against nine authenticated recent heartbeat files.",
+        "novelty": "Newly discovered age and serious injury details and additional reported injuries not separately established in prior WAFA finding. Both named fatalities already logged; no new death count. Prior WAFA describes deaths from earlier wounds whereas Anadolu describes attacks on Sunday; retain discrepancy without resolving or inferring new strikes.",
+        "publication_time_caveat": "Article displays November 29 publication/update date, no exact time or timezone; newly discovered in this run but precise in-window publication not verified.",
+        "reconciliation": "Do not increment totals. Whether the serious injury is one of two previously reported Deir al-Balah injuries or another incident is unknown; no independent confirmation of additional injuries."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report November 26; outside window."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza news on overview."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/index.html",
+        "status": "FAILED",
+        "result": "Tool reports URL inaccessible; persistent regional access limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 29 2026 latest casualties injuries strikes WAFA",
+      "غزة 29 نوفمبر 2026 شهيد إصابة قصف وفا",
+      "Gaza November 29 2026 hospital ambulance fuel medical evacuation MSF PRCS",
+      "Gaza November 29 2026 aid food water displacement crossings WFP UNICEF UNRWA",
+      "Gaza November 29 2026 ceasefire negotiations detainees hostages Reuters AP",
+      "Gaza November 29 2026 infrastructure damage shelter flooding humanitarian",
+      "site:wafa.ps غزة 29/11/2026 غزة إصابة",
+      "site:english.wafa.ps Gaza November 29 2026",
+      "site:aa.com.tr Gaza November 29 2026",
+      "site:aljazeera.com Gaza November 29 2026",
+      "Gaza November 29 2026 site:msf.org OR site:icrc.org OR site:un.org",
+      "غزة اليوم 29 تشرين الثاني 2026 مستشفيات مساعدات معابر"
+    ],
+    "search_batch_results": "Two batches returned pooled results; mostly older OCHA reports or duplicate WAFA coverage; no per-query success counts exposed.",
+    "direct_source_checks": [
+      "WAFA Arabic and English homepages",
+      "Anadolu article 4141820",
+      "PRCS homepage",
+      "MSF Palestine overview (alternate URL recovered after inaccessible first URL)",
+      "WFP Palestine overview",
+      "UNRWA news index"
+    ],
+    "prior_heartbeats_reviewed": 9,
+    "prior_heartbeat_range": "November 28 16:44 through November 29 00:44 inclusive",
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "URL inaccessible",
+        "material_new_degradation": false
+      },
+      {
+        "source": "MSF alternate Gaza URL",
+        "error": "URL inaccessible; Palestine overview successfully retrieved",
+        "material_new_degradation": false
+      }
+    ],
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177382",
+        "reason": "Previously recorded Arabic report and English duplicate; no separate casualty increment."
+      },
+      {
+        "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+        "reason": "Earlier report outside window."
+      },
+      {
+        "reason": "Other WAFA headlines outside Gaza or repeat prior incidents; older OCHA reports excluded."
+      }
+    ],
+    "limitations": [
+      "Regional WHO retrieval failure persists; search results sparse and pooled.",
+      "No production comparison; no assertion of exhaustive coverage.",
+      "Anadolu exact publication time unknown and casualty overlap unresolved."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

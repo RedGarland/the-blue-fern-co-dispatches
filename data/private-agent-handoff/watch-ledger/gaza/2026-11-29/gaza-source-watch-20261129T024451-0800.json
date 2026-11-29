@@ -1,0 +1,121 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T024451-0800",
+  "scheduled_for": "2026-11-29T02:44:51-08:00",
+  "started_at": "2026-11-29T02:46:37-08:00",
+  "completed_at": "2026-11-29T02:47:50-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-29T01:43:33-08:00",
+    "end": "2026-11-29T02:47:50-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-29/gaza-source-watch-20261129T014451-0800.json",
+    "basis": "Prior authenticated research cutoff to current cutoff; bounded discovery, not exhaustive publication or event interval."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report dated November 26; outside window."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated Gaza update on overview."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway; persistent regional limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 29 2026 latest casualties injuries WAFA strikes",
+      "غزة 29 نوفمبر 2026 إصابة شهيد قصف وفا",
+      "Gaza November 29 2026 hospital ambulance fuel medical evacuation MSF PRCS",
+      "Gaza November 29 2026 food water aid access displacement WFP UNICEF UNRWA",
+      "Gaza November 29 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza November 29 2026 crossing Rafah Kerem Shalom humanitarian aid fuel",
+      "Gaza November 29 2026 flooding infrastructure damage shelter displaced",
+      "site:wafa.ps غزة 29/11/2026 غزة إصابة",
+      "site:english.wafa.ps Gaza November 29 2026",
+      "site:aa.com.tr Gaza November 29 2026",
+      "Gaza November 29 2026 site:msf.org OR site:icrc.org OR site:un.org OR site:prcs.ps",
+      "غزة اليوم 29 تشرين الثاني 2026 مستشفيات مساعدات معابر حصيلة"
+    ],
+    "search_batch_results": "Three batches returned pooled results; many were old or duplicates. Individual query success counts not exposed.",
+    "direct_source_checks": [
+      "WAFA Arabic and English homepages",
+      "MSF Palestine overview and November 28 clinic statement",
+      "PRCS homepage",
+      "WFP Palestine overview",
+      "UNRWA news index and situation report 239",
+      "WAFA 177380",
+      "Anadolu 4141715 and 4141738"
+    ],
+    "prior_heartbeats_reviewed": 26,
+    "prior_heartbeat_range": "All 24 November 28 heartbeats and both earlier November 29 heartbeats.",
+    "access_failures": [
+      {
+        "source": "WHO EMRO situation reports",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177382",
+        "reason": "Duplicate of previously logged deaths from wounds and injury reports."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/2-palestinians-killed-others-wounded-in-israels-ongoing-attacks-on-gaza/4141820",
+        "reason": "Already logged in immediately preceding heartbeat."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177380",
+        "reason": "Condemnation of already logged MSF strike; displayed 09:14 November 29, outside window if Palestine local time; no new operational change."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/un-relief-chief-outraged-by-killing-of-2-doctors-without-borders-workers-in-gaza/4141715",
+        "reason": "Reaction to already logged strike; no new verified operational change."
+      },
+      {
+        "source_url": "https://aa.com.tr/en/middle-east/hamas-says-board-of-peace-failed-to-secure-gaza-entry-for-technocratic-committee/4141738",
+        "reason": "November 28 attributed political statement on existing impasse; no confirmed new entry decision or completed negotiation change; exact publication time unknown."
+      },
+      {
+        "source_url": "https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city",
+        "reason": "November 28 planned November 29 suspension already recorded; actual implementation or resumption not independently confirmed."
+      },
+      {
+        "source_url": "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-239-humanitarian-crisis-gaza-strip-and-occupied-west",
+        "reason": "Published November 19, outside window."
+      },
+      {
+        "source_url": "https://www.wfp.org/countries/palestine",
+        "reason": "Undated food ration reductions on standing country page; no verified new change within window."
+      }
+    ],
+    "limitations": [
+      "WHO regional retrieval remains unavailable.",
+      "Sparse pooled search output and uncertain article timezones limit precision.",
+      "No comparison with production collector; no claim of exhaustive coverage."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

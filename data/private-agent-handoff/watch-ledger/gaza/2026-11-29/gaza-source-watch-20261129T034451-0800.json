@@ -1,0 +1,193 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T034451-0800",
+  "scheduled_for": "2026-11-29T03:44:51-08:00",
+  "started_at": "2026-11-29T03:47:24-08:00",
+  "completed_at": "2026-11-29T03:49:32.712-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-29T02:47:50-08:00",
+    "end": "2026-11-29T03:49:32.712-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-29/gaza-source-watch-20261129T024451-0800.json",
+    "basis": "Previous authenticated completion through current research cutoff; discovery window, not exhaustive publication/event interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261129-wafa-177390-gaza-city-injuries",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177390",
+      "title": "Several Palestinians injured in Israeli drone strike northwest of Gaza City",
+      "publisher": "WAFA",
+      "source_date": "2026-11-29",
+      "publication_date": "2026-11-29",
+      "publication_timestamp": null,
+      "event_date": "2026-11-29",
+      "event_timestamp": null,
+      "location": "Northwest Gaza City",
+      "affected_population_system": "Medical sources reported several people injured, some critically, and transported for treatment. Exact count and independent corroboration unavailable.",
+      "exact_supporting_passage": "Medical sources in the Gaza Strip said the injured were taken for treatment, with some reported to be in critical condition.",
+      "source_type": "Official Palestinian news agency citing medical sources",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-29T02:47:50-08:00",
+          "2026-11-29T03:49:32.712-08:00"
+        ],
+        "method": "Direct WAFA index and full article inspection following OCHA/WHO first checks and 12 targeted searches; compared against ten authenticated recent heartbeats.",
+        "publication_time_caveat": "WAFA displayed local clock without explicit timezone; Pacific conversion assumes Palestine UTC+2.",
+        "novelty": "Different reported location from preceding Bir al-Naaja, Deir al-Balah and Khan Younis findings; possible overlap with other Gaza City reports not resolved.",
+        "displayed_publication_time": "English 12:41 PM; Arabic 12:32 PM November 29; likely shortly before prior cutoff, newly discovered now.",
+        "reconciliation": "Do not add to aggregates without incident reconciliation."
+      }
+    },
+    {
+      "finding_id": "gaza-20261129-wafa-177393-health-authorities-daily-update",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177393",
+      "title": "Gaza death toll rises to 74,793 as Israeli aggression continues",
+      "publisher": "WAFA",
+      "source_date": "2026-11-29",
+      "publication_date": "2026-11-29",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Health authorities reported hospitals received three fatalities and 12 injured people in the preceding 24 hours; reported cumulative totals 74,793 deaths and 176,348 injured since October 7, 2023; ceasefire-period totals 1,723 killed and 6,208 injured; 854 bodies recovered. Rescue access remains restricted. Hospital receipts are not necessarily distinct new incidents.",
+      "exact_supporting_passage": "Health authorities said in a report issued on Sunday that hospitals across Gaza received three fatalities and 12 injured people over the past 24 hours.",
+      "source_type": "Official Palestinian news agency citing health authorities",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-29T02:47:50-08:00",
+          "2026-11-29T03:49:32.712-08:00"
+        ],
+        "method": "Direct WAFA index and full article inspection following OCHA/WHO first checks and 12 targeted searches; compared against ten authenticated recent heartbeats.",
+        "publication_time_caveat": "WAFA displayed local clock without explicit timezone; Pacific conversion assumes Palestine UTC+2.",
+        "displayed_publication_time": "November 29 01:44 PM; if Palestine local time, 03:44 PT within window.",
+        "novelty": "Fresh dated daily aggregate; Anadolu previously cited Saturday ceasefire totals of 1,720 killed and 6,201 injured.",
+        "reconciliation": "Do not sum hospital receipts or cumulative changes with incident findings; independent verification pending."
+      }
+    },
+    {
+      "finding_id": "gaza-20261129-wafa-177391-health-capacity-statement",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177391",
+      "title": "Health Ministry calls for urgent international action to save healthcare system",
+      "publisher": "WAFA",
+      "source_date": "2026-11-29",
+      "publication_date": "2026-11-29",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "New dated ministry statement describes ongoing evacuation backlog affecting thousands and severe shortages of cancer and chronic disease medicines, dialysis supplies, antibiotics, anesthesia and intensive-care medicines, and cardiac surgical equipment. Damage to diagnostic equipment limits treatment. No quantified change in functioning capacity or evacuation throughput verified.",
+      "exact_supporting_passage": "The ministry said thousands of patients and wounded people still require medical evacuation outside Gaza",
+      "source_type": "Official Palestinian news agency reporting a Health Ministry statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-29T02:47:50-08:00",
+          "2026-11-29T03:49:32.712-08:00"
+        ],
+        "method": "Direct WAFA index and full article inspection following OCHA/WHO first checks and 12 targeted searches; compared against ten authenticated recent heartbeats.",
+        "publication_time_caveat": "WAFA displayed local clock without explicit timezone; Pacific conversion assumes Palestine UTC+2.",
+        "displayed_publication_time": "November 29 12:52 PM; if Palestine local time, 02:52 PT within window.",
+        "novelty": "New dated official health-system status statement with specific clinical shortages; not evidence of newly occurring deterioration.",
+        "reconciliation": "Do not infer additional facility closures, shortages beginning today or a quantified change in evacuation capacity."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report November 26; outside window."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated Gaza update on overview."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502; persistent limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 29 2026 latest civilian casualties strikes injuries WAFA",
+      "غزة 29 نوفمبر 2026 إصابة شهيد قصف وفا",
+      "Gaza November 29 2026 MSF PRCS hospitals ambulance medical evacuation fuel",
+      "Gaza November 29 2026 aid food water displacement WFP UNICEF UNRWA",
+      "Gaza November 29 2026 ceasefire negotiations detainees hostages Reuters AP",
+      "Gaza November 29 2026 crossing Rafah Kerem Shalom aid access fuel",
+      "site:english.wafa.ps Gaza November 29 2026",
+      "site:wafa.ps غزة 29/11/2026 غزة إصابة وزارة الصحة",
+      "site:aa.com.tr Gaza November 29 2026",
+      "Gaza November 29 2026 flooding shelter infrastructure displacement",
+      "Gaza November 29 2026 site:msf.org OR site:icrc.org OR site:un.org OR site:prcs.ps",
+      "غزة اليوم 29 تشرين الثاني 2026 مستشفيات مساعدات معابر حصيلة"
+    ],
+    "search_batch_results": "Both batches returned pooled results; sparse current coverage, many older results; individual query success not observable.",
+    "direct_source_checks": [
+      "WAFA English and Arabic indexes and individual articles",
+      "MSF Palestine",
+      "PRCS",
+      "UNRWA news index",
+      "WFP Palestine"
+    ],
+    "prior_heartbeats_reviewed": 10,
+    "prior_heartbeat_range": "November 28 17:44 through November 29 02:44 inclusive. Attempted wider review exceeded connector per-script call limit; not counted.",
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177382",
+        "reason": "Previously logged fatalities and injuries."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/2-palestinians-killed-others-wounded-in-israels-ongoing-attacks-on-gaza/4141820",
+        "reason": "Previously logged follow-up."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177392",
+        "reason": "Advocacy statement with historical broad detention figures, no new Gaza-specific custody change."
+      },
+      {
+        "source_url": "https://www.wafa.ps/video/2026/11/29/إصابات-جراء-استهداف-دراجة-كهربائية-في-غزة-13095",
+        "reason": "Earlier caption-only injury report, possible overlap with other incidents, not separately counted."
+      },
+      {
+        "source_url": "https://www.wafa.ps/news/2026/11/29/قبيل-اجتماع-بروكسل-مطالب-بخطة-تمويل-عاجلة",
+        "reason": "Advocacy on existing UNRWA funding shortfall, no confirmed new Gaza-specific funding decision or operational closure."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Persistent WHO regional access failure.",
+      "Search output sparse and pooled; no claim of comprehensive coverage.",
+      "Recent ledger deduplication limited to ten verified files; wider batch exceeded call limit.",
+      "No production collector comparison; publication clock timezone unverified."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

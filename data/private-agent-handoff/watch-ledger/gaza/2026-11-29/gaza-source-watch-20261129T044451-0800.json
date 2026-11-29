@@ -1,0 +1,148 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T044451-0800",
+  "scheduled_for": "2026-11-29T04:44:51-08:00",
+  "started_at": "2026-11-29T04:48:25-08:00",
+  "completed_at": "2026-11-29T04:50:11-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-29T03:49:32.712-08:00",
+    "end": "2026-11-29T04:50:11-08:00"
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261129-wafa-ar-flood-risk-shelter-interventions",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/11/29/%D8%BA%D8%B2%D8%A9-%D9%86%D8%AD%D9%88-950-%D8%A3%D9%84%D9%81-%D9%86%D8%A7%D8%B2%D8%AD-%D9%8A%D9%88%D8%A7%D8%AC%D9%87%D9%88%D9%86-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA",
+      "title": "غزة: نحو 950 ألف نازح يواجهون مخاطر الفيضانات مع حلول فصل الشتاء",
+      "publisher": "WAFA Arabic, citing Palestinian Ministry of Public Works and Housing",
+      "source_date": "2026-11-29",
+      "publication_date": "2026-11-29",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Displaced households and winter shelter infrastructure. Ministry reconstruction team head reported approximately 950,000 displaced people exposed to varying flood risks, over 100,000 families living in deteriorated tents, and 94% of Gaza residents needing shelter-related or household assistance. Reported interventions in 168 high-risk displacement sites and establishment of 23 shelters with capacity for more than 4,000 displaced people, plus preparation of 13 additional sites. Actual occupancy, dates of interventions and independent corroboration unknown. Exposure estimate is not a count of newly flooded or displaced people.",
+      "exact_supporting_passage": "إنشاء 23 مركز إيواء تتسع لأكثر من أربعة آلاف نازح، وتجهيز 13 موقعا إضافيا للتدخل.",
+      "source_type": "Official Palestinian news agency reporting ministry official's radio interview",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-29T03:49:32.712-08:00",
+          "2026-11-29T04:50:11-08:00"
+        ],
+        "method": "Direct Arabic WAFA index and article inspection after OCHA OPT and WHO checks and 12 targeted searches; compared 20 authenticated recent heartbeats.",
+        "displayed_publication_time": "November 29 01:52 PM; if Palestine local time (UTC+2), 03:52 PT, within observation window.",
+        "publication_time_caveat": "Displayed local clock has no explicit timezone; precise timestamp unverified.",
+        "novelty": "New dated ministry interview provides quantified flood exposure and reported shelter interventions/capacity beyond the November 28 shelter-project report, which already described 13 sites. Do not count the 13 sites again.",
+        "reconciliation": "Capacity is not occupancy; no claim of new flooding, new displacement or interventions occurring today."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report November 26, outside window."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated Gaza update on overview."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 on situation reports; regional Palestine news page also inaccessible."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 29 2026 latest casualties WAFA Palestinian Gaza",
+      "Gaza November 29 2026 hospital ambulance medical evacuation fuel health ministry MSF PRCS",
+      "Gaza November 29 2026 humanitarian aid crossings food water displacement UNRWA WFP UNICEF",
+      "Gaza November 29 2026 ceasefire negotiations hostage detention civilian Reuters AP",
+      "site:wafa.ps Gaza 29 November 2026 injured killed",
+      "site:aa.com.tr Gaza November 29 2026 latest",
+      "غزة 29 نوفمبر 2026 إصابة شهيد قصف وفا اليوم",
+      "Gaza 29 November 2026 Rafah Kerem Shalom crossings fuel medical evacuation",
+      "Gaza November 29 2026 flooding displacement infrastructure shelter",
+      "Gaza November 29 2026 site:msf.org OR site:icrc.org OR site:prcs.ps OR site:un.org",
+      "Gaza November 29 2026 technocratic committee ceasefire Board of Peace negotiations",
+      "غزة 29 تشرين الثاني 2026 مساعدات مستشفيات معابر أسرى"
+    ],
+    "search_batch_results": "Both batches returned pooled results; second batch yielded sparse, older material. Individual query success not observable.",
+    "direct_source_checks": [
+      "WAFA English and Arabic indices and selected full articles/video captions",
+      "Anadolu selected full articles",
+      "MSF Palestine",
+      "PRCS",
+      "WFP Palestine",
+      "UNRWA newsroom and news releases (403)"
+    ],
+    "prior_heartbeats_reviewed": 20,
+    "prior_heartbeat_range": "November 28 08:44 through November 29 03:44 inclusive",
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177393",
+        "reason": "Prior hourly heartbeat already recorded daily casualty update."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177382",
+        "reason": "Previously recorded wound deaths."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/2-palestinians-killed-others-wounded-in-israels-ongoing-attacks-on-gaza/4141820",
+        "reason": "Previously recorded follow-up."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/un-relief-chief-outraged-by-killing-of-2-doctors-without-borders-workers-in-gaza/4141715",
+        "reason": "Previously excluded reaction to known MSF and UNRWA incidents."
+      },
+      {
+        "source_url": "https://aa.com.tr/en/middle-east/hamas-says-board-of-peace-failed-to-secure-gaza-entry-for-technocratic-committee/4141738",
+        "reason": "Saturday statement alleging months-long delay; no verified new entry decision or implemented ceasefire change; cabinet meeting only anticipated."
+      },
+      {
+        "source_url": "https://www.wafa.ps/video/2026/11/29/%D8%A3%D9%85%D9%84-%D8%B1%D8%B6%D9%8A%D8%B9%D8%A9-%D8%AA%D9%86%D8%AA%D8%B8%D8%B1-%D9%81%D8%B1%D8%B5%D8%A9-%D9%84%D9%84%D9%86%D8%AC%D8%A7%D8%A9-%D9%85%D9%86-%D9%82%D9%84%D8%A8-%D8%AE%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D9%86%D8%B2%D9%88%D8%AD-13100",
+        "reason": "Caption documents individual urgent surgery need but provides no verified new access or capacity change, diagnosis, duration or evacuation status; insufficient for high-value operational finding."
+      },
+      {
+        "source_url": "https://www.wafa.ps/video/2026/11/29/%D8%BA%D8%B2%D8%A9-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%B1%D9%81%D8%B6%D8%A7%D9%8B-%D9%84%D8%AA%D9%82%D9%84%D9%8A%D8%B5-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%88%D9%86%D8%B1%D9%88%D8%A7-13098",
+        "reason": "Protest caption does not establish a new service reduction or decision."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502; other regional endpoint inaccessible",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UNRWA newsroom and news releases",
+        "error": "HTTP 403",
+        "material_new_degradation": null
+      }
+    ],
+    "limitations": [
+      "Persistent WHO regional access failure; UNRWA direct retrieval restricted.",
+      "Search output pooled, sparse and non-exhaustive.",
+      "No primary production collector comparison; source publication clock timezone unverified."
+    ],
+    "material_failure_or_new_degradation": null,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

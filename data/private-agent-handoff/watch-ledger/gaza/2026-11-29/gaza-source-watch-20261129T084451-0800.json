@@ -1,0 +1,131 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T084451-0800",
+  "scheduled_for": "2026-11-29T08:44:51-08:00",
+  "started_at": "2026-11-29T08:42:25-08:00",
+  "completed_at": "2026-11-29T08:43:35-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-29T07:50:31-08:00",
+    "end": "2026-11-29T08:43:35-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-29/gaza-source-watch-20261129T074451-0800.json",
+    "basis": "Authenticated prior completion to current research cutoff; bounded discovery rather than exhaustive publication or event interval. Execution began before nominal slot."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report November 26; reporting period November 17–23; outside window."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502; persistent regional failure."
+      },
+      {
+        "source": "WHO Global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza operational update."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 29 2026 latest casualties strikes Gaza City Khan Younis WAFA",
+      "Gaza November 29 2026 aid access crossings water food displacement UN WFP UNICEF",
+      "Gaza November 29 2026 hospital medical evacuation ambulance fuel WHO MSF PRCS",
+      "Gaza November 29 2026 ceasefire negotiations hostages detention Reuters AP",
+      "غزة 29 نوفمبر 2026 مساء إصابات شهداء قصف وفا",
+      "Gaza November 29 2026 flood infrastructure shelters aid access ICRC",
+      "site:english.wafa.ps Gaza \"29/November/2026\" injured aid latest",
+      "site:wafa.ps غزة 29 نوفمبر 2026 مساء إصابة شهيد معبر",
+      "site:aa.com.tr/en/middle-east Gaza November 29 2026 latest",
+      "Gaza November 29 2026 UNRWA WFP ICRC UN humanitarian latest",
+      "Gaza latest November 29 2026 after:2026-11-28 ceasefire attacks aid crossing",
+      "غزة اليوم 29 نوفمبر 2026 مساء مستشفيات نازحين قصف إصابات معابر"
+    ],
+    "search_batch_results": "Two pooled search batches returned results; first sparse and dominated by older OCHA reports; second largely duplicate or older reporting. Per-query retrieval success is not observable.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "Accessible; latest Gaza headlines already recorded."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://www.wafa.ps/",
+        "result": "Accessible; linked article indexes through 18:33 displayed local time. New water headline and protest caption inspected; no verified new operational change."
+      },
+      {
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/news-reports",
+        "result": "Accessible; featured report #239 published November 19."
+      },
+      {
+        "source": "MSF",
+        "url": "https://www.msf.org/palestine",
+        "result": "Accessible; most recent listed Gaza statement November 28, previously recorded."
+      }
+    ],
+    "prior_heartbeats_reviewed": 8,
+    "prior_heartbeat_range": "November 29 00:44 through 07:44 inclusive; authenticated branch reads.",
+    "exclusions": [
+      {
+        "source_url": "https://www.wafa.ps/news/2026/11/29/الأونروا-84-من-سكان-قطاع-غزة-محرومون-من",
+        "reason": "Newly published at displayed 18:06, likely 08:06 PT. The 84% water insecurity and >800,000 daily water recipients were already documented in UNRWA report #238, dated November 4, pp. 2 and 7. September survey measured frequent unpredictable disruptions rather than categorical deprivation; no new survey date or change in coverage is established.",
+        "comparison_url": "https://www.unrwa.org/sites/default/files/content/resources/unrwa_gaza_sitrep_238_4november_2026_eng.pdf"
+      },
+      {
+        "source_url": "https://www.wafa.ps/video/2026/11/29/نازحون-في-غزة-يطالبون-بتحسين-ظروفهم-المعيشية-13102",
+        "reason": "Caption reports protest asking for better living conditions and increased aid; no implemented change or new quantified impact."
+      },
+      {
+        "source_url": "https://www.wafa.ps/video/2026/11/29/إصابات-جراء-استهداف-دراجة-كهربائية-في-غزة-13095",
+        "reason": "Earlier 11:00 displayed publication, likely 01:00 PT; possible overlap with previously recorded Gaza City injuries. No incident date, count or distinct identity established in caption."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177382",
+        "reason": "Previously logged wound deaths and injuries."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177393",
+        "reason": "Previously logged casualty aggregate."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177391",
+        "reason": "Previously logged health capacity statement."
+      },
+      {
+        "source_url": "https://apnews.com/article/088cd858cd7def5c2c2296882e6e5be4",
+        "reason": "November 28 MSF strike already recorded; no new distinct in-window operational change verified."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502 Bad Gateway",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Persistent WHO regional source outage.",
+      "Search indexes sparse and may lag; no exhaustive coverage guarantee.",
+      "No direct comparison against production collector."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

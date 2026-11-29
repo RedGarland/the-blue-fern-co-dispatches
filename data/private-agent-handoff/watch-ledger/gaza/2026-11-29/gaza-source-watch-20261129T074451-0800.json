@@ -1,0 +1,136 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T074451-0800",
+  "scheduled_for": "2026-11-29T07:44:51-08:00",
+  "started_at": "2026-11-29T07:49:22-08:00",
+  "completed_at": "2026-11-29T07:50:31-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-29T06:43:01-08:00",
+    "end": "2026-11-29T07:50:31-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-29/gaza-source-watch-20261129T064451-0800.json",
+    "basis": "Prior authenticated research cutoff to current cutoff; bounded discovery rather than exhaustive event or publication interval."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; primary production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed humanitarian situation report November 26; outside window."
+      },
+      {
+        "source": "WHO Global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza update in overview."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/priority-areas/occupied-palestinian-territory-health-crisis-2023.html",
+        "status": "FAILED",
+        "result": "Initial regional landing request timed out; linked official country crisis page returned HTTP 502. Persistent issue."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 29 2026 latest casualties strikes injured WAFA Palestinian news",
+      "Gaza November 29 2026 humanitarian aid crossings water food displacement UN WFP UNRWA",
+      "Gaza November 29 2026 hospital medical evacuation ambulance fuel WHO MSF PRCS",
+      "Gaza November 29 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "غزة 29 نوفمبر 2026 إصابات شهداء مساعدات مستشفيات وفا",
+      "Gaza November 29 2026 aid access infrastructure flooding shelter ICRC UNICEF",
+      "site:english.wafa.ps/Pages/Details Gaza \"29/November/2026\"",
+      "site:wafa.ps غزة \"29/11/2026\" إصابات معابر",
+      "site:aa.com.tr/en/middle-east Gaza November 29 2026 latest",
+      "site:un.org OR site:unrwa.org OR site:msf.org Gaza November 29 2026",
+      "Gaza latest November 29 2026 after:2026-11-28 ceasefire aid injuries",
+      "غزة اليوم 29 نوفمبر 2026 قصف إصابات نازحين معابر مستشفيات"
+    ],
+    "search_batch_results": "Two pooled batches returned results; first predominantly stale; second sparse with overlapping dated Arabic reporting. Per-query success not observable.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "Accessible again; recent listed Gaza reports already recorded."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://www.wafa.ps/",
+        "result": "Accessible; latest index entries through displayed 17:27, linked video page refreshed through 17:40. No new qualifying Gaza operational development in those headlines."
+      },
+      {
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/news-reports",
+        "result": "Featured situation report 239 dated November 19, outside window."
+      },
+      {
+        "source": "MSF",
+        "url": "https://www.msf.org/palestine",
+        "result": "Latest Gaza statement November 28 about clinic incident, previously recorded."
+      },
+      {
+        "source": "PRCS",
+        "url": "https://www.palestinercs.org/en",
+        "result": "Latest listed news November 10."
+      },
+      {
+        "source": "WFP",
+        "url": "https://www.wfp.org/countries/palestine",
+        "result": "Country page accessible; no dated in-window operational update established."
+      }
+    ],
+    "prior_heartbeats_reviewed": 7,
+    "prior_heartbeat_range": "November 29 00:44 through 06:44 inclusive; authenticated branch reads.",
+    "exclusions": [
+      {
+        "source_url": "https://sana.sy/en/middle-east/2362749/",
+        "reason": "Explicitly attributes to WAFA; repeats earlier wound deaths and injuries."
+      },
+      {
+        "source_url": "https://www.aljazeera.net/news/2026/11/29/%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%86-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D9%81%D9%8A-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-2",
+        "reason": "Repeats Anadolu casualty details already recorded; ministry investigation demand and competing claims about earlier MSF attack do not establish new service interruption, implemented investigation or distinct civilian casualties. No additional count."
+      },
+      {
+        "source_url": "https://www.wafa.ps/video/2026/11/29/%D8%A3%D9%85%D9%84-%D8%B1%D8%B6%D9%8A%D8%B9%D8%A9-%D9%86%D8%A7%D8%B2%D8%AD%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D8%AA%D9%86%D8%AA%D8%B8%D8%B1-%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9-%D8%AA%D9%86%D9%82%D8%B0-13100",
+        "reason": "Earlier individual medical case caption (displayed 14:27, likely 04:27 PT); no additional verified timing, evacuation denial or system capacity change in available text."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177393",
+        "reason": "Previously logged daily casualty update."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177391",
+        "reason": "Previously logged health ministry capacity statement."
+      },
+      {
+        "source_url": "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-239-humanitarian-crisis-gaza-strip-and-occupied-west",
+        "reason": "Published November 19; outside window."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Timeout and HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Persistent WHO regional accessibility failure.",
+      "Search results predominantly stale or overlapping; no exhaustive coverage guarantee.",
+      "No comparison against production collector."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

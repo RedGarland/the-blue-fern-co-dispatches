@@ -1,0 +1,121 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T124451-0800",
+  "scheduled_for": "2026-11-29T12:44:51-08:00",
+  "started_at": "2026-11-29T12:44:51-08:00",
+  "completed_at": "2026-11-29T12:45:43-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-29T11:48:12-08:00",
+    "end": "2026-11-29T12:45:43-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-29/gaza-source-watch-20261129T114451-0800.json",
+    "basis": "Authenticated prior completion to current research cutoff; bounded discovery, not exhaustive publication/event interval."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "HTTP 502; emergency situation reports page independently returned HTTP 502."
+      },
+      {
+        "source": "WHO Global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza operational update on emergency overview."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 29 2026 latest casualties strikes evening WAFA",
+      "Gaza November 29 2026 hospital ambulance medical evacuation fuel health",
+      "Gaza November 29 2026 aid crossing trucks food water access",
+      "Gaza November 29 2026 displacement shelter flooding infrastructure",
+      "Gaza November 29 2026 ceasefire negotiations hostages detention",
+      "Gaza November 29 2026 Palestine Red Crescent MSF ICRC",
+      "Gaza November 29 2026 UNRWA UNICEF WFP humanitarian update",
+      "غزة 29 نوفمبر 2026 مساء إصابات قصف مساعدات",
+      "Gaza November 29 2026 Reuters AP latest",
+      "Gaza November 29 2026 Anadolu Al Jazeera latest developments",
+      "Gaza November 29 2026 WHO medical humanitarian update",
+      "Gaza November 29 2026 UN news reliefweb humanitarian"
+    ],
+    "search_batch_results": "All 12 submitted in pooled batch with one-day recency; visible returns sparse and older, including November 26 OCHA situation report. Individual query completion not separately observable.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "Accessible. Latest listed item is West Bank, outside geographic scope. Gaza evening casualty article previously logged."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://www.wafa.ps/",
+        "result": "Accessible. No qualifying new item in latest index; English evening casualty article has Arabic counterpart."
+      },
+      {
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/news-reports",
+        "result": "Accessible; featured situation report #239 unchanged."
+      },
+      {
+        "source": "MSF",
+        "url": "https://www.msf.org/palestine",
+        "result": "Accessible; latest Gaza statement November 28, previously documented."
+      }
+    ],
+    "prior_heartbeats_reviewed": 12,
+    "prior_heartbeat_range": "November 29 00:44–11:44 inclusive; authenticated branch reads.",
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177403",
+        "reason": "Already logged in immediately preceding heartbeat; Arabic counterpart also duplicate."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177401",
+        "reason": "Previously excluded recycled water-access data."
+      },
+      {
+        "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+        "reason": "Prior dated report, not new."
+      },
+      {
+        "source_url": "https://www.msf.org/palestine",
+        "reason": "Previously documented November 28 clinic attack; no new Gaza statement."
+      },
+      {
+        "source_url": "https://www.wafa.ps/",
+        "reason": "Unsafe housing feature previously assessed without verified new change; other latest reports outside Gaza."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Persistent WHO regional outage; sparse indexed search returns; no exhaustive coverage guarantee.",
+      "No comparison against production collector."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

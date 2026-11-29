@@ -1,0 +1,106 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T004451-0800",
+  "scheduled_for": "2026-11-29T00:44:51-08:00",
+  "started_at": "2026-11-29T00:41:12-08:00",
+  "completed_at": "2026-11-29T00:42:34-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-28T23:45:27-08:00",
+    "end": "2026-11-29T00:42:34-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-28/gaza-source-watch-20261128T234451-0800.json",
+    "basis": "Prior authenticated research completion through current research cutoff; bounded discovery."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26; outside window."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "HTTP 502; persistent regional access issue."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 29 2026 casualties wounded WAFA Gaza latest",
+      "Gaza November 29 2026 hospital ambulance medical evacuation fuel healthcare",
+      "Gaza November 29 2026 aid food water crossings displacement shelter",
+      "Gaza November 29 2026 ceasefire negotiations hostages detention Reuters AP",
+      "غزة 29 نوفمبر 2026 شهيد إصابة مستشفى معبر وفا",
+      "Gaza November 29 2026 UNRWA WFP UNICEF ICRC MSF PRCS humanitarian",
+      "site:wafa.ps غزة 29/11/2026 غزة",
+      "site:wafa.ps Gaza November 29 2026",
+      "site:aljazeera.com Gaza November 29 2026 latest",
+      "site:aa.com.tr Gaza November 29 2026",
+      "Gaza Nov 29 2026 hospital aid latest news Palestinian",
+      "غزة اليوم 29 تشرين الثاني 2026 إصابات مستشفيات مساعدات"
+    ],
+    "search_batch_results": "Both batches returned pooled results; mostly older or duplicate reports. Individual query success counts unavailable.",
+    "direct_source_checks": [
+      "WAFA Arabic and English homepages and English casualty report",
+      "MSF Gaza overview",
+      "UNRWA newsroom",
+      "PRCS homepage",
+      "UN Secretary-General homepage (403)"
+    ],
+    "prior_heartbeats_reviewed": 8,
+    "prior_heartbeat_range": "November 28 16:44–23:44; authenticated branch reads. Earlier same-day directory listing retrieved; prior run records review of earlier heartbeats. Not a fresh review of all earlier files.",
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UN Secretary-General homepage",
+        "error": "HTTP 403",
+        "material_new_degradation": false
+      }
+    ],
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177382",
+        "reason": "English-language version of deaths and injuries recorded in previous heartbeat; no materially new development."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177380",
+        "reason": "UN condemnation of previously recorded MSF incident, already excluded by previous heartbeat; no operational change."
+      },
+      {
+        "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+        "reason": "Previously available situation report outside search window."
+      },
+      {
+        "reason": "WAFA newspaper headlines summarize older events or prospective decisions; no newly confirmed ceasefire implementation or operational development."
+      }
+    ],
+    "limitations": [
+      "Persistent WHO regional access failure; UN Secretary-General direct page inaccessible, but duplicate statement available through WAFA.",
+      "Pooled search results sparse and stale; no claim of exhaustive coverage or comparison against production collector."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

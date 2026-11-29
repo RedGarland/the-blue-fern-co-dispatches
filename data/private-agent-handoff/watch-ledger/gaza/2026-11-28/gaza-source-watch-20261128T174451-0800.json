@@ -1,0 +1,117 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261128T174451-0800",
+  "scheduled_for": "2026-11-28T17:44:51-08:00",
+  "started_at": "2026-11-28T17:44:12-08:00",
+  "completed_at": "2026-11-28T17:45:47.527-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-28",
+    "start": "2026-11-28T16:42:47.577-08:00",
+    "end": "2026-11-28T17:45:47.527-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-28/gaza-source-watch-20261128T164451-0800.json",
+    "basis": "Prior authenticated completion to current research cutoff; discovery window, not exhaustive event or publication coverage."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report November 26; reviewed report; no newer dated report on homepage."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway, persistent."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated Gaza update established from emergency page and WHO search."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 28 2026 November 29 latest casualties strike civilians WAFA Reuters AP",
+      "Gaza November 28 2026 aid crossing water food fuel WFP UNICEF UNRWA",
+      "Gaza November 28 2026 hospital ambulance evacuation medical supplies PRCS MSF",
+      "Gaza November 28 2026 displacement shelter flooding infrastructure humanitarian",
+      "Gaza November 28 2026 ceasefire negotiations hostages detention crossings",
+      "site:wafa.ps غزة 28 11 2026 29 11 2026 شهيد مستشفى",
+      "site:reliefweb.int Gaza November 28 2026 humanitarian",
+      "Gaza November 28 2026 latest Al Jazeera Anadolu Middle East Eye",
+      "site:icrc.org Gaza November 28 2026",
+      "site:un.org Gaza November 28 2026 humanitarian access",
+      "Gaza November 28 2026 latest Gaza November 29 2026 WAFA casualties hospital aid after:2026-11-27",
+      "غزة 28 نوفمبر 2026 29 نوفمبر 2026 وفا قصف مستشفى مساعدات after:2026-11-27"
+    ],
+    "direct_source_checks": [
+      "OCHA OPT homepage and November 26 situation report",
+      "WHO global emergency overview",
+      "WAFA English and Arabic homepages",
+      "Anadolu Middle East index and linked UN relief chief statement and Palestinian elections article"
+    ],
+    "prior_heartbeats_reviewed": 24,
+    "prior_heartbeat_range": "November 27 17:44 through November 28 16:44 inclusive",
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "exclusions": [
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/un-relief-chief-outraged-by-killing-of-2-doctors-without-borders-workers-in-gaza/4141715",
+        "reason": "Newly indexed November 29 local-date article is a reaction to already recorded MSF and UNRWA incidents; no new operational impact."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/politics/canada-uk-6-other-nations-urge-palestinian-elections-in-early-2027/4141709",
+        "reason": "Political election appeal; no established change to Gaza ceasefire or humanitarian operations."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/world/palestinian-killed-5-others-wounded-in-israel-s-ongoing-ceasefire-violations-in-gaza/4141369",
+        "reason": "Previously recorded casualty incidents."
+      },
+      {
+        "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+        "reason": "Previously reviewed November 26 reporting."
+      },
+      {
+        "source_url": "https://www.unicef.org/media/186586/file/State-of-Palestine-Humanitarian-Situation-Update-(Gaza-Strip-and-West-Bank-Winterization)-27-November-2026.pdf.pdf",
+        "reason": "Previously logged UNICEF report."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177368",
+        "reason": "Previously recorded Gaza City casualty update."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177365",
+        "reason": "Previously recorded Khan Younis child injury."
+      },
+      {
+        "source": "Alghad November 28 casualty aggregate",
+        "reason": "18 fatalities and 38 injured already logged; child injury also duplicate."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; global WHO fallback accessible.",
+      "Search results sparse or stale; direct source indexes supplemented indexed results.",
+      "No primary collector comparison; absence of new findings is not proof of absence of events."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

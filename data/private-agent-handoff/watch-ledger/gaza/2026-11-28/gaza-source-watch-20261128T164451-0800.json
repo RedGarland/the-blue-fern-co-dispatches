@@ -1,0 +1,121 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261128T164451-0800",
+  "scheduled_for": "2026-11-28T16:44:51-08:00",
+  "started_at": "2026-11-28T16:41:09-08:00",
+  "completed_at": "2026-11-28T16:42:47.577-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-28",
+    "start": "2026-11-28T15:48:24-08:00",
+    "end": "2026-11-28T16:42:47.577-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-28/gaza-source-watch-20261128T154451-0800.json",
+    "basis": "Prior authenticated completion to current research cutoff; discovery window, not exhaustive event or publication coverage."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report November 26; opened report; previously reviewed."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway; persistent regional source failure."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated Gaza update established."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 28 2026 latest late evening November 29 civilian casualties Gaza City Khan Younis",
+      "غزة 28 29 نوفمبر 2026 قصف إصابات مساء فجر",
+      "Gaza November 28 2026 aid access crossings trucks fuel water food WFP UNRWA",
+      "Gaza November 28 2026 hospital ambulance medical evacuation Palestinian Red Crescent",
+      "Gaza November 28 2026 displaced shelter flood infrastructure damage UNICEF IOM",
+      "Gaza November 28 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "site:english.wafa.ps Gaza November 28 29 2026",
+      "site:aa.com.tr Gaza November 28 29 2026",
+      "Gaza November 28 2026 Al Jazeera BBC Guardian Middle East Eye latest",
+      "Gaza November 28 2026 humanitarian update site:reliefweb.int OR site:un.org",
+      "غزة 28 نوفمبر 2026 معبر مساعدات مستشفى مياه وقود",
+      "Gaza November 28 2026 site:msf.org OR site:icrc.org OR site:palestinercs.org"
+    ],
+    "direct_source_checks": [
+      "OCHA November 26 report",
+      "WHO global emergency page",
+      "WAFA English and Arabic homepages and November 28 23:34 local-time-labeled roundup (timezone unstated)",
+      "Anadolu Middle East index and revised article 4141369",
+      "UNRWA newsroom and report #239 dated November 19",
+      "PRCS homepage (latest listed news November 10)"
+    ],
+    "prior_heartbeats_reviewed": 24,
+    "prior_heartbeat_range": "November 27 16:44 through November 28 15:44 inclusive",
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UNICEF SoP reports attempted URL",
+        "url": "https://www.unicef.org/sop/reports",
+        "error": "HTTP 404; optional listing path, not evidence of provider-wide outage",
+        "material_new_degradation": false
+      }
+    ],
+    "exclusions": [
+      {
+        "source_url": "https://www.aa.com.tr/en/world/palestinian-killed-5-others-wounded-in-israel-s-ongoing-ceasefire-violations-in-gaza/4141369",
+        "reason": "Same revised casualty article and previously recorded three incidents; no materially new impact verified."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177368",
+        "reason": "Previously recorded Al-Rimal incident; search snippet older than revised direct source."
+      },
+      {
+        "source_url": "https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city",
+        "reason": "Previously logged staff deaths, damage and planned clinic suspension."
+      },
+      {
+        "source_url": "https://www.wafa.ps/news/2026/11/28/%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B9%D9%85%D8%B1%D9%8A%D9%86-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%86",
+        "reason": "Late-day roundup repeats Al-Rimal and Khan Younis casualties and medical aggregate; remaining incidents West Bank."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177376",
+        "reason": "Nablus incident, outside Gaza."
+      },
+      {
+        "source_url": "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-239-humanitarian-crisis-gaza-strip-and-occupied-west",
+        "reason": "November 19 report, no fresh update established."
+      },
+      {
+        "source_url": "https://www.msf.org/gaza-msf-condemns-another-deadly-attack-nasser-hospital",
+        "reason": "November 12 statement; historical baseline, not a new disruption."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; WHO global fallback accessible.",
+      "Sparse search results; direct official and agency page checks supplement indexed results.",
+      "No primary collector comparison; absence of new findings does not establish absence of events."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

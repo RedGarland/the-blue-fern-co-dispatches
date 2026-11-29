@@ -1,0 +1,121 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T104451-0800",
+  "scheduled_for": "2026-11-29T10:44:51-08:00",
+  "started_at": "2026-11-29T10:40:16-08:00",
+  "completed_at": "2026-11-29T10:41:49.518-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-29T09:44:47-08:00",
+    "end": "2026-11-29T10:41:49.518-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-29/gaza-source-watch-20261129T094451-0800.json",
+    "basis": "Authenticated prior completion to current research cutoff; bounded discovery, not exhaustive publication or event interval. Run began shortly before nominal slot."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report dated November 26; no newer dated situation report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "HTTP 502; regional situation reports endpoint also returned HTTP 502."
+      },
+      {
+        "source": "WHO Global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated Gaza operational update located."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 29 2026 latest casualties WAFA Palestinian civilians",
+      "Gaza November 29 2026 displacement floods shelter UNRWA UNICEF",
+      "Gaza November 29 2026 aid access crossings fuel COGAT UN",
+      "Gaza November 29 2026 food water WFP humanitarian",
+      "Gaza November 29 2026 hospitals ambulance medical evacuation health ministry MSF PRCS",
+      "Gaza November 29 2026 ceasefire negotiations hostages detention Reuters AP",
+      "Gaza November 29 2026 military operations civilian impact infrastructure Al Jazeera Anadolu",
+      "Gaza 29 November 2026 humanitarian updates ReliefWeb ICRC",
+      "غزة 29 نوفمبر 2026 اليوم إصابات قصف مستشفيات معابر وفا",
+      "Gaza November 29 2026 latest news AFP BBC Guardian",
+      "Gaza November 29 2026 humanitarian UN News WHO medical evacuation",
+      "Gaza November 29 2026 latest Palestine news aid casualties Middle East Eye"
+    ],
+    "search_batch_results": "All 12 queries submitted in one pooled batch; returned sparse, mostly older OCHA and WAFA items despite recency settings. Individual query completion not independently observable.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "Accessible; latest listed 18:35 local water article previously excluded."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://www.wafa.ps/",
+        "result": "Accessible; new 20:26 local shelter feature inspected in full."
+      },
+      {
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/news-reports",
+        "result": "Accessible; featured situation report #239 unchanged."
+      },
+      {
+        "source": "MSF",
+        "url": "https://www.msf.org/palestine",
+        "result": "Accessible; latest listed statement November 28, previously recorded."
+      }
+    ],
+    "prior_heartbeats_reviewed": 10,
+    "prior_heartbeat_range": "November 29 00:44–09:44 inclusive, authenticated branch reads.",
+    "exclusions": [
+      {
+        "source_url": "https://www.wafa.ps/news/2026/11/29/%D8%A8%D9%8A%D9%88%D8%AA-%D9%85%D9%87%D8%AF%D8%AF%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%B9%D8%A7%D8%A6%D9%84%D8%A7%D8%AA-%D8%BA%D8%B2%D8%A9-%D8%AA%D9%81%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%88%D8%AA",
+        "reason": "Newly published Arabic shelter feature (November 29 20:26 displayed local time, likely 10:26 PT) includes firsthand descriptions of families living in damaged buildings and injuries during an unspecified previous storm. It cites September/October OCHA reports, undated emergency committee warnings/plans for compulsory evacuation, and unattributed local building/tent estimates. No newly dated collapse, evacuation order, implemented evacuation, or change in shelter capacity verified. Excluded as ongoing context, not a new qualifying development. Earlier flood-risk and shelter-intervention finding remains authoritative for the watch."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177401",
+        "reason": "Previously excluded water-access figures, already documented in November 4 UNRWA report."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177393",
+        "reason": "Previously logged daily casualty aggregate."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177391",
+        "reason": "Previously logged health-system statement."
+      },
+      {
+        "source_url": "https://www.msf.org/palestine",
+        "reason": "November 28 clinic attack previously recorded; no new update."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502 Bad Gateway on regional homepage and situation report endpoint",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Persistent WHO regional outage and sparse indexed search results; no exhaustive coverage guarantee.",
+      "No comparison against production collector."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

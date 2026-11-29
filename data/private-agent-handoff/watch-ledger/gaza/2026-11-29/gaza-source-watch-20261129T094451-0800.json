@@ -1,0 +1,130 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T094451-0800",
+  "scheduled_for": "2026-11-29T09:44:51-08:00",
+  "started_at": "2026-11-29T09:43:57-08:00",
+  "completed_at": "2026-11-29T09:44:47-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-29T08:43:35-08:00",
+    "end": "2026-11-29T09:44:47-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-29/gaza-source-watch-20261129T084451-0800.json",
+    "basis": "Authenticated preceding completion to current research cutoff; bounded discovery, not exhaustive publication or event interval. Execution began shortly before nominal slot."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26, covering November 17–23; no new dated report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway, persistent from prior runs."
+      },
+      {
+        "source": "WHO Global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza operational update located."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 29 2026 latest casualties Gaza City Khan Younis WAFA evening",
+      "Gaza November 29 2026 humanitarian aid crossings food water displacement WFP UNICEF UN",
+      "Gaza November 29 2026 hospital ambulance evacuation fuel MSF PRCS",
+      "Gaza November 29 2026 ceasefire negotiations detention hostages Reuters AP",
+      "غزة 29 نوفمبر 2026 مساء إصابات شهداء وفا",
+      "غزة 29 نوفمبر 2026 معابر مساعدات مستشفيات وقود إجلاء",
+      "site:english.wafa.ps Gaza \"29/November/2026\" injured latest",
+      "site:wafa.ps غزة \"29/11/2026\" إصابات قصف مساء",
+      "site:aa.com.tr/en/middle-east Gaza November 29 2026",
+      "Gaza November 29 2026 UNRWA WFP ICRC UN aid humanitarian",
+      "Gaza November 29 2026 latest attacks aid crossing after:2026-11-28",
+      "Gaza November 29 2026 infrastructure flooding shelter emergency"
+    ],
+    "search_batch_results": "Two pooled batches returned sparse and largely previously recorded or older results. Individual query completion not independently observable.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "Accessible; latest displayed headline 18:35 Palestine clock, water report already excluded by preceding watch."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://www.wafa.ps/",
+        "result": "Accessible; latest headline 19:22, diplomatic solidarity event unrelated to qualifying Gaza operational developments. Other Gaza headlines previously logged or excluded."
+      },
+      {
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/news-reports",
+        "result": "Accessible; featured situation report #239 unchanged."
+      },
+      {
+        "source": "MSF",
+        "url": "https://www.msf.org/palestine",
+        "result": "Accessible; latest listed statement November 28 already recorded."
+      }
+    ],
+    "prior_heartbeats_reviewed": 9,
+    "prior_heartbeat_range": "November 29 00:44–08:44 inclusive, authenticated branch reads.",
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177401",
+        "reason": "English version of water report excluded in 08:44 heartbeat; same 84% water-access and 800,000 recipient figures previously documented in November 4 UNRWA report. No new measurement or operational change established."
+      },
+      {
+        "source_url": "https://palsawa.com/en/palestinian-news/2026/11/29/public-works-warns-950-000-displaced-in-gaza-face-flooding-risk-as-storm-nears",
+        "reason": "Indexed report of the same ministry interview recorded in 04:44 heartbeat. Additional high-risk estimate not independently validated because full article fetch was disabled; no separate event or new intervention established."
+      },
+      {
+        "source_url": "https://www.wafa.ps/video/2026/11/29/أمل-رضيعة-نازحة-في-غزة-تنتظر-جراحة-تنقذ-13100",
+        "reason": "Earlier 14:27 local displayed video caption reports a displaced infant awaiting urgent surgery. Caption does not establish a new evacuation denial, new care disruption, timing of the clinical condition, or capacity change; no new qualifying development verified."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177390",
+        "reason": "Northwest Gaza City injury report already recorded in 03:44 heartbeat."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177393",
+        "reason": "Daily casualty aggregate already recorded in 03:44 heartbeat."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177382",
+        "reason": "Previously recorded deaths from wounds and injuries."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502 Bad Gateway",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Sawa secondary report",
+        "error": "DisabledError on full article fetch; search excerpt available and same interview available from WAFA",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "WHO regional source outage persists; search indices sparse and potentially delayed.",
+      "No exhaustive coverage guarantee; no comparison against production collector."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261128T234451-0800",
+  "scheduled_for": "2026-11-28T23:44:51-08:00",
+  "started_at": "2026-11-28T23:44:15-08:00",
+  "completed_at": "2026-11-28T23:45:27-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-28",
+    "start": "2026-11-28T22:49:11-08:00",
+    "end": "2026-11-28T23:45:27-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-28/gaza-source-watch-20261128T224451-0800.json",
+    "basis": "Prior authenticated completion to current research cutoff; bounded discovery, not exhaustive event coverage."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261129-wafa-ar-tent-wound-deaths-deir-al-balah-khan-younis-injuries",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/11/29/%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A2%D8%AE%D8%B1%D9%8A%D9%86-%D8%A8%D8%B1%D8%B5%D8%A7%D8%B5-%D9%88%D9%82%D8%B5%D9%81",
+      "title": "استشهاد مواطنين وإصابة آخرين برصاص وقصف الاحتلال في قطاع غزة",
+      "publisher": "WAFA Arabic, citing medical sources",
+      "source_date": "2026-11-29",
+      "publication_date": "2026-11-29",
+      "publication_timestamp": null,
+      "event_date": "2026-11-29",
+      "event_timestamp": null,
+      "location": "Khan Younis, Jabalia and Deir al Balah, Gaza Strip",
+      "affected_population_system": "WAFA reports medical sources announced the deaths of two Palestinians from previously sustained wounds in separate strikes on tents in Khan Younis and Jabalia. The report also describes two people wounded in Deir al Balah and a child wounded in Khan Younis. Dates of original strikes and the reported injuries, civilian status of adults, and possible overlap with previously recorded injuries are unverified. Do not add the injuries or deaths to cumulative or incident counts without reconciliation.",
+      "exact_supporting_passage": "متأثرين بجروحهما التي أصيبا بها في قصف الاحتلال خيمتين في قطاع غزة.",
+      "source_type": "Official Palestinian news agency reporting attributed to medical sources",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-28T22:49:11-08:00",
+          "2026-11-28T23:45:27-08:00"
+        ],
+        "method": "Direct Arabic WAFA homepage and article inspection after OCHA/WHO first checks and 12 targeted searches; compared with all 23 authenticated prior daily heartbeat files.",
+        "novelty": "Two named deaths from wounds announced on November 29 are not in reviewed daily findings. The deaths represent newly reported outcomes, not evidence of new strikes. The additional injury reports may overlap with earlier reporting and are not independently counted.",
+        "displayed_publication_time": "November 29 09:30 AM, timezone not explicitly stated; if Palestine local time, November 28 23:30 Pacific, within window.",
+        "translation_note": "Quoted passage: succumbed to wounds sustained in strikes on two tents in the Gaza Strip.",
+        "caveat": "Single attributed report; no independent corroboration or production collector comparison. Exact death times and original injury dates unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza update on overview."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway; persistent regional source access issue."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 29 2026 latest casualties civilians strike WAFA Gaza November 28 29",
+      "غزة 29 نوفمبر 2026 شهداء إصابات مستشفيات وفا",
+      "Gaza November 29 2026 hospital medical evacuation fuel ambulance WHO MSF PRCS",
+      "Gaza November 28 29 2026 aid food water displacement crossing UN OCHA WFP UNICEF",
+      "Gaza November 29 2026 ceasefire negotiations crossings Reuters AP Al Jazeera",
+      "Gaza November 29 2026 detention hostages ICRC prisoners",
+      "site:wafa.ps غزة 29/11/2026",
+      "Gaza November 29 2026 UNRWA MSF WFP humanitarian shelter flooding",
+      "Gaza after:2026-11-28 before:2026-11-30 site:aa.com.tr OR site:aljazeera.com OR site:reuters.com",
+      "Gaza after:2026-11-28 site:un.org OR site:unicef.org OR site:wfp.org OR site:unrwa.org",
+      "غزة اليوم 29 نوفمبر 2026 قصف مستشفى نازحين",
+      "Gaza November 28 2026 November 29 2026 infrastructure water hospital aid latest"
+    ],
+    "search_batch_results": "All three batches returned pooled results; individual-query success counts unavailable. Many results stale or duplicate; no new batch failure.",
+    "direct_source_checks": [
+      "WAFA Arabic and English homepages",
+      "WAFA Arabic November 29 casualty report and UN chief statement",
+      "Reuters November 28 MSF report"
+    ],
+    "prior_heartbeats_reviewed": 23,
+    "prior_heartbeat_range": "November 28 00:44–22:44 inclusive; authenticated branch reads",
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "exclusions": [
+      {
+        "source_url": "https://www.reuters.com/world/middle-east/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says-2026-11-28/",
+        "reason": "Previously recorded MSF clinic incident, exterior damage and announced suspension; no verified implementation update."
+      },
+      {
+        "source_url": "https://www.wafa.ps/news/2026/11/29/%D8%BA%D9%88%D8%AA%D9%8A%D8%B1%D9%8A%D8%B4-%D9%8A%D8%B3%D8%AA%D9%86%D9%83%D8%B1-%D9%85%D9%82%D8%AA%D9%84-%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%86-%D9%85%D9%86-%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1-%D8%A8%D9%84%D8%A7-%D8%AD%D8%AF%D9%88%D8%AF",
+        "reason": "UN chief condemnation of prior MSF incident, no new operational or ceasefire implementation change."
+      },
+      {
+        "reason": "Older OCHA, ICRC and other search results, previously logged casualty aggregate, and unrelated Palestinian election reporting excluded."
+      }
+    ],
+    "limitations": [
+      "WHO regional site inaccessible; pooled search results include stale material.",
+      "No primary production comparison; no claim of exhaustive event coverage."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

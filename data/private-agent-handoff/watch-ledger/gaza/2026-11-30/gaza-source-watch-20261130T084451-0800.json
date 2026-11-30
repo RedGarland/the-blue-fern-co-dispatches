@@ -1,0 +1,167 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T084451-0800",
+  "scheduled_for": "2026-11-30T08:44:51-08:00",
+  "started_at": "2026-11-30T08:43:15-08:00",
+  "completed_at": "2026-11-30T08:44:14-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T07:48:13.921-08:00",
+    "end": "2026-11-30T08:44:14-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T074451-0800.json",
+    "basis": "Authenticated previous research cutoff to current observed research cutoff; newly discovered missed reports may have earlier publication times."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261130-reuters-board-of-peace-trump-meeting",
+      "canonical_source_url": "https://www.reuters.com/world/trump-meet-board-peace-officials-gaza-plan-says-source-2026-11-30/",
+      "title": "Trump to meet Board of Peace officials on Gaza plan, says source",
+      "publisher": "Reuters",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": "2026-11-30T16:34:00Z",
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "location": "Washington, United States; Gaza Strip peace process",
+      "affected_population_system": "Ceasefire implementation, civilian reconstruction and humanitarian governance. Reuters reports a planned Monday meeting with Jared Kushner, Steve Witkoff and Tony Blair to review impediments and next steps. Meeting completion or resulting decisions not established.",
+      "exact_supporting_passage": "Trump will receive a \"candid assessment\" of where the peace plan stands, including proposed next steps and impediments",
+      "source_type": "Established news agency citing a person briefed on the meeting",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T07:48:13.921-08:00",
+          "2026-11-30T08:44:14-08:00"
+        ],
+        "method": "Targeted news search; Reuters full article opened; 12 authenticated prior ledger records reviewed.",
+        "novelty": "New planned presidential review, distinct from previously logged Israeli pilot approval, Hamas response and reported Board of Peace withdrawal warning.",
+        "publication_time_caveat": "Reuters displayed 16:34 UTC (08:34 Pacific), within interval.",
+        "limitations": "Unnamed source; planned event, not verified completion. AP separately indexed a similar planned meeting and UN briefing but its standalone article could not be fetched; no independent outcome confirmation."
+      }
+    },
+    {
+      "finding_id": "gaza-20261130-reuters-isf-january-possible-deployment",
+      "canonical_source_url": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/",
+      "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say",
+      "publisher": "Reuters",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": "2026-11-30T11:42:00Z",
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "location": "Gaza Strip; international stabilization force negotiations",
+      "affected_population_system": "Ceasefire implementation and civilian recovery; Reuters reports possible January 2027 entry and a Board of Peace official's account of formal troop-contribution agreements with Morocco, Kosovo and Albania, with other countries under discussion. AP reports Israel's foreign minister identified Morocco and Uganda as prospective contributors. No deployment or actual change to humanitarian access confirmed.",
+      "exact_supporting_passage": "Foreign peacekeepers backed by Donald Trump's Board of Peace are expected to enter Gaza as soon as January",
+      "source_type": "Established news agency citing Israeli security official, other briefed sources and a Board of Peace official; AP attributed reporting",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T07:48:13.921-08:00",
+          "2026-11-30T08:44:14-08:00"
+        ],
+        "method": "Followed link from current Reuters meeting article; opened full Reuters and AP roundup; compared 12 authenticated prior records including original pilot approval.",
+        "novelty": "Specific prospective January timing and reported contributor agreements not present in prior approval finding. Previously reported casualties and Hamas response not logged again.",
+        "publication_time_caveat": "Reuters displayed 11:42 UTC (03:42 Pacific), before current window; newly surfaced recall finding, not in-window publication. January timing is conditional and not a confirmed date.",
+        "related_source_urls": [
+          "https://apnews.com/article/mideast-israel-gaza-ukraine-libya-israel-houthis-november-30-2026-ab83ba3e35348124047ffadb20188ee3"
+        ],
+        "limitations": "No final deployment schedule; Reuters says discussions not finalized and Netanyahu office declined to comment on timing. AP did not provide a start date. No change in aid operations or reconstruction confirmed."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed report November 26; official-domain search found no newer report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Global site and official-domain search accessible; no direct confirmation of December 2 fuel suspension surfaced."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 latest casualties WAFA Anadolu after 17:00 Palestine",
+      "Gaza November 30 2026 WHO OCHA diesel fuel December 2 health ministry response",
+      "Gaza November 30 2026 humanitarian aid crossing food water displacement UN UNICEF UNRWA WFP",
+      "Gaza November 30 2026 hospital ambulance medical evacuation fuel MSF ICRC",
+      "Gaza November 30 2026 ceasefire negotiations hostages detention Reuters AP Al Jazeera",
+      "Gaza November 30 2026 demolitions civilian homes military strikes latest WAFA",
+      "site:wafa.ps غزة 30 نوفمبر 2026",
+      "site:aa.com.tr غزة 30 نوفمبر 2026",
+      "site:aa.com.tr/en Gaza November 30 2026",
+      "غزة 30 نوفمبر 2026 اليوم الوقود مستشفيات إصابات معابر",
+      "site:news.un.org Gaza November 30 2026",
+      "Gaza November 30 2026 latest news Palestine Gaza today"
+    ],
+    "search_batch_results": "12 additional targeted searches submitted; UN News robots block. Reuters two articles and AP roundup opened; OCHA/WHO and WAFA indexes inspected. Older and recycled results excluded.",
+    "prior_heartbeats_reviewed": 12,
+    "prior_heartbeat_range": "Nov 29 15:44, 21:44–23:44; Nov 30 00:44–07:44.",
+    "exclusions": [
+      {
+        "source_url": "https://www.arise.tv/israeli-drone-strikes-injure-five-palestinians-in-western-gaza-city/",
+        "reason": "Sunday west Gaza City incident previously logged."
+      },
+      {
+        "source_url": "https://www.saba.ye/en/news3847239.htm",
+        "reason": "Previously logged ministry fuel warning, no direct WHO/OCHA confirmation."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177441",
+        "reason": "Previously logged central Khan Younis casualties; AP and Reuters further corroborate but no additional casualty count logged."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/palestinian-killed-2-injured-in-israeli-attacks-across-gaza/4142933",
+        "reason": "Already logged in preceding heartbeat."
+      },
+      {
+        "source_url": "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
+        "reason": "Previously logged pilot approval."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UN News",
+        "error": "robots.txt blocked",
+        "material_new_degradation": false
+      },
+      {
+        "source": "AP standalone Board of Peace briefing article",
+        "error": "DisabledError on open; separate AP roundup accessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Search indexing and source snapshot lag; not exhaustive; production collector not compared.",
+      "No newly verified fuel, crossing, food/water, displacement, detention or healthcare functioning change found. Previously reported December 2 diesel suspension remains unconfirmed directly by WHO/OCHA."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

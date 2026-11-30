@@ -1,0 +1,139 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T204451-0800",
+  "scheduled_for": "2026-11-29T20:44:51-08:00",
+  "started_at": "2026-11-29T20:41:20-08:00",
+  "completed_at": "2026-11-29T20:42:08-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-29T19:50:16.556-08:00",
+    "end": "2026-11-29T20:42:08-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-29/gaza-source-watch-20261129T194451-0800.json",
+    "basis": "Authenticated preceding research cutoff through current research cutoff; bounded discovery, not exhaustive event or publication interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261129-anadolu-4142423-storm-alert-winter-aid",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/gaza-raises-alert-to-highest-level-ahead-of-severe-winter-storm-media-office/4142423",
+      "title": "Gaza raises alert to highest level ahead of severe winter storm: Media Office",
+      "publisher": "Anadolu",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": null,
+      "event_date": "2026-11-29",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Displaced Palestinians, winter shelter aid and stormwater/sewage drainage. Gaza Government Media Office reportedly raised its alert to the highest level on Sunday. It reports that since November 1, 93 trucks carried 10,137 tents, 66 carried blankets/bedding, 56 carried winter clothing and 42 carried plastic sheeting, alongside eight sewage pumping vehicles and two generators entering Gaza. These figures concern supplies delivered to humanitarian organizations as described by the source; independent confirmation, comparable scope with Israeli figures, actual distribution, and storm impacts are not established.",
+      "exact_supporting_passage": "Gaza’s Government Media Office raised an alert to its highest level Sunday ahead of a powerful winter storm",
+      "source_type": "Established news agency reporting a statement attributed to Gaza Government Media Office",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-29T19:50:16.556-08:00",
+          "2026-11-29T20:42:08-08:00"
+        ],
+        "method": "OCHA OPT and WHO first; 12 targeted searches; full Anadolu article inspection; WAFA English and Arabic and Anadolu regional indexes checked; all 20 authenticated same-day prior heartbeats parsed, selected prior shelter exclusions inspected.",
+        "novelty": "Distinct reported escalation to highest alert and newly specified November 1 onward aid delivery interval; earlier 04:44 finding concerned flood exposure and ministry shelter interventions. Earlier 15:44 exclusion concerned winter-aid figures without a measurement interval. This report provides an interval and distinct official alert, not proof of an increase in aid throughput.",
+        "publication_time_caveat": "Anadolu displays November 30 publication/update date without verified clock/timezone; event is reported as Sunday November 29. Newly discovered after prior cutoff, precise in-window publication unverified.",
+        "reconciliation": "Do not treat forecasts as observed damage or displacement; do not compare competing tent counts without harmonizing definitions, measurement periods and recipients. Original Media Office statement not independently retrieved."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed humanitarian situation report dated November 26, 2026."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza news listed within window."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Timeout fetching (400 wrapper)."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 latest casualties injuries displacement WAFA",
+      "Gaza November 30 2026 aid access food water crossings UNRWA WFP UNICEF",
+      "Gaza November 30 2026 hospital ambulance fuel medical evacuation PRCS WHO",
+      "Gaza November 30 2026 ceasefire negotiations stabilization force detainees hostages Reuters AP",
+      "site:english.wafa.ps Gaza November 30 2026",
+      "site:wafa.ps غزة 30-11-2026",
+      "site:aa.com.tr Gaza November 30 2026 latest",
+      "Gaza November 30 2026 ICRC MSF humanitarian health",
+      "Gaza November 30 2026 infrastructure shelter flooding reliefweb",
+      "site:un.org Gaza November 30 2026 humanitarian",
+      "Gaza November 30 2026 latest Al Jazeera BBC Guardian",
+      "Gaza November 30 2026 border crossing aid civilian impact Israel military operations"
+    ],
+    "search_batch_results": "All 12 submitted with one-day recency. Pooled output yielded one qualifying alert/aid follow-up and otherwise older or duplicate articles. Source-local November 30 included because Pacific window overlaps November 30 in Gaza.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "Gaza headlines previously logged or excluded; newest headlines concern other locations."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://www.wafa.ps/",
+        "result": "Visible casualty, health, water and flood exposure reports previously reviewed."
+      },
+      {
+        "source": "Anadolu",
+        "url": "https://www.aa.com.tr/en/middle-east",
+        "result": "Index checked; new storm alert article retrieved directly from search."
+      }
+    ],
+    "prior_heartbeats_reviewed": 20,
+    "prior_heartbeat_range": "November 29 00:44 through 19:44 inclusive; all 20 authenticated branch reads succeeded and parsed.",
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177382",
+        "reason": "Earlier casualties already documented."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israeli-drone-strikes-wound-5-palestinians-in-gaza-city/4142396",
+        "reason": "Duplicate of 11:44 western Gaza City injuries."
+      },
+      {
+        "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+        "reason": "Preexisting report."
+      },
+      {
+        "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-heavy-rains-gaza-strip-8-november-2026",
+        "reason": "Historical storm impacts not current."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Timeout fetching",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Persistent WHO EMRO access degradation; pooled search results and sparse indexing constrain recall. No exhaustive guarantee or production comparison. Original Media Office statement and exact publication time not independently verified."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

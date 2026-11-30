@@ -1,0 +1,117 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T124451-0800",
+  "scheduled_for": "2026-11-30T12:44:51-08:00",
+  "started_at": "2026-11-30T12:46:11-08:00",
+  "completed_at": "2026-11-30T12:47:06-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T11:44:37-08:00",
+    "end": "2026-11-30T12:47:06-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T114451-0800.json",
+    "basis": "Authenticated preceding research cutoff through observed current research cutoff; bounded discovery interval, not exhaustive publication/event interval."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26, 2026."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated Gaza operational report or direct confirmation of December 2 fuel warning."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway; persistent access failure."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 latest casualties injuries strikes displacement WAFA Anadolu",
+      "Gaza November 30 2026 WHO OCHA fuel December 2 hospitals medical evacuation ambulances",
+      "Gaza November 30 2026 humanitarian aid water food crossings UNRWA UNICEF WFP",
+      "Gaza November 30 2026 ceasefire Board of Peace Trump meeting outcome Reuters AP hostages detainees",
+      "غزة 30 نوفمبر 2026 مساء إصابات قصف مستشفيات معابر",
+      "غزة 30 نوفمبر 2026 مساعدات نزوح مياه وقود صحة",
+      "site:wafa.ps غزة 30-11-2026 مساء شهيد إصابة غزة",
+      "site:aa.com.tr Gaza November 30 2026 Gaza ceasefire latest",
+      "site:news.un.org Gaza November 30 2026 humanitarian aid",
+      "Gaza November 30 2026 MSF ICRC hospitals medical evacuation humanitarian",
+      "Gaza November 30 2026 UK UNRWA flooding aid crossing infrastructure official",
+      "Gaza November 30 2026 latest UN Security Council humanitarian briefing ceasefire Gaza meeting outcome"
+    ],
+    "search_batch_results": "12 queries submitted; sparse, predominantly repeated or stale results. Direct WAFA Arabic/English, Anadolu, Al Jazeera, Al-Ray and UNRWA indices checked; candidate articles inspected. UN News robots blocked. No additional search queries.",
+    "prior_heartbeats_reviewed": 17,
+    "prior_heartbeat_range": "November 29 19:44 through November 30 11:44 Pacific",
+    "exclusions": [
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/gaza-raises-alert-to-highest-level-ahead-of-severe-winter-storm-media-office/4142423",
+        "reason": "Previously logged November 29 20:44; no new observed impacts."
+      },
+      {
+        "source_url": "https://alray.ps/ar/post/287020/",
+        "reason": "Previously excluded November 30 10:44; generic secondhand WHO warning, no original dated interview or new verified capacity change."
+      },
+      {
+        "source_url": "https://www.wafa.ps/news/2026/11/30/مصادر-صحية-تحذر-وقف-السولار-عن-مستشفيات-غزة",
+        "reason": "Same December 2 fuel warning already logged at 05:44; no direct WHO or OCHA confirmation."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-3-palestinians-wound-19-in-gaza-despite-ceasefire/4143040",
+        "reason": "Previously reviewed overlapping casualty roundup."
+      },
+      {
+        "source_url": "https://www.reuters.com/world/trump-meet-board-peace-officials-gaza-plan-says-source-2026-11-30/",
+        "reason": "Previously recorded planned meeting and potential deployment; no new outcome."
+      },
+      {
+        "source_url": "https://alray.ps/ar/post/287015/",
+        "reason": "Previously excluded roundup with overlapping incidents."
+      },
+      {
+        "source_url": "https://www.aljazeera.com/tag/israel-palestine-conflict/",
+        "reason": "Existing stabilization force approval, explainer and briefing reports; no new operational development."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UN News",
+        "error": "Robots blocked",
+        "material_new_degradation": false
+      },
+      {
+        "source": "WAFA English homepage",
+        "error": "HTTP 400 timeout; Arabic homepage accessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Sparse search indexing; direct source checks partly compensated. Deduplication against ledger, not production.",
+      "No distinct new qualifying casualty, displacement, healthcare capacity, fuel confirmation, crossing, humanitarian delivery, detention, or negotiation outcome verified."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

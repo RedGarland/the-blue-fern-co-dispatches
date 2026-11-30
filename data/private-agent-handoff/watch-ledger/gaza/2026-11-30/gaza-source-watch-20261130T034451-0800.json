@@ -1,0 +1,158 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T034451-0800",
+  "scheduled_for": "2026-11-30T03:44:51-08:00",
+  "started_at": "2026-11-30T03:48:47-08:00",
+  "completed_at": "2026-11-30T03:49:35-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T02:45:45.141-08:00",
+    "end": "2026-11-30T03:49:35-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T024451-0800.json",
+    "basis": "Authenticated prior research cutoff through current research cutoff; bounded discovery interval, not exhaustive publication/event interval."
+  },
+  "findings": [
+    {
+      "publisher": "WAFA",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261130-wafa-zawayda-casualties",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/11/30/%D8%B4%D9%87%D9%8A%D8%AF-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D9%8A%D8%AF%D8%A9",
+      "title": "شهيد ومصابون بقصف مسيرة للاحتلال في الزوايدة",
+      "publication_timestamp": "2026-11-30T13:35:00+02:00",
+      "location": "Al-Zawayda, central Gaza Strip",
+      "affected_population_system": "WAFA cites a medical source reporting one Palestinian died of critical wounds and others were injured following an Israeli drone strike on a group of residents. Number of additional injuries and civilian status not independently verified.",
+      "exact_supporting_passage": "وأفاد مصدر طبي، باستشهاد مواطن متأثرا بجروحه الحرجة، وإصابة عدد آخر",
+      "source_type": "Palestinian official news agency citing unnamed medical source",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T02:45:45.141-08:00",
+          "2026-11-30T03:49:35-08:00"
+        ],
+        "method": "WAFA Arabic homepage, then full article; eight authenticated preceding heartbeats compared.",
+        "novelty": "Distinct location and incident from prior Kamal Adwan child injury and Sunday Gaza City injuries.",
+        "publication_time_caveat": "Displayed 13:35, interpreted as Palestine local time UTC+02, equivalent to 03:35 PT. Article body says Monday evening, inconsistent with displayed afternoon publication time; incident clock unknown. Versions of index/headline describe critical injury versus death; full opened article reports death.",
+        "limitations": "No independent confirmation; no verified injury count beyond the single fatality. Do not sum with aggregate report."
+      }
+    },
+    {
+      "publisher": "WAFA",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261130-wafa-daily-hospital-casualty-report",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/11/30/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A5%D9%84%D9%89-74795-%D9%88%D8%A7%D9%84%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A5%D9%84%D9%89",
+      "title": "ارتفاع حصيلة الشهداء إلى 74,795 والإصابات إلى 176,370 منذ بدء العدوان",
+      "publication_timestamp": "2026-11-30T13:46:00+02:00",
+      "location": "Gaza Strip",
+      "affected_population_system": "Gaza hospitals and conflict casualties. WAFA attributes a Monday medical report stating hospitals received four deceased people and 22 injured over the preceding 24 hours. Cumulative figures are reported, not independently verified; individual incident overlap and newly killed versus recovered bodies are not established.",
+      "exact_supporting_passage": "أن مستشفيات قطاع غزة استقبلت، خلال الساعات الـ24 الماضية، 4شهداء، و22 مصابا.",
+      "source_type": "Palestinian official news agency citing medical sources and a daily report",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T02:45:45.141-08:00",
+          "2026-11-30T03:49:35-08:00"
+        ],
+        "method": "WAFA Arabic homepage, then full article; eight authenticated preceding heartbeats compared.",
+        "novelty": "New Monday 24-hour hospital reporting interval, distinct from Sunday aggregate.",
+        "publication_time_caveat": "Displayed 13:46, interpreted as Palestine local time UTC+02, equivalent to 03:46 PT. Precise reporting period boundaries unspecified.",
+        "limitations": "Original medical report not separately retrieved. Do not add incident figures to aggregate or treat all received deaths as new fatalities."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26; official-domain targeted search surfaced older reports."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502, persistent."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Overview accessible; official-domain targeted search surfaced older material, not a new dated report."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 today casualties military civilian WAFA",
+      "Gaza November 30 2026 hospital ambulance medical evacuation fuel health",
+      "Gaza November 30 2026 rain storm flooding displaced tents water sanitation",
+      "Gaza November 30 2026 aid crossings food trucks access",
+      "Gaza November 30 2026 ceasefire negotiations stabilization force Hamas Israel",
+      "Gaza November 30 2026 detainees hostages prisoners",
+      "Gaza November 30 2026 UNRWA UNICEF WFP humanitarian",
+      "Gaza November 30 2026 ICRC MSF PRCS hospital",
+      "Gaza November 30 2026 Reuters AP BBC Al Jazeera latest",
+      "Gaza November 30 2026 Anadolu Middle East Eye latest",
+      "Gaza November 30 2026 Palestinian ministry health injuries infrastructure",
+      "Gaza November 30 2026 UN News humanitarian reliefweb"
+    ],
+    "search_batch_results": "All 12 submitted with one-day recency; pooled returns sparse, largely older humanitarian reports and duplicate stabilization-force approval. Two qualifying reports surfaced in direct Arabic WAFA index inspection.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "Older snapshot through 11:35 local; prior child injury only."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://wafa.ps/",
+        "result": "Two new reports at 13:35 and 13:46 local opened. Prior child injury article updated, but added details do not establish a new hospital-capacity change or independently documented new civilian impact."
+      },
+      {
+        "source": "Anadolu",
+        "url": "https://www.aa.com.tr/en/middle-east",
+        "result": "Previously logged Hamas response, storm alert, Gaza City injuries, Board of Peace warning and force approval."
+      },
+      {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/where/palestine/",
+        "result": "Force approval duplicate; other lead West Bank."
+      },
+      {
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/news-reports",
+        "result": "Accessible; no new qualifying dated report established in retrieved material."
+      }
+    ],
+    "prior_heartbeats_reviewed": 8,
+    "prior_heartbeat_range": "November 29 19:44 through November 30 02:44 inclusive",
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Persistent WHO regional access failure; sparse search returns; production collector not compared; no exhaustive guarantee."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

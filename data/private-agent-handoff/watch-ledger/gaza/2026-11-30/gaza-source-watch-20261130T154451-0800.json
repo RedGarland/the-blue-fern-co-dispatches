@@ -1,0 +1,162 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T154451-0800",
+  "scheduled_for": "2026-11-30T15:44:51-08:00",
+  "started_at": "2026-11-30T15:45:43-08:00",
+  "completed_at": "2026-11-30T15:46:45-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T14:46:17-08:00",
+    "end": "2026-11-30T15:46:45-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T144451-0800.json",
+    "basis": "Previous authenticated research cutoff to current research cutoff; discovery window, not necessarily publication or event interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261130-wafa-dar-al-salam-demolition-operations-followup",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/11/30/%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D9%88%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D9%84%D9%84%D9%85%D8%B3%D8%AA%D8%B9%D9%85%D8%B1%D9%8A%D9%86",
+      "title": "شهداء وإصابات واعتقالات واعتداءات للمستعمرين.. الاحتلال يواصل تصعيد عدوانه على غزة والضفة",
+      "publisher": "WAFA",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": null,
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "location": "Vicinity of Dar al-Salam Hospital, northeastern Khan Younis, Gaza Strip",
+      "affected_population_system": "Civilian homes and infrastructure. WAFA's daily roundup reports ten demolition operations in the hospital vicinity and damage threats to remaining homes. The count is operations, not buildings or households; no hospital damage, service disruption or additional displacement quantified.",
+      "exact_supporting_passage": "ونفذ جيش الاحتلال 10 عمليات نسف في محيط مستشفى دار السلام شمال شرق خان يونس.",
+      "source_type": "Palestinian official news agency reporting in daily roundup",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T14:46:17-08:00",
+          "2026-11-30T15:46:45-08:00"
+        ],
+        "method": "WAFA Arabic homepage linked full roundup; compared against 15 authenticated November 30 heartbeats, including detailed earlier eastern Khan Younis demolition finding.",
+        "novelty": "New specific location and quantified demolition operations, not a separate incident or additive demolition count; earlier ledger had no count.",
+        "related_finding_id": "gaza-20261130-anadolu-east-khan-younis-home-demolitions",
+        "publication_time_caveat": "Displays 23:54 November 30, timezone unstated; if Palestine UTC+02, corresponds to 13:54 Pacific, before this discovery window. Newly recovered detail, not asserted to have occurred or been published within the past hour.",
+        "limitations": "Single report; no independent verification of ten operations; earlier casualty reports in same roundup excluded as duplicates."
+      }
+    },
+    {
+      "finding_id": "gaza-20261130-reuters-board-of-peace-meeting-completed-followup",
+      "canonical_source_url": "https://www.reuters.com/world/trump-meet-board-peace-officials-gaza-plan-says-source-2026-11-30/",
+      "title": "Trump, Board of Peace officials meet on Gaza plan, says source",
+      "publisher": "Reuters",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": "2026-11-30T16:34:00Z",
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "location": "Washington, United States; Gaza Strip peace process",
+      "affected_population_system": "Ceasefire implementation and reconstruction governance. Reuters now reports the previously announced meeting took place and that officials briefed Trump on progress. No substantive policy decision, new deployment, ceasefire change or improvement in humanitarian access established.",
+      "exact_supporting_passage": "US President Donald Trump met with Board of Peace officials",
+      "source_type": "Established news agency citing White House official",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T14:46:17-08:00",
+          "2026-11-30T15:46:45-08:00"
+        ],
+        "method": "Targeted search returned revised Reuters headline and full article; checked against authenticated earlier Reuters and Anadolu meeting records.",
+        "novelty": "Changed from planned/ongoing meeting to reported completed meeting; same URL and same event, not counted as new meeting.",
+        "related_finding_id": "gaza-20261130-reuters-board-of-peace-trump-meeting",
+        "publication_time_caveat": "Original publication time displayed as 16:34 UTC; exact revision timestamp and meeting time unknown. Updated wording first verified in this run.",
+        "limitations": "Unnamed official; no independently retrieved meeting readout or specific new decision. Existing deployment and casualty details excluded."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report November 26, no newer dated update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "Timeout; persistent regional coverage issue."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated Gaza operational report or direct fuel warning confirmation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 December 1 2026 latest civilian casualties displacement WAFA Anadolu",
+      "Gaza November 30 2026 Trump Board of Peace meeting outcome Reuters AP ceasefire",
+      "Gaza November 30 2026 WHO OCHA hospital fuel December 2 funding confirmation",
+      "Gaza November 30 2026 medical evacuation ambulance hospital health capacity",
+      "Gaza November 30 2026 humanitarian aid water food crossings UNRWA WFP UNICEF ICRC",
+      "Gaza November 30 2026 detention hostages Red Cross ceasefire",
+      "غزة 30 نوفمبر 2026 آخر الأخبار مساء شهداء إصابات قصف",
+      "غزة 1 ديسمبر 2026 الوقود المستشفيات مساعدات معابر مياه نزوح",
+      "Gaza November 30 2026 infrastructure damage shelter flooding demolitions civilian",
+      "Gaza November 30 2026 humanitarian update ReliefWeb MSF UN News",
+      "Gaza November 30 2026 Security Council Fletcher transcript medical clearance median",
+      "Gaza November 30 2026 latest developments live Al Jazeera Guardian BBC"
+    ],
+    "search_batch_results": "12 queries submitted; returned sparse results, principally revised Reuters story, repeated fuel warning, and older OCHA reports. Direct WAFA Arabic/English, Anadolu, Al Jazeera, UN press and OCHA headquarters checked; WAFA roundup opened.",
+    "prior_heartbeats_reviewed": 15,
+    "prior_heartbeat_range": "November 30 00:44 through 14:44 Pacific; all 15 files listed and parsed; detailed 07:44, 08:44, 09:44, 14:44 records examined.",
+    "exclusions": [
+      {
+        "source_url": "https://www.arabnews.com/middle-east/gaza-hospitals-will-run-out-of-fuel-by-wednesday-medical-sources-say-3014657",
+        "reason": "Previously logged December 2 suspension warning; no direct WHO/OCHA confirmation."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israeli-court-extends-detention-of-palestinian-facing-1st-death-penalty-request-under-new-law/4143199",
+        "reason": "West Bank case, no established Gaza connection."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177454",
+        "reason": "Prior UN Security Council briefing; no primary transcript recovered."
+      },
+      {
+        "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+        "reason": "Older situation report; not a new development."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Timeout",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UN press",
+        "error": "HTTP 403",
+        "material_new_degradation": false
+      },
+      {
+        "source": "OCHA headquarters",
+        "error": "HTTP 403",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No direct WHO/OCHA confirmation of December 2 fuel suspension or subsequent funding change. No newly verified change in crossing access, food/water deliveries, evacuation capacity, or detention/hostage status.",
+      "Deduplication against authenticated current-day watch ledger, not production; source-local publication and revision times not fully verified. Prior-day underlying records not re-read in this run."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

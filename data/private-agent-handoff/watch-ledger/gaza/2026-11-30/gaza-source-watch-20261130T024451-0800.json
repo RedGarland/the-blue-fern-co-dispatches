@@ -1,0 +1,161 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T024451-0800",
+  "scheduled_for": "2026-11-30T02:44:51-08:00",
+  "started_at": "2026-11-30T02:44:07-08:00",
+  "completed_at": "2026-11-30T02:45:45.141-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T01:51:05.608-08:00",
+    "end": "2026-11-30T02:45:45.141-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T014451-0800.json",
+    "basis": "Authenticated preceding research cutoff through current research cutoff; bounded discovery interval, not exhaustive publication or event interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261130-anadolu-4142566-isf-response",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/hamas-says-international-force-deployment-to-gaza-must-not-overshadow-ceasefire-obligations/4142566",
+      "title": "Hamas says international force deployment to Gaza must not overshadow ceasefire obligations",
+      "publisher": "Anadolu",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": null,
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "location": "Gaza Strip; ceasefire and international stabilization force negotiations",
+      "affected_population_system": "Gaza civilians; ceasefire implementation, humanitarian access, transitional administration and reconstruction. Hamas spokesman Hazem Qassem responded to the previously logged Israeli pilot-force approval, reiterating commitment to the agreement and addressing weapons under the roadmap agreed with Palestinian factions and the Board of Peace; he called for admission of the technocratic committee and humanitarian aid. This is a newly reported negotiating response, not a confirmed change to the ceasefire text, aid flows, military deployment or disarmament.",
+      "exact_supporting_passage": "Hamas reiterates its commitment to the ceasefire agreement, including addressing the weapons issue in accordance with the roadmap",
+      "source_type": "Established news agency reporting attributed statement by a party to the ceasefire",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T01:51:05.608-08:00",
+          "2026-11-30T02:45:45.141-08:00"
+        ],
+        "method": "One of 12 targeted searches returned article; opened full article and confirmed it appears on current Anadolu Middle East index. Compared eight authenticated prior heartbeats and prior cumulative duplicate checks.",
+        "novelty": "Newly reported Monday response to the previously logged Sunday pilot approval; not the approval itself or the earlier reported Board of Peace warning. Explicit position on implementation sequence and roadmap is relevant to negotiations and civilian aid access.",
+        "publication_time_caveat": "Source displays November 30 publication/update date but no clock or timezone; precise in-window publication and event times are not verified. Newly surfaced within this discovery run.",
+        "limitations": "Original statement not independently retrieved; no corroborated operational milestone or change of negotiating terms."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26; no newer report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway; persistent from prior run."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated Gaza update in visible news/publications."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 civilian casualties military displacement WAFA",
+      "Gaza November 30 2026 humanitarian aid access crossings food water WFP UNICEF UNRWA",
+      "Gaza November 30 2026 hospital ambulance fuel evacuation PRCS WHO",
+      "Gaza November 30 2026 ceasefire negotiations detention hostages Reuters AP",
+      "site:english.wafa.ps Gaza November 30 2026",
+      "site:wafa.ps غزة 30-11-2026",
+      "site:aa.com.tr Gaza November 30 2026",
+      "Gaza November 30 2026 ICRC MSF healthcare",
+      "Gaza November 30 2026 infrastructure flooding shelter displacement reliefweb",
+      "site:un.org Gaza November 30 2026 humanitarian",
+      "Gaza November 30 2026 Al Jazeera BBC Guardian latest",
+      "Gaza November 30 2026 Rafah Kerem Shalom border crossings military civilian impact"
+    ],
+    "search_batch_results": "All 12 submitted with one-day recency; pooled results sparse. One newly surfaced attributed negotiating response qualified; other returns older or duplicative.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "Index through 11:35 source-local; prior child injury and older reports only; checked clearance revenue story, which documents West Bank health service changes, not a new Gaza-specific service change."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://wafa.ps/",
+        "result": "Refreshed index through 12:43 source-local; no new Gaza headline beyond previously logged child injury."
+      },
+      {
+        "source": "Anadolu",
+        "url": "https://www.aa.com.tr/en/middle-east",
+        "result": "New Hamas response on index; opened and recorded. Prior storm alert and pilot approval excluded as repeats."
+      },
+      {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/where/palestine/",
+        "result": "Latest Gaza pilot force approval already recorded; new lead concerns West Bank."
+      },
+      {
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/news-reports",
+        "result": "Situation report #239 remains featured."
+      }
+    ],
+    "prior_heartbeats_reviewed": 8,
+    "prior_heartbeat_range": "Authenticated November 30 00:44 and 01:44 and November 29 18:44 through 23:44 inclusive.",
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177423",
+        "reason": "Previously logged child injury near Kamal Adwan."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177422",
+        "reason": "Published before prior cutoff; specific hospital impact in West Bank and no new Gaza-specific service disruption."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177382",
+        "reason": "November 29 report, outside interval."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177393",
+        "reason": "November 29 casualty tally, outside interval."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/gaza-raises-alert-to-highest-level-ahead-of-severe-winter-storm-media-office/4142423",
+        "reason": "Previously logged storm alert."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israel-approves-trial-deployment-of-international-stabilization-force-in-gaza/4142387",
+        "reason": "Previously logged approval; no new deployment confirmed."
+      },
+      {
+        "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+        "reason": "Outside window."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Persistent WHO regional access failure; sparse search results; no exhaustive guarantee. Production collector not compared."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

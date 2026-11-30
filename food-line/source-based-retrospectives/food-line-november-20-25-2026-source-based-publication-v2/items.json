@@ -1,0 +1,80 @@
+[
+  {
+    "event": "Flooding interrupted supermarket collections, postponed food drives and prevented pantry operation; doors were reopening and shelves needed replenishment.",
+    "event_or_effective_date_or_range": "2026-11-20",
+    "location": "Central Brevard, Florida",
+    "pressure_type": "disaster_food_access_pressure",
+    "public_chronology": "November event or access condition",
+    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-november-20-25-2026-source-based-publication-v2/",
+    "public_wording_constraints": "Reopening report does not establish complete daily coverage or long-term recovery.",
+    "publisher": "The Sharing Center of Central Brevard",
+    "source_publication_date": "2026-11-20",
+    "source_url": "https://sharingcenter.org/as-we-reopen-we-need-your-help/",
+    "state_or_territory": "Florida"
+  },
+  {
+    "event": "An overnight burglary stole food belonging to Lift Urban Portland; partners delivered more than two dozen boxes totaling over 600 pounds so distribution could continue that day.",
+    "event_or_effective_date_or_range": "2026-11-20",
+    "location": "Portland, Oregon",
+    "pressure_type": "service_reduction",
+    "public_chronology": "November event or access condition",
+    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-november-20-25-2026-source-based-publication-v2/",
+    "public_wording_constraints": "Same-day replenishment does not establish long-term recovery or complete daily coverage.",
+    "publisher": "Portland Police Bureau",
+    "source_publication_date": "2026-11-20",
+    "source_url": "https://www.portland.gov/police/news/2026/11/20/burglary-food-pantry-prompts-portland-police-and-sunshine-division-help",
+    "state_or_territory": "Oregon"
+  },
+  {
+    "event": "The Yawkey Center distributed 2,700 meals on Nov. 21; the broader 4,000 total covers five distributions from Nov. 21-24.",
+    "event_or_effective_date_or_range": "2026-11-21",
+    "location": "Dorchester, Boston, Massachusetts",
+    "pressure_type": "meal_program_funding",
+    "public_chronology": "November event or access condition",
+    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-november-20-25-2026-source-based-publication-v2/",
+    "public_wording_constraints": "The 2,700 count is one site/event, not the multi-day total.",
+    "publisher": "Catholic Charities Boston",
+    "source_publication_date": "2026-11-21",
+    "source_url": "https://www.ccab.org/news/catholic-charities-boston-makes-4000-thanksgiving-meals-possible-for-families-in-need/",
+    "state_or_territory": "Massachusetts"
+  },
+  {
+    "event": "Many of Alpine School District’s 15 school pantries lost regular deliveries after the Provo food bank closed; staff described interruptions and shortages at individual sites and assembled 1,167 holiday meals.",
+    "event_or_effective_date_or_range": "2026-11-23",
+    "location": "Alpine School District, Utah",
+    "pressure_type": "distribution_capacity",
+    "public_chronology": "November report observation",
+    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-november-20-25-2026-source-based-publication-v2/",
+    "public_wording_constraints": "Individual-site disruption does not establish closure of all 15 pantries; 1,167 meals are a separate response total.",
+    "publisher": "KSL",
+    "source_publication_date": "2026-11-23",
+    "source_url": "https://www.ksl.com/article/51647778/provo-food-bank-closure-leaves-gaps-as-community-steps-up-to-help",
+    "state_or_territory": "Utah"
+  },
+  {
+    "event": "The Christian Center of Park City was providing interim mobile distribution while permits remained pending for permanent pantry sites in Oakley and Coalville.",
+    "event_or_effective_date_or_range": "2026-11-24",
+    "location": "Summit County, Utah",
+    "pressure_type": "service_reduction",
+    "public_chronology": "November report observation",
+    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-november-20-25-2026-source-based-publication-v2/",
+    "public_wording_constraints": "The report does not confirm permanent-site reopening or complete daily coverage.",
+    "publisher": "KPCW",
+    "source_publication_date": "2026-11-24",
+    "source_url": "https://www.kpcw.org/summit-county/2026-11-24/christian-center-plans-to-take-over-oakley-coalville-food-pantries",
+    "state_or_territory": "Utah"
+  },
+  {
+    "event": "Cross-Lines Community Market served about 1,900 families per month, up 35% from the prior year; its executive director said people were turned away daily and the pantry shifted toward less-expensive proteins.",
+    "event_or_effective_date_or_range": "2026-11-25",
+    "location": "Kansas City, Kansas",
+    "pressure_type": "demand_strain",
+    "public_chronology": "November report observation",
+    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-november-20-25-2026-source-based-publication-v2/",
+    "public_wording_constraints": "Monthly and year-over-year figures are not Nov. 25 counts; no complete daily coverage inferred.",
+    "publisher": "Stateline",
+    "source_publication_date": "2026-11-25",
+    "source_url": "https://stateline.org/2026/11/25/ahead-of-thanksgiving-more-americans-struggle-to-put-food-on-the-table/",
+    "state_or_territory": "Kansas"
+  }
+]

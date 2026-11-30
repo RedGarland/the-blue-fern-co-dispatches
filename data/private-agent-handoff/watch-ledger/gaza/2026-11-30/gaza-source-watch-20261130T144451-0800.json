@@ -1,0 +1,143 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T144451-0800",
+  "scheduled_for": "2026-11-30T14:44:51-08:00",
+  "started_at": "2026-11-30T14:45:17-08:00",
+  "completed_at": "2026-11-30T14:46:17-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T13:50:34.581-08:00",
+    "end": "2026-11-30T14:46:17-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T134451-0800.json",
+    "basis": "Authenticated previous research cutoff through current observed cutoff; bounded discovery window, not exhaustive publication or event interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261130-anadolu-4143379-reconstruction-conditional-pledges",
+      "canonical_source_url": "https://www.aa.com.tr/en/world/gaza-peace-envoy-urges-israel-to-restrict-strikes-to-immediate-threats/4143379",
+      "title": "Gaza peace envoy urges Israel to restrict strikes to immediate threats",
+      "publisher": "Anadolu",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": null,
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "location": "UN Security Council, New York; Gaza Strip",
+      "affected_population_system": "Displaced Gaza residents, damaged civilian infrastructure and reconstruction governance. In a November 30 Security Council briefing, Board of Peace envoy Nickolay Mladenov reportedly described approximately $17 billion in reconstruction pledges backed by a World Bank-supported system, but said large-scale rebuilding depends on irreversible progress on demilitarization. Anadolu also attributes to him a call to restrict Israeli strikes to immediate threats and specifies that the already logged Status of Forces Agreement was signed Sunday, November 29. No new disbursement, reconstruction start, deployment or reduction in strikes is established.",
+      "exact_supporting_passage": "roughly $17 billion in reconstruction pledges are backed by a World Bank-supported system",
+      "source_type": "Established news agency reporting named official's UN Security Council briefing",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T13:50:34.581-08:00",
+          "2026-11-30T14:46:17-08:00"
+        ],
+        "method": "New article linked in latest-news section of Anadolu casualty report after 12 bounded queries; full text reviewed and compared with 19 authenticated previous heartbeats.",
+        "novelty": "Quantified reconstruction pledges and explicitly stated demilitarization condition were not present in reviewed prior findings; signing itself, planned meeting and prospective deployment are not counted again.",
+        "publication_time_caveat": "Article displays December 1, 2026 without clock or timezone; this is compatible with Istanbul local date at the Pacific observation time. Exact publication timestamp unknown. Observed during this Pacific run, event reported as Monday November 30.",
+        "related_finding_id": "gaza-20261130-aljazeera-mladenov-un-briefing-signed-sofa",
+        "limitations": "Original UN transcript, pledge documentation and World Bank records not retrieved. Amount is reported pledges, not independently verified new funding or spending. The same Anadolu article describes Fletcher's 74-day clearance figure as median, whereas earlier WAFA reporting says average; exact statistic unresolved pending primary transcript."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report November 26; no new dated update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502, persistent."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated Gaza operational report or direct fuel-warning confirmation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 UN Security Council Fletcher statement medical fuel clearance site:unocha.org OR site:un.org",
+      "Gaza November 30 2026 latest ceasefire Trump Board of Peace meeting outcome Reuters AP",
+      "Gaza November 30 2026 hospital fuel WHO OCHA December 2 funding update",
+      "Gaza November 30 2026 latest civilian casualties displacement WAFA Anadolu",
+      "Gaza November 30 2026 medical evacuation ambulance hospital health capacity",
+      "Gaza November 30 2026 humanitarian aid water food crossings UNRWA WFP UNICEF ICRC",
+      "Gaza November 30 2026 Gaza detention hostages Red Cross ceasefire",
+      "غزة 30 نوفمبر 2026 آخر الأخبار مساء شهداء إصابات قصف",
+      "غزة 30 نوفمبر 2026 الوقود المستشفيات مساعدات معابر مياه نزوح",
+      "Gaza November 30 2026 infrastructure damage shelter flooding demolitions civilian",
+      "Gaza November 30 2026 humanitarian update ReliefWeb MSF UN News",
+      "Gaza November 30 2026 latest developments live Al Jazeera Guardian BBC"
+    ],
+    "search_batch_results": "12 queries submitted; returned sparse mostly previously logged material. Direct WAFA English/Arabic, Anadolu, Al Jazeera, UNRWA, Al-Ray, UN press and OCHA headquarters checks performed; UNRWA latest report #239 dated November 19, Al-Ray homepage largely November 29 items.",
+    "prior_heartbeats_reviewed": 19,
+    "prior_heartbeat_range": "November 29 19:44 through November 30 13:44 Pacific",
+    "exclusions": [
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-3-palestinians-wound-19-in-gaza-despite-ceasefire/4143040",
+        "reason": "Updated article aggregates previously logged Khan Younis, central Gaza and Beit Lahia incidents; no distinct new casualty or demolition count."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/europe/norway-warns-gaza-ceasefire-remains-extremely-fragile-backs-palestinian-statehood/4143111",
+        "reason": "Statement reiterates existing restrictions; no new operational or negotiating change."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/hamas-says-international-force-deployment-to-gaza-must-not-overshadow-ceasefire-obligations/4142566",
+        "reason": "Previously logged negotiating response."
+      },
+      {
+        "source_url": "https://www.arabnews.com/middle-east/gaza-hospitals-will-run-out-of-fuel-by-wednesday-medical-sources-say-3014657",
+        "reason": "Repeats December 2 diesel suspension warning; direct WHO/OCHA confirmation still unavailable."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177454",
+        "reason": "Prior briefing finding; Anadolu describes clearance as median versus WAFA average; preserve discrepancy, not a new numerical change."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UN press",
+        "error": "HTTP 404 on index",
+        "material_new_degradation": false
+      },
+      {
+        "source": "OCHA headquarters",
+        "error": "HTTP 403",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Arab News prior briefing article",
+        "error": "Direct retrieval unavailable; previous ledger preserved source",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Primary UN transcript unavailable; source-local date of new article differs from Pacific observation date, exact publication timestamp not verified.",
+      "Deduplication against authenticated ledger, not production. No confirmed new fuel decision, crossing change or actual deployment found."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

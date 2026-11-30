@@ -1,0 +1,125 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T044451-0800",
+  "scheduled_for": "2026-11-30T04:44:51-08:00",
+  "started_at": "2026-11-30T04:42:27-08:00",
+  "completed_at": "2026-11-30T04:43:30-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T03:49:35-08:00",
+    "end": "2026-11-30T04:43:30-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T034451-0800.json",
+    "basis": "Authenticated preceding research cutoff through current observed clock cutoff; bounded discovery interval, not exhaustive publication/event interval."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed report November 26; no new report in targeted official-domain search."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "HTTP 502; emergency situation reports endpoint also timed out."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Official-domain search and global overview returned older material; no new qualifying update."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 latest killed injured strikes WAFA Reuters AP",
+      "Gaza November 30 2026 displaced tents flooding storm shelter UNRWA",
+      "Gaza November 30 2026 aid access food water WFP UNICEF",
+      "Gaza November 30 2026 hospital ambulance fuel medical evacuation PRCS MSF",
+      "Gaza November 30 2026 crossings Rafah Kerem Shalom aid COGAT",
+      "Gaza November 30 2026 detainees hostages ICRC",
+      "Gaza November 30 2026 ceasefire negotiations stabilization force Reuters Anadolu",
+      "Gaza November 30 2026 infrastructure sewage electricity damage",
+      "site:english.wafa.ps Gaza November 30 2026 latest",
+      "site:aa.com.tr Gaza November 30 2026 latest humanitarian",
+      "Gaza November 30 2026 humanitarian UN News reliefweb",
+      "Gaza November 30 2026 Al Jazeera Guardian BBC latest civilians"
+    ],
+    "search_batch_results": "All 12 submitted with one-day recency; pooled returns sparse and mostly older reports. Direct index and article checks yielded translations of already logged findings, not new developments.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "New English versions of Al-Zawaida and aggregate reports opened; duplicate of Arabic findings in immediately preceding heartbeat."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://www.wafa.ps/",
+        "result": "Latest visible headlines through 14:20 source local time; no distinct new Gaza developments."
+      },
+      {
+        "source": "Anadolu",
+        "url": "https://www.aa.com.tr/en/middle-east",
+        "result": "Earlier Board of Peace warning, Gaza City injury and force approval; duplicates."
+      },
+      {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/where/palestine/",
+        "result": "Pilot force approval duplicate; other lead concerns West Bank."
+      },
+      {
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-239-humanitarian-crisis-gaza-strip-and-occupied-west",
+        "result": "Report #239 published November 19, not new."
+      }
+    ],
+    "prior_heartbeats_reviewed": 11,
+    "prior_heartbeat_range": "November 29 20:44 through November 30 03:44 inclusive, plus November 29 08:44, 09:44, 10:44 for water report exclusions.",
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177431",
+        "reason": "English translation at displayed 14:16 of already logged Al-Zawaida incident; no new casualty count. Added street detail is not a new development."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177433",
+        "reason": "English version at displayed 14:34 of prior Arabic hospital report; same four fatalities received and 22 injuries; general rescue access limitation not a new capacity change."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177401",
+        "reason": "November 29 water figures previously excluded in 08:44, 09:44 and 10:44 heartbeats as recycled UNRWA report #238 data."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177382",
+        "reason": "November 29 casualty article outside interval; not newly surfaced."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177422",
+        "reason": "Earlier report on general PA financial crisis; specific healthcare impact described for West Bank, no new Gaza operational change established."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502 and timeout on emergency reports endpoint",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Persistent regional WHO access failure; sparse pooled search returns; source snapshots can lag; production collector not compared; no exhaustive guarantee."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

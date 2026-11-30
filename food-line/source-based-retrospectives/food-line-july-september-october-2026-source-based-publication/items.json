@@ -1,6 +1,6 @@
 [
   {
-    "event": "Portland Metro, Oregon",
+    "event": "Reported on Jul. 9, The Salvation Army said four Portland Metro pantries faced depleted resources as demand grew faster than supply; its release cited 1,988 families served and 2,406 boxes offered across the metro in May.",
     "event_or_effective_date_or_range": "2026-07-09",
     "location": "Portland Metro, Oregon",
     "pressure_type": "supply_decline",
@@ -13,7 +13,7 @@
     "state_or_territory": "Oregon"
   },
   {
-    "event": "East Williamson County, Texas",
+    "event": "Reported on Jul. 10, the Greater Taylor Community Foundation announced $47,500 in emergency grants to six pantries after leaders reported a surge in households seeking food assistance.",
     "event_or_effective_date_or_range": "2026-07-10",
     "location": "East Williamson County, Texas",
     "pressure_type": "summer_hunger",
@@ -26,7 +26,7 @@
     "state_or_territory": "Texas"
   },
   {
-    "event": "Southeastern Washington",
+    "event": "Reported on Jul. 10, NWPB said BMAC's 13-pantry network was serving more people than the prior year while receiving about half the food.",
     "event_or_effective_date_or_range": "2026-07-10",
     "location": "Southeastern Washington",
     "pressure_type": "supply_decline",
@@ -39,7 +39,7 @@
     "state_or_territory": "Washington"
   },
   {
-    "event": "Tacoma and Pierce County, Washington",
+    "event": "Reported on Jul. 13, The News Tribune said Pierce County food-bank operators were seeing increased demand, including recurring Wednesday and monthly service measures.",
     "event_or_effective_date_or_range": "2026-07-13",
     "location": "Tacoma and Pierce County, Washington",
     "pressure_type": "reduced_access",
@@ -52,7 +52,7 @@
     "state_or_territory": "Washington"
   },
   {
-    "event": "Denver, Colorado",
+    "event": "Reported on Jul. 14, CBS Colorado cited a survey in which 35% of Denver adults said they had cut back or skipped meals because of cost, while a named food bank reported about 900-1,000 boxes per month.",
     "event_or_effective_date_or_range": "2026-07-14",
     "location": "Denver, Colorado",
     "pressure_type": "reduced_access",
@@ -65,7 +65,7 @@
     "state_or_territory": "Colorado"
   },
   {
-    "event": "Louisville, Kentucky",
+    "event": "Reported on Jul. 23, Spectrum News said Louisville nonprofits were seeing more families while supplies struggled to keep up; Neighborhood House reported about 700 families per month and turnaways when food ran out.",
     "event_or_effective_date_or_range": "2026-07-23",
     "location": "Louisville, Kentucky",
     "pressure_type": "demand_and_supply",
@@ -78,7 +78,7 @@
     "state_or_territory": "Kentucky"
   },
   {
-    "event": "Salem, Oregon",
+    "event": "Reported on Sep. 16, Salem pantry leaders described long lines and first-time visitors; Marion Polk Food Share said partner pantries were supplying less food per visit to stretch inventory as demand rose.",
     "event_or_effective_date_or_range": "2026-09-16",
     "location": "Salem, Oregon",
     "pressure_type": "demand_strain",
@@ -91,7 +91,7 @@
     "state_or_territory": "Oregon"
   },
   {
-    "event": "Bellbrook-Sugarcreek, Ohio",
+    "event": "Reported on Sep. 22, WHIO said the Bellbrook-Sugarcreek Community Support Center was serving about 200 people a week while experiencing food shortages.",
     "event_or_effective_date_or_range": "2026-09-22",
     "location": "Bellbrook-Sugarcreek, Ohio",
     "pressure_type": "food_bank_inventory_shortage",
@@ -104,7 +104,7 @@
     "state_or_territory": "Ohio"
   },
   {
-    "event": "Jackson, Michigan",
+    "event": "Reported on Oct. 18, the founder of Jackson Michigan Giving Back to the Community told WILX that new faces were arriving as demand rose; a volunteer described a line extending around the street that morning.",
     "event_or_effective_date_or_range": "2026-10-18",
     "location": "Jackson, Michigan",
     "pressure_type": "demand_strain",
@@ -117,7 +117,7 @@
     "state_or_territory": "Michigan"
   },
   {
-    "event": "Greater Cincinnati, Ohio",
+    "event": "Reported on Oct. 26, New Life Mission described running low on staples after smaller pantry bags the prior week, while Shared Harvest said substitute food from retailers was inconsistent.",
     "event_or_effective_date_or_range": "2026-10-26",
     "location": "Greater Cincinnati, Ohio",
     "pressure_type": "food_bank_inventory_shortage",

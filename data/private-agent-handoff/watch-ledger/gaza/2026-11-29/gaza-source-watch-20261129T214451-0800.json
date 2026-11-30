@@ -1,0 +1,129 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T214451-0800",
+  "scheduled_for": "2026-11-29T21:44:51-08:00",
+  "started_at": "2026-11-29T21:41:52-08:00",
+  "completed_at": "2026-11-29T21:43:47.317-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-29T20:42:08-08:00",
+    "end": "2026-11-29T21:43:47.317-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-29/gaza-source-watch-20261129T204451-0800.json",
+    "basis": "Authenticated preceding research cutoff through current research cutoff; bounded discovery, not exhaustive publication or event interval."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed humanitarian situation report dated November 26, 2026."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza update in listed news and publications."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 latest casualties injuries displacement WAFA",
+      "Gaza November 30 2026 aid access food water crossings UNRWA WFP UNICEF",
+      "Gaza November 30 2026 hospital ambulance fuel medical evacuation PRCS WHO",
+      "Gaza November 30 2026 ceasefire negotiations stabilization force detainees hostages Reuters AP",
+      "site:english.wafa.ps Gaza November 30 2026",
+      "site:wafa.ps غزة 30-11-2026",
+      "site:aa.com.tr Gaza November 30 2026 latest",
+      "Gaza November 30 2026 ICRC MSF humanitarian health",
+      "Gaza November 30 2026 infrastructure shelter flooding reliefweb",
+      "site:un.org Gaza November 30 2026 humanitarian",
+      "Gaza November 30 2026 latest Al Jazeera BBC Guardian",
+      "Gaza November 30 2026 border crossing aid civilian impact Israel military operations"
+    ],
+    "search_batch_results": "All 12 additional queries submitted with one-day recency. Pooled output contained historical reports and previously recorded casualties and highest storm alert; no new qualifying development verified. November 30 source-local dates included because Pacific observation window overlaps November 30 in Gaza.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "Latest Gaza headlines previously recorded or excluded; latest news overall concerns West Bank and diplomacy."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://www.wafa.ps/",
+        "result": "Visible Gaza headlines concern already logged casualties, health and flood exposure, and previously reviewed UNRWA funding/protest items."
+      },
+      {
+        "source": "Anadolu",
+        "url": "https://www.aa.com.tr/en/middle-east",
+        "result": "Stabilization force approval previously logged."
+      },
+      {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/where/palestine/",
+        "result": "Latest Gaza headline concerns already logged stabilization force approval."
+      },
+      {
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/news-reports",
+        "result": "Index accessible; no newly dated qualifying report established from retrieved text."
+      }
+    ],
+    "prior_heartbeats_reviewed": 21,
+    "prior_heartbeat_range": "November 29 00:44 through 20:44 inclusive; all 21 authenticated branch file reads parsed, findings compared; last three complete records reviewed.",
+    "exclusions": [
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/gaza-raises-alert-to-highest-level-ahead-of-severe-winter-storm-media-office/4142423",
+        "reason": "Already logged in 20:44 heartbeat; no new observed storm impact."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israeli-drone-strikes-wound-5-palestinians-in-gaza-city/4142396",
+        "reason": "Duplicate of previously logged west Gaza City injuries."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177382",
+        "reason": "Earlier casualty follow-up previously documented."
+      },
+      {
+        "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+        "reason": "Published November 26, outside window."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israel-approves-trial-deployment-of-international-stabilization-force-in-gaza/4142387",
+        "reason": "Already logged in 15:44 heartbeat; no actual deployment milestone established."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/176793",
+        "reason": "November 9 winter warning, historical."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502 Bad Gateway",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Persistent regional WHO access degradation; sparse indexing and pooled search results constrain recall. No exhaustive guarantee; production collector not compared."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

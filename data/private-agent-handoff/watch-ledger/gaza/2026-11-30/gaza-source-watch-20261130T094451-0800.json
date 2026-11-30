@@ -1,0 +1,165 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T094451-0800",
+  "scheduled_for": "2026-11-30T09:44:51-08:00",
+  "started_at": "2026-11-30T09:48:27-08:00",
+  "completed_at": "2026-11-30T09:49:24-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T08:44:14-08:00",
+    "end": "2026-11-30T09:49:24-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T084451-0800.json",
+    "basis": "Authenticated prior research cutoff through current observed research cutoff; bounded discovery interval, not exhaustive publication/event interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261130-wafa-177449-uk-unrwa-winter-funding",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177449",
+      "title": "UK commits new support for Palestinian refugees as winter floods hit Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": "2026-11-30T19:34:00+02:00",
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "location": "Gaza Strip and other UNRWA service areas across the Middle East; announcement in London",
+      "affected_population_system": "UK government reportedly announced £5 million in new UNRWA support for primary healthcare, emergency food, shelter, education, drainage and flood mitigation across the region, including Gaza. The package is regional, not exclusively Gaza; actual disbursement, Gaza allocation, and operational changes are not established. WAFA reports the UK total FY 2026/27 humanitarian and early recovery spend as £98m, from reallocated existing Palestine ODA portfolio funding.",
+      "exact_supporting_passage": "£5 million in new funding for UNRWA to support vital healthcare, food, shelter and education for Palestine refugees across the Middle East",
+      "source_type": "Palestinian official news agency reporting attributed UK government announcement and foreign secretary statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T08:44:14-08:00",
+          "2026-11-30T09:49:24-08:00"
+        ],
+        "method": "Direct WAFA English index and full fuel-warning article led to full funding article; compared 12 authenticated previous heartbeat records.",
+        "novelty": "Specific £5 million UNRWA funding announcement absent from prior reviewed findings; distinct from earlier diesel suspension warning and ongoing flood impact.",
+        "publication_time_caveat": "Displayed 19:34 on November 30, interpreted as Palestine local UTC+02 (09:34 Pacific), within discovery interval; source does not explicitly label timezone.",
+        "limitations": "Underlying UK government release not separately obtained. No evidence of new money outside existing UK Palestine budget, actual aid deliveries, or funding for WHO/OCHA diesel supply. The reported flood-affected population is contextual, not a new event count."
+      }
+    },
+    {
+      "finding_id": "gaza-20261130-anadolu-4143181-white-house-meeting-confirmation",
+      "canonical_source_url": "https://www.aa.com.tr/en/americas/trump-meeting-with-board-of-peace-officials-white-house-official/4143181",
+      "title": "Trump meeting with Board of Peace officials: White House official",
+      "publisher": "Anadolu",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": null,
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "location": "Washington, United States; Gaza ceasefire implementation",
+      "affected_population_system": "Gaza ceasefire implementation, civilian reconstruction and humanitarian governance. Anadolu quotes a White House official confirming the previously reported presidential meeting with Board of Peace officials. This is an official-attributed confirmation of the prior Reuters report, not a new meeting or confirmed outcome.",
+      "exact_supporting_passage": "Can confirm (the president) is meeting with (Board of Peace) officials",
+      "source_type": "Established news agency quoting unnamed White House official directly",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T08:44:14-08:00",
+          "2026-11-30T09:49:24-08:00"
+        ],
+        "method": "Direct Anadolu Middle East index and full article; compared authenticated preceding Reuters meeting finding.",
+        "novelty": "New official-attributed confirmation, distinct evidentiary improvement over prior unnamed person briefed on planned meeting; no double-counting.",
+        "related_finding_id": "gaza-20261130-reuters-board-of-peace-trump-meeting",
+        "limitations": "Official did not provide time or location; publication clock not displayed. No independent official release, meeting completion, policy decision or change in aid access verified."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed humanitarian report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new direct confirmation of diesel suspension found."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway; recurring."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 latest casualties WAFA Anadolu after 18:00 Palestine",
+      "Gaza November 30 2026 WHO OCHA diesel fuel December 2 health ministry response",
+      "Gaza November 30 2026 humanitarian aid crossing food water displacement UN UNICEF UNRWA WFP",
+      "Gaza November 30 2026 hospital ambulance medical evacuation fuel MSF ICRC",
+      "Gaza November 30 2026 ceasefire negotiations hostages detention Reuters AP Al Jazeera latest",
+      "Gaza November 30 2026 civilian homes military strikes latest WAFA",
+      "site:wafa.ps غزة 30 نوفمبر 2026",
+      "site:aa.com.tr غزة 30 نوفمبر 2026",
+      "site:aa.com.tr/en Gaza November 30 2026",
+      "غزة 30 نوفمبر 2026 اليوم الوقود مستشفيات إصابات معابر",
+      "site:news.un.org Gaza November 30 2026",
+      "Gaza November 30 2026 latest news humanitarian developments Palestine"
+    ],
+    "search_batch_results": "12 targeted searches submitted; returned sparse and older results, UN News robots blocked. Supplemented by direct WAFA English and Anadolu indexes and linked full articles. No further search queries.",
+    "prior_heartbeats_reviewed": 12,
+    "prior_heartbeat_range": "Nov 29 21:44–23:44; Nov 30 00:44–08:44",
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177445",
+        "reason": "Same December 2 fuel warning previously logged; no new direct WHO/OCHA confirmation or evidence UK funding addresses diesel."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-3-palestinians-wound-19-in-gaza-despite-ceasefire/4143040",
+        "reason": "Updated roundup of previously logged Khan Younis, central Gaza and Beit Lahia incidents/demolitions; no additional distinct casualty verified."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israels-use-of-white-phosphorus-in-gaza-lebanon-violates-international-law-hrw/4142882",
+        "reason": "No newly documented Gaza incident in 2026; historical Gaza incidents and Lebanon findings."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/europe/norway-warns-gaza-ceasefire-remains-extremely-fragile-backs-palestinian-statehood/4143111",
+        "reason": "General diplomatic statement, no specific new operational change."
+      },
+      {
+        "source_url": "https://images.wafa.ps/album/Details/12127",
+        "reason": "Older photo album, no verified new displacement episode within recall window."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UN News",
+        "error": "robots.txt blocked",
+        "material_new_degradation": false
+      },
+      {
+        "source": "WAFA Arabic homepage",
+        "error": "HTTP 400 timeout",
+        "material_new_degradation": false,
+        "mitigation": "English WAFA current index and full articles accessible; Arabic coverage incomplete."
+      }
+    ],
+    "limitations": [
+      "Search indexing and source snapshot lag; bounded recall, not exhaustive; production collector not compared.",
+      "No independently verified new crossing, medical evacuation, ambulance functioning, detention, or water access change. Previously reported December 2 diesel warning remains directly unconfirmed."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T114451-0800",
+  "scheduled_for": "2026-11-30T11:44:51-08:00",
+  "started_at": "2026-11-30T11:43:11-08:00",
+  "completed_at": "2026-11-30T11:44:37-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T10:44:50-08:00",
+    "end": "2026-11-30T11:44:37-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T104451-0800.json",
+    "basis": "Prior authenticated research cutoff through current observation cutoff; discovery window, not guarantee of in-window publication."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261130-aljazeera-mladenov-un-briefing-signed-sofa",
+      "canonical_source_url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force",
+      "title": "Board of Peace officials due to brief Trump on Gaza ‘Stabilization Force”",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": null,
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "location": "UN Security Council, New York; Gaza Strip ceasefire implementation",
+      "affected_population_system": "Gaza civilians; ceasefire implementation and prospective security arrangements. Board of Peace envoy Nickolay Mladenov stated he had informed the Security Council that Israel had signed the Status of Forces Agreement. Previously reported trial approval and troop-contribution agreements with Morocco, Kosovo and Albania are not new findings. Actual entry, date of signature, disarmament, civilian protection or aid-access change not independently confirmed.",
+      "exact_supporting_passage": "I informed the UN Security Council that Israel has approved and signed the Status of Forces Agreement with the BoP for the ISF in Gaza",
+      "source_type": "Established reporting quoting named official's public statement about Security Council briefing",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T10:44:50-08:00",
+          "2026-11-30T11:44:37-08:00"
+        ],
+        "method": "Direct Al Jazeera conflict index surfaced developing story; opened full article and compared 11 authenticated November 30 heartbeats and five late November 29 records, plus previous Anadolu approval article.",
+        "novelty": "New named official's public account of signed legal agreement and Security Council briefing, rather than previously recorded cabinet approval, contributor agreements, or planned presidential meeting. Signature itself may predate this window.",
+        "related_finding_id": "gaza-20261130-reuters-isf-january-possible-deployment",
+        "publication_time_caveat": "Article dated November 30; clock not displayed. Exact publication, briefing and signature timestamps unknown.",
+        "limitations": "UN transcript unavailable; no signed instrument independently retrieved. The official's account is reported by Al Jazeera, not independently authenticated against original text. No deployment or change to humanitarian operations established."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed humanitarian situation report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No direct confirmation of December 2 diesel suspension."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 400 timeout; persistent regional access failure."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 latest casualties displacement strikes WAFA Anadolu",
+      "Gaza November 30 2026 WHO OCHA diesel fuel suspension December 2 hospital response",
+      "Gaza November 30 2026 UN humanitarian aid food water crossings UNICEF WFP UNRWA",
+      "Gaza November 30 2026 hospitals ambulances evacuation MSF ICRC",
+      "Gaza November 30 2026 ceasefire negotiations Trump meeting hostages detainees Reuters AP",
+      "غزة 30 نوفمبر 2026 إصابات قصف مستشفيات معابر مساء",
+      "غزة 30 نوفمبر 2026 مساعدات نزوح مياه وقود صحة",
+      "site:wafa.ps Gaza November 30 2026 latest",
+      "site:aa.com.tr Gaza November 30 2026 latest",
+      "site:news.un.org Gaza November 30 2026 humanitarian",
+      "Gaza November 30 2026 latest flooding damage infrastructure food aid crossing",
+      "Gaza November 30 2026 UN briefing peace plan humanitarian access Board of Peace meeting outcome"
+    ],
+    "search_batch_results": "12 queries submitted; sparse response returned one Al-Ray roundup and UN News robots block. Direct WAFA Arabic/English, Anadolu, Al Jazeera, Al-Ray and UNRWA indices and linked articles examined. Direct UN press and Unifeed access unsuccessful. No further search queries submitted.",
+    "prior_heartbeats_reviewed": 16,
+    "prior_heartbeat_range": "November 29 19:44 through November 30 10:44, Pacific",
+    "exclusions": [
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-3-palestinians-wound-19-in-gaza-despite-ceasefire/4143040",
+        "reason": "Updated roundup of prior casualties and demolitions, overlapping incidents; previously excluded."
+      },
+      {
+        "source_url": "https://alray.ps/ar/post/287015/",
+        "reason": "Previously reviewed roundup; unverified incremental claims and casualty overlap."
+      },
+      {
+        "source_url": "https://alray.ps/ar/post/287016/",
+        "reason": "General winter detention warning; no specified Gaza detainee subgroup or new incident."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/europe/norway-warns-gaza-ceasefire-remains-extremely-fragile-backs-palestinian-statehood/4143111",
+        "reason": "General diplomatic warning, no operational change."
+      },
+      {
+        "source_url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next",
+        "reason": "Explainer of previously logged trial approval; not a distinct new incident."
+      },
+      {
+        "source_url": "https://alray.ps/ar/",
+        "reason": "Previously logged health center, local relief distribution and fuel suspension; no direct new WHO confirmation."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 400 timeout",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UN News",
+        "error": "Robots blocked",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UN Press",
+        "error": "Timeout / 404 on attempted index",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UN Unifeed",
+        "error": "HTTP 400 timeout",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Reuters previous article",
+        "error": "Unavailable on direct re-open; prior authenticated finding retained",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Sparse indexed search coverage; direct sources compensated in part. No production comparison, only ledger deduplication.",
+      "No additional distinct civilian casualty, evacuation, hospital fuel confirmation, crossing, aid delivery, displacement or detention incident verified."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

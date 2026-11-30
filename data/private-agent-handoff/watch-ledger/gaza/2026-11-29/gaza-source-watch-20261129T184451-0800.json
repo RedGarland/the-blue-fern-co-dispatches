@@ -1,0 +1,138 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T184451-0800",
+  "scheduled_for": "2026-11-29T18:44:51-08:00",
+  "started_at": "2026-11-29T18:49:22-08:00",
+  "completed_at": "2026-11-29T18:50:18.357-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-29T17:50:26-08:00",
+    "end": "2026-11-29T18:50:18.357-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-29/gaza-source-watch-20261129T174451-0800.json",
+    "basis": "Authenticated preceding research cutoff through current research cutoff; bounded discovery, not exhaustive publication or event interval."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed humanitarian situation report dated November 26, 2026."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/news/index.html",
+        "status": "FAILED",
+        "result": "Timeout fetching; emergency situation reports endpoint also returned HTTP 502."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "WHO-domain search performed in initial official checks. No in-window dated Gaza update found; conflict page inspected and latest listed news predates the window. HeRAMS October 2026 report published November 12."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 29 30 2026 latest casualties displacement strikes WAFA",
+      "Gaza November 30 2026 aid water food crossings humanitarian UNRWA WFP UNICEF",
+      "Gaza November 29 30 2026 hospital ambulance medical fuel evacuation health PRCS",
+      "Gaza November 29 30 2026 ceasefire negotiations hostages detention Reuters AP Anadolu",
+      "Gaza November 30 2026 latest Palestine WAFA Al Jazeera",
+      "Gaza November 29 30 2026 reliefweb humanitarian infrastructure shelter flooding",
+      "site:english.wafa.ps Gaza November 30 2026 injured killed",
+      "site:aa.com.tr Gaza November 30 2026 latest ceasefire",
+      "Gaza November 30 2026 ICRC detainees hostages",
+      "Gaza November 30 2026 MSF PRCS humanitarian hospital",
+      "Gaza November 30 2026 Reuters AP latest civilian aid",
+      "site:un.org Gaza November 30 2026 humanitarian latest"
+    ],
+    "search_batch_results": "All 12 additional queries submitted with one-day recency. Pooled results largely returned older reports and already known WAFA casualty items. No new time-qualified development verified.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "Latest Gaza headlines remain previously recorded west Gaza City injuries, water-access figures and health ministry reports; later headlines concern West Bank or diplomacy."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://www.wafa.ps/",
+        "result": "Visible Gaza headlines concern previously reviewed casualty, unsafe building, flood risk and water reports; UNRWA protest and calls for funding do not establish new service-capacity change."
+      },
+      {
+        "source": "Anadolu",
+        "url": "https://www.aa.com.tr/en/middle-east",
+        "result": "Previously recorded Gaza casualty report visible; no newly established Gaza change."
+      },
+      {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/where/palestine/",
+        "result": "New lead concerns a West Bank case; Gaza stabilization force approval previously recorded."
+      },
+      {
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/news-reports",
+        "result": "Situation report 239 remains featured."
+      },
+      {
+        "source": "MSF",
+        "url": "https://www.msf.org/palestine",
+        "result": "Country page retrieved; search result concerning clinic incident dated November 28, outside window."
+      }
+    ],
+    "prior_heartbeats_reviewed": 18,
+    "prior_heartbeat_range": "November 29 00:44 through 17:44 inclusive; all 18 authenticated branch file reads succeeded and parsed.",
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177382",
+        "reason": "Earlier deaths from sustained wounds; related fatalities already addressed in 01:44 heartbeat."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177393",
+        "reason": "Already logged in 03:44 heartbeat."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177403",
+        "reason": "Already logged in 11:44 heartbeat."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177401",
+        "reason": "Previously excluded recycled water-access figures."
+      },
+      {
+        "source_url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
+        "reason": "Corroborates approval logged in 15:44 heartbeat and reviewed at 17:44; no new implementation change."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177366",
+        "reason": "November 28 MSF accountability report outside window; no new qualifying follow-up verified."
+      },
+      {
+        "source_url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-10",
+        "reason": "Published November 12; data through October 31."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Timeout on regional news page; HTTP 502 on emergency situation reports",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Persistent regional WHO access degradation; sparse indexing and pooled query results limit recall. No exhaustive guarantee; production collector not compared."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

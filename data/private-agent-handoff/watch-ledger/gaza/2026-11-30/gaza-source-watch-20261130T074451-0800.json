@@ -1,0 +1,169 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T074451-0800",
+  "scheduled_for": "2026-11-30T07:44:51-08:00",
+  "started_at": "2026-11-30T07:46:44-08:00",
+  "completed_at": "2026-11-30T07:48:13.921-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T06:50:26-08:00",
+    "end": "2026-11-30T07:48:13.921-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T064451-0800.json",
+    "basis": "Authenticated prior research cutoff to current research cutoff; newly discovered reports may precede window; publication/event clock not presumed."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261130-anadolu-beit-lahia-hand-injury",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/palestinian-killed-2-injured-in-israeli-attacks-across-gaza/4142933",
+      "title": "Palestinian killed, 2 injured in Israeli attacks across Gaza",
+      "publisher": "Anadolu",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": null,
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "location": "Beit Lahia, northern Gaza Strip",
+      "affected_population_system": "A Palestinian reportedly wounded in the hand by Israeli gunfire toward homes. Civilian status not independently established. Article also reports a child with moderate injuries; possible overlap with previously logged child near Kamal Adwan Hospital. Central Gaza fatality shares Abu Sitta Street with previously logged Al-Zawayda report and is not counted again.",
+      "exact_supporting_passage": "Another Palestinian was shot in the hand when Israeli forces opened fire toward homes in Beit Lahia, according to the medical source.",
+      "source_type": "Established news agency citing medical source",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T06:50:26-08:00",
+          "2026-11-30T07:48:13.921-08:00"
+        ],
+        "method": "Targeted search surfaced Anadolu article; full text compared against eight authenticated preceding heartbeats and WAFA articles.",
+        "novelty": "Hand injury not reported in prior eight ledger records; no separate count for potentially overlapping child or central Gaza fatality.",
+        "limitations": "Single attributed report, no independent corroboration; precise publication and event times not displayed; possible overlap with hospital aggregate."
+      }
+    },
+    {
+      "finding_id": "gaza-20261130-anadolu-east-khan-younis-home-demolitions",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-wound-15-palestinians-in-southern-gaza-despite-ceasefire/4143040",
+      "title": "Israeli attacks wound 15 Palestinians in southern Gaza despite ceasefire",
+      "publisher": "Anadolu",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": null,
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "location": "Eastern Khan Younis, southern Gaza Strip",
+      "affected_population_system": "Palestinian homes and other civilian structures reportedly subject to large-scale Israeli demolitions. Number of buildings, residents affected and new displacement unknown. Article's 15 injuries likely overlap the previously logged Khan Younis incident; no additional casualty tally.",
+      "exact_supporting_passage": "large-scale Israeli demolitions of Palestinian homes and other civilian structures in eastern Khan Younis, local sources told Anadolu.",
+      "source_type": "Established news agency citing local sources",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T06:50:26-08:00",
+          "2026-11-30T07:48:13.921-08:00"
+        ],
+        "method": "Targeted search surfaced two Anadolu reports; both full texts reviewed and eight authenticated preceding heartbeats compared.",
+        "novelty": "Specific eastern Khan Younis home and civilian structure demolitions not previously captured in reviewed heartbeats; not a repeat of the central Khan Younis casualty finding.",
+        "related_source_urls": [
+          "https://www.aa.com.tr/en/middle-east/palestinian-killed-2-injured-in-israeli-attacks-across-gaza/4142933"
+        ],
+        "limitations": "Both articles same agency; no independent corroboration, count of structures, or quantified displacement. Demolitions reported as preceding Monday attacks; precise timing unknown. Date is reported context, not independently verified."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed report November 26; official domain search did not surface a newer report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new confirmation of December 2 diesel suspension in overview or initial WHO-targeted search."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 latest casualties WAFA Reuters AP",
+      "Gaza November 30 2026 aid access crossings Rafah Kerem Shalom",
+      "Gaza November 30 2026 hospital ambulance diesel December 2 WHO OCHA confirmation",
+      "Gaza November 30 2026 displacement flooding storm shelter infrastructure",
+      "Gaza November 30 2026 food water sanitation WFP UNICEF UNRWA",
+      "Gaza November 30 2026 ceasefire negotiations detention hostages ICRC",
+      "Gaza November 30 2026 medical evacuation healthcare PRCS MSF",
+      "Gaza November 30 2026 UN News humanitarian reliefweb",
+      "site:wafa.ps غزة 30 نوفمبر 2026",
+      "site:aa.com.tr Gaza November 30 2026",
+      "Gaza November 30 2026 Al Jazeera Guardian BBC latest",
+      "غزة 30 نوفمبر 2026 الوقود المستشفيات الصحة أوتشا"
+    ],
+    "search_batch_results": "All 12 additional targeted searches submitted with one-day recency; pooled results include older OCHA reports, repeated fuel warning, two new Anadolu casualty/infrastructure articles.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English/Arabic",
+        "result": "Khan Younis English article now matches prior Arabic second update (two fatalities and 17 injuries); no increment. Al-Zawayda and Kamal Adwan repeats."
+      },
+      {
+        "source": "Anadolu",
+        "result": "Two full articles support new hand injury and home demolitions; white phosphorus interview explicitly reports no new Gaza investigation this year; excluded."
+      },
+      {
+        "source": "UNRWA",
+        "result": "Featured situation report remains #239."
+      },
+      {
+        "source": "Al Jazeera",
+        "result": "Stabilization force explainer and approval repeat prior developments; death penalty report concerns West Bank."
+      }
+    ],
+    "prior_heartbeats_reviewed": 8,
+    "prior_heartbeat_range": "November 29 23:44 through November 30 06:44 inclusive",
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177441",
+        "reason": "English update now matches previously logged Arabic casualty count; translation/update only."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/palestinian-killed-2-injured-in-israeli-attacks-across-gaza/4142933",
+        "reason": "Central fatality shares street with prior Al-Zawayda report; child injury possibly overlaps Kamal Adwan report. Not counted as new."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israels-use-of-white-phosphorus-in-gaza-lebanon-violates-international-law-hrw/4142882",
+        "reason": "Historical Gaza evidence, not a new Gaza event or investigation."
+      },
+      {
+        "source_url": "https://alray.ps/ar/post/287012",
+        "reason": "Same ministry fuel warning, not direct confirmation."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Persistent WHO regional access failure; search indexing and snapshot lag; production collector not compared; not exhaustive.",
+      "No direct WHO/OCHA confirmation of December 2 fuel warning. No new qualifying crossing, medical evacuation or food/water change surfaced."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T224451-0800",
+  "scheduled_for": "2026-11-29T22:44:51-08:00",
+  "started_at": "2026-11-29T22:42:43-08:00",
+  "completed_at": "2026-11-29T22:44:19-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-29T21:43:47.317-08:00",
+    "end": "2026-11-29T22:44:19-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-29/gaza-source-watch-20261129T214451-0800.json",
+    "basis": "Prior authenticated cutoff through current research cutoff; discovery interval, not guaranteed event or publication interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261130-anadolu-4142420",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/board-of-peace-warns-it-may-pull-out-of-gaza-if-israel-blocks-trump-s-plan-report/4142420",
+      "title": "Board of Peace warns it may pull out of Gaza if Israel blocks Trump’s plan: Report",
+      "publisher": "Anadolu",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip; diplomatic correspondence to Israeli government",
+      "affected_population_system": "Gaza civilians; humanitarian commitments, ceasefire implementation and reconstruction governance",
+      "supporting_passage": "the body could abandon its mandate if Israel continued to hold up implementation of the plan.",
+      "source_type": "Established news agency, secondary report attributed to Haaretz",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "discovery_context": {
+        "discovered_in_run": "gaza-source-watch-20261129T224451-0800",
+        "discovery_method": "Direct Anadolu Middle East index archive link, following bounded searches",
+        "original_reporter": "Haaretz",
+        "summary": "Anadolu reports that Haaretz described a letter sent last week by Nickolay Mladenov to Netanyahu warning that the Board could relinquish its Gaza mandate if implementation stalls. The reported letter also calls for fulfillment of humanitarian commitments. No withdrawal has occurred or been established.",
+        "limitations": "Original letter and Haaretz article not independently retrieved; Haaretz relies on an unnamed source. Exact publication time and letter date unknown. Article dated November 30 in source-local time; cannot establish publication inside the Pacific hourly interval. Newly surfaced report, not a new confirmed event inside the interval. Distinct from previously logged trial stabilization-force approval."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26; no new update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza update in visible news and publications."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 latest casualties injuries displacement WAFA",
+      "Gaza November 30 2026 aid access food water crossings UNRWA WFP UNICEF",
+      "Gaza November 30 2026 hospital ambulance fuel medical evacuation PRCS WHO",
+      "Gaza November 30 2026 ceasefire negotiations stabilization force detainees hostages Reuters AP",
+      "site:english.wafa.ps Gaza November 30 2026",
+      "site:wafa.ps غزة 30-11-2026",
+      "site:aa.com.tr Gaza November 30 2026 latest",
+      "Gaza November 30 2026 ICRC MSF humanitarian health",
+      "Gaza November 30 2026 infrastructure shelter flooding reliefweb",
+      "site:un.org Gaza November 30 2026 humanitarian",
+      "Gaza November 30 2026 latest Al Jazeera BBC Guardian",
+      "Gaza November 30 2026 border crossing aid civilian impact military operations"
+    ],
+    "search_batch_results": "All 12 queries submitted with one-day recency in two batches. Pooled results primarily historical or duplicates. November 30 source-local dates searched because observation window overlaps November 30 in Gaza.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "Gaza injuries and water access already documented; newer headlines outside Gaza."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://www.wafa.ps/",
+        "result": "November 30 morning headlines largely West Bank; prior Gaza casualty and shelter reports."
+      },
+      {
+        "source": "Anadolu",
+        "url": "https://www.aa.com.tr/en/middle-east",
+        "result": "Newly surfaced reported Board of Peace warning; previously logged storm alert and stabilization force approval."
+      },
+      {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/where/palestine/",
+        "result": "Stabilization force approval duplicate; other new headline relates to West Bank."
+      },
+      {
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/news-reports",
+        "result": "Featured situation report 239 dated November 19."
+      }
+    ],
+    "prior_heartbeats_reviewed": 7,
+    "prior_heartbeat_range": "Authenticated reads of 15:44–21:44 inclusive; preceding 21:44 record reports review of all 21 earlier daily records. Full fresh 21-file batch exceeded tool limit; relied on preceding cumulative review and targeted authenticated reads. No warning found in 16:44–20:44 records or preceding record.",
+    "exclusions": [
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israeli-drone-strikes-wound-5-palestinians-in-gaza-city/4142396",
+        "reason": "Previously documented."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177382",
+        "reason": "Previously documented."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israel-approves-trial-deployment-of-international-stabilization-force-in-gaza/4142387",
+        "reason": "15:44 finding."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/gaza-raises-alert-to-highest-level-ahead-of-severe-winter-storm-media-office/4142423",
+        "reason": "20:44 finding."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502 Bad Gateway",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Persistent WHO regional access failure; pooled search outputs and sparse indexing constrain recall; no exhaustive guarantee. Original source of Board warning not independently retrieved; precise novelty within hourly publication interval unverified. Production collector not compared."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

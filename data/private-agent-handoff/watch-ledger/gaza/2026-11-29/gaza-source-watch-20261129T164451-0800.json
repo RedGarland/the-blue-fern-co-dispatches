@@ -1,0 +1,130 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T164451-0800",
+  "scheduled_for": "2026-11-29T16:44:51-08:00",
+  "started_at": "2026-11-29T16:40:54-08:00",
+  "completed_at": "2026-11-29T16:41:51-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-29T15:45:55-08:00",
+    "end": "2026-11-29T16:41:51-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-29/gaza-source-watch-20261129T154451-0800.json",
+    "basis": "Prior authenticated research cutoff to actual current research cutoff, not exhaustive publication interval. Execution was dispatched before nominal scheduled time; no future coverage claimed."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed report November 26, no new dated report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502, consistent with prior heartbeat."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza operational update in visible latest news; global search also yielded no qualifying item."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 29 2026 latest casualties WAFA Palestinian news",
+      "Gaza November 29 2026 aid crossing UN humanitarian UNRWA",
+      "Gaza November 29 2026 hospital ambulance medical evacuation fuel health",
+      "Gaza November 29 2026 water food displacement shelter infrastructure",
+      "Gaza November 29 2026 ceasefire stabilization force negotiations Reuters AP",
+      "Gaza November 29 2026 detainees hostages ICRC",
+      "site:english.wafa.ps Gaza November 30 2026 injuries",
+      "site:aa.com.tr Gaza November 29 2026 strikes ceasefire",
+      "site:un.org Gaza November 29 2026 humanitarian access",
+      "site:reliefweb.int Gaza November 29 2026 situation",
+      "Gaza November 29 2026 latest Palestinian Red Crescent MSF UNICEF WFP",
+      "Gaza November 30 2026 latest strikes casualties humanitarian"
+    ],
+    "search_batch_results": "12 queries submitted with one-day recency; pooled results returned older OCHA reports rather than a new dated item. Sparse indexing means absence of evidence is not evidence of absence.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "Latest visible Gaza injuries and water access reports previously reviewed; newest headlines concern West Bank."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://www.wafa.ps/",
+        "result": "Latest daily roundup inspected in full; Gaza incidents and cumulative counts previously reviewed."
+      },
+      {
+        "source": "Anadolu",
+        "url": "https://www.aa.com.tr/en/middle-east",
+        "result": "Latest Gaza headlines are prior injuries and stabilization force pilot approval."
+      },
+      {
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/news-reports",
+        "result": "Situation report 239 remains featured."
+      },
+      {
+        "source": "MSF",
+        "url": "https://www.msf.org/palestine",
+        "result": "Accessible country page; no newly dated qualifying item identified in retrieved text."
+      },
+      {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/where/palestine/",
+        "result": "November 29 latest visible items unrelated to new Gaza humanitarian developments; November 28 MSF clinic report predates window."
+      }
+    ],
+    "prior_heartbeats_reviewed": 16,
+    "prior_heartbeat_range": "November 29 00:44 through 15:44 inclusive; all 16 authenticated branch reads succeeded.",
+    "exclusions": [
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israel-approves-trial-deployment-of-international-stabilization-force-in-gaza/4142387",
+        "reason": "Already recorded in 15:44 heartbeat; no new implementation evidence."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177403",
+        "reason": "Previously recorded in 11:44 heartbeat; Anadolu corroboration already reviewed."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177401",
+        "reason": "Previously excluded recycled water-access figures."
+      },
+      {
+        "source_url": "https://www.wafa.ps/news/2026/11/29/%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D9%88%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%A7%D9%82%D8%AA%D8%AD%D8%A7%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84",
+        "reason": "Roundup previously excluded in 14:44 heartbeat; underlying incidents previously reviewed, no independently established new hospital disruption."
+      },
+      {
+        "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+        "reason": "Preexisting report dated November 26."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "WHO regional access remains degraded; sparse search indexing; no exhaustive guarantee; production collector not compared."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

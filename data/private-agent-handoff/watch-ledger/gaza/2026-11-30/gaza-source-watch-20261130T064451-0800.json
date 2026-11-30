@@ -1,0 +1,152 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T064451-0800",
+  "scheduled_for": "2026-11-30T06:44:51-08:00",
+  "started_at": "2026-11-30T06:49:25-08:00",
+  "completed_at": "2026-11-30T06:50:26-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T05:41:46-08:00",
+    "end": "2026-11-30T06:50:26-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T054451-0800.json",
+    "basis": "Authenticated previous research cutoff through current observed research cutoff; discovery interval, not exhaustive publication/event interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261130-wafa-central-khan-younis-casualties",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/11/30/%D9%85%D8%AD%D8%AF%D8%AB-%D8%AB%D8%A7%D9%86%D9%8D-%D8%B4%D9%87%D9%8A%D8%AF%D8%AA%D8%A7%D9%86-%D8%A5%D8%AD%D8%AF%D8%A7%D9%87%D9%85%D8%A7-%D8%B7%D9%81%D9%84%D8%A9-%D9%8817-%D9%85%D8%B5%D8%A7%D8%A8%D8%A7",
+      "title": "(محدث ثانٍ) شهيدتان إحداهما طفلة و17 مصابا بنيران الاحتلال وسط خان يونس",
+      "publisher": "WAFA",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": "2026-11-30T15:47:00+02:00",
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "location": "Central Khan Younis, southern Gaza Strip",
+      "affected_population_system": "Nasser Medical Complex's updated toll as reported by Arabic WAFA: two females killed, including a girl, and 17 Palestinians injured by Israeli forces' gunfire. English WAFA gives an earlier/lower injury-only tally of 15 including a child; do not add figures or treat language versions as separate incidents.",
+      "exact_supporting_passage": "استشهدت مواطنتان، إحداهما طفلة، وأُصيب 17 مواطنا، اليوم الاثنين، بنيران قوات الاحتلال الإسرائيلي",
+      "source_type": "Palestinian official news agency citing named medical institution",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T05:41:46-08:00",
+          "2026-11-30T06:50:26-08:00"
+        ],
+        "method": "Direct English and Arabic WAFA homepage checks, followed by both full articles and authenticated eight-record duplicate review.",
+        "novelty": "Distinct from prior Kamal Adwan and Al-Zawayda reports; no matching finding in eight preceding heartbeats. One incident, not two.",
+        "related_source_urls": [
+          "https://english.wafa.ps/Pages/Details/177441"
+        ],
+        "publication_time_caveat": "Arabic page labels itself second update but displays 15:47 Palestine local (05:47 PT); English page displays 16:00 Palestine local (06:00 PT) and gives lower toll. Actual update time and event time unknown. Both displayed times within discovery interval.",
+        "limitations": "Both versions rely on Nasser Medical Complex and are not independent corroboration. Arabic second update reports two deaths and 17 injuries; English reports 15 injuries. No independent verification or hospital statement retrieved; no new hospital capacity disruption established."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26; official domain search found no newer report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new fuel-supply confirmation surfaced in official domain search or global overview."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 civilian casualties latest WAFA Reuters AP",
+      "Gaza November 30 2026 aid access crossings Rafah Kerem Shalom",
+      "Gaza November 30 2026 hospital ambulance fuel WHO OCHA December 2 response",
+      "Gaza November 30 2026 displacement flooding storm shelters infrastructure",
+      "Gaza November 30 2026 food water sanitation WFP UNICEF UNRWA",
+      "Gaza November 30 2026 ceasefire negotiations detention hostages ICRC",
+      "Gaza November 30 2026 medical evacuation healthcare PRCS MSF",
+      "Gaza November 30 2026 UN News reliefweb humanitarian",
+      "site:wafa.ps غزة 30 نوفمبر 2026",
+      "site:aa.com.tr Gaza November 30 2026",
+      "Gaza November 30 2026 Al Jazeera Guardian BBC latest",
+      "غزة 30 نوفمبر 2026 الوقود المستشفيات الصحة أوتشا"
+    ],
+    "search_batch_results": "All 12 additional queries submitted with one-day recency; pooled result sparse, older OCHA reports and prior fuel/ceasefire coverage. Direct WAFA checks yielded new incident.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "15 injured in central Khan Younis; article retrieved."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://www.wafa.ps/",
+        "result": "Second update citing Nasser Medical Complex reports two fatalities and 17 injured in same incident; full article retrieved."
+      },
+      {
+        "source": "Anadolu",
+        "url": "https://www.aa.com.tr/en/middle-east",
+        "result": "Prior force, storm and Board warning developments; no new qualifying headline."
+      },
+      {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/where/palestine/",
+        "result": "Force explainer and approval repeat earlier developments; death penalty case is West Bank; MSF clinic item older."
+      },
+      {
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/news-reports",
+        "result": "Featured situation report remains #239."
+      }
+    ],
+    "prior_heartbeats_reviewed": 8,
+    "prior_heartbeat_range": "November 29 22:44 through November 30 05:44 inclusive",
+    "exclusions": [
+      {
+        "source_url": "https://alray.ps/ar/post/287012/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%AD%D8%B0%D9%91%D8%B1-%D9%85%D9%86-%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%A8%D9%88%D9%82%D9%81-%D8%A5%D9%85%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF-%D9%85%D8%B7%D9%84%D8%B9-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1",
+        "reason": "Government news outlet quotes same Ministry of Health warning as prior 05:44 finding; not direct WHO/OCHA confirmation or new operational change."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/hamas-says-international-force-deployment-to-gaza-must-not-overshadow-ceasefire-obligations/4142566",
+        "reason": "Previously logged 02:44."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177431",
+        "reason": "Previously logged Al-Zawayda incident."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177433",
+        "reason": "Previously logged hospital casualty aggregate."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Persistent WHO regional access failure; search indexing and snapshot lag; production collector not compared; no exhaustive guarantee."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T054451-0800",
+  "scheduled_for": "2026-11-30T05:44:51-08:00",
+  "started_at": "2026-11-30T05:41:01-08:00",
+  "completed_at": "2026-11-30T05:41:46-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T04:43:30-08:00",
+    "end": "2026-11-30T05:41:46-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T044451-0800.json",
+    "basis": "Authenticated preceding research cutoff to current observed research cutoff; discovery interval, not exhaustive publication/event interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261130-health-ministry-dec02-fuel-suspension-warning",
+      "canonical_source_url": "https://www.alaraby.co.uk/society/%D8%BA%D8%B2%D8%A9-%D9%85%D9%86%D8%B8%D9%85%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%88%D8%A3%D9%88%D8%AA%D8%B4%D8%A7-%D8%AA%D9%88%D9%82%D9%81%D8%A7%D9%86-%D8%AA%D8%B2%D9%88%D9%8A%D8%AF-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A-%D8%A8%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF",
+      "title": "غزة: منظمة الصحة العالمية وأوتشا توقفان تزويد القطاع الصحي بالوقود بعد يومين",
+      "publisher": "Al-Araby Al-Jadeed (The New Arab Arabic edition)",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": null,
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Hospitals, primary care centers, ambulances, generator-dependent care, neonatal incubators, intensive care, dialysis, emergency departments and operating rooms. Gaza Ministry of Health says WHO and OCHA notified it that diesel supplies would stop from 2 December 2026 because no new funding was then available. Ministry warns thousands of patients and injured people are at risk. Actual interruption or closure not established.",
+      "exact_supporting_passage": "وقف تزويد المستشفيات ومراكز الرعاية الأولية وسيارات الإسعاف في القطاع بالوقود (السولار) اعتبارًا من الثاني من ديسمبر المقبل",
+      "source_type": "Established regional reporting quoting Gaza Ministry of Health statement; underlying WHO/OCHA notice not obtained",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T04:43:30-08:00",
+          "2026-11-30T05:41:46-08:00"
+        ],
+        "method": "Initial targeted fuel search surfaced Saba; four focused searches surfaced regional reporting; full Al-Araby and Alghad articles opened, plus Saba. Eight authenticated prior heartbeats compared.",
+        "novelty": "Newly surfaced, specific future diesel supply suspension warning not in eight preceding heartbeats. Distinct from generic generator/fuel shortages.",
+        "publication_time_caveat": "Al-Araby displays last update 13:39 Jerusalem time (03:39 Pacific) November 30, earlier than previous cutoff; this is a newly discovered missed report, not a claim of in-window publication. Original publication time and notice delivery time unknown.",
+        "anticipated_effective_date": "2026-12-02",
+        "related_source_urls": [
+          "https://www.alghad.tv/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%BA%D8%AF/news/%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF-%D9%8A%D9%86%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%BA%D8%B2%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%AE%D8%B7%D8%B1-%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA",
+          "https://www.saba.ye/en/news3847239.htm",
+          "https://palsawa.com/en/palestinian-news/2026/11/30/gaza-health-ministry-halting-hospital-fuel-from-dec-2-threatens-thousands-of-lives"
+        ],
+        "limitations": "Multiple reports attribute the same ministry statement, not independent confirmation of the underlying funding decision. WHO/OCHA direct notice and original ministry statement not obtained. OCHA website latest report Nov 26; WHO regional site HTTP 502. Do not state actual shutdown occurred. Sawa full article access 403; indexed excerpt only."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed report November 26."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No current Gaza fuel notice on overview."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 latest civilian casualties WAFA Gaza after:2026-11-29",
+      "Gaza November 30 2026 aid access crossings fuel after:2026-11-29",
+      "Gaza November 30 2026 hospital ambulance medical evacuation WHO health after:2026-11-29",
+      "Gaza November 30 2026 displaced storm flooding shelters after:2026-11-29",
+      "Gaza November 30 2026 food water sanitation WFP UNICEF UNRWA after:2026-11-29",
+      "Gaza November 30 2026 ceasefire negotiations detainees hostages after:2026-11-29",
+      "Gaza November 30 2026 latest Reuters AP Al Jazeera civilian impact after:2026-11-29",
+      "Gaza November 30 2026 UN humanitarian reliefweb ICRC after:2026-11-29",
+      "Gaza health ministry fuel December 2 WHO OCHA November 30 2026 diesel hospitals ambulances",
+      "غزة الصحة وقف إمدادات الوقود 2 ديسمبر 30 نوفمبر 2026 منظمة الصحة أوتشا",
+      "site:english.wafa.ps Gaza fuel hospitals November 30 2026",
+      "Gaza November 30 2026 fuel hospitals ambulance suspension December 2 Anadolu Al Jazeera Reuters"
+    ],
+    "prior_heartbeats_reviewed": 8,
+    "prior_heartbeat_range": "Nov 29 21:44 through Nov 30 04:44 inclusive.",
+    "exclusions": [
+      {
+        "source_url": "https://apnews.com/article/ab83ba3e35348124047ffadb20188ee3",
+        "reason": "Hamas response already logged in 02:44 heartbeat."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/greenline/climate-change/gaza-raises-alert-to-highest-level-ahead-of-severe-winter-storm-media-office/1832454",
+        "reason": "Previously recorded storm alert; republished."
+      },
+      {
+        "source_url": "https://www.arise.tv/israeli-drone-strikes-injure-five-palestinians-in-western-gaza-city/",
+        "reason": "Sunday Gaza City casualties already documented in previous watch context."
+      },
+      {
+        "source_url": "https://www.dailysabah.com/turkiye/kizilay-continues-century-long-support-for-palestinians/news/amp",
+        "reason": "Ongoing aid activities; no verified incremental operational change from returned excerpt."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Sawa English article",
+        "error": "HTTP 403; alternative full reports accessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Persistent WHO regional access failure; search indexing lag; no direct UN confirmation of funding notice; production collector not compared; no exhaustive guarantee."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

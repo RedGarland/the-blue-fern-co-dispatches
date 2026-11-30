@@ -1,0 +1,125 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261129T234451-0800",
+  "scheduled_for": "2026-11-29T23:44:51-08:00",
+  "started_at": "2026-11-29T23:45:16-08:00",
+  "completed_at": "2026-11-29T23:46:18-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-29",
+    "start": "2026-11-29T22:44:19-08:00",
+    "end": "2026-11-29T23:46:18-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-29/gaza-source-watch-20261129T224451-0800.json",
+    "basis": "Authenticated prior research cutoff through current research cutoff; discovery interval, not guaranteed publication/event interval."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report dated November 26; no newer report. Targeted OCHA search also checked."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza update visible; targeted WHO search also checked."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 latest casualties injuries displacement WAFA",
+      "Gaza November 30 2026 aid access food water crossings UNRWA WFP UNICEF",
+      "Gaza November 30 2026 hospital ambulance fuel medical evacuation PRCS",
+      "Gaza November 30 2026 ceasefire negotiations stabilization force detainees hostages Reuters AP",
+      "site:english.wafa.ps Gaza November 30 2026",
+      "site:wafa.ps غزة 30-11-2026",
+      "site:aa.com.tr Gaza November 30 2026 latest",
+      "Gaza November 30 2026 ICRC MSF humanitarian health",
+      "Gaza November 30 2026 infrastructure shelter flooding reliefweb",
+      "site:un.org Gaza November 30 2026 humanitarian",
+      "Gaza November 30 2026 latest Al Jazeera BBC Guardian",
+      "Gaza November 30 2026 border crossing aid civilian impact military operations"
+    ],
+    "search_batch_results": "All 12 queries submitted with one-day recency in two batches. Pooled results sparse and primarily historical or previously reported. November 30 source-local dates searched because observation interval overlaps November 30 in Gaza.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "November 30 morning headlines through 08:57 local primarily outside Gaza; earlier Gaza casualties and water access already documented."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://www.wafa.ps/",
+        "result": "November 30 morning headlines through 09:32 local predominantly outside Gaza. November 29 casualty roundup repeats earlier reports; older shelter feature outside hourly window and no new dated development established."
+      },
+      {
+        "source": "Anadolu",
+        "url": "https://www.aa.com.tr/en/middle-east",
+        "result": "Storm alert, Board of Peace warning, drone strike injuries and stabilization-force approval already logged; no new qualifying Gaza headline."
+      },
+      {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/where/palestine/",
+        "result": "Latest headlines primarily outside Gaza or older reports; no new qualifying development."
+      },
+      {
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/news-reports",
+        "result": "Featured situation report #239 unchanged."
+      }
+    ],
+    "prior_heartbeats_reviewed": 8,
+    "prior_heartbeat_range": "Authenticated reads of 15:44 through 22:44 inclusive; 21:44 record reports review of all 21 preceding daily heartbeats. Earlier coverage relied on cumulative prior review, not freshly reread all files.",
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177403",
+        "reason": "Previously documented five injuries."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177382",
+        "reason": "Previously documented water access."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israel-approves-trial-deployment-of-international-stabilization-force-in-gaza/4142387",
+        "reason": "15:44 finding."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/gaza-raises-alert-to-highest-level-ahead-of-severe-winter-storm-media-office/4142423",
+        "reason": "20:44 finding."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/board-of-peace-warns-it-may-pull-out-of-gaza-if-israel-blocks-trump-s-plan-report/4142420",
+        "reason": "22:44 finding."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502 Bad Gateway",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Persistent WHO regional access failure; sparse pooled search outputs constrain recall. No exhaustive guarantee; production collector not compared."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "event": "Organizers reported that the Thanksgiving Mega Mobile Market at AT&T Stadium served 5,413 families and distributed 346,432 pounds of food; independent contemporaneous coverage retained.",
+    "event_or_effective_date_or_range": "2026-11-19",
+    "location": "Tarrant County, Texas",
+    "pressure_type": "event_distribution",
+    "public_chronology": "November event or access condition",
+    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-november-17-19-2026-source-based-publication/",
+    "public_wording_constraints": "Counts are measured post-event totals for that distribution, not a projection or countywide daily count. Preserve the approved source-qualified wording and do not imply a complete daily edition.",
+    "publisher": "Cotton Bowl/Tarrant Area Food Bank",
+    "source_publication_date": "2026-11-19",
+    "source_url": "https://cottonbowl.com/news/2026/11/19/general-goodyear-cotton-bowl-classic-tarrant-area-food-bank-community-partners-host-the-seventh-thanksgiving-mega-mobile-market-at-at-t-stadium",
+    "state_or_territory": "Texas"
+  },
+  {
+    "event": "The Salvation Army said its North Georgia flood response had served 3,400 meals and distributed 400 meal boxes, and was moving from mobile feeding toward recovery distributions.",
+    "event_or_effective_date_or_range": "2026-11-17",
+    "location": "North Georgia",
+    "pressure_type": "disaster_food_access_pressure",
+    "public_chronology": "November report observation",
+    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-november-17-19-2026-source-based-publication/",
+    "public_wording_constraints": "The meal and box figures are cumulative through the report, not a single-day Nov. 17 count. Preserve the approved source-qualified wording and do not imply a complete daily edition.",
+    "publisher": "The Salvation Army Emergency Disaster Services",
+    "source_publication_date": "2026-11-17",
+    "source_url": "https://salarmyeds.org/index.php/2026/11/17/the-salvation-army-transitions-from-emergency-feeding-to-recovery-support-in-flood-ravaged-north-georgia/",
+    "state_or_territory": "Georgia"
+  },
+  {
+    "event": "TCV Food Bank's executive director said the Fremont pantry served about 1,500 families weekly and was seeing increased demand; seniors made up about 40% of clients.",
+    "event_or_effective_date_or_range": "2026-11-17",
+    "location": "Fremont, California",
+    "pressure_type": "demand_strain",
+    "public_chronology": "November report observation",
+    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-november-17-19-2026-source-based-publication/",
+    "public_wording_constraints": "About 1,500 is an ongoing weekly measure and 40% is a client-share measure; neither is a Nov. 17 turnout count. Preserve the approved source-qualified wording and do not imply a complete daily edition.",
+    "publisher": "KPIX/CBS Bay Area",
+    "source_publication_date": "2026-11-17",
+    "source_url": "https://www.cbsnews.com/sanfrancisco/news/bay-area-food-bank-services-increase/",
+    "state_or_territory": "California"
+  }
+]

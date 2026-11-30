@@ -1,0 +1,143 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T134451-0800",
+  "scheduled_for": "2026-11-30T13:44:51-08:00",
+  "started_at": "2026-11-30T13:49:02-08:00",
+  "completed_at": "2026-11-30T13:50:34.581-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T12:47:06-08:00",
+    "end": "2026-11-30T13:50:34.581-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T124451-0800.json",
+    "basis": "Authenticated preceding research cutoff through current observation cutoff; bounded discovery interval, not exhaustive publication/event interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261130-unsc-fletcher-medical-access-nutrition-briefing",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177454",
+      "title": "UN Security Council holds open session on situation in Middle East, including Palestinian question",
+      "publisher": "WAFA",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": null,
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "location": "Gaza Strip; UN Security Council, New York",
+      "affected_population_system": "Hospital patients, medical supply chains, and food-insecure people. UN humanitarian chief Tom Fletcher reported that no Gaza hospital is operating at full capacity and that clearance to admit medical supplies takes an average of 74 days. Arab News separately reports from the same briefing that WFP has cut nutritional assistance by approximately one third and that about 1.4 million people are projected to face crisis-level or worse food insecurity in December, including 212,000 in emergency conditions. These are reported operational indicators and a forecast, not a new shutdown or a claim that the changes occurred during the hour.",
+      "exact_supporting_passage": "the process of allowing medical supplies into the Strip takes an average of 74 days.",
+      "source_type": "Official Palestinian news agency reporting a named UN humanitarian chief's Security Council briefing; additional established reporting from the same event.",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T12:47:06-08:00",
+          "2026-11-30T13:50:34.581-08:00"
+        ],
+        "method": "Direct WAFA English index and full story; Arab News article linked from a fuel-warning report surfaced by bounded search. Reviewed 18 authenticated ledger records and OCHA OPT November 26 report.",
+        "novelty": "Newly surfaced quantified medical clearance delay and reported WFP nutrition reduction from November 30 briefing, absent from reviewed ledger. Existing water trucking reduction, shelter prevalence, older casualty incidents and meningitis figures are not new findings.",
+        "publication_time_caveat": "WAFA displays 23:08 November 30, consistent with 13:08 Pacific assuming Palestine local time; timezone not explicitly marked. Arab News displays 20:57 November 30 without explicit timezone. Briefing time and measurement periods not independently established.",
+        "related_source_urls": [
+          "https://www.arabnews.com/middle-east/palestinians-face-deadly-winter-and-record-levels-of-settler-violence-un-warns-security-council-3014654"
+        ],
+        "additional_supporting_passage": "the World Food Programme had been forced to cut its nutritional assistance in Gaza by about a third.",
+        "limitations": "UN primary transcript unavailable; two reports attribute the figures to the same briefing, not independent measurement. Baseline/period of nutrition cut not established. No direct confirmation of December 2 fuel suspension or actual additional hospital closure. OCHA November 26 report already documented water fleet reduction, shelter statistics and meningitis, so excluded those as new developments."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report November 26; compared existing operational indicators."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated Gaza operational report or direct fuel warning confirmation."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 400 timeout; persistent access failure."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 latest UN humanitarian aid fuel WHO OCHA December 2",
+      "Gaza November 30 2026 latest casualties displacement WAFA Anadolu",
+      "Gaza November 30 2026 hospital medical evacuation ambulance fuel Gaza ministry health",
+      "Gaza November 30 2026 UN spokesperson humanitarian crossing water food aid",
+      "Gaza November 30 2026 ceasefire Trump meeting Mladenov Reuters AP latest",
+      "Gaza November 30 2026 Gaza hostages detention crossings Reuters AP",
+      "Gaza November 30 2026 UNRWA WFP UNICEF ICRC humanitarian Gaza",
+      "غزة 30 نوفمبر 2026 آخر الأخبار قصف شهداء إصابات مستشفيات",
+      "غزة 30 نوفمبر 2026 مساعدات وقود مياه معابر نزوح",
+      "Gaza November 30 2026 latest Al Jazeera live Gaza developments",
+      "Gaza November 30 2026 aid access humanitarian reliefweb MSF Gaza",
+      "Gaza November 30 2026 Gaza infrastructure demolition civilian injuries latest"
+    ],
+    "search_batch_results": "12 queries submitted; sparse and mostly recycled results. Direct WAFA English/Arabic, Anadolu, Al Jazeera, Al-Ray and UNRWA indices and linked articles reviewed; direct UN headquarters sources unavailable.",
+    "prior_heartbeats_reviewed": 18,
+    "prior_heartbeat_range": "November 29 19:44 through November 30 12:44 Pacific",
+    "exclusions": [
+      {
+        "source_url": "https://www.arabnews.com/middle-east/gaza-hospitals-will-run-out-of-fuel-by-wednesday-medical-sources-say-3014657",
+        "reason": "Repeats previously recorded December 2 warning via WAFA; no direct WHO/OCHA confirmation."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/palestinian-killed-2-injured-in-israeli-attacks-across-gaza/4142933",
+        "reason": "Previously assessed overlapping casualty and demolition reports."
+      },
+      {
+        "source_url": "https://www.reuters.com/world/trump-meet-board-peace-officials-gaza-plan-says-source-2026-11-30/",
+        "reason": "Previously recorded planned meeting and potential deployment; no new result."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israeli-court-extends-detention-of-palestinian-facing-1st-death-penalty-request-under-new-law/4143199",
+        "reason": "No Gaza link established."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Timeout",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UN OCHA headquarters",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "UN press",
+        "error": "Timeout"
+      },
+      {
+        "source": "UN DPPA",
+        "error": "HTTP 403"
+      },
+      {
+        "source": "Al-Ray homepage",
+        "error": "Only minimal content retrieved"
+      }
+    ],
+    "limitations": [
+      "Primary transcript not retrievable; alternate reporting available. Search indexing sparse. Deduplication against ledger, not production.",
+      "No other distinct new qualifying development verified."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

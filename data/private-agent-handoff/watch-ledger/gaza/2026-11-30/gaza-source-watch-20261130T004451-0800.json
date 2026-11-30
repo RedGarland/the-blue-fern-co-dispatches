@@ -1,0 +1,158 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T004451-0800",
+  "scheduled_for": "2026-11-30T00:44:51-08:00",
+  "started_at": "2026-11-30T00:49:46-08:00",
+  "completed_at": "2026-11-30T00:50:34-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-29T23:46:18-08:00",
+    "end": "2026-11-30T00:50:34-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-29/gaza-source-watch-20261129T234451-0800.json",
+    "basis": "Authenticated prior cutoff to current research cutoff; discovery interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261130-wafa-177423-child-kamal-adwan",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177423",
+      "title": "Child critically injured in Israeli bombing near Gaza's Kamal Adwan Hospital",
+      "publisher": "WAFA",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": "2026-11-30T10:36:00+02:00",
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "location": "Near Kamal Adwan Hospital, northern Gaza Strip",
+      "affected_population_system": "One child reportedly critically injured; civilian protection near healthcare facilities. No new damage to hospital or functioning-capacity change established.",
+      "exact_supporting_passage": "A medical source reported that a child sustained serious injuries as a result of a strike by an occupation drone near Kamal Adwan Hospital",
+      "source_type": "Palestinian official news agency citing an unnamed medical source",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-29T23:46:18-08:00",
+          "2026-11-30T00:50:34-08:00"
+        ],
+        "method": "Direct WAFA English and Arabic indexes after OCHA/WHO checks and bounded targeted searches; both language articles opened; eight recent authenticated heartbeats read including prior cumulative review.",
+        "related_source_url": "https://www.wafa.ps/news/2026/11/30/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B7%D9%81%D9%84-%D8%A8%D8%AC%D8%B1%D9%88%D8%AD-%D8%AE%D8%B7%D9%8A%D8%B1%D8%A9-%D8%A8%D9%82%D8%B5%D9%81-%D9%84%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%82%D8%B1%D8%A8",
+        "publication_time_caveat": "Displayed English publication time 10:36 and Arabic 10:08 on November 30; interpreted as Palestine local time UTC+02 (00:36 and 00:08 Pacific), both within interval. Source does not explicitly label timezone. Arabic and English are the same agency, not independent corroboration.",
+        "novelty": "Distinct Monday injury near Kamal Adwan from Sunday evening injuries west of Gaza City. Prior heartbeat's WAFA index check ended before these headlines.",
+        "limitations": "No independent confirmation; child's identity and incident time unknown. Same article reports military activity around civilian homes near Dar al-Salam Hospital, but no independently substantiated incremental damage or casualty count there; not logged as separate finding."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed report November 26; targeted search no newer result."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new Gaza update in current window; targeted WHO search also checked."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 killed wounded civilian latest WAFA",
+      "Gaza November 30 2026 aid crossings food water WFP UNRWA UNICEF",
+      "Gaza November 30 2026 hospital ambulance medical evacuation fuel PRCS WHO",
+      "Gaza November 30 2026 ceasefire negotiations detention hostages Reuters AP",
+      "site:english.wafa.ps Gaza November 30 2026",
+      "site:wafa.ps غزة 30-11-2026",
+      "site:aa.com.tr Gaza November 30 2026 latest humanitarian",
+      "Gaza November 30 2026 ICRC MSF humanitarian healthcare",
+      "Gaza November 30 2026 infrastructure shelters flooding displacement reliefweb",
+      "site:un.org Gaza November 30 2026 humanitarian aid",
+      "Gaza November 30 2026 latest Al Jazeera BBC Guardian",
+      "Gaza November 30 2026 border crossing military operations civilian impact"
+    ],
+    "search_batch_results": "All 12 submitted with one-day recency; pooled search results sparse, mostly historical or duplicate. Direct index inspection yielded new WAFA report.",
+    "direct_source_checks": [
+      {
+        "source": "WAFA English",
+        "url": "https://english.wafa.ps/",
+        "result": "New child injury headline 10:36 local; article retrieved."
+      },
+      {
+        "source": "WAFA Arabic",
+        "url": "https://www.wafa.ps/",
+        "result": "Same injury report 10:08 local; article retrieved."
+      },
+      {
+        "source": "Anadolu",
+        "url": "https://www.aa.com.tr/en/middle-east",
+        "result": "Previously logged developments; no additional qualifying item."
+      },
+      {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/where/palestine/",
+        "result": "No new qualifying Gaza item in retrieved headlines."
+      },
+      {
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/news-reports",
+        "result": "Featured situation report #239 unchanged."
+      }
+    ],
+    "prior_heartbeats_reviewed": 8,
+    "prior_heartbeat_range": "Authenticated November 29 23:44, 22:44, 21:44, 20:44, 19:44, 18:44, 17:44 and 15:44 records; prior cumulative review also considered.",
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177403",
+        "reason": "Previously documented Sunday injuries."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177382",
+        "reason": "Previously documented water access."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177422",
+        "reason": "Fiscal report largely retrospective, West Bank service disruption; no new Gaza-specific change in targeted classes established."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/israel-approves-trial-deployment-of-international-stabilization-force-in-gaza/4142387",
+        "reason": "Previously logged."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/gaza-raises-alert-to-highest-level-ahead-of-severe-winter-storm-media-office/4142423",
+        "reason": "Previously logged."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/board-of-peace-warns-it-may-pull-out-of-gaza-if-israel-blocks-trump-s-plan-report/4142420",
+        "reason": "Previously logged."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502 Bad Gateway",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Persistent WHO regional access failure; sparse search returns constrain recall. No exhaustive guarantee; production collector not compared."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

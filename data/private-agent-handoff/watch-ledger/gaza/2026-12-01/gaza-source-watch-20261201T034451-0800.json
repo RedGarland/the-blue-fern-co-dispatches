@@ -1,0 +1,125 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T034451-0800",
+  "scheduled_for": "2026-12-01T03:44:51-08:00",
+  "started_at": "2026-12-01T03:44:24-08:00",
+  "completed_at": "2026-12-01T03:45:27-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T02:51:07-08:00",
+    "end": "2026-12-01T03:45:27-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T024451-0800.json",
+    "basis": "Prior authenticated completion to current evidence cutoff; source-local dates retained."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261201-report-denmark-evacuation-funding-detail",
+      "canonical_source_url": "https://report.az/en/other-countries/coalition-of-european-countries-plans-to-evacuate-up-to-1000-children-from-gaza-strip",
+      "title": "Coalition of European countries plans to evacuate up to 1,000 children from Gaza Strip",
+      "publisher": "Report.az (Report News Agency)",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": null,
+      "event_date": "2026-12-01",
+      "event_timestamp": null,
+      "location": "Brussels; Gaza Strip; Jordan; Egypt",
+      "affected_population_system": "Danish foreign minister Lars Løkke Rasmussen reportedly said Denmark had allocated €2.6 million and would provide a further €2 million for the pediatric medical evacuation initiative, coordinated with Jordan and Egypt. Report.az and Anadolu also identify Luxembourg as a seventh participating country, unlike the earlier six-country Reuters account. No increase in the previously reported aggregate €15 million or funded scope of approximately 700 children is established; no completed transfers or disbursements verified.",
+      "exact_supporting_passage": "Copenhagen has already allocated 2.6 million euros for these purposes and will provide an additional 2 million euros.",
+      "source_type": "Regional news agency reporting named minister's remarks; separate established wire report corroborates coalition membership only",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-01T02:51:07-08:00",
+          "2026-12-01T03:45:27-08:00"
+        ],
+        "method": "Targeted medical evacuation search surfaced Report.az and Anadolu; both full articles inspected; compared 27 authenticated preceding ledger records.",
+        "novelty": "Specific Danish allocation and prospective additional funding not included in previously logged German or six-country aggregate pledge. Seventh participant identified by two outlets, but exact joining date unknown.",
+        "related_finding_ids": [
+          "gaza-20261201-reuters-six-country-medical-evacuation-pledge-followup",
+          "gaza-20261130-reuters-germany-jordan-child-medical-evacuation-funding"
+        ],
+        "related_source_urls": [
+          "https://www.aa.com.tr/en/middle-east/7-european-countries-pledge-174m-to-evacuate-gaza-children-for-medical-care/4143924"
+        ],
+        "publication_time_caveat": "Report.az displays 14:52 December 1, timezone unlabeled; if Baku local time, 02:52 Pacific, just after prior cutoff. Exact timestamp not verified.",
+        "limitations": "No direct Danish or Luxembourg government statement recovered. Danish amount may already be part of the €15 million aggregate; do not add it to that total. No evidence of new funded places or implementation."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new Gaza fuel or evacuation announcement listed."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/news/index.html",
+        "status": "FAILED",
+        "result": "HTTP 502; repeat on emergency situation reports endpoint also HTTP 502."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 latest casualties displaced shelling WAFA Reuters",
+      "Gaza December 1 2026 hospital fuel December 2 health cluster WHO MSF ambulance",
+      "Gaza December 1 2026 humanitarian aid crossings food water WFP UNICEF UNRWA",
+      "Gaza December 1 2026 medical evacuation Jordan Germany WHO official ministers",
+      "Gaza December 1 2026 flooding shelter displaced Egyptian committee UAE relief",
+      "Gaza December 1 2026 ceasefire negotiations hostages detention Reuters AP",
+      "site:english.wafa.ps Gaza December 1 2026 killed injured fuel aid",
+      "Gaza December 1 2026 humanitarian update site:un.org OR site:reliefweb.int",
+      "Gaza December 1 2026 medical evacuation joint statement Luxembourg site:government.nl OR site:bmz.de OR site:gouvernement.lu OR site:gov.ie",
+      "Gaza December 1 2026 latest Palestinian red crescent ICRC detention crossings water",
+      "غزة 1 ديسمبر 2026 شهداء مستشفيات وقود مساعدات",
+      "Gaza December 1 2026 latest attacks displacement aid site:aa.com.tr OR site:aljazeera.com OR site:apnews.com"
+    ],
+    "search_batch_results": "Two six-query batches returned aggregate results including many irrelevant older articles; individual query success not ascertainable. Direct WAFA English, Alray and candidate full articles inspected.",
+    "duplicate_review": "All 24 November 30 and three December 1 heartbeat finding sets authenticated and parsed; oversized initial connector batch rejected, successfully recovered in batches of 4, 12 and 11. No production deduplication claimed.",
+    "exclusions": [
+      "UK £5m UNRWA winter funding already logged November 30 09:44.",
+      "MSF respiratory and fuel warnings and WAFA emergency plan already logged.",
+      "Al-Mawasi and west Nuseirat incidents already logged; WAFA English latest article still 12:30 local.",
+      "Aggregate €15m medical evacuation pledge already logged; only incremental country-level detail retained.",
+      "Older November 30 casualty and stabilization-force reports recycled; no separate new event confirmed."
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "WAFA Arabic homepage",
+        "error": "HTTP 400 timeout",
+        "material_new_degradation": false,
+        "mitigation": "English index accessible; Arabic-language regional search and Alray accessible."
+      }
+    ],
+    "limitations": [
+      "No direct WHO/OCHA confirmation of December 2 fuel cutoff, funding extension or implemented service interruption.",
+      "No direct government confirmation of Danish funding detail or Luxembourg participation recovered.",
+      "Bounded search not exhaustive; no new independently verified crossing, aid access or negotiation change surfaced."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

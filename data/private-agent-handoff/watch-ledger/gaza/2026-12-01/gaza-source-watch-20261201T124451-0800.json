@@ -1,0 +1,107 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T124451-0800",
+  "scheduled_for": "2026-12-01T12:44:51-08:00",
+  "started_at": "2026-12-01T12:48:01-08:00",
+  "completed_at": "2026-12-01T12:49:32.923-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T11:48:43-08:00",
+    "end": "2026-12-01T12:49:32.923-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T114451-0800.json",
+    "basis": "Prior authenticated evidence cutoff to current evidence cutoff; date-constrained recall includes earlier publications."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed humanitarian situation report November 26."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Timeout (400), continuing prior regional-source unavailability."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new direct fuel or medical evacuation update listed."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 hospital fuel emergency service suspension medical evacuation latest",
+      "Gaza December 1 2026 casualties strikes injured WAFA Reuters AP",
+      "Gaza December 1 2026 UN humanitarian briefing aid crossings displacement water food",
+      "Gaza December 1 2026 UNICEF WFP UNRWA ICRC MSF humanitarian health update",
+      "Gaza December 1 2026 ceasefire negotiations hostages detainees crossing latest",
+      "Gaza December 1 2026 ambulance hospital fuel health ministry Palestine Red Crescent",
+      "Gaza after:2026-11-30 before:2026-12-02 WAFA Reuters hospital fuel killed",
+      "Gaza after:2026-11-30 before:2026-12-02 UN humanitarian aid water displacement crossings",
+      "Gaza after:2026-11-30 before:2026-12-02 MSF WHO medical evacuation meningitis",
+      "Gaza after:2026-11-30 before:2026-12-02 ceasefire negotiations detention military civilian",
+      "site:english.wafa.ps Gaza after:2026-11-30 before:2026-12-02",
+      "site:un.org Gaza humanitarian briefing December 1 2026 fuel aid"
+    ],
+    "duplicate_review": "All twelve preceding December 1 heartbeat files fetched and reviewed directly; prior authenticated record documents earlier November 30 review. No production deduplication claimed.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177484",
+        "reason": "Previously recorded emergency fuel contingency; no implemented suspension or funding extension confirmed."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-despite-deal-send-foreign-peacekeepers-2026-12-01/",
+        "reason": "Five-fatality revision already logged; no independently established additional incident or new operational change."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid",
+        "reason": "Same four fatalities and previously reported locations; non-specific injuries in same incident do not establish distinct new event or verified revised count. UK appeal does not establish an operational change; evacuation pledge already logged."
+      },
+      {
+        "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/gazas-crowded-wards-meningitis-surge-hits-babies-hardest-2026-12-01/",
+        "reason": "Previously recorded clinical finding."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/germany-fund-treatment-sick-injured-gaza-children-source-says-2026-12-01/",
+        "reason": "Previously recorded medical evacuation pledge."
+      },
+      {
+        "reason": "Older OCHA, WHO, UN, and MSF reports and undated background pages do not establish new developments in this window."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Timeout (400)",
+        "material_new_degradation": false
+      },
+      {
+        "source": "WAFA previously recorded casualty article 177488",
+        "error": "Not accessible via web tool",
+        "material_new_degradation": false,
+        "mitigation": "Reuters and Al Jazeera current articles accessible; prior authenticated WAFA findings retained."
+      }
+    ],
+    "limitations": [
+      "Search results sparse and often stale despite date constraints; no exhaustive coverage implied.",
+      "No new qualifying developments verified across requested categories.",
+      "No direct confirmation of fuel funding extension, actual service suspension, or completed medical evacuations."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

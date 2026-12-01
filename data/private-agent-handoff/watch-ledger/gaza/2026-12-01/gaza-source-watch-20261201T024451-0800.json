@@ -1,0 +1,147 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T024451-0800",
+  "scheduled_for": "2026-12-01T02:44:51-08:00",
+  "started_at": "2026-12-01T02:49:38-08:00",
+  "completed_at": "2026-12-01T02:51:07-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T01:44:00-08:00",
+    "end": "2026-12-01T02:51:07-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T014451-0800.json",
+    "basis": "Authenticated prior completion to current evidence cutoff; source-local dates preserved."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261201-wafa-177484-fuel-emergency-plan-followup",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177484",
+      "title": "Gaza: Halt in fuel supplies threatens total collapse of the healthcare system",
+      "publisher": "WAFA",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": null,
+      "event_date": "2026-12-01",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Medical sources say December 1 is the final diesel delivery date for certain facilities, reserves are expected to last through December 2, and an extreme emergency plan calls for severe reductions and gradual suspension of services. Patients requiring surgery, neonatal or intensive care, dialysis, emergency transport, diagnostic services and vaccine/blood cold chains are at risk. Specific facilities and actual service reductions not established.",
+      "exact_supporting_passage": "we are initiating an 'extreme emergency plan,' which entails a severe reduction and gradual suspension of medical services.",
+      "source_type": "Palestinian official news agency quoting a statement from unnamed medical sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-01T01:44:00-08:00",
+          "2026-12-01T02:51:07-08:00"
+        ],
+        "method": "Direct WAFA English and Arabic index and full article checks after OCHA/WHO and bounded targeted searches.",
+        "novelty": "Emergency contingency plan and last scheduled delivery for some facilities are new details beyond November 30 fuel warning and MSF Health Cluster facility exposure figures.",
+        "related_finding_ids": [
+          "gaza-20261130-health-ministry-dec02-fuel-suspension-warning",
+          "gaza-20261130-msf-health-cluster-fuel-risk-40-facilities"
+        ],
+        "publication_time_caveat": "English displays 12:23 and Arabic 12:02 on December 1; interpreted as Palestine time UTC+02 (02:23 and 02:02 Pacific), within window, but timezone not explicit. Arabic describes impending entry into plan; English says initiating it. Treat as announced contingency, not proven service reductions.",
+        "limitations": "No primary WHO/OCHA notice or independent funding confirmation. No actual cutoff, facility closure or implemented reduction verified."
+      }
+    },
+    {
+      "finding_id": "gaza-20261201-wafa-177488-west-nuseirat-fatality",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177488",
+      "title": "One person killed in Israeli strike on gathering of civilians west of central Gaza Strip",
+      "publisher": "WAFA",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": null,
+      "event_date": "2026-12-01",
+      "event_timestamp": null,
+      "location": "West of Nuseirat refugee camp, central Gaza Strip",
+      "affected_population_system": "WAFA reports one Palestinian killed in an Israeli strike on a gathering described as civilians. Victim identity and civilian status not independently confirmed. Earlier Al-Mawasi casualties repeated in article excluded.",
+      "exact_supporting_passage": "A Palestinian was killed this Tuesday afternoon when Israeli occupation aircraft struck a gathering of civilians west of Nuseirat camp",
+      "source_type": "Palestinian official news agency, no named source for this incident",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-01T01:44:00-08:00",
+          "2026-12-01T02:51:07-08:00"
+        ],
+        "method": "Direct English and Arabic WAFA indexes and article text.",
+        "novelty": "Separate central Gaza incident from previously logged Al-Mawasi casualty report; no additional count for earlier incident.",
+        "publication_time_caveat": "English displays 12:30, Arabic 12:26 December 1; interpreted as Palestine time UTC+02 (02:30 and 02:26 Pacific), within window; timezone not explicitly labeled.",
+        "limitations": "English and Arabic versions same agency, not independent corroboration; victim name and independent verification unavailable."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed humanitarian report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new Gaza fuel or evacuation announcement listed."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "HTTP 502, consistent with prior runs."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 today casualties displaced shelling WAFA Reuters",
+      "Gaza December 1 2026 hospital fuel December 2 health cluster WHO MSF ambulance",
+      "Gaza December 1 2026 humanitarian aid crossings food water WFP UNICEF UNRWA",
+      "Gaza December 1 2026 medical evacuation Jordan Germany WHO official ministers",
+      "Gaza December 1 2026 flooding shelter displaced Egyptian committee UAE relief",
+      "Gaza December 1 2026 ceasefire negotiations hostages detention Reuters AP",
+      "site:aa.com.tr/en Gaza 01.12.2026 killed injured aid",
+      "Gaza December 1 2026 latest humanitarian news Palestinian hospitals casualties after 11 am",
+      "Gaza December 1 2026 site:un.org OR site:reliefweb.int Gaza humanitarian update",
+      "Gaza 1 December 2026 medical aid evacuation statement site:government.nl OR site:bmz.de OR site:gov.ie",
+      "غزة 1 ديسمبر 2026 مستشفيات شهداء وقود مساعدات",
+      "Gaza December 1 2026 latest crossings detention displacement site:aljazeera.com OR site:bbc.com OR site:reuters.com"
+    ],
+    "search_batch_results": "Two six-query batches yielded aggregated results; individual-query success not ascertainable. BBC robots restriction reported in second batch. Direct WAFA bilingual indexes and full articles supplied useful coverage.",
+    "duplicate_review": "Listed 24 November 30 and two December 1 heartbeats. First retrieval batch stopped at connector call limit after 16 records, with verbose output truncated. Recovered remaining ten separately, including both December 1 entries and relevant prior fuel records. Compared current findings to prior conversation and available authenticated findings; no production deduplication claimed.",
+    "exclusions": [
+      "MSF respiratory/fuel statement already logged",
+      "Reuters six-country evacuation funding already logged",
+      "Egyptian flood response already logged",
+      "Earlier Al-Mawasi fatality already logged",
+      "November 25 detention feature stale; older OCHA reports not incremental"
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "BBC",
+        "error": "robots restriction",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No primary WHO/OCHA confirmation of fuel cutoff or new funding; no actual suspension or implemented reductions verified.",
+      "No new independently verified crossing, aid access or negotiation change surfaced. Bounded search not exhaustive."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

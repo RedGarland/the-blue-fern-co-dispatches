@@ -1,0 +1,148 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T234451-0800",
+  "scheduled_for": "2026-11-30T23:44:51-08:00",
+  "started_at": "2026-11-30T23:44:12-08:00",
+  "completed_at": "2026-11-30T23:46:00.361-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T22:41:20-08:00",
+    "end": "2026-11-30T23:46:00.361-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T224451-0800.json",
+    "basis": "Prior authenticated cutoff to current cutoff; newly discovered evidence may have been published earlier."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261130-msf-winter-respiratory-infection-increase",
+      "canonical_source_url": "https://prezly.msf.org.uk/msf-gaza-respiratory-infections-upsurge-in-gaza-as-israels-obstruction-of-aid-exposes-people-again-to-illness-and-death-amid-another-harsh-winter",
+      "title": "MSF GAZA: Respiratory infections upsurge in Gaza as Israel’s obstruction of aid exposes people again to illness and death amid another harsh winter",
+      "publisher": "Médecins Sans Frontières (MSF UK media office)",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Khan Younis; Gaza City; Deir al Balah",
+      "affected_population_system": "MSF treated over 8,000 patients for respiratory infections during October 2026 across three health centers in Khan Younis and Gaza City. Under-five respiratory infections rose 65% between September and October. At MSF's Deir al Balah field hospital, admissions of children with severe upper and lower respiratory infections rose 23% from 157 to 194 over the same period. Damp and inadequate shelter and restrictions on relief materials remain concerns. These are retrospective clinical observations, not Gaza-wide incidence estimates.",
+      "exact_supporting_passage": "Among children below the age of five there is an increase of 65 per cent from September to October.",
+      "source_type": "Primary medical humanitarian organization reporting its own clinical service data",
+      "classification": "new",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T22:41:20-08:00",
+          "2026-11-30T23:46:00.361-08:00"
+        ],
+        "method": "Targeted search surfaced MSF UK media office release; opened full text and compared all 23 prior same-day heartbeat finding sets.",
+        "publication_time_caveat": "Release dated December 1, 2026; exact publication time and timezone not verified. First discovery during this Pacific observation window, not necessarily publication within it.",
+        "related_source_urls": [],
+        "novelty": "Previously unlogged MSF clinical data and evidence of winter-related morbidity.",
+        "limitations": "Reporting period September–October 2026; no exact event day or new November incidence estimates. Catchment and consultation volume may affect counts."
+      }
+    },
+    {
+      "finding_id": "gaza-20261130-msf-health-cluster-fuel-risk-40-facilities",
+      "canonical_source_url": "https://prezly.msf.org.uk/msf-gaza-respiratory-infections-upsurge-in-gaza-as-israels-obstruction-of-aid-exposes-people-again-to-illness-and-death-amid-another-harsh-winter",
+      "title": "MSF GAZA: Respiratory infections upsurge in Gaza as Israel’s obstruction of aid exposes people again to illness and death amid another harsh winter",
+      "publisher": "Médecins Sans Frontières (MSF UK media office)",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "MSF cites Health Cluster information that existing fuel allocations are expected to last until December 2, putting essential services at 40 health facilities, including 15 hospitals, at risk. This adds a humanitarian provider's corroborating attribution and quantified facility exposure to the previously logged ministry warning; no actual shutdown or funding extension established.",
+      "exact_supporting_passage": "40 health facilities, including 15 hospitals",
+      "source_type": "Primary humanitarian organization release citing Health Cluster assessment; underlying cluster notice not retrieved",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T22:41:20-08:00",
+          "2026-11-30T23:46:00.361-08:00"
+        ],
+        "method": "Targeted search surfaced MSF UK media office release; opened full text and compared all 23 prior same-day heartbeat finding sets.",
+        "publication_time_caveat": "Release dated December 1, 2026; exact publication time and timezone not verified. First discovery during this Pacific observation window, not necessarily publication within it.",
+        "related_source_urls": [],
+        "novelty": "New quantified facility exposure and corroborating Health Cluster attribution absent from earlier same-day findings.",
+        "limitations": "Not direct WHO or OCHA confirmation. The projected allocation exhaustion is not proof of a cutoff, shutdown or specific funding decision."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated Gaza fuel notice."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway; persistent."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 November 30 casualties strikes displaced civilians WAFA Reuters AP",
+      "Gaza December 1 2026 hospital fuel December 2 ambulance WHO medical evacuations",
+      "Germany Jordan Gaza children medical evacuation December 1 2026 foreign ministry WHO funding",
+      "Gaza December 1 2026 humanitarian aid crossings UN OCHA WFP UNICEF water food shelter",
+      "Gaza December 1 2026 ceasefire negotiations detainees hostages Reuters AP",
+      "Gaza December 1 2026 infrastructure demolition flooding hospital Khan Younis civilian",
+      "MSF Gaza respiratory infections December 1 2026 winter consultations Gaza MSF",
+      "site:wafa.ps Gaza December 1 2026 killed injured Gaza latest",
+      "site:un.org Gaza November 30 2026 Security Council humanitarian December 1 updates",
+      "site:reliefweb.int Gaza December 1 2026 humanitarian health water food",
+      "site:icrc.org Gaza November 30 December 1 2026 detainees crossings",
+      "Gaza December 1 2026 aid access military civilian casualties latest Al Jazeera Anadolu"
+    ],
+    "search_batch_results": "First six-query batch returned aggregate results. Second batch with six queries and direct MSF article open returned only the MSF article; individual query results not separable, so coverage of other categories in that batch is uncertain.",
+    "duplicate_review": "All 23 prior same-day heartbeats 00:44–22:44 retrieved and parsed in smaller batches after an oversized request was rejected. Compared finding titles, URLs and affected system descriptions.",
+    "exclusions": [
+      {
+        "source_url": "https://www.reuters.com/world/middle-east/germany-fund-treatment-sick-injured-gaza-children-source-says-2026-12-01/",
+        "reason": "Already logged at 22:44; syndications do not constitute new confirmation."
+      },
+      {
+        "source_url": "https://egyptian-gazette.com/world/gaza-hospitals-warn-of-fuel-cutoff-from-dec-2/",
+        "reason": "Repeats prior ministry warning."
+      },
+      {
+        "source_url": "https://en.royanews.tv/news/76683",
+        "reason": "Previously reviewed; no newly confirmed funding or interruption."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No direct WHO/OCHA confirmation of December 2 fuel suspension, funding extension or actual service interruption. MSF cites Health Cluster and identifies facility exposure.",
+      "Exact MSF publication time unknown.",
+      "Second search batch gave sparse output; no claim of exhaustive coverage. Deduplication against supplementary ledger, not production."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

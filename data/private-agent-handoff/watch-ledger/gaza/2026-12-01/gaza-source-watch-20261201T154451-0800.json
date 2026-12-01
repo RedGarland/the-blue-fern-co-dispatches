@@ -1,0 +1,152 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T154451-0800",
+  "scheduled_for": "2026-12-01T15:44:51-08:00",
+  "started_at": "2026-12-01T15:47:37-08:00",
+  "completed_at": "2026-12-01T15:48:58-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T14:51:19.678-08:00",
+    "end": "2026-12-01T15:48:58-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T144451-0800.json",
+    "basis": "Prior evidence cutoff through current run; bounded recall includes earlier missed reporting."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261130-petra-jordan-39th-medical-evacuation",
+      "canonical_source_url": "https://pt1.petra.gov.jo/index.php/en/news/army-evacuates-39th-batch-of-gaza-child-patients-for-treatment-in-kingdom",
+      "title": "Army evacuates 39th batch of Gaza child patients for treatment in kingdom",
+      "publisher": "Jordan News Agency (Petra)",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "publication_timestamp": null,
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "location": "Gaza Strip; Jordan",
+      "affected_population_system": "Jordan's official news agency reports that the Jordan Armed Forces evacuated the 39th group under the Jordanian Medical Corridor on Monday: 42 sick children and 85 accompanying family members. It reports coordination with WHO and the Jordanian Ministry of Health. This is reported implementation of the existing corridor, not evidence of implementation of the newly announced European funding initiative.",
+      "exact_supporting_passage": "The latest group comprises 42 sick children accompanied by 85 family members",
+      "source_type": "Official national news agency reporting government military medical evacuation",
+      "classification": "new",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-01T14:51:19.678-08:00",
+          "2026-12-01T15:48:58-08:00"
+        ],
+        "method": "Date-constrained medical evacuation search; opened full official Petra article; compared all 39 preceding November 30 and December 1 heartbeat finding sets.",
+        "novelty": "Specific completed evacuation batch absent from the preceding two days' findings; distinct from announced funding commitments.",
+        "publication_time_caveat": "Source displays November 30 22:38:35 without explicit timezone; older than observation window; newly recovered evidence.",
+        "limitations": "No patient arrival or treatment outcomes independently confirmed; no linkage to December 1 coalition funding established."
+      }
+    },
+    {
+      "finding_id": "gaza-20261201-sawa-prcs-rafah-21-patients-41-returnees",
+      "canonical_source_url": "https://palsawa.com/en/palestinian-news/2026/12/01/21-patients-evacuated-from-gaza-via-rafah-crossing-41-return-from-egypt",
+      "title": "21 patients evacuated from Gaza via Rafah crossing, 41 return from Egypt",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": null,
+      "event_date": "2026-12-01",
+      "event_timestamp": null,
+      "location": "Rafah crossing; Al-Mawasi field hospital; Gaza Strip; Egypt",
+      "affected_population_system": "Sawa's indexed article body reports that Palestine Red Crescent Society ambulance crews participated in evacuating 21 patients and 20 companions in coordination with WHO on December 1. It separately reports 41 travelers returning from Egypt, received with OCHA coordination and assistance at the Al-Mawasi field hospital. This is attributed reporting of crossing movement, not direct PRCS confirmation.",
+      "exact_supporting_passage": "in an operation to evacuate 21 patients and 20 companions for medical treatment outside the Gaza Strip through the Rafah crossing",
+      "source_type": "Local news agency reporting attributed humanitarian provider operational activity; indexed article body only",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-01T14:51:19.678-08:00",
+          "2026-12-01T15:48:58-08:00"
+        ],
+        "method": "Date-constrained medical evacuation search retrieved substantive indexed article body (not the AI-generated summary); direct article access failed twice; PRCS official English homepage checked, no matching update visible; compared 39 preceding heartbeat finding sets.",
+        "novelty": "New December 1 reported transfers and returnees, distinct from November 29 Sawa lead and prior pledge-only findings.",
+        "publication_time_caveat": "Displays December 1 20:07 without explicit timezone; newly recovered earlier report.",
+        "limitations": "Direct article inaccessible; no primary PRCS/WHO/OCHA corroboration obtained; do not add to Jordan figures without checking overlap; exact destination and treatment outcomes unverified."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new direct Gaza funding or medical evacuation announcement listed."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Persistent HTTP 502."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 latest hospital fuel December 2 funding shutdown ambulance",
+      "Gaza December 1 2026 UN humanitarian briefing aid crossings food water displacement",
+      "Gaza December 1 2026 latest casualties wounded WAFA Reuters AP civilians",
+      "Gaza December 1 2026 medical evacuation children hospital WHO Jordan Egypt",
+      "Gaza December 1 2026 UNRWA UNICEF WFP ICRC MSF shelter winter water",
+      "Gaza December 1 2026 ceasefire negotiations hostages detention crossings",
+      "Gaza after:2026-11-30 before:2026-12-03 site:english.wafa.ps Gaza injured killed December 1",
+      "Gaza after:2026-11-30 before:2026-12-03 humanitarian daily briefing site:un.org OR site:news.un.org",
+      "Gaza December 1 2026 fuel hospital funding extension suspension December 2 WHO Health Cluster after:2026-11-30",
+      "Gaza December 1 2026 aid water food flooding displacement shelter after:2026-11-30",
+      "Gaza December 1 2026 detainees hostage ceasefire barrier civilian access after:2026-11-30",
+      "Gaza December 1 2026 medical evacuation official government Jordan Egypt children after:2026-11-30"
+    ],
+    "duplicate_review": "All 15 preceding December 1 and all 24 November 30 heartbeat files retrieved and findings compared; no production deduplication claimed.",
+    "exclusions": [
+      {
+        "reason": "Repeated fuel cutoff warning and emergency plan, casualty reports, MSF winter and burn-care reports, coalition pledges, and peacekeeper pilot excluded as duplicates."
+      },
+      {
+        "reason": "Yellow Line barrier report reviewed; no newly quantified civilian displacement or access change established."
+      },
+      {
+        "reason": "West Bank incidents, general advocacy, stale WFP November 17 report and automated aggregations excluded."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UN News",
+        "error": "robots.txt block",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Sawa article",
+        "error": "DisabledError on direct fetch; indexed substantive text accessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No new confirmation of healthcare fuel funding extension or implemented service suspension.",
+      "Sawa evacuation report is indexed-text-only and lacks direct primary corroboration.",
+      "No claim of exhaustive coverage or that recalled events occurred within the observation hour."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

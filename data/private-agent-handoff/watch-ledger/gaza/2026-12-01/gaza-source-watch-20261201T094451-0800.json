@@ -1,0 +1,143 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T094451-0800",
+  "scheduled_for": "2026-12-01T09:44:51-08:00",
+  "started_at": "2026-12-01T09:43:28-08:00",
+  "completed_at": "2026-12-01T09:44:42-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T08:44:23-08:00",
+    "end": "2026-12-01T09:44:42-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T084451-0800.json",
+    "basis": "Prior authenticated evidence cutoff to current evidence cutoff; updated reports may predate observation window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261201-reuters-five-fatalities-revised-total",
+      "canonical_source_url": "https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-despite-deal-send-foreign-peacekeepers-2026-12-01/",
+      "title": "Israeli fire kills five in Gaza despite deal to send in foreign peacekeepers",
+      "publisher": "Reuters",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": "2026-12-01T13:38:00Z",
+      "event_date": "2026-12-01",
+      "event_timestamp": null,
+      "location": "Khan Younis and Nuseirat, Gaza Strip",
+      "affected_population_system": "Reuters now reports at least five Palestinians killed on December 1, attributed to health officials. The previous Reuters version was reviewed in the 06:44 heartbeat as reporting four fatalities, matching the WAFA total. Current WAFA reporting remains at four. Treat this as a revised reported daily minimum, not a confirmed distinct fifth victim or independently verified civilian death. Do not add the five to prior counts.",
+      "exact_supporting_passage": "Israeli strikes killed at least five Palestinians in the Gaza Strip on Tuesday, health officials said",
+      "source_type": "Established international wire reporting citing health officials and medics",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-01T08:44:23-08:00",
+          "2026-12-01T09:44:42-08:00"
+        ],
+        "method": "Date-constrained targeted search returned Reuters article; full text opened and compared with earlier authenticated heartbeat exclusions and current WAFA article.",
+        "novelty": "Reuters daily minimum revised from four to five. Prior 06:44 heartbeat expressly excluded the earlier four-fatality Reuters version as duplicative. Exact revision timestamp unknown.",
+        "related_finding_ids": [
+          "gaza-20261201-wafa-177471-al-mawasi-casualties",
+          "gaza-20261201-wafa-177488-west-nuseirat-fatality",
+          "gaza-20261201-wafa-177488-al-satar-two-fatalities-followup"
+        ],
+        "related_source_urls": [
+          "https://english.wafa.ps/Pages/Details/177488"
+        ],
+        "limitations": "Reuters and WAFA differ on total and geographic attribution. No verified victim identity, civilian status, or discrete incremental incident. Initial Reuters timestamp precedes the current observation window; revision time not displayed. No new military deployment or humanitarian access change established."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed humanitarian situation report November 26."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502, persistent."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new direct fuel update identified."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 latest casualties aid displacement hospital fuel medical evacuation",
+      "Gaza December 1 2026 hospital fuel December 2 WHO health cluster emergency services",
+      "Gaza December 1 2026 site:news.un.org humanitarian aid water health",
+      "Gaza December 1 2026 UNRWA WFP UNICEF ICRC aid water displacement crossings",
+      "Gaza December 1 2026 site:english.wafa.ps Gaza killed wounded hospital",
+      "Gaza December 1 2026 Reuters AP ceasefire negotiations crossings detainees hostages",
+      "Gaza after:2026-11-30 before:2026-12-02 latest December 1 2026 casualties aid crossings Gaza",
+      "Gaza after:2026-11-30 before:2026-12-02 hospital fuel WHO ambulance health evacuation",
+      "Gaza after:2026-11-30 before:2026-12-02 aid water food shelter flooding UN UNICEF WFP ICRC",
+      "Gaza after:2026-11-30 before:2026-12-02 ceasefire negotiations detainees hostages crossings Reuters AP Anadolu",
+      "Gaza after:2026-11-30 before:2026-12-02 site:english.wafa.ps Gaza",
+      "Gaza after:2026-11-30 before:2026-12-02 site:reliefweb.int OR site:un.org humanitarian"
+    ],
+    "search_batch_results": "Two six-query batches; many stale and repeated results. Full Reuters and WAFA articles and WAFA index inspected. News.un.org blocked by robots; related UN domains searched separately within budget.",
+    "duplicate_review": "All nine preceding December 1 records and 14 November 30 records (10:44 through 23:44) authenticated and read, including prior exclusions for earlier Reuters casualty total and peacekeeper announcements. Earlier records not independently reread this execution. No production deduplication claimed.",
+    "exclusions": [
+      {
+        "url": "https://www.msf.org/israeli-aid-obstruction-exposes-people-illness-gaza-enters-another-harsh-winter",
+        "reason": "Same MSF report as already logged respiratory infections and fuel exposure."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177484",
+        "reason": "Previously recorded fuel contingency warning; no implemented shutdown or extension."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/germany-fund-treatment-sick-injured-gaza-children-source-says-2026-12-01/",
+        "reason": "Already logged evacuation funding."
+      },
+      {
+        "url": "https://www.thetimes.com/us/american-politics/article/tony-blair-brief-trump-on-gaza-israel-iran-g76zmtv3m",
+        "reason": "Previously logged meeting and prospective peacekeeper deployment; full article paywalled, no new operative decision established."
+      },
+      {
+        "reason": "Reuters military barrier announcement does not establish distinct incremental civilian damage or displacement; previously excluded military engineering report. Older reports and non-Gaza items excluded."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UN News",
+        "error": "robots.txt blocked direct search domain",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Reuters related article link",
+        "error": "404",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No new direct confirmation of fuel funding, implemented service reductions or medical evacuation transfers.",
+      "No new verified food/water, crossing, displacement, detention or hostage development.",
+      "Reported revised casualty total is not an independently confirmed incremental incident."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

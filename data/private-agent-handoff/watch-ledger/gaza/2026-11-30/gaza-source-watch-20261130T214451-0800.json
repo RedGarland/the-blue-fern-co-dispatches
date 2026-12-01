@@ -1,0 +1,99 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T214451-0800",
+  "scheduled_for": "2026-11-30T21:44:51-08:00",
+  "started_at": "2026-11-30T21:43:41-08:00",
+  "completed_at": "2026-11-30T21:45:20-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T20:45:05-08:00",
+    "end": "2026-11-30T21:45:20-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T204451-0800.json",
+    "basis": "Prior authenticated research cutoff to current cutoff; publication dates in source-local time, exact publication times not assumed."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed report November 26; no newer update located."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway; consistent with prior regional access problems."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated notice on December 2 fuel cutoff; global site reviewed in addition to initial WHO-specific search."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 latest casualties displacement shelling civilian WAFA Reuters",
+      "Gaza December 1 2026 hospitals fuel suspension ambulance medical evacuation WHO PRCS",
+      "Gaza December 1 2026 aid trucks crossings food water WFP UNICEF UNRWA",
+      "Gaza December 1 2026 ceasefire negotiations hostages detention Reuters AP",
+      "Gaza November 30 December 1 2026 humanitarian Fletcher Security Council UN transcript",
+      "Gaza December 1 2026 humanitarian MSF ICRC ReliefWeb infrastructure shelter",
+      "Gaza latest news December 1 2026 Gaza Strip December 1 2026 WAFA Anadolu",
+      "Gaza November 30 2026 latest Gaza hospital fuel funding December 2 November 30",
+      "site:english.wafa.ps Gaza December 1 2026",
+      "site:aa.com.tr Gaza December 1 2026",
+      "site:transcripts.un.org Gaza November 30 2026 Security Council Fletcher",
+      "Gaza December 1 2026 Reuters Al Jazeera Gaza humanitarian civilian latest"
+    ],
+    "search_batch_results": "Two six-query batches returned aggregate results; many stale or already known. Individual query recall is not independently measurable. WAFA English index directly reviewed; no later qualifying headline. OCHA report, WAFA Security Council account and Anadolu account revisited.",
+    "duplicate_review": "All 21 same-day prior heartbeat JSONs 00:44–20:44 retrieved and parsed in successful batches; previous findings compared. First oversized tool batch was rejected; smaller batches recovered all requested records.",
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177445",
+        "reason": "Previously logged November 30 ministry fuel warning; no new primary confirmation or service interruption."
+      },
+      {
+        "source_url": "https://www.arabnews.com/middle-east/gaza-hospitals-will-run-out-of-fuel-by-wednesday-medical-sources-say-3014657",
+        "reason": "Re-reporting of same warning."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177454",
+        "reason": "Previously logged Security Council briefing; no new dated development."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/world/gaza-peace-envoy-urges-israel-to-restrict-strikes-to-immediate-threats/4143379",
+        "reason": "Same article already retrieved and recorded in 14:44 heartbeat; additional water delivery indicator (500 to 150 per day) is from same briefing, with no independently established new change within window. Not promoted as a new finding."
+      },
+      {
+        "source_url": "https://english.wafa.ps/",
+        "reason": "UK funding and previously reported Gaza casualties already logged; remaining newer headlines not Gaza-specific."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No direct WHO/OCHA confirmation of December 2 healthcare fuel suspension, funding extension, or resulting service disruption.",
+      "No new primary Security Council transcript located; water delivery reference periods and medical clearance average/median discrepancy unresolved.",
+      "Deduplication against supplementary ledger, not production. No claim of exhaustive coverage."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

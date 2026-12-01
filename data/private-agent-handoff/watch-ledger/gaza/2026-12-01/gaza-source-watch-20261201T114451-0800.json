@@ -1,0 +1,109 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T114451-0800",
+  "scheduled_for": "2026-12-01T11:44:51-08:00",
+  "started_at": "2026-12-01T11:47:42-08:00",
+  "completed_at": "2026-12-01T11:48:43-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T10:50:34.212-08:00",
+    "end": "2026-12-01T11:48:43-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T104451-0800.json",
+    "basis": "Prior authenticated evidence cutoff through current observed clock; date-constrained recall may surface earlier publications; no new event inferred from discovery alone."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed humanitarian situation report November 26; report opened."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Persistent HTTP 502."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new direct fuel or evacuation update listed."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 latest humanitarian aid crossings water food displacement UN OCHA",
+      "Gaza December 1 2026 hospital fuel emergency suspension medical services funding WHO MSF",
+      "Gaza December 1 2026 casualties latest WAFA Reuters AP Israeli strikes",
+      "Gaza December 1 2026 medical evacuation ambulances Rafah Jordan health ministry",
+      "Gaza December 1 2026 ceasefire peacekeepers negotiations detainees hostages Reuters AP",
+      "Gaza December 1 2026 UNRWA UNICEF WFP ICRC shelter flooding sanitation infrastructure",
+      "site:un.org Gaza December 1 2026 humanitarian daily briefing aid fuel",
+      "site:english.wafa.ps Gaza December 1 2026 latest killed injured humanitarian",
+      "Gaza December 1 2026 aid trucks crossing COGAT humanitarian access",
+      "Gaza December 1 2026 medical evacuation funding government official Denmark Jordan Luxembourg",
+      "Gaza December 1 2026 health cluster hospital functioning fuel ambulance Palestinian Red Crescent",
+      "Gaza December 1 2026 displaced families flood winter aid latest report"
+    ],
+    "duplicate_review": "Retrieved and reviewed all 11 preceding December 1 heartbeat files and eight November 30 files (16:44–23:44). An attempted larger November 30 retrieval exceeded tool-call limit; the prior authenticated heartbeat documented review of all 34 preceding records. No production deduplication claimed.",
+    "exclusions": [
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-despite-deal-send-foreign-peacekeepers-2026-12-01/",
+        "reason": "Five-fatality revision already logged at 09:44; no newly verified discrete incident. Peacekeeper approval previously reported; no new deployment or documented incremental civilian effect of barrier established."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177488",
+        "reason": "Unchanged four-fatality daily report; recent article index contains no new Gaza casualty report."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177484",
+        "reason": "Previously logged emergency fuel contingency, no new funding or actual shutdown confirmation."
+      },
+      {
+        "url": "https://www.doctorswithoutborders.org/latest/israels-obstruction-aid-drives-disease-and-illness-gaza",
+        "reason": "Respiratory infections, fuel risk and burn mask interruption already logged; syndication is not independent new evidence."
+      },
+      {
+        "reason": "Reuters syndicated German evacuation funding repeats November 30/December 1 records. CARE flood reporting from mid-November, old OCHA reports and aggregated NewsCord comparison excluded; planned UNRWA meeting is not an implemented change."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "WAFA homepage",
+        "error": "HTTP 400 timeout",
+        "material_new_degradation": false,
+        "mitigation": "Two WAFA articles and their recent news index accessible."
+      },
+      {
+        "source": "UN daily briefing candidate URL",
+        "error": "Candidate URL not accessible; publication existence not established",
+        "material_new_degradation": false,
+        "mitigation": "Targeted UN search and OCHA official report accessible."
+      }
+    ],
+    "limitations": [
+      "Search output sparse despite twelve targeted queries; date-constrained indexed coverage is not exhaustive.",
+      "No new qualifying developments verified across requested categories; absence of new reporting does not establish absence of events.",
+      "No direct WHO/OCHA confirmation of actual fuel suspension, funding extension, or implementation of contingency plan; no new completed medical evacuations verified."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

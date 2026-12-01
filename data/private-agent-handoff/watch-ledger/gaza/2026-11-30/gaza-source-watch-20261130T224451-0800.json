@@ -1,0 +1,132 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T224451-0800",
+  "scheduled_for": "2026-11-30T22:44:51-08:00",
+  "started_at": "2026-11-30T22:40:10-08:00",
+  "completed_at": "2026-11-30T22:41:20-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T21:45:20-08:00",
+    "end": "2026-11-30T22:41:20-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T214451-0800.json",
+    "basis": "Prior authenticated cutoff to current research cutoff; bounded recall permits earlier publication newly discovered, explicitly marked."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261130-reuters-germany-jordan-child-medical-evacuation-funding",
+      "canonical_source_url": "https://www.reuters.com/world/middle-east/germany-fund-treatment-sick-injured-gaza-children-source-says-2026-12-01/",
+      "title": "Germany to fund treatment of sick and injured Gaza children, source says",
+      "publisher": "Reuters",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": "2026-12-01T04:06:00Z",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; Jordan; Germany",
+      "affected_population_system": "Sick and injured Palestinian children needing medical evacuation and hospital treatment. Reuters reports intended German financing of €4 million for transport and treatment, including €2 million from its development ministry, for a Jordan-led WHO-administered initiative targeting up to 2,000 children. The figure is a programme target, not completed transfers; actual funding disbursement and evacuations not established.",
+      "exact_supporting_passage": "The government will provide €4 million ($4.2 million) to cover transport and treatment",
+      "source_type": "Established international wire reporting; funding and programme details attributed to an unnamed source, with named minister separately quoted on aid restrictions",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-11-30T21:45:20-08:00",
+          "2026-11-30T22:41:20-08:00"
+        ],
+        "method": "Targeted slow search for recent Gaza humanitarian and civilian developments; Reuters article opened and date/attribution checked; all 22 prior same-day heartbeats reviewed.",
+        "novelty": "No prior ledger finding records this specific financing report. Reuters publication timestamp is November 30 at 20:06 Pacific, before the prior cutoff; recovered miss, not an assertion of in-window publication or a newly executed evacuation.",
+        "limitations": "No primary German ministry, Jordanian or WHO confirmation recovered within search budget. Anonymous-source reporting is explicitly attributed, not independently verified. No connection established to December 2 hospital fuel warning.",
+        "related_source_urls": []
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza notice confirming fuel suspension."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502; persistent."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 latest civilian casualties displacement WAFA Reuters",
+      "Gaza December 1 2026 hospital fuel December 2 medical evacuation ambulance PRCS",
+      "Gaza December 1 2026 aid food water crossings WFP UNRWA UNICEF",
+      "Gaza December 1 2026 ceasefire hostages detention negotiations Reuters AP",
+      "Gaza November 30 December 1 2026 UN Security Council Fletcher transcript humanitarian",
+      "Gaza December 1 2026 MSF ICRC ReliefWeb infrastructure humanitarian shelter",
+      "Gaza latest news December 1 2026 November 30 2026 after:2026-11-29 site:english.wafa.ps",
+      "Gaza December 1 2026 after:2026-11-29 site:aa.com.tr",
+      "Gaza hospitals fuel December 2 2026 November 30 December 1 funding supply suspension after:2026-11-29",
+      "Gaza December 1 2026 latest humanitarian civilian crossings after:2026-11-29 Reuters Al Jazeera",
+      "Gaza November 30 2026 Security Council Fletcher transcript site:un.org",
+      "Gaza December 1 2026 aid health displacement updates after:2026-11-29 site:reliefweb.int"
+    ],
+    "search_batch_results": "Two six-query batches returned aggregate results; older and duplicate reports excluded. WAFA homepage, relevant Reuters and Anadolu articles opened directly. Individual query recall not measurable.",
+    "duplicate_review": "Authenticated 22 same-day heartbeat records 00:44–21:44 retrieved and compared; no duplicate of Germany/Jordan child treatment funding identified.",
+    "exclusions": [
+      {
+        "source_url": "https://palsawa.com/en/palestinian-news/2026/11/30/gaza-health-ministry-halting-hospital-fuel-from-dec-2-threatens-thousands-of-lives",
+        "reason": "Repeat of November 30 health ministry warning; no new confirmation."
+      },
+      {
+        "source_url": "https://www.reuters.com/world/middle-east/israels-eisenkot-speaks-with-trump-coalition-talks-gain-steam-2026-12-01/",
+        "reason": "New reported diplomatic contact includes discussion of Hamas disarmament, but no substantive change in ceasefire terms, negotiations, aid access or implementation identified."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/world/trump-holds-1st-phone-call-with-israeli-premier-designate-gadi-eisenkot/4143455",
+        "reason": "Same diplomatic contact; no substantive change."
+      },
+      {
+        "source_url": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/",
+        "reason": "Previously logged at 08:44."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/world/gaza-peace-envoy-urges-israel-to-restrict-strikes-to-immediate-threats/4143379",
+        "reason": "Previously logged Security Council briefing."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UN News",
+        "error": "Restricted URL fetching November 30 briefing story",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No direct WHO/OCHA confirmation of December 2 healthcare fuel suspension, funding extension or actual disruption.",
+      "Germany funding report is attributable but not yet independently or officially confirmed.",
+      "Deduplication against supplementary ledger, not production; no claim of exhaustive recall."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

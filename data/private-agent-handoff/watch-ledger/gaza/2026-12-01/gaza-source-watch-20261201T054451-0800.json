@@ -1,0 +1,118 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T054451-0800",
+  "scheduled_for": "2026-12-01T05:44:51-08:00",
+  "started_at": "2026-12-01T05:41:51-08:00",
+  "completed_at": "2026-12-01T05:42:46-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T04:49:01.173-08:00",
+    "end": "2026-12-01T05:42:46-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T044451-0800.json",
+    "basis": "Authenticated prior completion to current evidence cutoff; first observed revision, not necessarily new event within hour; run began before scheduled slot."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261201-wafa-177488-al-satar-two-fatalities-followup",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177488",
+      "title": "Three person killed in Israeli strike on gathering of civilians west of central Gaza Strip",
+      "publisher": "WAFA",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": null,
+      "event_date": "2026-12-01",
+      "event_timestamp": null,
+      "location": "Al-Satar area, northwest of Khan Yunis, southern Gaza Strip",
+      "affected_population_system": "WAFA now reports two additional deaths in Al-Satar, citing medical sources who said the bodies were received at Nasser Hospital. The revised report gives four deaths since morning including two previously recorded fatalities in Al-Mawasi and west Nuseirat. Only the two newly reported Al-Satar deaths are incremental; victim identities and civilian status not independently confirmed.",
+      "exact_supporting_passage": "the bodies of two individuals were brought to Nasser Hospital in Khan Yunis, following an attack on the Al-Satar area",
+      "source_type": "Palestinian official news agency citing medical sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-01T04:49:01.173-08:00",
+          "2026-12-01T05:42:46-08:00"
+        ],
+        "method": "English and Arabic WAFA indexes and full revised article checked; compared authenticated December 1 ledger records, including original 02:44 one-fatality version and 04:44 no-findings run.",
+        "novelty": "Same URL now contains distinct Al-Satar incident with two additional fatalities; prior Nuseirat and Al-Mawasi counts excluded from incremental count.",
+        "related_finding_ids": [
+          "gaza-20261201-wafa-177488-west-nuseirat-fatality",
+          "gaza-20261201-wafa-177471-al-mawasi-casualties"
+        ],
+        "related_source_urls": [
+          "https://www.wafa.ps/news/2026/12/1/%D9%84%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-%D8%A7%D9%84%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%A5%D9%84%D9%89-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D9%85%D9%86%D8%B0-%D8%B5%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D9%8A%D9%88%D9%85"
+        ],
+        "publication_time_caveat": "Original displayed publication times 12:30 English and 12:26 Arabic on December 1; revision timestamp unknown. Newly discovered revised text, not necessarily incident within observation interval.",
+        "limitations": "Same agency in two languages, not independent confirmation; no victim identities or civilian status independently established."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Persistent HTTP 502."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new fuel or evacuation announcement surfaced in official searches."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 latest casualties displaced shelling WAFA Reuters",
+      "Gaza December 1 2026 hospital fuel December 2 health cluster WHO MSF ambulance",
+      "Gaza December 1 2026 humanitarian aid crossings food water WFP UNICEF UNRWA",
+      "Gaza December 1 2026 medical evacuation Jordan Germany official ministries",
+      "Gaza December 1 2026 flooding shelter displaced Egyptian committee UAE relief",
+      "Gaza December 1 2026 ceasefire negotiations hostages detention Reuters AP",
+      "site:english.wafa.ps Gaza December 1 2026 killed injured aid",
+      "Gaza December 1 2026 humanitarian update site:un.org OR site:reliefweb.int",
+      "Gaza December 1 2026 medical evacuation joint statement site:government.nl OR site:bmz.de OR site:gouvernement.lu OR site:gov.ie",
+      "Gaza December 1 2026 Palestinian red crescent ICRC detention crossings water",
+      "غزة 1 ديسمبر 2026 شهداء مستشفيات وقود مساعدات",
+      "Gaza December 1 2026 latest attacks displacement aid site:aa.com.tr OR site:aljazeera.com OR site:apnews.com"
+    ],
+    "search_batch_results": "Two six-query batches; second yielded no additional search hits in returned aggregate, but direct WAFA and Al Jazeera indexes and bilingual full revised WAFA article accessible. Individual query success not independently ascertainable.",
+    "duplicate_review": "All five December 1 preceding heartbeat records authenticated and parsed. Prior November 30 history considered through their coverage notes; attempted 29-record batch exceeded connector limit, November 30 files not independently reread this run. Distinct December 1 incident compared directly to original same-URL record. No production deduplication claimed.",
+    "exclusions": [
+      "Reuters and syndicated evacuation commitments already logged.",
+      "MSF fuel and clinical observations, WAFA contingency plan already logged; no actual suspension confirmed.",
+      "Egyptian winter flood response already logged.",
+      "Al-Mawasi and Nuseirat deaths already logged; only newly reported Al-Satar deaths retained.",
+      "WAFA burn-patient video headline insufficient for new operational change; Al Jazeera West Bank detention case out of scope."
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No direct WHO/OCHA confirmation of December 2 fuel suspension or extension; no implemented reduction verified.",
+      "Bounded search not exhaustive; search aggregate limited; no new aid crossing or negotiation development verified."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

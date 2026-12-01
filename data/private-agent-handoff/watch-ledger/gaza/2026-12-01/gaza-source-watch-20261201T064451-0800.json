@@ -1,0 +1,119 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T064451-0800",
+  "scheduled_for": "2026-12-01T06:44:51-08:00",
+  "started_at": "2026-12-01T06:44:02-08:00",
+  "completed_at": "2026-12-01T06:45:05-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T05:42:46-08:00",
+    "end": "2026-12-01T06:45:05-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T054451-0800.json",
+    "basis": "Authenticated prior completion to current evidence cutoff; bounded recall includes previously missed reports, with publication and event dates distinguished."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261201-reuters-meningitis-infant-burden-treatment-shortages",
+      "canonical_source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/gazas-crowded-wards-meningitis-surge-hits-babies-hardest-2026-12-01/",
+      "title": "In Gaza's crowded wards, meningitis surge hits babies hardest",
+      "publisher": "Reuters",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": "2026-12-01T10:17:00Z",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; Nasser Hospital, Khan Younis",
+      "affected_population_system": "Reuters attributes over 530 meningitis cases since mid-October to WHO, with 71% in children younger than one year. Nasser Hospital's pediatric department head reports medication shortages sometimes force shortened treatment courses, with risk of complications. WHO reports laboratory supply and equipment entry restrictions; Israel denies restricting medical shipments. These are retrospective indicators and ongoing treatment constraints, not an hourly incidence estimate.",
+      "exact_supporting_passage": "Shortages of medication sometimes force doctors to shorten that course, which risks complications among children, he said.",
+      "source_type": "Established international wire reporting with named clinician interview and WHO attribution",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-01T05:42:46-08:00",
+          "2026-12-01T06:45:05-08:00"
+        ],
+        "method": "Last targeted search surfaced Reuters report; full text inspected; compared 30 preceding authenticated heartbeat records from November 30 and December 1.",
+        "novelty": "Specific WHO-attributed burden and infant share, and named clinician's report of treatment shortening, not present in reviewed ledger. General meningitis alert predates this run; article published at 02:17 Pacific, newly recovered rather than newly published in this hour.",
+        "limitations": "No direct new WHO release recovered; case definitions and measurement cutoff not detailed; no exact onset date or number of shortened courses verified. Prior Guardian/OCHA figures use different periods and are not used to calculate change.",
+        "related_source_urls": [
+          "https://www.theguardian.com/world/2026/nov/24/gaza-meningitis-epidemic-alert"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26; targeted search no new December 1 official report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "HTTP 502, persistent."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Global situation page and official-domain search available; no direct confirmation of fuel extension or interruption surfaced."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 latest casualties hospital fuel emergency service cuts",
+      "Gaza December 1 2026 aid crossings food water displacement flooding UN humanitarian",
+      "Gaza December 1 2026 medical evacuations Jordan European ministers official statement",
+      "Gaza December 1 2026 ceasefire negotiation hostages detention Reuters AP",
+      "Gaza December 1 2026 Red Crescent hospital fuel ambulance MSF ICRC",
+      "غزة 1 ديسمبر 2026 مستشفيات وقود شهداء مساعدات",
+      "Gaza December 1 2026 UK commits new support Palestinian refugees winter floods Gaza UK government",
+      "Gaza December 1 2026 site:un.org OR site:reliefweb.int aid humanitarian",
+      "Gaza December 1 2026 site:aljazeera.com OR site:aa.com.tr OR site:reuters.com latest Gaza",
+      "Gaza December 1 2026 site:unrwa.org OR site:unicef.org OR site:wfp.org OR site:icrc.org Gaza aid",
+      "site:gov.uk £5 million UNRWA November 30 2026 Gaza floods",
+      "Gaza December 1 2026 humanitarian medical fuel latest Gaza after 15:40 Palestine"
+    ],
+    "search_batch_results": "First six-query batch produced no additional article results in aggregate; later batches recovered government release and Reuters articles. Individual query coverage cannot be verified independently. WAFA index and WHO global accessible.",
+    "duplicate_review": "All 24 November 30 and six December 1 preceding heartbeats retrieved and parsed. No production deduplication claimed.",
+    "exclusions": [
+      "UK £5m UNRWA grant already logged November 30 09:44; government primary source confirms same details: https://www.gov.uk/government/news/uk-commits-new-support-for-palestinian-refugees-as-winter-floods-hit-gaza",
+      "Reuters December 1 casualty report broadly corroborates four previously recorded fatalities; directional description of two Khan Younis deaths differs from WAFA. No additional casualties established.",
+      "Sawa repeats fuel contingency; names assistant undersecretary and describes activation as conditional. No confirmed service reduction; do not count as a new development.",
+      "European medical evacuation pledge and potential January peacekeeper deployment already logged.",
+      "General meningitis epidemiological alert reported last week; retain only new-to-ledger clinical details."
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "GOV.UK search listing",
+        "error": "Not accessible via web fetch",
+        "material_new_degradation": false,
+        "mitigation": "Direct primary government article recovered."
+      }
+    ],
+    "limitations": [
+      "No direct WHO/OCHA confirmation of December 2 fuel cutoff or new funding; no implemented service suspension verified.",
+      "Bounded search is not exhaustive; no newly verified crossing or detention change."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

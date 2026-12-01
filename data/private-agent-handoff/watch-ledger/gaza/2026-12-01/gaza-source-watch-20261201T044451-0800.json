@@ -1,0 +1,107 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T044451-0800",
+  "scheduled_for": "2026-12-01T04:44:51-08:00",
+  "started_at": "2026-12-01T04:46:47-08:00",
+  "completed_at": "2026-12-01T04:49:01.173-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T03:45:27-08:00",
+    "end": "2026-12-01T04:49:01.173-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T034451-0800.json",
+    "basis": "Authenticated prior completion to current evidence cutoff; first discovery distinguished from publication and event time."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed humanitarian situation report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new Gaza fuel or medical evacuation statement listed."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Persistent HTTP 502 Bad Gateway."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 latest casualties displaced shelling WAFA Reuters",
+      "Gaza December 1 2026 hospital fuel December 2 health cluster WHO MSF ambulance",
+      "Gaza December 1 2026 humanitarian aid crossings food water WFP UNICEF UNRWA",
+      "Gaza December 1 2026 medical evacuation Jordan Germany WHO official ministers",
+      "Gaza December 1 2026 flooding shelter displaced Egyptian committee UAE relief",
+      "Gaza December 1 2026 ceasefire negotiations hostages detention Reuters AP",
+      "site:english.wafa.ps Gaza December 1 2026 killed injured aid",
+      "Gaza December 1 2026 humanitarian update site:un.org OR site:reliefweb.int",
+      "Gaza December 1 2026 medical evacuation joint statement site:government.nl OR site:bmz.de OR site:gouvernement.lu OR site:gov.ie",
+      "Gaza December 1 2026 Palestinian red crescent ICRC detention crossings water",
+      "غزة 1 ديسمبر 2026 شهداء مستشفيات وقود مساعدات",
+      "Gaza December 1 2026 latest attacks displacement aid site:aa.com.tr OR site:aljazeera.com OR site:apnews.com"
+    ],
+    "search_batch_results": "Two six-query batches with one-day recency returned aggregate results, including older items. Per-query coverage not independently ascertainable. Direct WAFA English and Arabic, Al Jazeera Palestine and Alray indexes inspected, plus candidate articles.",
+    "duplicate_review": "All 28 preceding heartbeats (24 November 30 and four December 1) retrieved and parsed in batches of 5, 12 and 11 after an oversized initial request exceeded tool call limit. Compared URLs and finding IDs; no production deduplication claimed.",
+    "exclusions": [
+      {
+        "source_url": "https://www.reuters.com/world/middle-east/germany-fund-treatment-sick-injured-gaza-children-source-says-2026-12-01/",
+        "reason": "Funding pledge and named ministerial confirmation already logged."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/middle-east/7-european-countries-pledge-174m-to-evacuate-gaza-children-for-medical-care/4143924",
+        "reason": "Coalition membership and Denmark funding detail already logged; no implementation update."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177483",
+        "reason": "Prison conditions report does not establish Gaza-specific connection for the two detainees."
+      },
+      {
+        "source_url": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok",
+        "reason": "Retrospective weekly roundup; no new dated event or material operational change in current window established."
+      },
+      {
+        "source_url": "https://www.aa.com.tr/en/world/gaza-peace-envoy-urges-israel-to-restrict-strikes-to-immediate-threats/4143379",
+        "reason": "November 30 UNSC briefing already logged."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177484",
+        "reason": "Emergency fuel plan already logged; no implemented service change established."
+      },
+      {
+        "source_url": "https://www.egyptindependent.com/gaza-at-severe-risk-as-weather-depression-and-flooding-approaches/",
+        "reason": "Egyptian flood response already logged."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No direct WHO/OCHA confirmation of December 2 fuel suspension, extension, or actual service interruption.",
+      "WAFA English index newest Gaza article remains 12:30 source-local; Alray index still November 30 reporting; freshness is limited.",
+      "Bounded search not exhaustive. No new qualifying developments verified; not evidence that none occurred."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

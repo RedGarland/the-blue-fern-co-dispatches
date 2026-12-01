@@ -1,0 +1,123 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T174451-0800",
+  "scheduled_for": "2026-11-30T17:44:51-08:00",
+  "started_at": "2026-11-30T17:47:39-08:00",
+  "completed_at": "2026-12-01T01:49:29.119Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T16:45:49.748-08:00",
+    "end": "2026-12-01T01:49:29.119Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T164451-0800.json",
+    "basis": "Authenticated prior research cutoff through current observed cutoff; discovery interval, not exhaustive publication/event interval."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new operational report or direct confirmation of fuel suspension."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502"
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 latest casualties aid displacement hospital crossings",
+      "Gaza November 30 December 1 2026 WHO OCHA fuel hospital ambulance funding suspension",
+      "Gaza November 30 2026 Security Council Fletcher OCHA statement humanitarian access medical supplies",
+      "Gaza December 1 2026 Palestine Red Crescent medical evacuation Rafah hospital",
+      "Gaza December 1 2026 UNRWA WFP UNICEF food water aid displacement",
+      "غزة 1 ديسمبر 2026 آخر الأخبار إصابات قصف مستشفيات وقود معابر",
+      "Gaza December 1 2026 latest news casualties aid hospitals ceasefire after November 30",
+      "Gaza November 30 2026 December 1 Shifa hospital director fuel shortage hospital operation",
+      "Gaza November 30 2026 December 1 medical evacuation Rafah 22 patients 47 returnees Palestinian Red Crescent",
+      "Gaza Rafah November 29 2026 22 patients 47 returnees EUBAM PRCS الهلال الأحمر 22 مريضا 47",
+      "Gaza November 30 2026 Security Council Fletcher briefing site:un.org OR site:unocha.org",
+      "Gaza December 1 November 30 2026 ceasefire hostages detainees crossings latest site:aa.com.tr OR site:reuters.com OR site:english.wafa.ps"
+    ],
+    "search_batch_results": "All three batches returned results, although many were stale or irrelevant. Previous six-query no-response failure did not recur. Direct checks of WAFA English/Arabic, PRCS English/Arabic, Anadolu, Al Jazeera, UN press and OCHA headquarters supplemented results.",
+    "duplicate_review": "Authenticated prior 16:44 heartbeat and earlier same-day records retrieved; compared earlier logged findings and prior exclusions. A subsequent broader redundant retrieval attempt exceeded tool-call limit; no claim of exhaustive ledger or production comparison.",
+    "exclusions": [
+      {
+        "source_url": "https://palsawa.com/en/palestinian-news/2026/11/29/red-crescent-evacuates-22-patients-from-gaza-via-rafah-receives-47-returnees",
+        "reason": "Previously held November 29 Rafah evacuation candidate; newly retrieved indexed text from Sawa reports 22 patients, 25 companions, and 47 returnees, but direct article HTTP 403, underlying PRCS communication unavailable, and event predates window. Saba report previously recorded as an exclusion, not independently verified. Retain as a lead, not a positive finding."
+      },
+      {
+        "source_url": "https://www.saba.ye/en/news3847218.htm",
+        "reason": "Previously held same evacuation; direct access unavailable in this run."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177445",
+        "reason": "Repeats previously logged December 2 fuel suspension warning, attributed to medical sources; no direct WHO/OCHA notice."
+      },
+      {
+        "source_url": "https://www.arabnews.com/middle-east/gaza-hospitals-will-run-out-of-fuel-by-wednesday-medical-sources-say-3014657",
+        "reason": "Explicitly derives same warning from WAFA; no new operational change."
+      },
+      {
+        "source_url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force",
+        "reason": "Updated headline confirms meeting already logged via Reuters; no new substantive implementation milestone."
+      },
+      {
+        "source_url": "https://www.doctorswithoutborders.org/latest/our-response-israel-gaza-war",
+        "reason": "November 28 MSF staff deaths, outside current window, no new incident verified."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UN press",
+        "error": "HTTP 400 timeout",
+        "material_new_degradation": false
+      },
+      {
+        "source": "OCHA headquarters",
+        "error": "HTTP 403",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Sawa specific evacuation article",
+        "error": "HTTP 403; indexed text accessible",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Saba specific evacuation article",
+        "error": "Direct access unavailable",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No direct WHO/OCHA confirmation of reported December 2 fuel suspension or funding change.",
+      "No qualifying new development verified; no inference that no events occurred.",
+      "Deduplication against retrieved watch ledger, not production."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

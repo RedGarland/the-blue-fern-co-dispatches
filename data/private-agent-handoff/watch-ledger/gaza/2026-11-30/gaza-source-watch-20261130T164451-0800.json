@@ -1,0 +1,115 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T164451-0800",
+  "scheduled_for": "2026-11-30T16:44:51-08:00",
+  "started_at": "2026-11-30T16:43:56-08:00",
+  "completed_at": "2026-11-30T16:45:49.748-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T15:46:45-08:00",
+    "end": "2026-11-30T16:45:49.748-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T154451-0800.json",
+    "basis": "Authenticated preceding research cutoff through current observed clock; discovery interval, not exhaustive publication/event interval."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated operational report or direct fuel confirmation."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "502 Bad Gateway"
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 latest casualties aid displacement hospital fuel December 2",
+      "Gaza November 30 2026 UN Security Council humanitarian Fletcher medical supplies fuel transcript",
+      "Gaza November 30 2026 Palestine Red Crescent ambulance evacuation hospital",
+      "Gaza November 30 2026 UNRWA WFP UNICEF water food aid crossings",
+      "Gaza November 30 2026 WAFA latest Gaza injured killed homes",
+      "Gaza November 30 2026 Reuters AP ceasefire hostages detention crossing latest",
+      "غزة 1 ديسمبر 2026 آخر الأخبار قصف إصابات معابر مستشفيات وقود",
+      "غزة 30 نوفمبر 2026 الهلال الأحمر إجلاء 22 مريضا 47 عائدا",
+      "Gaza December 1 2026 latest humanitarian aid evacuation crossings civilian casualties",
+      "Gaza December 1 2026 WHO OCHA fuel funding hospital Gaza suspension",
+      "Gaza November 30 2026 site:press.un.org Fletcher Security Council Gaza",
+      "Gaza November 30 December 1 2026 latest Gaza site:aa.com.tr OR site:english.wafa.ps OR site:aljazeera.com"
+    ],
+    "search_batch_results": "First six queries returned useful mixed results; second batch of six submitted but returned no tool response (possible invalid arguments); not retried to preserve search ceiling. Direct checks of WAFA English/Arabic, PRCS English/Arabic, Anadolu, Al Jazeera, UN press and OCHA headquarters followed. Direct coverage remained useful.",
+    "prior_heartbeats_reviewed": 22,
+    "prior_heartbeat_range": "November 29 18:44–23:44 and November 30 00:44–15:44 Pacific; authenticated reads, including previous cutoff.",
+    "exclusions": [
+      {
+        "source_url": "https://www.saba.ye/en/news3847218.htm",
+        "reason": "Unverified recall candidate: Saba attributes to a PRCS Facebook post a Sunday November 29 evacuation of 22 patients and 25 companions via Rafah and receipt of 47 returnees. Published Monday 14:15:02 +03:00 (03:15:02 PT), before the window. No original post or independent reporting retrieved; PRCS English and Arabic official sites show older releases. Held as unverified, not a positive finding or a confirmed capacity change."
+      },
+      {
+        "source_url": "https://www.saba.ye/en/news3847347.htm",
+        "reason": "Potentially overlapping earlier central Gaza fatality; not independently resolved; no new distinct incident established."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177454",
+        "reason": "Previously logged Security Council briefing."
+      },
+      {
+        "source_url": "https://www.arabnews.com/middle-east/palestinians-face-deadly-winter-and-record-levels-of-settler-violence-un-warns-security-council-3014654",
+        "reason": "Previously logged briefing; no fresh primary transcript."
+      },
+      {
+        "source_url": "https://www.middleeastmonitor.com/20261130-gaza-peace-envoy-urges-israel-to-restrict-strikes-to-immediate-threats/",
+        "reason": "Previously logged envoy briefing."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UN press",
+        "error": "HTTP 400 timeout",
+        "material_new_degradation": false
+      },
+      {
+        "source": "OCHA headquarters",
+        "error": "HTTP 403",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Second targeted search batch",
+        "error": "No tool response to six submitted queries",
+        "material_new_degradation": true
+      }
+    ],
+    "limitations": [
+      "No direct WHO/OCHA confirmation of reported December 2 fuel suspension or funding change.",
+      "No newly qualifying casualty, displacement, access, healthcare, infrastructure, crossing, detention/hostage or ceasefire development verified; incomplete search coverage prevents treating this as exhaustive.",
+      "Deduplication against watch ledger, not production."
+    ],
+    "material_failure_or_new_degradation": true,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

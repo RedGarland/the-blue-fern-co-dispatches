@@ -1,0 +1,136 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T144451-0800",
+  "scheduled_for": "2026-12-01T14:44:51-08:00",
+  "started_at": "2026-12-01T14:49:41-08:00",
+  "completed_at": "2026-12-01T14:51:19.678-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T13:45:34.824-08:00",
+    "end": "2026-12-01T14:51:19.678-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T134451-0800.json",
+    "basis": "Prior evidence cutoff through current run; date-constrained supplementary recall can recover earlier missed reporting."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261201-wafa-177512-al-shati-two-injured",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177512",
+      "title": "Two Palestinians injured in Israeli drone strike on vehicle northwest of Gaza City",
+      "publisher": "WAFA",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": null,
+      "event_date": "2026-12-01",
+      "event_timestamp": null,
+      "location": "Al-Shati refugee camp, northwest of Gaza City, Gaza Strip",
+      "affected_population_system": "Two Palestinians reportedly injured in a strike on a vehicle in Al-Shati refugee camp; identities, civilian status and injury severity not independently confirmed. Earlier fatalities mentioned in the article are excluded from the new finding.",
+      "exact_supporting_passage": "Two Palestinians were injured on Tuesday night in an Israeli drone strike that targeted a vehicle in al-Shati refugee camp, northwest of Gaza City.",
+      "source_type": "Palestinian official news agency; direct report without named medical or eyewitness source",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-01T13:45:34.824-08:00",
+          "2026-12-01T14:51:19.678-08:00"
+        ],
+        "method": "Followed a newly surfaced WAFA news-index link from the directly opened previously recorded fuel article (177484); inspected complete article 177512 and compared with all fourteen earlier December 1 ledger finding sets.",
+        "novelty": "Distinct Gaza City injury report absent from prior December 1 ledger findings, which covered Al-Mawasi, Nuseirat and Khan Younis casualties. WAFA also repeats five earlier deaths, already recorded in the Reuters revision; no additional fatality count.",
+        "publication_time_caveat": "WAFA displays December 1 at 21:39 without a timezone. If Palestine local time (UTC+02), this corresponds to 11:39 Pacific, before the prior evidence cutoff. Classified as newly recovered reporting, not a newly occurring incident in the observation hour.",
+        "limitations": "Single-source reporting; no independent confirmation or verified civilian status; no new deaths inferred."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "ACCESSIBLE",
+        "result": "Homepage and updates page accessible; newest listed situation report November 26, 2026."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway, persistent."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new direct Gaza fuel or medical evacuation announcement in listed updates."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 latest hospital fuel December 2 funding suspension ambulance",
+      "Gaza December 1 2026 UN humanitarian briefing aid crossings food water displacement",
+      "Gaza December 1 2026 latest casualties WAFA Reuters AP wounded civilian strikes",
+      "Gaza December 1 2026 medical evacuation children hospital WHO Jordan Egypt",
+      "Gaza December 1 2026 UNRWA UNICEF WFP ICRC MSF shelter water winter",
+      "Gaza December 1 2026 ceasefire negotiations hostages detention crossings civilian impact",
+      "Gaza after:2026-11-30 before:2026-12-02 aid food water humanitarian briefing site:un.org",
+      "Gaza after:2026-11-30 before:2026-12-02 casualties injured site:english.wafa.ps",
+      "Gaza after:2026-11-30 before:2026-12-02 fuel funding hospital medical evacuation",
+      "Gaza after:2026-11-30 before:2026-12-02 displacement water crossing aid infrastructure UNRWA UNICEF WFP",
+      "Gaza after:2026-11-30 before:2026-12-02 detainees hostages ceasefire negotiations civilian impact",
+      "Gaza December 1 2026 Israeli fire flour aid gathering Gaza City wounded latest"
+    ],
+    "duplicate_review": "All fourteen preceding December 1 heartbeat files retrieved and parsed directly; relevant detailed fuel and MSF records inspected. Earlier November 30 review documented in preceding authenticated heartbeats. No production deduplication claimed.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177484",
+        "reason": "Previously recorded fuel contingency; no funding extension or implemented service suspension verified."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-despite-deal-send-foreign-peacekeepers-2026-12-01/",
+        "reason": "Previously logged five-fatality revision and peacekeeper pilot; no new distinct civilian-impact event from this article."
+      },
+      {
+        "url": "https://www.doctorswithoutborders.org/latest/israels-obstruction-aid-drives-disease-and-illness-gaza",
+        "reason": "Previously logged burn rehabilitation interruption, respiratory illness and 40-facility fuel exposure."
+      },
+      {
+        "url": "https://report.az/en/other-countries/coalition-of-european-countries-plans-to-evacuate-up-to-1-000-children-from-gaza-strip",
+        "reason": "Previously recorded evacuation pledge, no verified completed transfer."
+      },
+      {
+        "reason": "Older aid-seeker incidents and WFP November 17 report excluded as stale; automated aggregators and opinion excluded."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502 Bad Gateway",
+        "material_new_degradation": false
+      },
+      {
+        "source": "WAFA article 177488",
+        "error": "Not accessible via web tool",
+        "material_new_degradation": false,
+        "mitigation": "Reuters and newer WAFA article accessible; prior verified ledger retained."
+      },
+      {
+        "source": "UN December 1 candidate daily transcript URL",
+        "error": "Not accessible; existence not established",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Sparse and sometimes stale search results; no exhaustive coverage implied.",
+      "No new direct confirmation of healthcare fuel funding extension, implemented shutdown or completed medical evacuation.",
+      "New finding is a recall of earlier reporting; publication timezone and civilian status unverified."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

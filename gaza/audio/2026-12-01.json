@@ -1,0 +1,80 @@
+{
+  "dispatch_slug": "gaza",
+  "edition_date": "2026-12-01",
+  "generated_at": "2026-12-01T14:56:49.937650Z",
+  "audio_status": "audio_file_ready",
+  "audio_file": "2026-12-01.mp3",
+  "audio_url": "/gaza/audio/2026-12-01.mp3",
+  "audio_mime_type": "audio/mpeg",
+  "tts_provider": "openai",
+  "tts_model": "gpt-4o-mini-tts",
+  "tts_voice": "alloy",
+  "tts_error": null,
+  "voice_mode": "single",
+  "tts_voices_used": [
+    "alloy"
+  ],
+  "segment_voice_map": [
+    {
+      "segment_index": 0,
+      "segment_type": "full",
+      "voice": "alloy"
+    }
+  ],
+  "tts_input_character_count": 1650,
+  "tts_input_word_count": 257,
+  "tts_story_count": 6,
+  "tts_segment_count": 1,
+  "audio_duration_seconds": null,
+  "audio_file_size_bytes": 1770624,
+  "estimated_cost_usd": null,
+  "estimated_cost_note": "pricing input not configured",
+  "tts_pricing_basis": null,
+  "tts_pricing_model": null,
+  "cost_logged_at": "2026-12-01T14:56:49.937627Z",
+  "segue_chime": "none",
+  "segue_chime_count": 0,
+  "segue_chime_asset": null,
+  "transcript_url": "https://dispatches.thebluefernco.com/gaza/audio/2026-12-01-transcript.html",
+  "edition_url": "https://dispatches.thebluefernco.com/gaza/editions/2026-12-01/",
+  "script_text": "This is the Gaza Dispatch audio briefing for December 1, 2026.\n\nHere are the key source-backed developments from today's edition.\n\n1. Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group. Education reduced to informal lessons in tents exposed to unexploded bombs, missiles, military attacks and disease, with 327 children killed during 'ceasefire', says B'Tselem. This was reported by The Guardian.\n\n2. ICC urged to prosecute Trump and Rubio for complicity in Israel's crimes in Gaza. Rights group Dawn also argues that Trump administration's sanctions against ICC was a 'campaign to dismantle' court. This was reported by The Guardian.\n\n3. Palestine weekly: Israel kills Gaza officials; settlers run amok. Israeli attacks kill senior Gaza officials while settler violence increasingly exposes fissures within Israeli military. This was reported by Al Jazeera.\n\n4. New Israeli government is opportunity for reset, Unrwa chief tells BBC. Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly. This was reported by BBC News.\n\n5. What Palestinians in Gaza say about the 'stabilisation' force. Al Jazeera asked Palestinians in Gaza what they think about the proposed deployment of foreign troops. This was reported by Al Jazeera.\n\n6. A tent in Gaza offers children with autism a space to learn and connect. A tent in Deir el-Balah is offering children with autism a space to learn and connect. This was reported by Al Jazeera.\n\nFor the full source-backed dispatch, read the December 1, 2026 Gaza edition at dispatches.thebluefernco.com.",
+  "source_count": 6,
+  "sources": [
+    {
+      "source_record_id": "gaza-2026-12-01-guardian-world-2b1ea24dbbc1",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide",
+      "title": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group"
+    },
+    {
+      "source_record_id": "gaza-2026-12-01-guardian-world-460587b435cf",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/icc-trump-rubio-investigation-israel-gaza",
+      "title": "ICC urged to prosecute Trump and Rubio for complicity in Israel's crimes in Gaza"
+    },
+    {
+      "source_record_id": "gaza-2026-12-01-aljazeera-middle-east-ee011c8aeac3",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss",
+      "title": "Palestine weekly: Israel kills Gaza officials; settlers run amok"
+    },
+    {
+      "source_record_id": "gaza-2026-12-01-bbc-middle-east-b5ed90a04066",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC"
+    },
+    {
+      "source_record_id": "gaza-2026-12-01-aljazeera-middle-east-757fe3e5fbde",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/what-palestinians-in-gaza-say-about-the-stabilisation-force?traffic_source=rss",
+      "title": "What Palestinians in Gaza say about the 'stabilisation' force"
+    },
+    {
+      "source_record_id": "gaza-2026-12-01-aljazeera-middle-east-9a873b0bcd6d",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/a-tent-in-gaza-offers-children-with-autism-a-space-to-learn-and-connect?traffic_source=rss",
+      "title": "A tent in Gaza offers children with autism a space to learn and connect"
+    }
+  ]
+}

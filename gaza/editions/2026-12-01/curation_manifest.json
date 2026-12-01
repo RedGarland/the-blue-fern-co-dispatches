@@ -1,0 +1,502 @@
+[
+  {
+    "story_id": "gaza-story-2026-12-01-003",
+    "title": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
+    "summary": "Education reduced to informal lessons in tents exposed to unexploded bombs, missiles, military attacks and disease, with 327 children killed during 'ceasefire', says B'Tselem. Israel's demolition of schools, killing of teachers and students, and continued imposition of conditions that make attending school unsafe for children are an element of a genocide against Palestinians in Gaza, according to the Israeli rights group B'Tselem . Israel has destroyed or damaged 98% of schools and 95% of higher education facilities over the past three years and killed 19,200 school-age children, according to the report. It added that the official education system was still shut down, with the few informally operating facilities offering children little protection.",
+    "category": "conflict",
+    "story_scope": "core_gaza",
+    "score": 86,
+    "scoring_reasons": [
+      "ceasefire_diplomacy",
+      "civilian_harm",
+      "health_infrastructure",
+      "accountability_legal",
+      "source_reliability",
+      "date_confidence"
+    ],
+    "candidate_score_breakdown": {
+      "humanitarian_impact": 0,
+      "aid_access": 0,
+      "ceasefire_diplomacy": 8,
+      "civilian_harm": 12,
+      "displacement": 0,
+      "health_infrastructure": 8,
+      "accountability_legal": 8,
+      "source_reliability": 14,
+      "date_confidence": 18
+    },
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-01-guardian-world-2b1ea24dbbc1"
+    ],
+    "source_ids": [
+      "gaza-2026-12-01-guardian-world-2b1ea24dbbc1"
+    ],
+    "source_urls": [
+      "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide"
+    ],
+    "publisher_names": [
+      "The Guardian"
+    ],
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-01-guardian-world-2b1ea24dbbc1",
+        "title": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
+        "url": "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide",
+        "publisher": "The Guardian",
+        "summary_or_snippet": "Education reduced to informal lessons in tents exposed to unexploded bombs, missiles, military attacks and disease, with 327 children killed during 'ceasefire', says B'Tselem Israel's demolition of schools, killing of teachers and students, and continued imposition of conditions that make attending school unsafe for children are an element of a genocide against Palestinians in Gaza, according to the Israeli rights group B'Tselem . Israel has destroyed or damaged 98% of schools and 95% of higher education facilities over the past three years and killed 19,200 school-age children, according to the report. It added that the official education system was still shut down, with the few informally operating facilities offering children little protection.",
+        "published_at": "2026-12-01T09:00:18+00:00",
+        "modified_at": null,
+        "event_date_precision": "unknown",
+        "event_date_basis": null,
+        "event_date": "",
+        "location": "Gaza",
+        "development_type": "primary_report",
+        "affected_system": "conflict",
+        "attribution": "The Guardian",
+        "uncertainty": "reported source",
+        "casualty_counts": {}
+      }
+    ],
+    "generated_at": "2026-12-01T14:56:06.990504+00:00",
+    "relevance_terms_matched": [
+      "gaza",
+      "palestin"
+    ],
+    "top_story_relevance_score": 86,
+    "substantive_ground": true,
+    "flotilla_only": false,
+    "attribution_mode": "reported_public_source",
+    "claim_status": "reported_public_source",
+    "context_only": false,
+    "core_ground_development": true,
+    "development_type": "primary_report",
+    "affected_system": "conflict",
+    "location": "Gaza",
+    "event_date": "",
+    "attribution": "The Guardian",
+    "uncertainty": "reported source",
+    "casualty_counts": {},
+    "include_decision": "include",
+    "public_rendered": true,
+    "prior_story_matched": null,
+    "prior_edition_date": null,
+    "dedupe_classification": "new",
+    "dedupe_reasons": []
+  },
+  {
+    "story_id": "gaza-story-2026-12-01-004",
+    "title": "ICC urged to prosecute Trump and Rubio for complicity in Israel's crimes in Gaza",
+    "summary": "Rights group Dawn also argues that Trump administration's sanctions against ICC was a 'campaign to dismantle' court. A US-based rights group has called on the international criminal court (ICC) to seek arrest warrants against Donald Trump and Marco Rubio for complicity in Israel's crimes in Gaza, as well as for seeking to use sanctions to interfere with the court's work. The first of the two separate referrals to the Hague-based court on Tuesday called on the ICC to investigate and prosecute senior US officials, including the president and the secretary of state, for their alleged role in \"aiding and abetting. Israel's war crimes, crimes against humanity and genocide in Palestine\".",
+    "category": "conflict",
+    "story_scope": "core_gaza",
+    "score": 75,
+    "scoring_reasons": [
+      "humanitarian_impact",
+      "displacement",
+      "accountability_legal",
+      "source_reliability",
+      "date_confidence"
+    ],
+    "candidate_score_breakdown": {
+      "humanitarian_impact": 12,
+      "aid_access": 0,
+      "ceasefire_diplomacy": 0,
+      "civilian_harm": 0,
+      "displacement": 8,
+      "health_infrastructure": 0,
+      "accountability_legal": 8,
+      "source_reliability": 14,
+      "date_confidence": 18
+    },
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-01-guardian-world-460587b435cf"
+    ],
+    "source_ids": [
+      "gaza-2026-12-01-guardian-world-460587b435cf"
+    ],
+    "source_urls": [
+      "https://www.theguardian.com/us-news/2026/dec/01/icc-trump-rubio-investigation-israel-gaza"
+    ],
+    "publisher_names": [
+      "The Guardian"
+    ],
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-01-guardian-world-460587b435cf",
+        "title": "ICC urged to prosecute Trump and Rubio for complicity in Israel's crimes in Gaza",
+        "url": "https://www.theguardian.com/us-news/2026/dec/01/icc-trump-rubio-investigation-israel-gaza",
+        "publisher": "The Guardian",
+        "summary_or_snippet": "Rights group Dawn also argues that Trump administration's sanctions against ICC was a 'campaign to dismantle' court A US-based rights group has called on the international criminal court (ICC) to seek arrest warrants against Donald Trump and Marco Rubio for complicity in Israel's crimes in Gaza, as well as for seeking to use sanctions to interfere with the court's work. The first of the two separate referrals to the Hague-based court on Tuesday called on the ICC to investigate and prosecute senior US officials, including the president and the secretary of state, for their alleged role in \"aiding and abetting Israel's war crimes, crimes against humanity and genocide in Palestine\".",
+        "published_at": "2026-12-01T14:39:05+00:00",
+        "modified_at": null,
+        "event_date_precision": "unknown",
+        "event_date_basis": null,
+        "event_date": "",
+        "location": "Gaza",
+        "development_type": "primary_report",
+        "affected_system": "conflict",
+        "attribution": "The Guardian",
+        "uncertainty": "reported source",
+        "casualty_counts": {}
+      }
+    ],
+    "generated_at": "2026-12-01T14:56:06.990504+00:00",
+    "relevance_terms_matched": [
+      "gaza",
+      "palestin"
+    ],
+    "top_story_relevance_score": 75,
+    "substantive_ground": true,
+    "flotilla_only": false,
+    "attribution_mode": "reported_public_source",
+    "claim_status": "reported_public_source",
+    "context_only": false,
+    "core_ground_development": true,
+    "development_type": "primary_report",
+    "affected_system": "conflict",
+    "location": "Gaza",
+    "event_date": "",
+    "attribution": "The Guardian",
+    "uncertainty": "reported source",
+    "casualty_counts": {},
+    "include_decision": "include",
+    "public_rendered": true,
+    "prior_story_matched": null,
+    "prior_edition_date": null,
+    "dedupe_classification": "new",
+    "dedupe_reasons": []
+  },
+  {
+    "story_id": "gaza-story-2026-12-01-007",
+    "title": "Palestine weekly: Israel kills Gaza officials; settlers run amok",
+    "summary": "Israeli attacks kill senior Gaza officials while settler violence increasingly exposes fissures within Israeli military.",
+    "category": "conflict",
+    "story_scope": "core_gaza",
+    "score": 56,
+    "scoring_reasons": [
+      "civilian_harm",
+      "source_reliability",
+      "date_confidence"
+    ],
+    "candidate_score_breakdown": {
+      "humanitarian_impact": 0,
+      "aid_access": 0,
+      "ceasefire_diplomacy": 0,
+      "civilian_harm": 12,
+      "displacement": 0,
+      "health_infrastructure": 0,
+      "accountability_legal": 0,
+      "source_reliability": 14,
+      "date_confidence": 18
+    },
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-01-aljazeera-middle-east-ee011c8aeac3"
+    ],
+    "source_ids": [
+      "gaza-2026-12-01-aljazeera-middle-east-ee011c8aeac3"
+    ],
+    "source_urls": [
+      "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss"
+    ],
+    "publisher_names": [
+      "Al Jazeera"
+    ],
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-01-aljazeera-middle-east-ee011c8aeac3",
+        "title": "Palestine weekly: Israel kills Gaza officials; settlers run amok",
+        "url": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss",
+        "publisher": "Al Jazeera",
+        "summary_or_snippet": "Israeli attacks kill senior Gaza officials while settler violence increasingly exposes fissures within Israeli military.",
+        "published_at": "2026-12-01T10:55:08+00:00",
+        "modified_at": null,
+        "event_date_precision": "unknown",
+        "event_date_basis": null,
+        "event_date": "",
+        "location": "Gaza",
+        "development_type": "primary_report",
+        "affected_system": "conflict",
+        "attribution": "Al Jazeera",
+        "uncertainty": "reported source",
+        "casualty_counts": {}
+      }
+    ],
+    "generated_at": "2026-12-01T14:56:06.990504+00:00",
+    "relevance_terms_matched": [
+      "gaza",
+      "palestin"
+    ],
+    "top_story_relevance_score": 56,
+    "substantive_ground": false,
+    "flotilla_only": false,
+    "attribution_mode": "reported_public_source",
+    "claim_status": "reported_public_source",
+    "context_only": false,
+    "core_ground_development": false,
+    "development_type": "primary_report",
+    "affected_system": "conflict",
+    "location": "Gaza",
+    "event_date": "",
+    "attribution": "Al Jazeera",
+    "uncertainty": "reported source",
+    "casualty_counts": {},
+    "include_decision": "include",
+    "public_rendered": true,
+    "prior_story_matched": null,
+    "prior_edition_date": null,
+    "dedupe_classification": "new",
+    "dedupe_reasons": []
+  },
+  {
+    "story_id": "gaza-story-2026-12-01-001",
+    "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+    "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+    "category": "conflict",
+    "story_scope": "core_gaza",
+    "score": 51,
+    "scoring_reasons": [
+      "humanitarian_impact",
+      "source_reliability",
+      "date_confidence"
+    ],
+    "candidate_score_breakdown": {
+      "humanitarian_impact": 12,
+      "aid_access": 0,
+      "ceasefire_diplomacy": 0,
+      "civilian_harm": 0,
+      "displacement": 0,
+      "health_infrastructure": 0,
+      "accountability_legal": 0,
+      "source_reliability": 14,
+      "date_confidence": 10
+    },
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-01-bbc-middle-east-b5ed90a04066"
+    ],
+    "source_ids": [
+      "gaza-2026-12-01-bbc-middle-east-b5ed90a04066"
+    ],
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss"
+    ],
+    "publisher_names": [
+      "BBC News"
+    ],
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-01-bbc-middle-east-b5ed90a04066",
+        "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC News",
+        "summary_or_snippet": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+        "published_at": "2026-11-30T18:41:40+00:00",
+        "modified_at": null,
+        "event_date_precision": "unknown",
+        "event_date_basis": null,
+        "event_date": "",
+        "location": "Gaza",
+        "development_type": "primary_report",
+        "affected_system": "conflict",
+        "attribution": "BBC News",
+        "uncertainty": "reported source",
+        "casualty_counts": {}
+      }
+    ],
+    "generated_at": "2026-12-01T14:56:06.990504+00:00",
+    "relevance_terms_matched": [
+      "gaza",
+      "unrwa"
+    ],
+    "top_story_relevance_score": 51,
+    "substantive_ground": true,
+    "flotilla_only": false,
+    "attribution_mode": "reported_public_source",
+    "claim_status": "reported_public_source",
+    "context_only": false,
+    "core_ground_development": true,
+    "development_type": "primary_report",
+    "affected_system": "conflict",
+    "location": "Gaza",
+    "event_date": "",
+    "attribution": "BBC News",
+    "uncertainty": "reported source",
+    "casualty_counts": {},
+    "include_decision": "include",
+    "public_rendered": true,
+    "prior_story_matched": null,
+    "prior_edition_date": null,
+    "dedupe_classification": "new",
+    "dedupe_reasons": []
+  },
+  {
+    "story_id": "gaza-story-2026-12-01-005",
+    "title": "What Palestinians in Gaza say about the 'stabilisation' force",
+    "summary": "Al Jazeera asked Palestinians in Gaza what they think about the proposed deployment of foreign troops.",
+    "category": "conflict",
+    "story_scope": "core_gaza",
+    "score": 44,
+    "scoring_reasons": [
+      "source_reliability",
+      "date_confidence"
+    ],
+    "candidate_score_breakdown": {
+      "humanitarian_impact": 0,
+      "aid_access": 0,
+      "ceasefire_diplomacy": 0,
+      "civilian_harm": 0,
+      "displacement": 0,
+      "health_infrastructure": 0,
+      "accountability_legal": 0,
+      "source_reliability": 14,
+      "date_confidence": 18
+    },
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-01-aljazeera-middle-east-757fe3e5fbde"
+    ],
+    "source_ids": [
+      "gaza-2026-12-01-aljazeera-middle-east-757fe3e5fbde"
+    ],
+    "source_urls": [
+      "https://www.aljazeera.com/video/newsfeed/2026/12/1/what-palestinians-in-gaza-say-about-the-stabilisation-force?traffic_source=rss"
+    ],
+    "publisher_names": [
+      "Al Jazeera"
+    ],
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-01-aljazeera-middle-east-757fe3e5fbde",
+        "title": "What Palestinians in Gaza say about the 'stabilisation' force",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/what-palestinians-in-gaza-say-about-the-stabilisation-force?traffic_source=rss",
+        "publisher": "Al Jazeera",
+        "summary_or_snippet": "Al Jazeera asked Palestinians in Gaza what they think about the proposed deployment of foreign troops.",
+        "published_at": "2026-12-01T13:42:27+00:00",
+        "modified_at": null,
+        "event_date_precision": "unknown",
+        "event_date_basis": null,
+        "event_date": "",
+        "location": "Gaza",
+        "development_type": "primary_report",
+        "affected_system": "conflict",
+        "attribution": "Al Jazeera",
+        "uncertainty": "reported source",
+        "casualty_counts": {}
+      }
+    ],
+    "generated_at": "2026-12-01T14:56:06.990504+00:00",
+    "relevance_terms_matched": [
+      "gaza",
+      "palestin"
+    ],
+    "top_story_relevance_score": 44,
+    "substantive_ground": false,
+    "flotilla_only": false,
+    "attribution_mode": "reported_public_source",
+    "claim_status": "reported_public_source",
+    "context_only": false,
+    "core_ground_development": false,
+    "development_type": "primary_report",
+    "affected_system": "conflict",
+    "location": "Gaza",
+    "event_date": "",
+    "attribution": "Al Jazeera",
+    "uncertainty": "reported source",
+    "casualty_counts": {},
+    "include_decision": "include",
+    "public_rendered": true,
+    "prior_story_matched": null,
+    "prior_edition_date": null,
+    "dedupe_classification": "new",
+    "dedupe_reasons": []
+  },
+  {
+    "story_id": "gaza-story-2026-12-01-006",
+    "title": "A tent in Gaza offers children with autism a space to learn and connect",
+    "summary": "A tent in Deir el-Balah is offering children with autism a space to learn and connect.",
+    "category": "conflict",
+    "story_scope": "core_gaza",
+    "score": 38,
+    "scoring_reasons": [
+      "source_reliability",
+      "date_confidence"
+    ],
+    "candidate_score_breakdown": {
+      "humanitarian_impact": 0,
+      "aid_access": 0,
+      "ceasefire_diplomacy": 0,
+      "civilian_harm": 0,
+      "displacement": 0,
+      "health_infrastructure": 0,
+      "accountability_legal": 0,
+      "source_reliability": 14,
+      "date_confidence": 18
+    },
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-01-aljazeera-middle-east-9a873b0bcd6d"
+    ],
+    "source_ids": [
+      "gaza-2026-12-01-aljazeera-middle-east-9a873b0bcd6d"
+    ],
+    "source_urls": [
+      "https://www.aljazeera.com/video/newsfeed/2026/12/1/a-tent-in-gaza-offers-children-with-autism-a-space-to-learn-and-connect?traffic_source=rss"
+    ],
+    "publisher_names": [
+      "Al Jazeera"
+    ],
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-01-aljazeera-middle-east-9a873b0bcd6d",
+        "title": "A tent in Gaza offers children with autism a space to learn and connect",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/a-tent-in-gaza-offers-children-with-autism-a-space-to-learn-and-connect?traffic_source=rss",
+        "publisher": "Al Jazeera",
+        "summary_or_snippet": "A tent in Deir el-Balah is offering children with autism a space to learn and connect.",
+        "published_at": "2026-12-01T13:13:22+00:00",
+        "modified_at": null,
+        "event_date_precision": "unknown",
+        "event_date_basis": null,
+        "event_date": "",
+        "location": "Gaza",
+        "development_type": "primary_report",
+        "affected_system": "conflict",
+        "attribution": "Al Jazeera",
+        "uncertainty": "reported source",
+        "casualty_counts": {}
+      }
+    ],
+    "generated_at": "2026-12-01T14:56:06.990504+00:00",
+    "relevance_terms_matched": [
+      "gaza"
+    ],
+    "top_story_relevance_score": 38,
+    "substantive_ground": false,
+    "flotilla_only": false,
+    "attribution_mode": "reported_public_source",
+    "claim_status": "reported_public_source",
+    "context_only": false,
+    "core_ground_development": false,
+    "development_type": "primary_report",
+    "affected_system": "conflict",
+    "location": "Gaza",
+    "event_date": "",
+    "attribution": "Al Jazeera",
+    "uncertainty": "reported source",
+    "casualty_counts": {},
+    "include_decision": "include",
+    "public_rendered": true,
+    "prior_story_matched": null,
+    "prior_edition_date": null,
+    "dedupe_classification": "new",
+    "dedupe_reasons": []
+  }
+]

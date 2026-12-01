@@ -1,0 +1,132 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T104451-0800",
+  "scheduled_for": "2026-12-01T10:44:51-08:00",
+  "started_at": "2026-12-01T10:48:47-08:00",
+  "completed_at": "2026-12-01T10:50:34.212-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T09:44:42-08:00",
+    "end": "2026-12-01T10:50:34.212-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T094451-0800.json",
+    "basis": "Prior authenticated evidence cutoff through current evidence cutoff; newly recovered details distinguished from new events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261201-msf-us-burn-care-mask-production-supply-exhaustion",
+      "canonical_source_url": "https://www.doctorswithoutborders.org/latest/israels-obstruction-aid-drives-disease-and-illness-gaza",
+      "title": "Israel’s obstruction of aid drives disease and illness in Gaza",
+      "publisher": "Doctors Without Borders / Médecins Sans Frontières USA",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "MSF Gaza City clinic, Gaza Strip",
+      "affected_population_system": "MSF reports that its last 3D burn-care mask was printed in October 2026, when supplies ran out; the organization attributes the shortage to Israeli aid restrictions. This is specific evidence of lost specialized burn-rehabilitation production capacity, not evidence that all burn rehabilitation ceased. No restart date, number of affected patients, or exact day of stock exhaustion established.",
+      "exact_supporting_passage": "MSF printed its last burn care mask in October 2026, when supplies ran out because of the Israeli blockade.",
+      "source_type": "Primary medical humanitarian organization; own operational information in a photo caption",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-01T09:44:42-08:00",
+          "2026-12-01T10:50:34.212-08:00"
+        ],
+        "method": "Targeted search surfaced MSF USA article; full source and caption inspected and compared with MSF UK release and MSF international version. All 34 preceding November 30 and December 1 heartbeat records retrieved and their finding sets reviewed.",
+        "novelty": "Specific 3D burn-care mask production interruption not included in previously logged respiratory infection or fuel exposure findings. MSF USA variant contains caption not present in UK text or international page search for mask. Repeated winter figures excluded.",
+        "event_period": "October 2026; exact date unknown",
+        "publication_time_caveat": "Page dated December 1; exact time not shown. Newly recovered retrospective capacity detail, not a new event during observation hour.",
+        "limitations": "Single primary provider statement in caption; no independent confirmation, evidence of restocking, other providers' capacity or affected patient count.",
+        "related_finding_ids": [
+          "gaza-20261130-msf-winter-respiratory-infection-increase",
+          "gaza-20261130-msf-health-cluster-fuel-risk-40-facilities"
+        ],
+        "related_source_urls": [
+          "https://prezly.msf.org.uk/msf-gaza-respiratory-infections-upsurge-in-gaza-as-israels-obstruction-of-aid-exposes-people-again-to-illness-and-death-amid-another-harsh-winter"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed humanitarian situation report November 26."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Persistent HTTP 502."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new direct fuel or evacuation confirmation in listed updates."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 hospital fuel suspension medical services latest",
+      "Gaza December 1 2026 casualties strike civilians WAFA Reuters AP latest",
+      "Gaza December 1 2026 aid access crossings food water displacement flooding UN",
+      "Gaza December 1 2026 medical evacuation ambulance hospital WHO UN UNICEF",
+      "Gaza December 1 2026 ceasefire negotiations detainees hostages Reuters AP",
+      "Gaza December 1 2026 humanitarian infrastructure damage UNRWA ICRC WFP",
+      "Gaza \"December 1, 2026\" MSF respiratory infections health cluster fuel 40 facilities",
+      "site:un.org Gaza December 1 2026 humanitarian daily briefing fuel aid",
+      "site:english.wafa.ps Gaza December 1 2026 killed injured latest",
+      "Gaza December 1 2026 latest aid ceasefire crossings detainees after 17:00 GMT",
+      "Gaza December 1 2026 medical evacuation Jordan funding foreign ministry WHO",
+      "Gaza December 1 2026 humanitarian relief water shelter fuel MSF ICRC UNRWA WFP latest"
+    ],
+    "duplicate_review": "All 24 November 30 and 10 December 1 preceding heartbeat files retrieved successfully; compared finding sets, previous coverage exclusions and source variants. No production deduplication claimed.",
+    "exclusions": [
+      {
+        "reason": "MSF respiratory infection figures and 40-facility fuel exposure previously logged; WAFA syndication adds no material change."
+      },
+      {
+        "reason": "December 2 fuel warning and emergency plan previously logged; no verified actual interruption or funding extension."
+      },
+      {
+        "reason": "Reuters and other coverage of European medical evacuation pledges repeats prior entries; no verified completed transfers."
+      },
+      {
+        "reason": "Earlier WAFA casualty reports already logged. Older, unrelated, opinion and aggregated results excluded."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "WAFA homepage",
+        "error": "Timeout (400)",
+        "material_new_degradation": false,
+        "mitigation": "Individual article and its current news index were accessible."
+      }
+    ],
+    "limitations": [
+      "No new verified casualty, crossing, detention, hostage, food/water access or ceasefire development found.",
+      "No direct confirmation of implementation of fuel suspension or extension of funding.",
+      "Only newly recovered capacity detail, with retrospective event period."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

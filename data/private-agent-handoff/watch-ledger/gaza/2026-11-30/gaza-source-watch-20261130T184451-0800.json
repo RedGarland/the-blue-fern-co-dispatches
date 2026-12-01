@@ -1,0 +1,117 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261130T184451-0800",
+  "scheduled_for": "2026-11-30T18:44:51-08:00",
+  "started_at": "2026-11-30T18:44:36-08:00",
+  "completed_at": "2026-11-30T18:45:32-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-11-30",
+    "start": "2026-11-30T17:49:29.119-08:00",
+    "end": "2026-11-30T18:45:32-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-11-30/gaza-source-watch-20261130T174451-0800.json",
+    "basis": "Previous authenticated research cutoff through current research cutoff; late-discovery watch, not exhaustive event surveillance."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report dated November 26; no newer report listed."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "HTTP 400 timeout; emergency situation reports endpoint subsequently returned HTTP 502."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated operational announcement or direct fuel cutoff confirmation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza November 30 2026 December 1 2026 latest casualties displacement WAFA Reuters",
+      "Gaza November 30 2026 UN Security Council Fletcher Mladenov transcript humanitarian OCHA",
+      "Gaza November 30 2026 WHO hospital fuel December 2 medical evacuation ambulance",
+      "Gaza November 30 2026 aid crossings food water WFP UNRWA UNICEF",
+      "Gaza December 1 2026 Palestine latest strike civilians hospital",
+      "Gaza November 30 2026 ceasefire Trump meeting hostages detention Reuters AP",
+      "Gaza December 1 2026 latest news after November 30 2026 WAFA Palestine injuries Gaza early Tuesday",
+      "غزة 1 ديسمبر 2026 إصابات قصف وقود مستشفيات آخر الأخبار",
+      "Gaza November 30 2026 December 1 Al Shifa Abu Salmiya diesel Qatar statement funding WHO OCHA",
+      "Gaza November 30 2026 Security Council Fletcher briefing site:un.org OR site:unocha.org",
+      "Gaza December 1 2026 Palestinian Red Crescent Rafah medical evacuation humanitarian crossings",
+      "Gaza December 1 2026 UNRWA UNICEF WFP ICRC aid water shelter detention hostages latest"
+    ],
+    "search_batch_results": "Both six-query batches returned combined results. Many results were recycled or irrelevant. Direct checks followed for selected sources. Individual query response completeness is not independently measurable from combined output.",
+    "duplicate_review": "Retrieved and parsed all 18 hourly heartbeats for November 30 from 00:44 through 17:44 on ops/watch-ledger; compared findings and prior run exclusions. Production was not consulted or modified.",
+    "exclusions": [
+      {
+        "source_url": "https://en.royanews.tv/news/76683",
+        "reason": "Full article timestamps indicate approximately eight hours old despite a misleading search snippet saying eight minutes. Al-Shifa director reiterates already logged December 2 diesel warning; no new funding or actual service disruption confirmed."
+      },
+      {
+        "source_url": "https://www.arabnews.com/middle-east/gaza-hospitals-will-run-out-of-fuel-by-wednesday-medical-sources-say-3014657",
+        "reason": "Already excluded in prior heartbeat; derivative of WAFA reporting."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177445",
+        "reason": "Previously logged warning; no direct WHO/OCHA confirmation."
+      },
+      {
+        "source_url": "https://dppa.un.org/en/node/137708",
+        "reason": "Official indexed excerpt of November 30 DiCarlo remarks contains retrospective reporting-period casualty figures and November 11 Nasser Hospital strike; full page HTTP 403, period bounds and hourly publication timing not verified. No newly established current operational change."
+      },
+      {
+        "source_url": "https://www.un.org/en/security-council-live-first-foreign-troops-cleared-gaza-peace-plan-hangs-balance",
+        "reason": "Indexed overview repeats previously logged stabilization force clearance and humanitarian concerns; full page HTTP 403."
+      },
+      {
+        "source_url": "https://gazanews.live/day/2026-12-01",
+        "reason": "Aggregator lists early December 1 local reports of crossings, shelter work and gunfire. Original supporting sources not established within bounded search; no verified new civilian impact or aid movement. Do not promote as findings."
+      },
+      {
+        "source_url": "https://www.reuters.com/world/trump-meet-board-peace-officials-gaza-plan-says-source-2026-11-30/",
+        "reason": "Previously logged meeting completion and same-day casualty incidents; no new distinct development established."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 400 timeout; situation report endpoint HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UN main website",
+        "error": "HTTP 403",
+        "material_new_degradation": false
+      },
+      {
+        "source": "UN DPPA full remarks",
+        "error": "HTTP 403; indexed excerpt accessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No direct WHO/OCHA confirmation of December 2 healthcare fuel cutoff, funding extension, or resulting shutdown.",
+      "No new qualifying development verified; absence of findings does not establish absence of events.",
+      "Deduplication is against same-day watch ledger, not production."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

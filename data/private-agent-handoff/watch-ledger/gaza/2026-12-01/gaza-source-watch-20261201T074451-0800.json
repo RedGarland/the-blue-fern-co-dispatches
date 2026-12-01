@@ -1,0 +1,91 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T074451-0800",
+  "scheduled_for": "2026-12-01T07:44:51-08:00",
+  "started_at": "2026-12-01T07:44:18-08:00",
+  "completed_at": "2026-12-01T07:44:53-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T06:45:05-08:00",
+    "end": "2026-12-01T07:44:53-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T064451-0800.json",
+    "basis": "Authenticated prior evidence cutoff to current observed clock; bounded recall may recover earlier reports."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "ACCESSIBLE_WITH_FALLBACK",
+        "result": "Official-domain search first; homepage timeout; direct updates page accessible, latest listed situation report November 26."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "HTTP 502, persistent."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Official-domain search first and global situation page accessible; Health Cluster country page surfaced; no new direct confirmation of fuel cutoff, extension or implementation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 latest hospital fuel funding ambulance service suspension",
+      "Gaza December 1 2026 latest casualties strikes displacement WAFA",
+      "Gaza December 1 2026 aid crossing water food shelter flood humanitarian",
+      "Gaza December 1 2026 medical evacuation Jordan Germany official ministry",
+      "Gaza December 1 2026 ceasefire negotiations detention hostages Reuters AP",
+      "Gaza December 1 2026 Red Crescent MSF ICRC healthcare fuel",
+      "Gaza December 1 2026 site:un.org OR site:reliefweb.int humanitarian Gaza",
+      "Gaza December 1 2026 site:unrwa.org OR site:unicef.org OR site:wfp.org OR site:icrc.org",
+      "غزة 1 ديسمبر 2026 شهداء وقود مستشفيات مساعدات",
+      "Gaza December 1 2026 latest site:aljazeera.com OR site:aa.com.tr OR site:reuters.com",
+      "Gaza December 1 2026 Netherlands joint statement medical evacuation children government",
+      "Gaza December 1 2026 latest aid humanitarian hospital after 16:00"
+    ],
+    "search_batch_results": "First six targeted searches returned duplicate fuel, casualty and medical evacuation coverage; second six returned no additional article results in aggregate. WAFA English index and OCHA updates page accessible. Individual query result coverage not independently exposed.",
+    "duplicate_review": "Retrieved and parsed seven December 1 prior heartbeat records directly from ops/watch-ledger. Prior run records review of 30 preceding heartbeats; not independently re-read November 30 records this run. No production deduplication claimed.",
+    "exclusions": [
+      "SANA report https://sana.sy/en/international/2363409/ attributes Al-Mawasi casualties to WAFA, already logged 00:44.",
+      "WAFA revised casualty report https://english.wafa.ps/Pages/Details/177488 already logged at 05:44.",
+      "Fuel warning coverage from Egyptian Gazette, Arab News and aggregators repeats already recorded contingency; no implemented reduction established.",
+      "Reuters European medical evacuation funding report and syndications repeat prior findings.",
+      "WAFA Gilboa detention report https://english.wafa.ps/Pages/Details/177483 does not establish Gaza connection.",
+      "Unrelated search results, aggregators and older official reports excluded."
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      },
+      {
+        "source": "OCHA OPT homepage",
+        "error": "Timeout fetching (400)",
+        "mitigation": "Official updates listing accessible; latest report date verified.",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Bounded search is not exhaustive; no verified new development, not evidence none occurred.",
+      "No direct official fuel funding extension or implemented service suspension verified.",
+      "No new verified crossing, food/water, detention or negotiation change."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

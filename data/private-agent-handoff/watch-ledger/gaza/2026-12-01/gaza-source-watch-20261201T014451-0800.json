@@ -1,0 +1,180 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T014451-0800",
+  "scheduled_for": "2026-12-01T01:44:51-08:00",
+  "started_at": "2026-12-01T01:42:52-08:00",
+  "completed_at": "2026-12-01T01:44:00-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T00:48:20.443-08:00",
+    "end": "2026-12-01T01:44:00-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T004451-0800.json",
+    "basis": "Prior authenticated completion cutoff to current evidence cutoff. Newly recovered reports may predate cutoff; scheduled slot started early."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261201-reuters-six-country-medical-evacuation-pledge-followup",
+      "canonical_source_url": "https://www.reuters.com/world/middle-east/germany-fund-treatment-sick-injured-gaza-children-source-says-2026-12-01/",
+      "title": "European coalition to fund treatment of injured Gaza children",
+      "publisher": "Reuters",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": "2026-12-01T04:06:00Z",
+      "event_date": "2026-12-01",
+      "event_timestamp": null,
+      "location": "Gaza Strip; Jordan; Brussels",
+      "affected_population_system": "Six European countries (Germany, Netherlands, Denmark, Sweden, Ireland, Switzerland) reportedly pledged around €15 million for evacuation and treatment of more than 700 children; seek further commitments to reach at least 1,000. Named Dutch minister says over 18,000 people including over 4,000 children need evacuation. No completed transfers or disbursements established.",
+      "exact_supporting_passage": "have committed around €15 million ($16.4 million) for the evacuation of more than 700 child patients",
+      "source_type": "Established international wire reporting attributed to ministers",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-01T00:48:20.443-08:00",
+          "2026-12-01T01:44:00-08:00"
+        ],
+        "method": "Targeted search and full Reuters article opened; compared against November 30 22:44 ledger entry with same URL and original unnamed-source German pledge.",
+        "novelty": "Updated article supplies named-government confirmation via ministers, aggregate pledge and funded scope; not a duplicate of initial €4 million Germany report. The earlier up-to-2,000 programme target is not the same as funded places.",
+        "limitations": "Original article publication timestamp retained; precise revision timestamp unknown. Ministerial statement reported by Reuters; no separate government release recovered. No implementation verified.",
+        "related_source_urls": []
+      }
+    },
+    {
+      "finding_id": "gaza-20261201-egyptian-committee-flood-response-room",
+      "canonical_source_url": "https://www.egyptindependent.com/gaza-at-severe-risk-as-weather-depression-and-flooding-approaches/",
+      "title": "Gaza at severe risk as weather depression and flooding approaches",
+      "publisher": "Egypt Independent (Al-Masry Al-Youm)",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": null,
+      "event_date": "2026-11-30",
+      "event_timestamp": null,
+      "location": "Gaza Strip, five governorates",
+      "affected_population_system": "Displaced families at risk of flooding and sewage contamination. Egyptian Committee spokesperson Mohamed Mansour said its emergency operations room was reactivated in coordination with OCHA, equipment distribution planned, supply trucks prepared and equipment deployed for earthen flood barriers. Delivery and household reach unverified.",
+      "exact_supporting_passage": "reactivation of the Egyptian committee’s emergency operations room, in coordination with the UN Office for the Coordination of Humanitarian Affairs (OCHA).",
+      "source_type": "Established regional reporting, edited translation of named humanitarian spokesperson's televised remarks",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-01T00:48:20.443-08:00",
+          "2026-12-01T01:44:00-08:00"
+        ],
+        "method": "Targeted infrastructure/flooding search and full article inspection; compared with November 30 UN flood mitigation ledger entry.",
+        "novelty": "Specific Egyptian Committee operational response not previously logged; general flooding risk and UN mitigation not counted again.",
+        "limitations": "Monday interview predates current observation; article exact posting time unknown. OCHA coordination not independently corroborated. No new actual flood losses claimed.",
+        "related_source_urls": []
+      }
+    },
+    {
+      "finding_id": "gaza-20261201-alquds-uae-winter-clothing-campaign",
+      "canonical_source_url": "https://alquds.com/en/posts/280725-uae-launches-winter-clothing-campaign-to-aid-displaced-people-in-the-gaza-strip",
+      "title": "UAE launches 'Winter Clothing' campaign to aid displaced people in the Gaza Strip",
+      "publisher": "Al-Quds",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": "2026-12-01T08:34:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Cairo, Egypt; Gaza Strip",
+      "affected_population_system": "Al-Quds reports launch of UAE Gallant Knight 3 winter relief campaign valued at AED 150 million, aiming to supply roughly 35,000 tents plus winter clothing, blankets and heating supplies. Intended aid, not established delivery.",
+      "exact_supporting_passage": "The campaign seeks to provide approximately 35,000 shelter tents",
+      "source_type": "Local established news outlet, English rewritten summary; attribution to operation sources and UAE ambassador",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-01T00:48:20.443-08:00",
+          "2026-12-01T01:44:00-08:00"
+        ],
+        "method": "Followed linked headline from Al-Quds to full report, which had only appeared as navigation headline in previous run.",
+        "novelty": "Recovered substantive campaign funding and shelter targets rather than previously excluded headline-only lead.",
+        "limitations": "Published before current observation cutoff; newly recovered evidence. English page is identified as rewritten summary; no primary UAE release recovered. Exact launch date, actual entry and distribution unverified; cumulative truck counts not adopted.",
+        "related_source_urls": []
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "ACCESSIBLE",
+        "result": "Latest report November 26."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Persistent HTTP 502."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new Gaza fuel or evacuation announcement listed."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 latest civilian casualties displacement WAFA Reuters AP",
+      "Gaza December 1 2026 hospital fuel December 2 Health Cluster WHO ambulance evacuation",
+      "Gaza December 1 2026 Jordan Germany medical evacuation children official ministry",
+      "Gaza December 1 2026 UN humanitarian aid access crossings food water WFP UNICEF",
+      "Gaza December 1 2026 ceasefire negotiations detainees hostages Reuters AP",
+      "Gaza December 1 2026 infrastructure damage flooding demolition shelters",
+      "Gaza December 1 2026 site:english.wafa.ps",
+      "Gaza December 1 2026 site:aljazeera.com OR site:aa.com.tr",
+      "Gaza December 1 2026 site:un.org OR site:reliefweb.int",
+      "Gaza children Jordan evacuation joint statement December 1 2026 Netherlands Germany Sweden Denmark Ireland Switzerland site:government.nl OR site:bmz.de OR site:eda.admin.ch OR site:gov.ie",
+      "Gaza December 1 2026 PRCS ICRC UNRWA fuel hospital crossings aid",
+      "Gaza December 1 2026 Egyptian Committee UAE winter aid displaced families"
+    ],
+    "search_batch_results": "Two six-query batches returned aggregated results; individual-query success cannot be established. Full candidate articles opened and relevant links followed.",
+    "duplicate_review": "All 24 November 30 ledger entries retrieved and finding summaries reviewed, plus December 1 00:44 full prior heartbeat; recovered from tool-call batch limit by reading final eight separately. No production deduplication claimed.",
+    "exclusions": [
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177471",
+        "reason": "Already logged prior run."
+      },
+      {
+        "source_url": "https://english.wafa.ps/Pages/Details/177423",
+        "reason": "Already logged November 30 00:44."
+      },
+      {
+        "source_url": "https://prezly.msf.org.uk/msf-gaza-respiratory-infections-upsurge-in-gaza-as-israels-obstruction-of-aid-exposes-people-again-to-illness-and-death-amid-another-harsh-winter",
+        "reason": "Both findings already logged."
+      },
+      {
+        "source_url": "https://alquds.com/en/posts/280647-international-moves-regarding-gaza-trump-discusses-stability-plan-and-mladenov",
+        "reason": "Retrospective UNSC briefing and meeting largely already covered; additional recovery-programme detail lacks primary corroboration."
+      },
+      {
+        "source_url": "https://www.aljazeera.com/news/2026/12/1/cosmetics-a-luxury-for-palestinians-in-gaza-as-shortages-bite",
+        "reason": "Feature on existing shortages, no qualifying new operational development."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No direct WHO/OCHA confirmation of December 2 fuel cutoff or extension; no actual interruption verified.",
+      "Bounded discovery not exhaustive; source-local publication dates retained."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

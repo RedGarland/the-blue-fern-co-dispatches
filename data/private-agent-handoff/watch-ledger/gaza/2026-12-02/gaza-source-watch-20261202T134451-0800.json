@@ -1,0 +1,129 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T134451-0800",
+  "scheduled_for": "2026-12-02T13:44:51-08:00",
+  "started_at": "2026-12-02T13:46:23-08:00",
+  "completed_at": "2026-12-02T13:48:13.466-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T12:45:19-08:00",
+    "end": "2026-12-02T13:48:13.466-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T124451-0800.json",
+    "basis": "Prior heartbeat completion to current evidence cutoff; newly recovered nonduplicate reports eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261202-storm-emergency-response-appeals-558-of-3100",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177541",
+      "title": "Renewed rain and thunderstorms flood more displaced tents in Gaza, leaving hundreds of families without shelter",
+      "publisher": "WAFA",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": null,
+      "event_date": "2026-12-02",
+      "event_timestamp": null,
+      "location": "Gaza Strip, especially Deir al-Balah and al-Mawasi, Khan Younis",
+      "affected_population_system": "Displaced households requesting emergency assistance; rescue teams responded to only 558 of more than 3,100 appeals (about 18%), according to WAFA, amid equipment, fuel and infrastructure shortages. Renewed evening rainfall forced additional families out of flooded shelters.",
+      "exact_supporting_passage": "emergency teams received more than 3,100 humanitarian appeals from affected families but were able to respond to only 558",
+      "source_type": "Palestinian official news agency reporting; underlying emergency team data not independently obtained",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-02T12:45:19-08:00",
+          "2026-12-02T13:48:13.466-08:00"
+        ],
+        "method": "Targeted December 2 WAFA casualty/flood and evening reporting searches; canonical article retrieved in full.",
+        "novelty": "New quantitative emergency-response capacity measure compared with 37 preceding December 1–2 heartbeat finding sets; earlier storm tent estimates and Nasser flooding excluded as duplicates.",
+        "limitations": "WAFA displays 10:22 PM December 2 with no explicit timezone; assuming Palestinian local time, this precedes observation start by 23 minutes. Newly recovered, not asserted to have been published or occurred during the hour. Appeals are not necessarily unique households; original emergency team data not independently verified."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed humanitarian situation report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No fresh dated Gaza release on overview."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "URL inaccessible; persistent."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 latest hospital fuel ambulance medical evacuation Nasser Al Aqsa",
+      "Gaza December 2 2026 casualties displacement floods civilian latest WAFA",
+      "Gaza December 2 2026 UN humanitarian aid access crossings water food latest",
+      "Gaza December 2 2026 ceasefire negotiations detainees hostages Reuters AP",
+      "Gaza December 2 2026 WHO Tedros fuel funding hospital statement",
+      "Gaza December 2 2026 PRCS MSF hospital flooding ambulance services",
+      "Gaza December 2 2026 UN spokesperson humanitarian Gaza flooding fuel December 2 briefing",
+      "site:english.wafa.ps Gaza 02/December/2026 evening Gaza killed injured flooding",
+      "Gaza December 2 2026 latest live Al Jazeera fuel hospital evening updates",
+      "Gaza December 2 2026 UNRWA UNICEF WFP ICRC aid humanitarian winter flooding statement",
+      "Gaza December 2 2026 Rafah crossing aid trucks medical evacuation COGAT today",
+      "Gaza December 2 2026 strike killed injured ceasefire today Anadolu Reuters latest evening"
+    ],
+    "duplicate_review": "All 37 prior December 1–2 heartbeat files read and screened. Initial oversized connector call and one read failed but were recovered in smaller batches/retry. Production ledger not directly reread.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177524",
+        "reason": "20,000 flooded/damaged tents previously logged."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+        "reason": "Previously logged storm and PMRS disruption; no distinct new verified disease increment."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177537",
+        "reason": "Detention release is West Bank-related, not Gaza."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177538",
+        "reason": "OIC appeal without verified new delivery or funding commitment."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177527",
+        "reason": "MSF winter warning overlaps earlier reporting; no distinct new verified change retained."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Inaccessible",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Al Jazeera liveblog",
+        "error": "Individual entries not rendered; persistent",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No newly verified fuel funding resolution, distinct casualty increment, crossing or evacuation change, detention/hostage or negotiation change. Search results included older material; no inference of absence of events.",
+      "Underlying rescue-team records not independently verified."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

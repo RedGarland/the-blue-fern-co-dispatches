@@ -1,0 +1,102 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T094451-0800",
+  "scheduled_for": "2026-12-02T09:44:51-08:00",
+  "started_at": "2026-12-02T09:46:13-08:00",
+  "completed_at": "2026-12-02T09:47:36-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T08:45:01-08:00",
+    "end": "2026-12-02T09:47:36-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T084451-0800.json",
+    "basis": "Previous heartbeat completion to current observed evidence cutoff; earlier material eligible only if newly recovered and nonduplicate."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "November 26 situation report remains latest listed."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Retrieval inaccessible; retry using link from WHO global page also failed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza-specific release found in listed news, regional news, publications or speeches."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 latest hospital fuel medical evacuation ambulance crossing WHO UN humanitarian",
+      "Gaza December 2 2026 casualties attack displaced civilians WAFA Reuters AP latest",
+      "Gaza December 2 2026 UNRWA UNICEF WFP OCHA aid flooding water shelter",
+      "Gaza December 2 2026 ceasefire negotiations detainees hostages crossing latest",
+      "Gaza December 2 2026 MSF PRCS ICRC hospital fuel healthcare",
+      "Gaza \"December 2, 2026\" fuel hospital Rafah evacuation Gaza today",
+      "Gaza \"December 2, 2026\" WAFA killed injured Gaza",
+      "Gaza \"December 2, 2026\" UN aid tents crossings UNRWA",
+      "Gaza \"December 2, 2026\" ceasefire negotiations detainees",
+      "site:msf.org Gaza winter respiratory infections \"December\" 2026 fuel 40 facilities",
+      "غزة 2 ديسمبر 2026 مساء وقود المستشفيات إجلاء رفح شهداء مساعدات",
+      "Gaza December 2 2026 latest humanitarian aid fuel hospitals update December 2 afternoon Palestine Anadolu Al Jazeera UN"
+    ],
+    "duplicate_review": "All 33 preceding December 1–2 heartbeat finding sets retrieved and screened, including immediate prior heartbeat. Initial bulk tool call hit per-call limit; remaining records fetched separately. Additional review of prior MSF and fuel exclusions. November 30 not directly reread; production deduplication not claimed.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177534",
+        "reason": "Same 13 deceased including five recovered, and 46 injured, as prior Arabic WAFA casualty record."
+      },
+      {
+        "url": "https://www.msf.org/israeli-aid-obstruction-exposes-people-illness-gaza-enters-another-harsh-winter",
+        "reason": "December 1 primary release; respiratory burden and 40-facility fuel risk already covered; December 2 WAFA report repeats these."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177522",
+        "reason": "OIC weekly retrospective reports gauze and dressing shortages but no dated incremental stockout or capacity change; casualty aggregate may overlap and includes mixed geography for injuries."
+      },
+      {
+        "url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/",
+        "reason": "Previously logged shelter damage, hospital flooding, approved tent pipeline and building collapse risk; syndicated versions are duplicates."
+      },
+      {
+        "url": "https://www.youm7.com/amp/2026/12/2/استمرار-تدفق-المساعدات-المصرية-إلى-غزة-وتحذيرات-من-أزمة-وقود/7640001",
+        "reason": "Previously logged blanket shipments."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation",
+        "reason": "Early storm recap repeats known flooding; no separately established new impact."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "URL inaccessible on both attempts; HTTP status not provided",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Search indexing returned many stale items; all twelve additional targeted queries executed, unlike prior run.",
+      "No newly verified resolution of healthcare fuel funding, additional implemented healthcare service changes, distinct completed evacuations, crossing changes, detention/hostage changes or ceasefire developments.",
+      "No assertion that no events occurred, only that none newly qualified in the bounded results."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

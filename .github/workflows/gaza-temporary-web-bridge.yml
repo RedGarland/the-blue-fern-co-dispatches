@@ -1,0 +1,110 @@
+name: Temporary verified Gaza web release
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Validate only, or publish the already-approved web bundle
+        type: choice
+        options: [validate, publish]
+        default: validate
+      bundle_base64:
+        description: Exact approved Git bundle (base64; not a URL or credential)
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gaza-temporary-web-release
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.actor == 'RedGarland' && github.ref == 'refs/heads/add/pages-repo-default'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: bluefern-dispatches-pages
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify the pinned release without writing to GitHub
+        working-directory: bluefern-dispatches-pages
+        env:
+          BUNDLE_B64: ${{ inputs.bundle_base64 }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          bundle="$RUNNER_TEMP/gaza-release.bundle"
+          printf '%s' "$BUNDLE_B64" | base64 --decode > "$bundle"
+          unset BUNDLE_B64
+          echo "6ab0a0a06e38103ba79d22366a6b94ac29e9d9ea3d5eb9689e3b0e16a01904a0  $bundle" | sha256sum -c -
+          parent=a96236443afeab06af97ba3fd1a125ad87ede3ba
+          candidate=7047c72e4b947bb61c28e8b5356fe7c68af44924
+          test "$(git rev-parse HEAD)" = "$parent"
+          test -z "$(git status --porcelain)"
+          git bundle verify "$bundle"
+          test "$(git bundle list-heads "$bundle")" = "$candidate refs/heads/gh-pages"
+          git fetch --no-tags "$bundle" refs/heads/gh-pages
+          test "$(git rev-parse FETCH_HEAD)" = "$candidate"
+          test "$(git show -s --format=%P "$candidate")" = "$parent"
+          test "$(git rev-parse "$candidate^{tree}")" = 34442024b1b652a6e275446272a7e77d95d6ab05
+          git diff --check "$parent" "$candidate"
+          diff -u <(printf '%s\n' \
+            $'A\tgaza/editions/2026-12-02/curation_manifest.json' \
+            $'A\tgaza/editions/2026-12-02/dedupe_report.json' \
+            $'A\tgaza/editions/2026-12-02/edition_manifest.json' \
+            $'A\tgaza/editions/2026-12-02/index.html' \
+            $'A\tgaza/editions/2026-12-02/source_quality_report.md' \
+            $'A\tgaza/editions/2026-12-02/sources_manifest.json' \
+            $'M\tdispatches/index.html' $'M\tgaza/archive.html' $'M\tgaza/index.html' \
+            $'M\tgaza/rss.xml' $'M\tindex.html' | LC_ALL=C sort) \
+            <(git diff --no-renames --name-status "$parent" "$candidate" | LC_ALL=C sort)
+
+  publish:
+    needs: validate
+    if: inputs.mode == 'publish' && github.actor == 'RedGarland' && github.ref == 'refs/heads/add/pages-repo-default'
+    permissions:
+      contents: write
+      pages: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: bluefern-dispatches-pages
+          fetch-depth: 0
+      - name: Fast-forward the verified commit and request the Pages build
+        working-directory: bluefern-dispatches-pages
+        env:
+          BUNDLE_B64: ${{ inputs.bundle_base64 }}
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          parent=a96236443afeab06af97ba3fd1a125ad87ede3ba
+          candidate=7047c72e4b947bb61c28e8b5356fe7c68af44924
+          pages="repos/$GITHUB_REPOSITORY/pages"
+          test "$(gh api "$pages" --jq '.build_type + ":" + .source.branch + ":" + .source.path')" = 'legacy:gh-pages:/'
+          test "$(git rev-parse HEAD)" = "$parent"
+          test -z "$(git status --porcelain)"
+          bundle="$RUNNER_TEMP/gaza-release.bundle"
+          printf '%s' "$BUNDLE_B64" | base64 --decode > "$bundle"
+          unset BUNDLE_B64
+          echo "6ab0a0a06e38103ba79d22366a6b94ac29e9d9ea3d5eb9689e3b0e16a01904a0  $bundle" | sha256sum -c -
+          git bundle verify "$bundle"
+          test "$(git bundle list-heads "$bundle")" = "$candidate refs/heads/gh-pages"
+          git fetch --no-tags "$bundle" refs/heads/gh-pages
+          test "$(git rev-parse FETCH_HEAD)" = "$candidate"
+          test "$(git show -s --format=%P "$candidate")" = "$parent"
+          test "$(git rev-parse "$candidate^{tree}")" = 34442024b1b652a6e275446272a7e77d95d6ab05
+          test "$(git ls-remote --exit-code origin refs/heads/gh-pages | cut -f1)" = "$parent"
+          git push origin "$candidate:refs/heads/gh-pages"
+          test "$(git ls-remote --exit-code origin refs/heads/gh-pages | cut -f1)" = "$candidate"
+          gh api --method POST "$pages/builds" >/dev/null
+          echo "Branch updated and build requested; independently verify the edition and archive before declaring success."

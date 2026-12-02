@@ -1,0 +1,134 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T034451-0800",
+  "scheduled_for": "2026-12-02T03:44:51-08:00",
+  "started_at": "2026-12-02T03:46:17-08:00",
+  "completed_at": "2026-12-02T03:47:39-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T02:49:37.482-08:00",
+    "end": "2026-12-02T03:47:39-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T024451-0800.json",
+    "basis": "Prior completion to current evidence cutoff; concrete previously missed earlier evidence eligible, with publication times distinguished."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261202-nasser-emergency-radiology-flooding-sheikh-ajlin-collapse",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177526",
+      "title": "Several Palestinians injured as damaged building collapses amid storm in Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": "2026-12-02T12:33:00+02:00",
+      "event_date": "2026-12-02",
+      "event_timestamp": null,
+      "location": "Nasser Medical Complex, Khan Younis; Sheikh Ajlin, southwest Gaza City",
+      "affected_population_system": "Rainwater reportedly flooded the emergency and radiology departments of Nasser Medical Complex; several Palestinians were also reportedly injured when a previously bomb-damaged building collapsed in Sheikh Ajlin during the storm. Number and severity of injuries, hospital downtime and service relocation unknown.",
+      "exact_supporting_passage": "rainwater flooded the emergency and radiology departments at Nasser Medical Complex in Khan Younis",
+      "source_type": "Palestinian official news agency reporting; additional local university news outlet agency report",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-02T02:49:37.482-08:00",
+          "2026-12-02T03:47:39-08:00"
+        ],
+        "method": "Arabic targeted search surfaced dated An-Najah article; direct English WAFA homepage and linked original article confirmed matching details. All 27 preceding December 1–2 heartbeat findings screened.",
+        "novelty": "New concrete hospital flooding and actual building collapse with injuries, distinct from earlier general shelter damage and collapse risk, earlier Deir al-Balah embankment collapse, and fuel rationing. Published at 02:33 PT before prior cutoff but not in prior ledger; newly recovered, not newly published within window.",
+        "corroborating_sources": [
+          {
+            "url": "https://nn.najah.edu/news/Palestine/2026/12/02/576404/",
+            "publisher": "An-Najah News",
+            "publication_date": "2026-12-02",
+            "publication_timestamp": "2026-12-02T12:43:00+02:00",
+            "detail": "Reports the same incidents, likely shared agency sourcing; not independent corroboration."
+          }
+        ],
+        "limitations": "Publication timezone inferred from Gaza local time. No direct facility confirmation; flooding does not establish closure. Exact event times and injury count unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "November 26 situation report remains newest listed; targeted official search returned no newer report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Inaccessible through retrieval; no HTTP code supplied."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Official domain search first and later direct landing page review; no new Gaza-specific release found."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 latest killed wounded strike WAFA after:2026-12-01",
+      "Gaza December 2 2026 hospital fuel funding ambulance medical evacuation today after:2026-12-01",
+      "Gaza December 2 2026 humanitarian aid water food crossings UNRWA UNICEF WFP after:2026-12-01",
+      "Gaza December 2 2026 ceasefire negotiations detention hostages Reuters AP after:2026-12-01",
+      "غزة اليوم الأربعاء 2 ديسمبر 2026 شهداء إصابات قصف بعد:2026-12-01",
+      "غزة 2 ديسمبر 2026 مستشفيات وقود إجلاء طبي معبر رفح after:2026-12-01",
+      "غزة 2 ديسمبر 2026 غرق أقسام مجمع ناصر الطبي انهيار مبنى إصابات وفا",
+      "Gaza December 2 2026 Nasser hospital flooded building collapse injuries",
+      "Gaza December 2 2026 MSF respiratory infections Gaza medical aid today",
+      "غزة 2 ديسمبر 2026 اليوم معبر رفح مرضى مساعدات وقود المستشفيات",
+      "Gaza December 2 2026 UN humanitarian Gaza aid water food medical evacuation latest",
+      "Gaza December 2 2026 latest ceasefire detention hostage Gaza Israel civilian casualties"
+    ],
+    "duplicate_review": "All 24 December 1 and three preceding December 2 ledger records fetched and finding titles/URLs/classifications screened; prior full heartbeat also reviewed. Initial bulk call exceeded tool call limit; remaining records retrieved separately. November 30 not re-read. No production deduplication claimed.",
+    "exclusions": [
+      {
+        "url": "https://www.msf.org/israeli-aid-obstruction-exposes-people-illness-gaza-enters-another-harsh-winter",
+        "reason": "Same December 1 MSF release already logged; December 2 WAFA reprise excluded."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-despite-deal-send-foreign-peacekeepers-2026-12-01/",
+        "reason": "Previously logged casualty and peacekeeper developments."
+      },
+      {
+        "url": "https://www.techtimes.com/articles/331922/20261201/gaza-hospital-fuel-shortage-ministry-says-who-ends-diesel-december-2-generators-lack-oil.htm",
+        "reason": "Recycled fuel warning; no funding resolution."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177522",
+        "reason": "OIC weekly summary of existing shortages and retrospective figures, no discrete new capacity change verified."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Inaccessible through retrieval",
+        "material_new_degradation": false
+      },
+      {
+        "source": "WAFA Arabic homepage",
+        "error": "Inaccessible; English original article accessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No newly verified fuel funding resolution, completed medical evacuation, crossing change or ceasefire agreement change. Search results include stale material; coverage is not exhaustive.",
+      "No direct verification that flooded departments closed or ceased operation."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

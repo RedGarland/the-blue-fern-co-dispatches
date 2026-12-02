@@ -1,0 +1,152 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T024451-0800",
+  "scheduled_for": "2026-12-02T02:44:51-08:00",
+  "started_at": "2026-12-02T02:47:28-08:00",
+  "completed_at": "2026-12-02T02:49:37.482-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T01:48:01-08:00",
+    "end": "2026-12-02T02:49:37.482-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T014451-0800.json",
+    "basis": "Prior heartbeat completion to current evidence cutoff; newly recovered concrete earlier evidence eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261202-moh-fuel-emergency-plan-implemented-surgery-oxygen",
+      "canonical_source_url": "https://www.shorouknews.com/news/view.aspx?cdate=02122026&id=e4f15a43-aefb-44d9-b5d8-8a65c04a8637",
+      "title": "صحة غزة تحذر من دخول المستشفيات في حالة شلل تام خلال أيام قليلة مع توقف إمدادات الوقود",
+      "publisher": "Al-Shorouk",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": "2026-12-02T11:52:00+02:00",
+      "event_date": "2026-12-02",
+      "event_timestamp": null,
+      "location": "Gaza Strip; Al-Shifa Medical Complex, Gaza City",
+      "affected_population_system": "Gaza Health Ministry statement reports implementation of maximum emergency fuel rationing: operating rooms at 50% capacity, scheduled surgeries canceled, emergency/lifesaving cases only, operating room ventilation and sterilizers stopped, oxygen production reduced to 50%, one imaging device per facility, and restricted laboratory and blood-bank hours. Ministry estimates only 5–6 days before full paralysis absent urgent replenishment. Al-Shifa director separately reports actual service reductions and postponement of some scheduled surgery, with 5–7 days estimated fuel remaining under rationing. Ministry attributes the halt to WHO notice of unavailable funding starting December 2; delivery cessation not independently audited. This is reported implementation, not merely a repeat warning.",
+      "exact_supporting_passage": "خطة الطوارئ القصوى تتضمن تشغيل غرف العمليات بطاقة استيعابية تبلغ 50% فقط وإلغاء العمليات المجدولة، واقتصارها على الحالات الطارئة والمنقذة للحياة",
+      "source_type": "Established Egyptian reporting quoting dated Gaza Health Ministry statement; separate named hospital director reporting and Palestinian news coverage",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-02T01:48:01-08:00",
+          "2026-12-02T02:49:37.482-08:00"
+        ],
+        "method": "Arabic targeted healthcare search; opened dated full articles, followed related WHO report, compared all 26 December 1–2 preceding heartbeat finding lists.",
+        "novelty": "Previously logged emergency contingency plan was not confirmed implemented. Specific reported cancellation, operating capacity, oxygen and diagnostic restrictions are new operational changes.",
+        "corroborating_sources": [
+          {
+            "url": "https://palinfo.com/news/2026/12/02/1125434/",
+            "publisher": "Palestinian Information Center",
+            "publication_date": "2026-12-02",
+            "publication_timestamp": null,
+            "detail": "Reports same ministry statement and implementation; not independent of ministry."
+          },
+          {
+            "url": "https://www.shorouknews.com/news/view.aspx?cdate=02122026&id=5f8b3411-7e23-4251-bbf2-5a85b638638d",
+            "publisher": "Al-Shorouk citing Masdar News and Al-Shifa director Mohammed Abu Salmiya",
+            "publication_date": "2026-12-02",
+            "publication_timestamp": "2026-12-02T11:05:00+02:00",
+            "detail": "Director reports service reductions and postponed operations; newly recovered earlier report."
+          },
+          {
+            "url": "https://www.shorouknews.com/news/view.aspx?cdate=02122026&id=ff06ce7e-29f1-4720-9a41-72e68cbc5dbf",
+            "publisher": "Al-Shorouk / Anadolu",
+            "publication_date": "2026-12-02",
+            "publication_timestamp": "2026-12-02T10:31:00+02:00",
+            "detail": "Quotes WHO director-general warning of life-support, intensive-care and maternal-care risks due to access constraints and funding shortfall; original post not retrieved; does not independently confirm individual service shutdowns."
+          }
+        ],
+        "limitations": "High confidence in attributed announcement, not independently verified implementation at every facility. Remaining fuel estimates differ by scope and are projections, not confirmed complete shutdowns. Egyptian timestamps assumed UTC+02:00. No funding resolution verified."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "November 26 report remains newest listed; official targeted search no newer report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Inaccessible through retrieval; no HTTP status provided."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "WHO-specific search in first batch; global page checked with additional searches; no newly dated Gaza release on landing page."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 latest killed wounded strike Gaza WAFA after:2026-12-01",
+      "Gaza December 2 2026 hospital fuel funding ambulance medical evacuation suspended services after:2026-12-01",
+      "Gaza December 2 2026 humanitarian aid water food crossings UNRWA UNICEF WFP after:2026-12-01",
+      "Gaza December 2 2026 ceasefire negotiations detention hostages Reuters AP after:2026-12-01",
+      "غزة اليوم الأربعاء 2 ديسمبر 2026 شهداء إصابات قصف بعد:2026-12-01",
+      "غزة 2 ديسمبر 2026 مستشفيات وقود إجلاء طبي معبر رفح after:2026-12-01",
+      "Gaza December 2 2026 humanitarian medical health MSF ICRC UN news today after:2026-12-01",
+      "Gaza December 2 2026 Rafah crossing patients Egyptian Red Crescent medical evacuation today after:2026-12-01",
+      "غزة الأربعاء 2 ديسمبر 2026 توقف الخدمات الصحية الوقود المستشفيات اليوم",
+      "غزة 2 ديسمبر 2026 شهيد إصابات قصف غزة الآن وكالة وفا",
+      "Gaza December 2 2026 flooding rescue casualties displacement water infrastructure today",
+      "Gaza December 2 2026 latest humanitarian crossings aid detainees ceasefire Anadolu Al Jazeera Reuters"
+    ],
+    "duplicate_review": "All 24 December 1 and both previous December 2 records retrieved and screened. Bulk tool limit interrupted first batch; remaining six fetched separately. November 30 not directly re-read. No production deduplication claimed.",
+    "exclusions": [
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/01/21-patients-evacuated-from-gaza-via-rafah-crossing-41-return-from-egypt",
+        "reason": "Previously recorded December 1 15:44; direct retrieval still failed but indexed body accessible."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/gaza-storm-floods-20-000-tents-sheltering-displaced-palestinians-government-says/4145130",
+        "reason": "Prior heartbeat recorded same shelter damage estimate; corroboration, not separate finding."
+      },
+      {
+        "url": "https://english.ahram.org.eg/NewsContentP/58/584901/War-on-Gaza/In-Photos-Egypt-dispatches-th-Gaza-aid-convoy-with.aspx",
+        "reason": "Prior heartbeat recorded convoy."
+      },
+      {
+        "url": "https://palinfo.com/news/2026/12/02/1125406/",
+        "reason": "Single outlet reporter claims death of youth Karam Nayef from earlier injury; precise incident/death dates and external corroboration absent; withheld pending verification."
+      },
+      {
+        "url": "https://www.techtimes.com/articles/331922/20261201/gaza-hospital-fuel-shortage-ministry-says-who-ends-diesel-december-2-generators-lack-oil.htm",
+        "reason": "Retrospective synthesis of previous warning, no new operational evidence."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Inaccessible through retrieval",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Sawa",
+        "error": "Direct open failed, indexed body available, previously logged",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No newly verified medical evacuation beyond already logged December 1 transfers; no verified resolution of fuel funding. No new independently corroborated casualty or ceasefire change.",
+      "Search indexing returned stale results despite date filters; coverage not exhaustive."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

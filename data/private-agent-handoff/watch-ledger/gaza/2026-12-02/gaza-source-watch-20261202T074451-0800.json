@@ -1,0 +1,155 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T074451-0800",
+  "scheduled_for": "2026-12-02T07:44:51-08:00",
+  "started_at": "2026-12-02T07:44:14-08:00",
+  "completed_at": "2026-12-02T07:46:05-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T06:44:12-08:00",
+    "end": "2026-12-02T07:46:05-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T064451-0800.json",
+    "basis": "Previous completed heartbeat to current evidence cutoff; older dated reports eligible only as newly recovered material nonduplicates."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261202-cogat-67000-approved-tents-awaiting-entry",
+      "canonical_source_url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/",
+      "title": "Heavy rain floods tents, hospitals in war-battered Gaza",
+      "publisher": "Reuters",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": "2026-12-02T13:41:00Z",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; aid entry points unspecified",
+      "affected_population_or_system": "Displaced households and winter shelter supply pipeline. COGAT reportedly says more than 103,000 tents and 9,400 truckloads of winter supplies have entered Gaza, with another 67,000 tents approved but awaiting entry. Reporting also cites an earlier UN estimate of about 150,000 tents awaiting approval; these quantities must not be added or treated as contemporaneous comparable counts.",
+      "exact_supporting_passage": "another 67,000 tents were approved to enter, but had not yet got through.",
+      "source_type": "Established wire reporting attributing figures to Israeli military aid coordination agency (COGAT)",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-02T06:44:12-08:00",
+          "2026-12-02T07:46:05-08:00"
+        ],
+        "method": "Date-targeted humanitarian search and full Reuters article review; corroborating reporting checked; compared 31 preceding December 1–2 heartbeat finding sets.",
+        "novelty": "Newly recovered specific approval-versus-entry gap not found in reviewed ledgers; Reuters publication at 05:41 PT precedes prior cutoff. Not evidence of new approvals during this hour.",
+        "corroborating_url": "https://www.arabnews.com/middle-east/heavy-rain-sends-sewage-into-gaza-tents-as-aid-groups-blame-israeli-restrictions-3014917",
+        "limitations": "Same attributed COGAT figures in both reports, not independent validation. Original COGAT release, date of data collection, reporting period and actual distribution not verified. No crossing status change asserted."
+      }
+    },
+    {
+      "finding_id": "gaza-20261202-oxfam-sewage-shelter-exposure-food-loss",
+      "canonical_source_url": "https://www.arabnews.com/middle-east/heavy-rain-sends-sewage-into-gaza-tents-as-aid-groups-blame-israeli-restrictions-3014917",
+      "title": "Heavy rain sends sewage into Gaza tents as aid groups blame Israeli restrictions",
+      "publisher": "Arab News",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": null,
+      "event_date": "2026-12-02",
+      "event_timestamp": null,
+      "location": "Gaza Strip; exact affected camps unspecified",
+      "affected_population_or_system": "Displaced households, especially children, directly exposed to raw sewage entering makeshift shelters; local reports describe food destruction within sleeping areas. Oxfam's Gaza WASH coordinator describes consequences of the damaged water and sewage system. This is direct shelter exposure and reported food loss, not a new count of affected people or new disease cases.",
+      "exact_supporting_passage": "sent floodwater and raw sewage into tents and makeshift shelters across the embattled Gaza Strip",
+      "additional_supporting_passage": "destroyed food in the places where families sleep.",
+      "source_type": "Established regional news reporting citing humanitarian organizations, named Oxfam WASH coordinator and local reports",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-02T06:44:12-08:00",
+          "2026-12-02T07:46:05-08:00"
+        ],
+        "method": "Targeted storm/WASH search; full article and prior finding comparison.",
+        "novelty": "Specific sewage intrusion into occupied shelters and food destruction beyond previously logged general rainwater/sewage mixing and missed charity-kitchen meal. Publisher displays December 2 17:03 and updated 17:46; timezone not explicit.",
+        "limitations": "No quantitative or site-level confirmation, no measured contamination or verified illness attributable to this storm, and no independent confirmation of food loss. Repeated historical infrastructure and MSF morbidity figures excluded."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Homepage and official domain search checked first; latest listed situation report dated November 26; no new dated report identified."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Official domain searched in first batch; global emergency landing page subsequently checked, no new dated Gaza release identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "URL inaccessible via retrieval tool; HTTP status unavailable; persistent issue."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 today hospital fuel oxygen ambulance evacuation",
+      "Gaza December 2 2026 flooding shelter water sewage aid",
+      "Gaza December 2 2026 killed injured WAFA today",
+      "Gaza December 2 2026 crossings aid trucks Rafah humanitarian",
+      "Gaza December 2 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza December 2 2026 humanitarian UNRWA UNICEF WFP ICRC MSF",
+      "Gaza December 2 2026 hospital fuel service reductions medical evacuation ambulance Gaza today after:2026-12-01",
+      "Gaza December 2 2026 Oxfam aid groups sewage flooding restrictions water pumps after:2026-12-01",
+      "Gaza December 2 2026 site:wafa.ps Gaza injured killed crossing after:2026-12-01",
+      "Gaza December 2 2026 ceasefire detainees negotiations crossing aid after:2026-12-01",
+      "غزة 2 ديسمبر 2026 المستشفيات الوقود الإسعاف اليوم بعد:2026-12-01",
+      "غزة 2 ديسمبر 2026 الدفاع المدني المساعدات المعابر شهداء اليوم"
+    ],
+    "duplicate_review": "24 December 1 and 7 December 2 preceding heartbeat finding sets retrieved and screened (31 total), including full immediate prior heartbeat. November 30 not reread; production deduplication not claimed.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177534",
+        "reason": "English counterpart of previously recorded daily hospital casualty intake."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177526",
+        "reason": "Previously logged hospital flooding and building collapse."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/02/gaza-hospitals-declare-extreme-emergency-cut-surgeries-as-fuel-supplies-halt",
+        "reason": "Previously logged hospital emergency restrictions."
+      },
+      {
+        "url": "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza",
+        "reason": "Mostly corroborates prior flood findings; household narrative does not establish new systemwide change."
+      },
+      {
+        "url": "https://www.doctorswithoutborders.org/latest/israels-obstruction-aid-drives-disease-and-illness-gaza",
+        "reason": "Earlier MSF winter report, prior healthcare/fuel findings; not treated as new."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-despite-deal-send-foreign-peacekeepers-2026-12-01/",
+        "reason": "Previously logged December 1 casualty revision and peacekeeper developments."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "URL inaccessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No newly verified healthcare fuel funding, additional hospital capacity restrictions, completed medical evacuations, operational crossing changes or ceasefire changes. Search results included stale dates; excluded. Bounded recall does not establish absence of other developments."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

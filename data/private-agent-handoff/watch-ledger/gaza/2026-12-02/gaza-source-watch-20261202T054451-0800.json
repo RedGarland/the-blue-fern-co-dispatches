@@ -1,0 +1,138 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T054451-0800",
+  "scheduled_for": "2026-12-02T05:44:51-08:00",
+  "started_at": "2026-12-02T05:43:31-08:00",
+  "completed_at": "2026-12-02T05:45:40-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T04:44:47-08:00",
+    "end": "2026-12-02T05:45:40-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T044451-0800.json",
+    "basis": "Prior completed heartbeat to current evidence cutoff; earlier reporting eligible only as newly recovered, nonduplicate evidence."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261202-storm-sewage-contamination-newarab",
+      "canonical_source_url": "https://www.newarab.com/news/amid-rain-and-israeli-strikes-gaza-hospitals-fuel-crisis-grows",
+      "title": "Amid rain and Israeli strikes, Gaza hospitals' fuel crisis grows",
+      "publisher": "The New Arab",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip; specific affected areas not identified",
+      "affected_population_or_system": "Residents and displaced households exposed to contaminated stormwater; sanitation and wastewater systems",
+      "exact_supporting_passage": "Rainwater has mixed with sewage in several areas, while damaged sanitation systems have made waste disposal more difficult.",
+      "source_type": "Established regional reporting; Gaza correspondent",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-02T04:44:47-08:00",
+          "2026-12-02T05:45:40-08:00"
+        ],
+        "retrieved_url": "https://www.newarab.com/news/amid-rain-and-israeli-strikes-gaza-hospitals-fuel-crisis-grows?amp=",
+        "method": "Date-constrained hospital/fuel search; opened substantive AMP article and reviewed relevant paragraphs; non-AMP direct retrieval failed.",
+        "novelty": "Actual rainwater/sewage mixing reported, distinct from previously logged forecast of sewage contamination risk and tent flooding. Specific sites, onset time and health effects not verified. No new disease incidence asserted.",
+        "limitations": "Publication day verified, exact time unknown; no independent corroboration of contamination locations. Other hospital fuel and flooding details duplicate previous findings."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Official domain searched first; homepage newest situation report November 26, 2026."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Official domain search and emergency landing page retrieval; no newly dated qualifying release identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "URL inaccessible through retrieval; persistent failure; HTTP code not supplied."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 latest casualties strikes injuries WAFA after:2026-12-01",
+      "Gaza December 2 2026 hospital fuel ambulance medical evacuation after:2026-12-01",
+      "Gaza December 2 2026 aid crossings food water UNICEF WFP UNRWA after:2026-12-01",
+      "Gaza December 2 2026 ceasefire negotiations detention hostages Reuters AP after:2026-12-01",
+      "غزة 2 ديسمبر 2026 اليوم شهداء إصابات قصف after:2026-12-01",
+      "غزة 2 ديسمبر 2026 وقود المستشفيات الإخلاء الطبي معبر رفح after:2026-12-01",
+      "غزة اليوم الأربعاء 2 ديسمبر 2026 إصابات انهيار مبنى مستشفى السيول وفا",
+      "غزة 2 ديسمبر 2026 اليوم معبر رفح مرضى مساعدات وقود المستشفيات",
+      "Gaza December 2 2026 humanitarian aid UN MSF ICRC hospital flooding medical evacuation latest",
+      "غزة 2 ديسمبر 2026 مياه صرف صحي بلدية النازحين أمطار مساعدات",
+      "Gaza December 2 2026 latest hostage detainees ceasefire talks civilian impact",
+      "Gaza December 2 2026 aid fuel hospital funding new delivery WHO OCHA"
+    ],
+    "duplicate_review": "All 29 preceding December 1–2 heartbeat finding sets fetched and screened in batches, including full prior heartbeat. Initial bulk request exceeded call limit; recovered by batching. November 30 not independently reread. No production deduplication claimed.",
+    "exclusions": [
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/01/21-patients-evacuated-from-gaza-via-rafah-crossing-41-return-from-egypt",
+        "reason": "Arabic edition returned in search; same evacuation and returnees already logged December 1 15:44."
+      },
+      {
+        "url": "https://www.saba.ye/en/news3848949.htm",
+        "reason": "Reprise of already logged emergency hospital restrictions."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177524",
+        "reason": "Arabic reports repeat previously recorded tent flooding and building collapse risk."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-despite-deal-send-foreign-peacekeepers-2026-12-01/",
+        "reason": "Previously logged casualties and peacekeeper pilot."
+      },
+      {
+        "url": "https://www.doctorswithoutborders.org/latest/israels-obstruction-aid-drives-disease-and-illness-gaza",
+        "reason": "Previously logged December 1 MSF release."
+      },
+      {
+        "url": "https://www.newarab.com/news/amid-rain-and-israeli-strikes-gaza-hospitals-fuel-crisis-grows",
+        "reason": "Other details of emergency hospital restrictions, Nasser flooding, tent damage and distress calls duplicate December 2 findings; equipment loss is cumulative, not a newly dated damage incident."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "URL inaccessible",
+        "material_new_degradation": false
+      },
+      {
+        "source": "The New Arab canonical non-AMP page",
+        "error": "Direct retrieval inaccessible; AMP article accessible",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Sawa Arabic article",
+        "error": "Direct retrieval inaccessible; substantive indexed text and existing English ledger finding available",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No newly verified healthcare fuel funding or additional implemented capacity reductions, completed evacuations, crossing or ceasefire changes beyond existing ledger.",
+      "Searches returned stale and duplicate results; not exhaustive. Exact publication time of new finding unknown."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

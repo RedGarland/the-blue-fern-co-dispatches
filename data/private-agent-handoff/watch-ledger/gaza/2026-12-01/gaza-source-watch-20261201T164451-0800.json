@@ -1,0 +1,94 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T164451-0800",
+  "scheduled_for": "2026-12-01T16:44:51-08:00",
+  "started_at": "2026-12-01T16:46:52-08:00",
+  "completed_at": "2026-12-01T16:48:32.275-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T15:48:58-08:00",
+    "end": "2026-12-01T16:48:32.275-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T154451-0800.json",
+    "basis": "Prior completed evidence cutoff through current run; earlier missed reporting eligible for bounded recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed report November 26, 2026."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new Gaza update visible; latest listed DG briefing November 17."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Persistent HTTP 502."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 humanitarian UN OCHA aid crossing displacement latest",
+      "Gaza December 1 2026 WHO hospital fuel ambulance medical evacuation healthcare",
+      "Gaza December 1 2026 casualties strikes WAFA Reuters AP latest",
+      "Gaza December 2 2026 casualties strike WAFA latest Gaza",
+      "Gaza December 1 2026 food water sanitation shelter WFP UNICEF UNRWA",
+      "Gaza December 1 2026 ceasefire negotiations hostages detainees crossings Reuters AP",
+      "Gaza December 1 2026 Palestine Red Crescent hospital ambulance Rafah evacuation",
+      "Gaza December 1 2026 MSF ICRC healthcare humanitarian aid",
+      "Gaza December 1 2026 UN daily press briefing humanitarian Gaza fuel access",
+      "Gaza December 1 2026 infrastructure damage water displacement Al Jazeera BBC Guardian",
+      "Gaza December 1 2026 Rafah Kerem Shalom aid trucks medical evacuations Egypt Jordan",
+      "Gaza December 1 2026 hospital services suspension health ministry funding fuel Gaza Anadolu Middle East Eye"
+    ],
+    "duplicate_review": "All 16 preceding December 1 and 24 November 30 records retrieved in batches; nonempty finding sets reviewed, including MSF respiratory and fuel-risk findings from November 30 23:44. No production deduplication claimed.",
+    "exclusions": [
+      {
+        "url": "https://prezly.msf.org.uk/msf-gaza-respiratory-infections-upsurge-in-gaza-as-israels-obstruction-of-aid-exposes-people-again-to-illness-and-death-amid-another-harsh-winter",
+        "reason": "Full primary release confirms already recorded 65% under-five respiratory increase and risk to 40 facilities including 15 hospitals; duplicate findings gaza-20261130-msf-winter-respiratory-infection-increase and gaza-20261130-msf-health-cluster-fuel-risk-40-facilities."
+      },
+      {
+        "url": "https://sana.sy/en/middle-east/2363424/",
+        "reason": "Repeats December 2 fuel cutoff risk and emergency plan; no evidence of implementation or new funding."
+      },
+      {
+        "url": "https://www.arabnews.com/middle-east/gaza-hospitals-will-run-out-of-fuel-by-wednesday-medical-sources-say-3014657",
+        "reason": "Repeats November 30 fuel warning."
+      },
+      {
+        "url": "https://newscord.org/article/gaza-hospitals-warn-fuel-deliveries-stop-from-december-2-who-and-ocha-cited--Story_20261201_GazaHaltinfuelsuppli91b808c6",
+        "reason": "Automated aggregation of previously recorded warning; not primary evidence."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Search batch returned sparse results concentrated on the existing fuel warning and winter illness; no claim of exhaustive coverage.",
+      "No new confirmation of healthcare fuel funding, implemented suspensions, evacuation progress, or other qualifying developments.",
+      "Search-index freshness and exact publication times are not guaranteed."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

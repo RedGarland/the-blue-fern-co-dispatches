@@ -1,0 +1,125 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T004451-0800",
+  "scheduled_for": "2026-12-02T00:44:51-08:00",
+  "started_at": "2026-12-02T00:44:52-08:00",
+  "completed_at": "2026-12-02T00:45:47-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-01T23:44:03-08:00",
+    "end": "2026-12-02T00:45:47-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T234451-0800.json",
+    "basis": "Prior heartbeat completion to current evidence cutoff; earlier reports eligible only if newly recovered concrete evidence."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261202-najah-576394-learning-point-suspension",
+      "canonical_source_url": "https://nn.najah.edu/news/Palestine/2026/12/02/576394/",
+      "title": "قصف مدفعي وخمسة شهداء بقطاع غزة بالتزامن مع الأمطار والسيول",
+      "publisher": "An-Najah News",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": "2026-12-02T10:19:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "The Education Ministry reportedly decided to suspend work at learning points and move examinations online at some universities, amid renewed rain and concern about flooding of displacement tents. Specific institutions, number of learners, duration, and actual implementation are not independently confirmed.",
+      "exact_supporting_passage": "وقررت وزارة التربية والتعليم تعليق العمل في النقاط التعليمية وتحويل الامتحانات الكترونياً في بعض الجامعات.",
+      "source_type": "Palestinian university-affiliated news outlet, attributing decision to Education Ministry",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-01T23:44:03-08:00",
+          "2026-12-02T00:45:47-08:00"
+        ],
+        "method": "Followed a linked Gaza report from an Arabic search result on a meteorological warning; opened article and compared against all 24 December 1 ledger records.",
+        "novelty": "Specific reported decision to suspend learning points and change exam delivery not present in reviewed finding lists. Prior flood warnings and relocation findings did not establish this education disruption.",
+        "publication_time_caveat": "Publisher displays 10:19 December 2, assumed Palestine local UTC+02:00 (00:19 Pacific).",
+        "limitations": "Single secondary source; official ministry notice not located in bounded search. Other casualty figures in article overlap prior December 1 reports and are not counted as new. Rain reported but new flood damage not established."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "November 26 humanitarian situation report remains latest listed; targeted official search yielded no newer release."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Inaccessible through web retrieval; no HTTP status provided."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "WHO-specific search performed with OCHA initial checks; global landing page subsequently opened; no newly dated Gaza release or fuel confirmation identified."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 today killed wounded strike WAFA Gaza Strip December 2",
+      "Gaza December 2 2026 hospital fuel ambulance medical evacuation Rafah health ministry",
+      "Gaza December 2 2026 humanitarian aid trucks water food displacement shelters UNRWA UNICEF WFP",
+      "Gaza December 2 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "غزة 2 ديسمبر 2026 شهداء إصابات قصف اليوم",
+      "غزة 2 ديسمبر 2026 مستشفيات وقود إجلاء طبي معبر رفح",
+      "Gaza news Wednesday December 2 2026 Palestinians killed injured Rafah Gaza today after:2026-12-01",
+      "غزة اليوم الأربعاء 2 ديسمبر 2026 قصف شهيد إصابات بعد:2026-12-01",
+      "غزة الأربعاء 2 ديسمبر 2026 مساعدات معبر رفح وقود مستشفيات",
+      "Gaza December 2 2026 aid humanitarian UN MSF ICRC Gaza after:2026-12-01",
+      "Gaza December 2 2026 ceasefire crossing detainees humanitarian news after:2026-12-01",
+      "Gaza 2 December 2026 water flooding displacement food access Gaza after:2026-12-01"
+    ],
+    "duplicate_review": "Parsed findings from all 24 December 1 heartbeat records in batches. November 30 records not directly re-read. No production deduplication claimed.",
+    "exclusions": [
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-despite-deal-send-foreign-peacekeepers-2026-12-01/",
+        "reason": "Previously recorded casualty revision and peacekeeping discussion."
+      },
+      {
+        "url": "https://www.elmoharer.com/117988/",
+        "reason": "Repeats prior winter aid and fuel warning; no verified additional shipment or evacuation count."
+      },
+      {
+        "url": "https://nn.najah.edu/news/Palestine/2026/12/02/576374/",
+        "reason": "Meteorological warning about potential flooding, not documented new damage."
+      },
+      {
+        "url": "https://nn.najah.edu/news/Palestine/2026/12/02/576396/",
+        "reason": "Rafah officials discussed improvements; no implemented change in crossing procedures or capacity established."
+      },
+      {
+        "url": "https://www.newarab.com/news/israeli-destruction-gazas-schools-part-genocide-btselem?amp=",
+        "reason": "December 1 secondary report of retrospective school damage assessment; underlying report not retrieved, no newly dated physical damage established."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Inaccessible via web retrieval",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No newly verified healthcare fuel funding, actual healthcare service suspensions, or completed medical evacuations.",
+      "No newly confirmed incremental casualties, crossing access changes, or ceasefire changes. Retrieval is not exhaustive."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

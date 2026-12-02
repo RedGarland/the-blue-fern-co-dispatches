@@ -1,0 +1,139 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T104451-0800",
+  "scheduled_for": "2026-12-02T10:44:51-08:00",
+  "started_at": "2026-12-02T10:40:22-08:00",
+  "completed_at": "2026-12-02T10:42:14-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T09:47:36-08:00",
+    "end": "2026-12-02T10:42:14-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T094451-0800.json",
+    "basis": "Prior heartbeat completion through current evidence cutoff; earlier material eligible only when newly recovered and nonduplicate."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261202-pmrs-15-mobile-clinics-fuel-service-reductions",
+      "canonical_source_url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+      "title": "Gaza winter storm floods 20,000 tents, raises fears of meningitis outbreak",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Palestinian Medical Relief Society (PMRS) declared an emergency and reportedly reduced services at its 15 mobile clinics due to fuel shortages, according to reporting based on an interview with its director Dr Mohammed Abu Afash. Extent, individual clinic locations, duration and number of affected patients unknown.",
+      "exact_supporting_passage": "Fuel shortages have forced it to cut back services at its 15 mobile clinics.",
+      "source_type": "Established reporting citing named humanitarian medical provider director",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-02T09:47:36-08:00",
+          "2026-12-02T10:42:14-08:00"
+        ],
+        "method": "Followed dated news link from Al Jazeera Palestine topic page after bounded targeted searches; read canonical full article; compared all 34 preceding December 1–2 heartbeat finding sets.",
+        "novelty": "Specific NGO mobile-clinic service reductions distinct from previously logged ministry hospital rationing, MSF warnings about 40 facilities and individual ambulance access problems.",
+        "limitations": "No direct PMRS release or independent corroboration retrieved; article date verified but exact publication and implementation times unknown. No claim all clinics closed or that fuel delivery/funding was restored."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "November 26 situation report remains latest listed; no new report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "URL inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza release in visible latest news; official-domain search returned older items."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 latest hospitals fuel aid medical evacuations ambulance",
+      "Gaza December 2 2026 latest civilian casualties attacks WAFA Al Jazeera Reuters",
+      "Gaza December 2 2026 UN humanitarian briefing flooding shelter aid access water food",
+      "Gaza December 2 2026 ceasefire negotiations crossings detainees hostages latest",
+      "Gaza December 2 2026 MSF PRCS ICRC hospitals fuel medical evacuation",
+      "غزة 2 ديسمبر 2026 مساء مستشفيات وقود شهداء معابر مساعدات",
+      "Gaza \"December 2, 2026\" hospital fuel flooding Gaza latest",
+      "Gaza \"December 2, 2026\" WAFA killed injured Gaza",
+      "Gaza \"December 2, 2026\" UN aid food water shelters crossings",
+      "Gaza \"December 2, 2026\" ceasefire negotiations hostages detainees",
+      "Gaza December 2 2026 afternoon humanitarian latest Al Jazeera live Gaza storm",
+      "Gaza December 2 2026 Palestinian Red Crescent hospital fuel update Gaza today"
+    ],
+    "duplicate_review": "All 34 preceding December 1–2 heartbeat finding sets retrieved and screened; bulk call hit limit after 20 successful reads, remaining 14 retrieved separately. November 30 and production ledger not directly reread.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177534",
+        "reason": "Duplicate daily casualty intake; Sawa differing 48-hour label not treated as a new count."
+      },
+      {
+        "url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/",
+        "reason": "Previously logged flooding, tent approval gap and collapse risks."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177538",
+        "reason": "Newly retrieved OIC general appeal, not a verified funding commitment, delivery, crossing opening or operational change."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177537",
+        "reason": "West Bank detention release; no Gaza nexus established."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation",
+        "reason": "Potential Nasser emergency/radiology suspension and other medical updates appeared in a noncanonical mirror search result; original closed liveblog does not expose the supporting passage. Secondary newsletter search result also inaccessible. Retain as unverified lead only; prior Nasser flooding established but actual suspension not confirmed by accessible credible article."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177527",
+        "reason": "Repeated December 1 MSF respiratory and health facility fuel risk statement."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Direct URL inaccessible; no HTTP status supplied.",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Al Jazeera closed liveblog",
+        "error": "Canonical page accessible but update body absent; mirror inaccessible.",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Rest of the World Report and previously reviewed New Arab AMP",
+        "error": "Direct retrieval failed; indexed leads not promoted.",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No newly verified resolution of healthcare fuel funding, crossing changes, distinct completed evacuations, Gaza detention/hostage developments or ceasefire changes.",
+      "Search output skewed toward repeated morning reporting; direct news index and linked articles supplemented coverage.",
+      "Evidence cutoff uses observed clock; execution began before nominal scheduled slot."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

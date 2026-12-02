@@ -1,0 +1,111 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T204451-0800",
+  "scheduled_for": "2026-12-01T20:44:51-08:00",
+  "started_at": "2026-12-01T20:44:42-08:00",
+  "completed_at": "2026-12-01T20:46:21-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T19:44:29-08:00",
+    "end": "2026-12-01T20:46:21-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T194451-0800.json",
+    "basis": "Prior authenticated completion to current evidence cutoff, with bounded recall of earlier missed reports."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report dated November 26; no newer report on homepage."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Global crisis page accessible; no newly dated Gaza release in listed news."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 1 2026 December 2 casualties strikes displacement latest",
+      "Gaza December 1 2026 hospital fuel ambulance service suspension medical evacuation PRCS Rafah",
+      "Gaza December 1 2026 aid water food crossings WFP UNICEF UNRWA",
+      "Gaza December 1 2026 UN humanitarian briefing OCHA access",
+      "Gaza December 1 2026 MSF ICRC healthcare hospitals",
+      "Gaza December 1 2026 ceasefire negotiations hostages detainees military operations Reuters AP",
+      "Gaza after:2026-11-30 before:2026-12-03 WAFA injuries December 2 December 1",
+      "Gaza after:2026-11-30 fuel hospital health ministry ambulance evacuation December 1 Palestine",
+      "Gaza after:2026-11-30 humanitarian aid displacement water food UNRWA UNICEF WFP OCHA",
+      "Gaza after:2026-11-30 December 1 December 2 ceasefire crossings detainees hostage Al Jazeera Anadolu",
+      "Gaza after:2026-11-30 December 1 humanitarian MSF ICRC Palestine Red Crescent",
+      "غزة 1 ديسمبر 2026 2 ديسمبر 2026 شهداء إصابات الوقود المستشفيات معبر رفح"
+    ],
+    "duplicate_review": "Listed both November 30 and December 1 directories (44 prior records total). Directly retrieved and parsed all 20 December 1 heartbeats successfully, including 14 positive findings and prior exclusions. Bulk retrieval of November 30 files exceeded per-call tool limit; November 30 direct review not claimed. Prior heartbeat documents earlier review. All relevant current candidates were already recorded or excluded.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177484",
+        "reason": "Previously recorded fuel emergency plan and cutoff warning; no confirmed additional implemented suspension or funding."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177445",
+        "reason": "Older November 30 warning on same fuel issue."
+      },
+      {
+        "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/gazas-crowded-wards-meningitis-surge-hits-babies-hardest-2026-12-01/",
+        "reason": "Previously recorded meningitis findings."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-despite-deal-send-foreign-peacekeepers-2026-12-01/",
+        "reason": "Previously recorded revised casualty total and peacekeeper development."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177512",
+        "reason": "Previously recorded Al-Shati injuries; Arabic version repeats same incident."
+      },
+      {
+        "url": "https://www.icjpalestine.com/2026/12/01/icjp-condemns-israels-killing-of-two-msf-workers-in-gaza/",
+        "reason": "Condemnation of November 27 attack, not a new operational development."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says-2026-11-28/",
+        "reason": "November 28 report of November 27 incident, outside bounded recent window and no verified new change."
+      },
+      {
+        "url": "https://www.trtworld.com/article/16884907314a",
+        "reason": "Date not verified as current; underlying casualty and captive context indicates older ceasefire stage."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Search results include stale and irrelevant documents despite date constraints.",
+      "No new verified healthcare fuel funding, implemented service suspensions, additional medical evacuations, or other qualifying developments. No findings does not establish absence of events.",
+      "November 30 files not directly re-read in this run; all December 1 files parsed; no new candidates requiring cross-day deduplication.",
+      "No production deduplication claimed."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

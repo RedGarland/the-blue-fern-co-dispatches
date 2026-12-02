@@ -1,0 +1,123 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T084451-0800",
+  "scheduled_for": "2026-12-02T08:44:51-08:00",
+  "started_at": "2026-12-02T08:44:06-08:00",
+  "completed_at": "2026-12-02T08:45:01-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T07:46:05-08:00",
+    "end": "2026-12-02T08:45:01-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T074451-0800.json",
+    "basis": "Prior completed heartbeat to observed evidence cutoff; earlier reports eligible only as newly recovered material nonduplicates."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261202-erc-325th-aid-convoy-dispatch",
+      "canonical_source_url": "https://english.ahram.org.eg/News/584952.aspx",
+      "title": "Egypt dispatches 325th Gaza aid convoy with food and winter supplies",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": null,
+      "event_date": "2026-12-02",
+      "event_timestamp": null,
+      "location": "Egypt; Gaza-bound aid pipeline",
+      "affected_population_or_system": "Egyptian Red Crescent reports dispatch of its 325th convoy early Wednesday with food, fuel, medical supplies, tents and winter clothing; additional shelter supplies in response to heavy rain.",
+      "exact_supporting_passage": "The Egyptian Red Crescent (ERC) dispatched its 325th aid convoy to Gaza early Wednesday",
+      "source_type": "Established regional news reporting attributed to Egyptian Red Crescent",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-02T07:46:05-08:00",
+          "2026-12-02T08:45:01-08:00"
+        ],
+        "method": "Targeted aid search retrieved Ahram 324th convoy article; followed related link to 325th convoy article; compared 32 preceding December 1–2 heartbeat finding sets.",
+        "novelty": "Distinct numbered dispatch subsequent to previously logged 324th convoy. Report dated December 2; exact publication time unavailable, so newly recovered rather than asserted to have occurred within this hour.",
+        "limitations": "No shipment weight, actual crossing, receipt, distribution or resolution of health-sector fuel funding verified."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26; no newer dated update surfaced."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Global landing page and initial WHO search checked; no new dated Gaza release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "URL inaccessible via retrieval tool; HTTP status not provided; persistent failure."
+      }
+    ],
+    "additional_targeted_search_count": 7,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 hospital fuel ambulance oxygen service medical evacuation today after:2026-12-01",
+      "Gaza December 2 2026 flooding water sewage food displaced humanitarian latest after:2026-12-01",
+      "Gaza December 2 2026 casualties injured killed WAFA today after:2026-12-01",
+      "Gaza December 2 2026 aid crossings Rafah trucks fuel humanitarian after:2026-12-01",
+      "Gaza December 2 2026 ceasefire negotiations detainees hostages Reuters AP after:2026-12-01",
+      "Gaza December 2 2026 UNRWA UNICEF WFP ICRC MSF humanitarian after:2026-12-01",
+      "Gaza December 2 2026 Egypt 325th convoy 108th group patients Rafah"
+    ],
+    "duplicate_review": "32 preceding December 1–2 heartbeat finding sets retrieved and screened, including immediate prior heartbeat and full December 1 15:44 medical evacuation findings. November 30 not reread; production deduplication not claimed.",
+    "exclusions": [
+      {
+        "url": "https://www.oxfam.org/en/press-releases/gaza-storm-floods-see-raw-sewage-engulf-tents-and-threaten-water-supplies",
+        "reason": "Primary corroboration of prior run's sewage intrusion and food loss finding; no new event claimed."
+      },
+      {
+        "url": "https://sis.gov.eg/en/media-center/news/egyptian-red-crescent-sends-over-2-596-tonnes-of-humanitarian-aid-to-gaza/",
+        "reason": "Official corroboration of previously logged 324th convoy and December 1 patient movement; 108th group may overlap already logged December 1 PRCS Rafah evacuation, not counted again."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/02/gaza-hospitals-declare-extreme-emergency-cut-surgeries-as-fuel-supplies-halt",
+        "reason": "Previously logged hospital service reductions."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177526",
+        "reason": "Previously logged hospital flooding and collapse."
+      },
+      {
+        "url": "https://english.ahram.org.eg/News/584889.aspx",
+        "reason": "Earlier December 1 diplomatic comments on already reported stabilization force decision; no distinct implemented change verified."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "URL inaccessible",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Additional targeted search batch",
+        "error": "Six-query batch rejected with no tool response; not counted as executed searches. One narrower search returned results; coverage reduced.",
+        "material_new_degradation": true
+      }
+    ],
+    "limitations": [
+      "No newly verified healthcare fuel funding, additional medical capacity restrictions, new completed evacuation distinct from prior findings, crossing operational changes or implemented ceasefire changes. Some planned targeted searches did not execute. No claim of exhaustive coverage."
+    ],
+    "material_failure_or_new_degradation": true,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

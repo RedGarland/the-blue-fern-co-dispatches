@@ -1,0 +1,153 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T014451-0800",
+  "scheduled_for": "2026-12-02T01:44:51-08:00",
+  "started_at": "2026-12-02T01:47:10-08:00",
+  "completed_at": "2026-12-02T01:48:01-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T00:45:47-08:00",
+    "end": "2026-12-02T01:48:01-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T004451-0800.json",
+    "basis": "Prior heartbeat completion to current evidence cutoff; earlier reports eligible only for newly recovered concrete evidence."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261202-wafa-177524-flooded-tents",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177524",
+      "title": "Heavy rains and strong winds flood and damage more than 20,000 displacement tents across Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": "2026-12-02T10:56:00+02:00",
+      "event_date": "2026-12-02",
+      "event_timestamp": null,
+      "location": "Gaza Strip, including Deir al-Balah and al-Mawasi",
+      "affected_population_system": "Displaced households: preliminary field reports estimate more than 20,000 tents flooded or damaged. Rescue teams report about 25 distress calls since early Wednesday and warn of collapse risk to more than 2,000 damaged buildings. These are distinct metrics, not counts of people or confirmed collapses.",
+      "exact_supporting_passage": "Preliminary field reports indicate that more than 20,000 displacement tents have been flooded or damaged",
+      "source_type": "Palestinian news agency reporting preliminary field reports and Civil Defense statements",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-02T00:45:47-08:00",
+          "2026-12-02T01:48:01-08:00"
+        ],
+        "method": "Targeted humanitarian search, opened dated article, checked prior ledger findings.",
+        "novelty": "Previous watches reported flooding risks, relocation and education disruption; this is a newly reported estimate of realized shelter damage.",
+        "limitations": "Estimate preliminary; independent corroboration and household count not established. Publisher time assumed Palestine local time."
+      }
+    },
+    {
+      "finding_id": "gaza-20261201-erc-324th-convoy-dispatch-2596",
+      "canonical_source_url": "https://english.ahram.org.eg/NewsContentP/58/584901/War-on-Gaza/In-Photos-Egypt-dispatches-th-Gaza-aid-convoy-with.aspx",
+      "title": "In Photos: Egypt dispatches 324th Gaza aid convoy with 2,596 tons as camps brace for heavy rain",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": null,
+      "event_date": "2026-12-01",
+      "event_timestamp": null,
+      "location": "Egypt toward Gaza Strip",
+      "affected_population_system": "Egyptian Red Crescent reportedly dispatched convoy 324 with over 2,596 tonnes of food, medical supplies, winter shelter supplies and fuel. This is dispatch evidence, not confirmation of crossing, final delivery, hospital allocation or WHO funding.",
+      "exact_supporting_passage": "its 324th aid convoy to Gaza on Tuesday, carrying more than 2,596 tons of food, fuel, medical supplies, and winter relief",
+      "source_type": "Established Egyptian reporting attributing shipment to Egyptian Red Crescent; corroborated by indexed Egyptian State Information Service statement",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-02T00:45:47-08:00",
+          "2026-12-02T01:48:01-08:00"
+        ],
+        "method": "Targeted aid search, opened Ahram report; cross-checked indexed government report and prior ledger.",
+        "novelty": "Earlier ledger recorded unspecified blanket trucks entering; convoy number and dispatched tonnage are new concrete details. Possible overlap with prior trucks; do not add shipment quantities.",
+        "corroborating_url": "https://sis.gov.eg/en/media-center/news/egyptian-red-crescent-sends-over-2-596-tonnes-of-humanitarian-aid-to-gaza/",
+        "limitations": "Government article indexed text available but direct retrieval failed; Ahram article accessible. Government statement dated December 1 21:17 local; newly recovered evidence rather than new event in hourly window. No verification of arrival or specific fuel volumes."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "November 26 situation report remains latest listed; targeted search yielded no newer release."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Inaccessible via web retrieval; no HTTP status provided."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza health update located."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 today killed wounded WAFA after:2026-12-01",
+      "Gaza December 2 2026 hospital fuel ambulance medical evacuation Rafah health ministry after:2026-12-01",
+      "Gaza December 2 2026 humanitarian aid trucks water food UNRWA UNICEF WFP after:2026-12-01",
+      "Gaza December 2 2026 ceasefire negotiations detainees hostages Reuters AP after:2026-12-01",
+      "غزة اليوم الأربعاء 2 ديسمبر 2026 شهداء إصابات قصف بعد:2026-12-01",
+      "غزة 2 ديسمبر 2026 مستشفيات وقود إجلاء طبي معبر رفح بعد:2026-12-01",
+      "Gaza December 2 2026 flooding tents 20000 civil defense Gaza December 2",
+      "غزة 2 ديسمبر 2026 غرق 20 ألف خيمة الدفاع المدني",
+      "غزة الأربعاء 2 ديسمبر 2026 توقف الخدمات الصحية الوقود المستشفيات اليوم",
+      "Gaza December 2 2026 aid convoy 324 Egyptian Red Crescent 2596",
+      "Gaza December 2 2026 humanitarian health MSF ICRC UN news medical evacuation",
+      "Gaza December 2 2026 crossings detention ceasefire civilian casualties news today"
+    ],
+    "duplicate_review": "All 24 December 1 heartbeat finding lists and preceding December 2 heartbeat read. November 30 records not directly re-read; no production deduplication claimed.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177512",
+        "reason": "Previously recorded Al-Shati injuries."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177522",
+        "reason": "Retrospective OIC observatory report; no newly dated stockout or service closure, generic shortage not counted as new."
+      },
+      {
+        "url": "https://newscord.org/article/gaza-hospitals-warn-fuel-deliveries-stop-from-december-2-who-and-ocha-cited--Story_20261201_GazaHaltinfuelsuppli91b808c6",
+        "reason": "Aggregator repeats earlier fuel warnings; no confirmed implementation."
+      },
+      {
+        "url": "https://nn.najah.edu/news/Palestine/2026/12/02/576396/",
+        "reason": "Previously reviewed crossing discussions; no implemented access changes."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Inaccessible via retrieval",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Egypt State Information Service",
+        "error": "Direct open failed; indexed text accessible and Ahram corroboration",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No newly verified actual healthcare fuel cessation, hospital service suspension or healthcare fuel funding.",
+      "No incremental casualty or completed medical evacuation confirmed; convoy report repeats 108th patient group with no new count.",
+      "Search retrieval not exhaustive; publication timestamp for Ahram unavailable."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

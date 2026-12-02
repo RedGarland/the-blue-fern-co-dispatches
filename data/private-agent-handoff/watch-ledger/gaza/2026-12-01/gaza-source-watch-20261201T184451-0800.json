@@ -1,0 +1,114 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T184451-0800",
+  "scheduled_for": "2026-12-01T18:44:51-08:00",
+  "started_at": "2026-12-01T18:46:53-08:00",
+  "completed_at": "2026-12-01T18:49:08.914-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T17:45:26.893-08:00",
+    "end": "2026-12-01T18:49:08.914-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T174451-0800.json",
+    "basis": "Prior authenticated completion through current evidence cutoff; bounded recall includes previously missed reports."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26, 2026; targeted search did not surface a newer report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Fetch timeout (400 reported by retrieval service); continuing unavailability, not a verified origin HTTP 502 on this run."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed DG briefing November 17; targeted WHO search surfaced no new relevant release."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 December 1 latest casualties injuries WAFA after:2026-11-30",
+      "Gaza December 1 2026 hospital fuel shortage suspended services ambulance dialysis after:2026-11-30",
+      "Gaza December 1 2026 Rafah crossings medical evacuation Palestine Red Crescent Jordan after:2026-11-30",
+      "Gaza December 1 2026 United Nations daily briefing humanitarian aid water shelter displacement after:2026-11-30",
+      "Gaza December 1 2026 WFP UNICEF UNRWA food water sanitation winter shelters after:2026-11-30",
+      "Gaza December 1 2026 Reuters AP ceasefire hostages detainees negotiations after:2026-11-30",
+      "Gaza December 2 2026 latest news Gaza hospitals fuel Palestinians after:2026-11-30",
+      "site:english.wafa.ps Gaza December 2 2026 OR December 1 2026 latest after:2026-11-30",
+      "Gaza December 1 2026 MSF ICRC PRCS humanitarian health after:2026-11-30",
+      "Gaza December 1 2026 water food displacement infrastructure Al Jazeera Guardian BBC after:2026-11-30",
+      "Gaza December 1 2026 civilian impact strikes crossings Reuters Anadolu after:2026-11-30",
+      "Gaza December 1 2026 Gaza aid access detention humanitarian reliefweb after:2026-11-30"
+    ],
+    "duplicate_review": "Read and parsed all 18 preceding December 1 and all 24 November 30 heartbeat records. Compared findings and prior exclusions by incident, source, and substantive update. No production deduplication claimed.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177484",
+        "reason": "Previously recorded fuel cutoff warning and contingency plan; no verified implementation or new funding."
+      },
+      {
+        "url": "https://sana.sy/en/middle-east/2363424/",
+        "reason": "Repeats health ministry fuel warning."
+      },
+      {
+        "url": "https://sana.sy/en/international/2363409/",
+        "reason": "Repeats previously recorded Al-Mawasi incident and associated operations."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177512",
+        "reason": "Previously recorded Al-Shati injuries."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid",
+        "reason": "Previously recorded casualty incidents and European medical evacuation pledge; UK appeal not a new access change. Conflicting cumulative figures not independently reconciled."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177506",
+        "reason": "Repeats previously recorded MSF winter healthcare disruption."
+      },
+      {
+        "url": "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-210-humanitarian-crisis-gaza-strip-and-occupied-west",
+        "reason": "Page explicitly published February 26, 2026 despite recent search index label."
+      },
+      {
+        "url": "https://www.straitstimes.com/singapore/spore-charity-rlaf-launches-fund-raising-campaign-to-support-humanitarian-efforts-in-gaza",
+        "reason": "New fundraising appeal dated December 1, but no verified funds secured, delivery, or changed access/capacity; below high-value threshold."
+      },
+      {
+        "url": "https://newscord.org/article/trump-meets-peace-council-officials-israel-approves-pilot-international-stabiliz--Story_20261201_6b06f0a6",
+        "reason": "Automated aggregation of previously recorded peacekeeper developments; no verified new operational change."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Fetch timeout (retrieval service 400)",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Search results sparse and sometimes mislabeled by date; source dates checked where relevant.",
+      "No newly verified healthcare fuel funding, implemented service suspension, additional medical evacuation or other qualifying development. Absence of verified findings is not evidence of no events.",
+      "Search indexing not comprehensive; exact publication times often unavailable."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T044451-0800",
+  "scheduled_for": "2026-12-02T04:44:51-08:00",
+  "started_at": "2026-12-02T04:43:26-08:00",
+  "completed_at": "2026-12-02T04:44:47-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T03:47:39-08:00",
+    "end": "2026-12-02T04:44:47-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T034451-0800.json",
+    "basis": "Prior completion to current evidence cutoff; earlier material eligible only if newly recovered and not duplicate."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Official domain search first; direct homepage lists November 26 as newest situation report."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Official domain search first and direct emergency landing page review; no new qualifying December 2 release identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Retrieval reported URL inaccessible; no HTTP status supplied. Persistent failure, also documented in prior heartbeat."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 latest casualties strikes injuries WAFA after:2026-12-01",
+      "Gaza December 2 2026 hospital fuel ambulance medical evacuation after:2026-12-01",
+      "Gaza December 2 2026 aid crossings food water UNICEF WFP UNRWA after:2026-12-01",
+      "Gaza December 2 2026 ceasefire negotiations detention hostages Reuters AP after:2026-12-01",
+      "غزة 2 ديسمبر 2026 اليوم شهداء إصابات قصف بعد:2026-12-01",
+      "غزة 2 ديسمبر 2026 وقود المستشفيات الإخلاء الطبي معبر رفح after:2026-12-01",
+      "غزة اليوم الأربعاء 2 ديسمبر 2026 إصابات انهيار مبنى مستشفى السيول وفا",
+      "غزة 2 ديسمبر 2026 اليوم معبر رفح مرضى مساعدات وقود المستشفيات",
+      "Gaza December 2 2026 humanitarian aid UN MSF ICRC hospital flooding medical evacuation latest",
+      "غزة 2 ديسمبر 2026 مياه صرف صحي بلدية النازحين أمطار مساعدات",
+      "Gaza December 2 2026 latest hostage detainees ceasefire talks civilian impact",
+      "Gaza December 2 2026 aid fuel hospital funding new delivery WHO OCHA"
+    ],
+    "duplicate_review": "Fetched and screened all 28 preceding December 1–2 heartbeat records (24 December 1, four December 2); prior full heartbeat reviewed. November 30 not re-read. No production deduplication claimed.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177512",
+        "reason": "Previously logged December 1 14:44 heartbeat (Al-Shati vehicle strike injuries)."
+      },
+      {
+        "url": "https://nn.najah.edu/news/Palestine/2026/12/02/576394/",
+        "reason": "Previously logged December 2 00:44 education suspension; casualty recap overlaps December 1 five-fatality reporting; no separately verified new civilian casualty."
+      },
+      {
+        "url": "https://www.saba.ye/en/news3848949.htm",
+        "reason": "Reprise of already logged hospital emergency plan; timestamp after evidence cutoff, not eligible."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177525",
+        "reason": "Call for international action; repeats known displacement damage and building-collapse risk; no concrete new action."
+      },
+      {
+        "url": "https://www.doctorswithoutborders.org/latest/israels-obstruction-aid-drives-disease-and-illness-gaza",
+        "reason": "December 1 MSF release already documented; no newer update identified."
+      },
+      {
+        "url": "https://www.techtimes.com/articles/331922/20261201/gaza-hospital-fuel-shortage-ministry-says-who-ends-diesel-december-2-generators-lack-oil.htm",
+        "reason": "Recycled fuel funding warning, no independently confirmed resolution."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177526",
+        "reason": "Nasser hospital flooding and Sheikh Ajlin building collapse already logged in immediately preceding heartbeat."
+      },
+      {
+        "url": "https://nn.najah.edu/news/Report-1/2026/11/30/576150/",
+        "reason": "Older November 30 report, no newly verified discrete change within recall scope."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177511",
+        "reason": "Jenin investigation, not Gaza-specific."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "URL inaccessible through retrieval",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No new confirmed healthcare fuel funding, capacity change beyond previously logged emergency restrictions and flooding, medical evacuation, crossing change or ceasefire agreement change. Searches contain stale results and are not exhaustive.",
+      "No newly verified casualty incident distinct from prior ledger."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

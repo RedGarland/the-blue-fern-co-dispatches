@@ -1,0 +1,150 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T114451-0800",
+  "scheduled_for": "2026-12-02T11:44:51-08:00",
+  "started_at": "2026-12-02T11:49:28-08:00",
+  "completed_at": "2026-12-02T11:51:23-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T10:42:14-08:00",
+    "end": "2026-12-02T11:51:23-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T104451-0800.json",
+    "basis": "Prior heartbeat completion through current evidence cutoff; newly recovered nonduplicate reporting eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261202-nasser-emergency-radiology-out-of-service",
+      "canonical_source_url": "https://www.ajnet.me/news/2026/12/2/%D9%88%D9%82%D9%81-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D9%88%D8%BA%D8%B1%D9%82-%D8%A3%D9%82%D8%B3%D8%A7%D9%85-%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%AC%D9%88%D9%8A-%D9%88%D9%85%D9%86%D8%B9",
+      "title": "وقف عمليات وغرق أقسام.. منخفض جوي ومنع للوقود يهددان بانهيار مستشفيات غزة",
+      "publisher": "Al Jazeera Arabic",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": null,
+      "source_update_timestamp": "2026-12-02T21:05:00+03:00",
+      "event_date": "2026-12-02",
+      "event_timestamp": null,
+      "location": "Nasser Medical Complex, Khan Younis, Gaza Strip",
+      "affected_population_system": "Named Al Jazeera correspondent Rami Abu Taima reports sewage-mixed rainwater inundated the emergency and radiology departments, putting both entirely out of service. Al-Quds separately reports staff evacuated radiology and internal medicine emergency departments, and attributes rainwater reaching parts of the Jordanian field hospital to complex director Ahmed Al-Farra. No duration or restoration, patient counts, or whole-hospital closure established; Jordanian facility service interruption not established.",
+      "exact_supporting_passage": "مياه الأمطار المختلطة بالصرف الصحي غمرت قسمي الإسعاف والطوارئ والأشعة في مجمع ناصر الطبي، مما أدى إلى خروجهما من الخدمة بالكامل.",
+      "source_type": "Established reporting by named on-site correspondent; corroborating reporting",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-02T10:42:14-08:00",
+          "2026-12-02T11:51:23-08:00"
+        ],
+        "method": "Targeted Arabic and healthcare searches; full Al Jazeera article accessible on its own explicitly identified alternate domain ajnet.me; main-domain equivalent direct fetch failed. Al-Quds indexed full body obtained, direct open failed.",
+        "novelty": "Earlier 03:44 heartbeat established flooding only; 10:44 heartbeat explicitly withheld service suspension pending verification. This establishes reported complete loss of the two affected departments, not merely flooding.",
+        "corroborating_source_url": "https://alquds.com/en/posts/281497",
+        "corroborating_publication_timestamp": "2026-12-02T19:09:00+02:00",
+        "limitations": "Independent hospital or WHO primary confirmation unavailable. Source update 10:05 PT and corroborating publication 09:09 PT predate prior evidence cutoff; newly recovered in current run, not asserted newly occurring in the hour."
+      }
+    },
+    {
+      "finding_id": "gaza-20261202-yellow-line-barrier-humanitarian-access-analysis",
+      "canonical_source_url": "https://www.ajnet.me/news/2026/12/2/42-%D9%83%D9%8A%D9%84%D9%88%D9%85%D8%AA%D8%B1%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%AD%D8%B5%D9%8A%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%A8%D9%8A%D8%A9-%D9%83%D9%8A%D9%81",
+      "title": "42 كيلومترا من التحصينات الترابية.. كيف تجاوزت السواتر الإسرائيلية الخط الأصفر في غزة؟",
+      "publisher": "Al Jazeera Arabic, Open Source Unit",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": null,
+      "event_date": "2026-12-01",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Newly published satellite analysis contextualizes the Israeli military's December 1 reported completion of a barrier in southern Gaza. Analysis estimates roughly nine square kilometres between the barrier and the ceasefire line, mostly within an area where humanitarian movement requires Israeli coordination. It cites OCHA's November mapping that about 65% of Gaza is access-restricted. This is newly reported evidence relevant to civilian land and humanitarian access, not proof of a new closure or newly displaced population in the observation hour.",
+      "exact_supporting_passage": "ويقع معظم هذه المساحة ضمن ما يصنفه مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا) \"منطقة التنسيق\"",
+      "source_type": "Established reporting, satellite imagery analysis with OCHA mapping and attributed military announcement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-02T10:42:14-08:00",
+          "2026-12-02T11:51:23-08:00"
+        ],
+        "method": "Followed related article link from Al Jazeera Arabic health report; reviewed full article and source dates; compared 35 prior heartbeat finding sets.",
+        "novelty": "New December 2 analysis and attributed December 1 completion announcement not in reviewed heartbeat findings; quantifies access-related area rather than repeating a generic ceasefire update.",
+        "limitations": "Imagery dates are retrospective (October 2025 to November 2026). No new quantified displacement, verified crossing closure, or new access policy established. OCHA figures attributed via article."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26; no new December 2 release in official-domain search."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Inaccessible."
+      },
+      {
+        "source": "WHO official-domain search and global situation page",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Official-domain search performed in first batch; global landing page later opened, no current dated Gaza release identified."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 today hospital fuel Nasser emergency radiology suspension Gaza health ministry",
+      "Gaza December 2 2026 casualties strike civilians WAFA Al Jazeera latest",
+      "Gaza December 2 2026 UN aid access crossing fuel medical evacuation",
+      "Gaza December 2 2026 UNRWA UNICEF WFP flooding water food shelters",
+      "Gaza December 2 2026 PRCS ambulance medical relief fuel hospital",
+      "Gaza December 2 2026 ceasefire negotiations detainees hostages Reuters AP",
+      "Gaza December 2 2026 latest evening Nasser Jordanian field hospital evacuated radiology emergency",
+      "Gaza \"December 2, 2026\" aid humanitarian medical fuel UN spokesperson afternoon",
+      "غزة 2 ديسمبر 2026 مساء مستشفيات وقود شهداء معابر مساعدات",
+      "Gaza December 2 2026 latest afternoon ceasefire crossing detainees killed humanitarian",
+      "Gaza December 2 2026 MSF Oxfam ICRC humanitarian flooding emergency hospitals fuel",
+      "Gaza December 2 2026 UN news humanitarian briefing shelter water aid"
+    ],
+    "duplicate_review": "All 35 preceding December 1–2 heartbeats retrieved in successful batches of 11, 12 and 12 and finding sets screened. Initial oversized attempt hit tool call limit; recovered. No direct production ledger reread.",
+    "exclusions": [
+      {
+        "url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/",
+        "reason": "Repeated flooding and shelter figures already logged."
+      },
+      {
+        "url": "https://www.newarab.com/news/amid-rain-and-israeli-strikes-gaza-hospitals-fuel-crisis-grows",
+        "reason": "Previously recorded hospital rationing and flood contamination."
+      },
+      {
+        "url": "https://www.arabnews.com/middle-east/heavy-rain-sends-sewage-into-gaza-tents-as-aid-groups-blame-israeli-restrictions-3014917",
+        "reason": "Previously recorded sewage and food losses."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "URL inaccessible; persistent from previous runs.",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Al-Quds direct and Al Jazeera main-domain direct",
+        "error": "Direct access failed; indexed Al-Quds body and full Al Jazeera alternate-domain article retrieved.",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No newly verified healthcare fuel funding resolution, completed evacuation, crossing opening/closure, detention/hostage or ceasefire negotiation change, or distinct casualty increment.",
+      "Many search results older or recycled; no inference of absence of events."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

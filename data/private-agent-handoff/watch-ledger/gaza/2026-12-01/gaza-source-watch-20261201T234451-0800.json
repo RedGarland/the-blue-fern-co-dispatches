@@ -1,0 +1,118 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T234451-0800",
+  "scheduled_for": "2026-12-01T23:44:51-08:00",
+  "started_at": "2026-12-01T23:42:35-08:00",
+  "completed_at": "2026-12-01T23:44:03-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T22:48:15-08:00",
+    "end": "2026-12-01T23:44:03-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T224451-0800.json",
+    "basis": "Prior heartbeat completion to current evidence cutoff; earlier dated items eligible only as newly recovered concrete reports."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261202-youm7-7640001-winter-blanket-trucks-entry",
+      "canonical_source_url": "https://www.youm7.com/story/2026/12/2/%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%AA%D8%AF%D9%81%D9%82-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D9%85%D9%86-%D8%A3%D8%B2%D9%85%D8%A9-%D9%88%D9%82%D9%88%D8%AF/7640001",
+      "title": "استمرار تدفق المساعدات المصرية إلى غزة وتحذيرات من أزمة وقود تهدد المستشفيات",
+      "publisher": "Youm7 (Al-Youm Al-Sabea)",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": "2026-12-02T00:16:00+02:00",
+      "event_date": "2026-12-02",
+      "event_timestamp": null,
+      "location": "Rafah crossing area, Egypt–Gaza border",
+      "affected_population_system": "Winter humanitarian supplies for Gaza residents; Egyptian outlet reports some blanket-laden trucks entered early December 2 local time, with others waiting. No count, verified final delivery, or increase in access established.",
+      "exact_supporting_passage": "حيث دخلت بعض الشاحنات بالفعل مع الساعات الأولى من صباح اليوم، فيما تنتظر شاحنات أخرى دورها أمام المعبر.",
+      "source_type": "Established Egyptian news outlet, border aid reporting",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-01T22:48:15-08:00",
+          "2026-12-01T23:44:03-08:00"
+        ],
+        "method": "Arabic targeted fuel/crossing/aid search; full article opened and compared against all 23 prior December 1 finding lists.",
+        "novelty": "Specific reported entry of blanket shipments is absent from the December 1 ledger findings; earlier general winter aid campaigns did not establish this shipment's entry.",
+        "publication_time_caveat": "Publisher displays 00:16 December 2; timestamp assumes Egyptian local time UTC+02:00, equivalent to December 1 14:16 Pacific. Newly recovered report, not an event within the current hourly window.",
+        "limitations": "Single-source reporting; crossing direction described in context, but no independent confirmation of receipt inside Gaza, precise number or route beyond the border, or altered crossing policy. Ambulance preparations are not completed transfers. Repeated fuel warning is not evidence of new funding or implemented suspension."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "November 26 situation report remains latest listed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza release listed."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "URL not accessible via retrieval tool; no HTTP code provided."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 latest casualties strikes civilians WAFA Gaza December 1 overnight",
+      "Gaza December 1 2 2026 hospital fuel ambulance medical evacuation health ministry PRCS",
+      "Gaza December 1 2 2026 humanitarian aid water food displacement UN UNICEF WFP UNRWA",
+      "Gaza December 2 2026 Rafah crossing medical evacuation patients",
+      "Gaza December 1 2 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza December 1 2 2026 infrastructure shelter flooding displacement civil defence",
+      "Gaza December 2 2026 latest news Gaza Al Jazeera Anadolu WAFA",
+      "Gaza December 1 2 2026 humanitarian update UN OCHA reliefweb",
+      "Gaza December 2 2026 Gaza health services MSF ICRC hospital medical",
+      "غزة 2 ديسمبر 2026 شهداء إصابات قصف مستشفى",
+      "غزة 2 ديسمبر 2026 معبر رفح وقود مستشفيات مساعدات",
+      "Gaza December 1 2 2026 aid trucks crossings COGAT food water access"
+    ],
+    "duplicate_review": "Parsed all 23 preceding December 1 hourly heartbeat files in three smaller batches after initial bulk call exceeded limit. November 30 not directly re-read. No production deduplication claimed.",
+    "exclusions": [
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-update-355-gaza-strip",
+        "reason": "January 2026 report, stale."
+      },
+      {
+        "url": "https://www.timesofisrael.com/gazans-desperate-to-leave-still-struggling-to-do-so-even-as-israel-claims-door-is-open/",
+        "reason": "Published approximately two months earlier, stale."
+      },
+      {
+        "url": "https://www.youm7.com/story/2026/12/2/%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%AA%D8%AF%D9%81%D9%82-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D9%85%D9%86-%D8%A3%D8%B2%D9%85%D8%A9-%D9%88%D9%82%D9%88%D8%AF/7640001",
+        "reason": "Fuel warning and political discussion not distinct verified changes; ambulance preparation does not establish evacuation."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Inaccessible via web retrieval",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Only three distinct results surfaced in the 12-query batch; two stale. Sparse retrieval is not evidence of absence of events.",
+      "No newly verified healthcare fuel funding, actual service suspensions, or completed medical evacuations.",
+      "No new independently corroborated casualty or ceasefire changes in surfaced results."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

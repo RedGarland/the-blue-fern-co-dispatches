@@ -1,0 +1,148 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T064451-0800",
+  "scheduled_for": "2026-12-02T06:44:51-08:00",
+  "started_at": "2026-12-02T06:42:39-08:00",
+  "completed_at": "2026-12-02T06:44:12-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T05:45:40-08:00",
+    "end": "2026-12-02T06:44:12-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T054451-0800.json",
+    "basis": "Prior completed heartbeat to current evidence cutoff; earlier reports eligible only as newly recovered nonduplicates."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261202-wafa-daily-hospital-casualty-intake",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/2/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9%20%D8%AD%D8%B5%D9%8A%D9%84%D8%A9%20%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7%D8%A1%20%D8%A5%D9%84%D9%89%2074808%20%D9%88%D8%A7%D9%84%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA%20%D8%A5%D9%84%D9%89",
+      "title": "ارتفاع حصيلة الشهداء إلى 74,808 والإصابات إلى 176,416 منذ بدء العدوان",
+      "publisher": "WAFA",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": "2026-12-02T15:41:00+02:00",
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_or_system": "Hospital casualty intake; injured Palestinians and recovered bodies",
+      "exact_supporting_passage": "مستشفيات قطاع غزة استقبلت، خلال الساعات الـ24 الماضية، 13 شهيدا منهم 5 شهداء انتشال، و46 مصابا.",
+      "source_type": "Official Palestinian news agency reporting medical sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-02T05:45:40-08:00",
+          "2026-12-02T06:44:12-08:00"
+        ],
+        "method": "Arabic casualty search, followed related WAFA link to full article.",
+        "novelty": "New dated rolling hospital intake report: 13 deceased including 5 recovered bodies, 46 injured. Publication approximately 05:41 PT, just before prior cutoff, newly recovered. No assertion of 13 new deaths, nor addition to earlier individual incident totals.",
+        "limitations": "Medical source report relayed by WAFA; individual event dates, civilian status and independent confirmation unavailable."
+      }
+    },
+    {
+      "finding_id": "gaza-20261202-wafa-mawasi-flood-food-medical-access",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/2/%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6%20%D8%A7%D9%84%D8%AC%D9%88%D9%8A%20%D9%8A%D9%81%D8%A7%D9%82%D9%85%20%D9%85%D8%A3%D8%B3%D8%A7%D8%A9%20%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86%20%D9%81%D9%8A%20%D8%BA%D8%B2%D8%A9",
+      "title": "المنخفض الجوي يفاقم مأساة النازحين في غزة.. خيام غارقة وأسر بلا مأوى",
+      "publisher": "WAFA",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": "2026-12-02T15:50:00+02:00",
+      "event_date": "2026-12-02",
+      "location": "Al-Mawasi, Khan Younis, Gaza Strip",
+      "affected_population_or_system": "Displaced households; charity kitchen meal access; pregnant patient access to hospital and emergency transport",
+      "exact_supporting_passage": "لم تتوفر وجبة من التكية اليوم، ولا نملك نقودا لشراء الطعام",
+      "source_type": "Official Palestinian news agency; named household interviews",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-02T05:45:40-08:00",
+          "2026-12-02T06:44:12-08:00"
+        ],
+        "method": "Arabic casualty search followed WAFA related article link; reviewed full field report.",
+        "novelty": "Specific household reported missing its daily charity-kitchen meal due to rain; another resident reported inability to transport pregnant wife to hospital because of flooding and closed roads, and unsuccessful calls to ambulance/emergency services. Distinct from shelter damage, sewage contamination and hospital flooding already logged.",
+        "limitations": "Individual testimonies; no claim of systemwide kitchen closure or ambulance shutdown; final patient outcome unknown.",
+        "additional_supporting_passage": "حاولت الاتصال بالإسعاف والطوارئ دون جدوى"
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Official domain search and homepage first; latest listed situation report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Official domain searched first; emergency landing page subsequently inspected; no new dated release identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "URL inaccessible; no HTTP status supplied; persistent issue."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 latest casualties strikes injuries WAFA after:2026-12-01",
+      "Gaza December 2 2026 hospital fuel ambulance medical evacuation after:2026-12-01",
+      "Gaza December 2 2026 aid crossings food water UNICEF WFP UNRWA after:2026-12-01",
+      "Gaza December 2 2026 ceasefire negotiations detention hostages Reuters AP after:2026-12-01",
+      "غزة 2 ديسمبر 2026 اليوم شهداء إصابات قصف وفا after:2026-12-01",
+      "غزة 2 ديسمبر 2026 وقود المستشفيات الإخلاء الطبي معبر رفح after:2026-12-01",
+      "Gaza December 2 2026 today UN MSF ICRC UNRWA UNICEF WFP relief flooding Gaza humanitarian update",
+      "غزة 2 ديسمبر 2026 الأربعاء اليوم قصف إصابة شهيد مستجدات بعد الظهر",
+      "غزة 2 ديسمبر 2026 اليوم مساعدات قافلة الهلال الأحمر المصري وقود معبر رفح إجلاء",
+      "غزة 2 ديسمبر 2026 اليوم مياه بلدية صرف صحي انهيار النازحين أمطار",
+      "Gaza December 2 2026 ceasefire peacekeepers hostage detainee release latest today",
+      "Gaza December 2 2026 latest hospital fuel funding delivery WHO ambulance Rafah evacuation today"
+    ],
+    "duplicate_review": "All 30 prior December 1–2 heartbeat finding sets retrieved and screened, including complete immediately preceding heartbeat. November 30 not reread; no production deduplication claimed.",
+    "exclusions": [
+      {
+        "url": "https://www.trtworld.com/article/d44d86751682",
+        "reason": "Previously logged tent damage and implemented hospital emergency restrictions; distress calls previously noted in reporting."
+      },
+      {
+        "url": "https://www.matnnews.com/316075",
+        "reason": "Previously logged blanket shipments; ambulance preparations not verified completed evacuation."
+      },
+      {
+        "url": "https://www.saba.ye/en/news3848949.htm",
+        "reason": "Previously logged implemented hospital restrictions."
+      },
+      {
+        "url": "https://www.newarab.com/news/amid-rain-and-israeli-strikes-gaza-hospitals-fuel-crisis-grows",
+        "reason": "Previously logged sewage contamination and hospital crisis."
+      },
+      {
+        "url": "https://www.wafa.ps/news/2026/12/2/%D9%82%D9%86%D8%AF%D9%8A%D9%84%20%D9%8A%D8%A8%D8%AD%D8%AB%20%D9%85%D8%B9%20%D8%B1%D8%A6%D9%8A%D8%B3%20%D8%A8%D8%B9%D8%AB%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A",
+        "reason": "Meeting on crossing procedures; no concrete change to access announced."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "URL inaccessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No newly verified hospital fuel funding, additional facility-wide capacity reductions, completed medical evacuations, operational crossing changes or ceasefire changes. Search coverage bounded; stale/recycled results excluded."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

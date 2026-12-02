@@ -1,0 +1,119 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T154451-0800",
+  "scheduled_for": "2026-12-02T15:44:51-08:00",
+  "started_at": "2026-12-02T15:44:46-08:00",
+  "completed_at": "2026-12-02T15:45:58-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T14:47:54.762-08:00",
+    "end": "2026-12-02T15:45:58-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T144451-0800.json",
+    "basis": "Prior heartbeat completion to current evidence cutoff; older newly recovered material eligible only if substantive and nonduplicate."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Domain search and homepage reviewed; latest situation report listed November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Official domain search and emergency overview reviewed; no new dated Gaza statement retrieved."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Both regional landing page and emergency reports URL inaccessible through retrieval tool."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 latest hospital fuel medical evacuation ambulance WHO PRCS after:2026-12-01",
+      "Gaza December 2 2026 civilian casualties strikes WAFA Anadolu latest after:2026-12-01",
+      "Gaza December 2 2026 United Nations daily briefing humanitarian aid fuel crossing after:2026-12-01",
+      "Gaza December 2 2026 displacement flood shelter food water sewage UNICEF IOM WFP after:2026-12-01",
+      "Gaza December 2 2026 ceasefire negotiations hostages detainees Reuters AP after:2026-12-01",
+      "Gaza December 2 2026 hospital fuel emergency Nasser Al Aqsa PMRS latest after:2026-12-01",
+      "Gaza December 2 2026 evening latest news Gaza strike casualty site:english.wafa.ps",
+      "Gaza December 2 2026 latest humanitarian update site:un.org OR site:unicef.org OR site:unrwa.org",
+      "Gaza December 2 2026 fuel medical evacuation site:icrc.org OR site:msf.org OR site:palestinercs.org",
+      "Gaza December 2 2026 latest crossings aid detention hostage ceasefire developments",
+      "Gaza December 2 2026 flooding infrastructure water electricity school rescue latest",
+      "Gaza December 2 2026 latest hospital fuel funding Tedros emergency response"
+    ],
+    "duplicate_review": "All 39 preceding December 1–2 heartbeat files fetched and finding sets screened; immediate prior heartbeat read in full. Production ledger not separately reread.",
+    "exclusions": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+        "reason": "Previously logged storm, healthcare disruption and disease-risk reporting."
+      },
+      {
+        "url": "https://en.safa.news/post/11054/Gaza-Health-Ministry-Activates-Highest-Level-Emergency-Plan-as-Fuel-Deliveries-Halt",
+        "reason": "Previously logged ministry emergency plan and capacity restrictions."
+      },
+      {
+        "url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/",
+        "reason": "Previously reviewed storm damage, shelter-entry gap and collapse risk; no newly established increment."
+      },
+      {
+        "url": "https://mobile.aa.com.tr/en/world/5-palestinians-killed-in-fresh-israeli-attacks-in-gaza-amid-ceasefire-violations/4144152",
+        "reason": "December 1 attacks previously logged."
+      },
+      {
+        "url": "https://www.al-monitor.com/originals/2026/12/israeli-fire-kills-five-gaza-despite-deal-send-foreign-peacekeepers",
+        "reason": "December 1 Reuters syndicated report, previously logged."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid",
+        "reason": "December 1 attacks and pediatric evacuation funding pledge previously logged."
+      },
+      {
+        "url": "https://www.wfp.org/news/winter-hits-gaza-hard-food-and-shelter-aid-runs-short-iom-and-wfp-warn",
+        "reason": "Published about two weeks earlier; retrospective context, not newly established."
+      },
+      {
+        "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/02/bloqueio-de-ajuda-expoe-moradores-de-gaza-a-doencas-alerta-msf.ghtm",
+        "reason": "Previously reviewed MSF reporting."
+      },
+      {
+        "url": "https://www.msf.org/gaza-israel-war",
+        "reason": "Undated general response overview with August metrics, not a fresh operational change."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation",
+        "reason": "Live page closed; returned page contained no fresh visible entry."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional landing and situation reports URLs inaccessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Search output was sparse, stale or repetitive despite date targeting, particularly the second search batch; no explicit new batch failure returned.",
+      "No newly verified healthcare fuel funding, hospital service change, casualty increment, crossing/medical evacuation, detention/hostage, negotiation or humanitarian access change.",
+      "Bounded search cannot establish absence of other developments.",
+      "Start timestamp from run context; completion timestamp from local time check immediately before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

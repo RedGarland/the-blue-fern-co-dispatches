@@ -1,0 +1,161 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261201T214451-0800",
+  "scheduled_for": "2026-12-01T21:44:51-08:00",
+  "started_at": "2026-12-01T21:49:32-08:00",
+  "completed_at": "2026-12-01T21:51:00-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-01",
+    "start": "2026-12-01T20:46:21-08:00",
+    "end": "2026-12-01T21:51:00-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-01/gaza-source-watch-20261201T204451-0800.json",
+    "basis": "Prior authenticated completion to current evidence cutoff; bounded recall of newly discovered earlier reports."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261201-alray-287033-ribat-five-families-relocated",
+      "canonical_source_url": "https://alray.ps/ar/post/287033/%D8%A7%D9%84%D8%A3%D8%B4%D8%BA%D8%A7%D9%84-%D8%AA%D9%86%D9%82%D9%84-5-%D8%B9%D8%A7%D8%A6%D9%84%D8%A7%D8%AA-%D8%A8%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%A8%D9%84%D8%AD-%D8%A5%D9%84%D9%89-%D9%85%D8%AE%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%AC%D8%B1%D9%81",
+      "title": "الأشغال تنقل 5 عائلات بدير البلح إلى مخيم الحرية بعد انهيار جرف",
+      "publisher": "Al-Ray Palestinian News Agency",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": null,
+      "event_date": "2026-12-01",
+      "event_timestamp": null,
+      "location": "Al-Ribat shelter center, Deir al-Balah; Al-Hurriya camp (formerly Netzarim), Gaza Strip",
+      "affected_population_system": "Five displaced families reportedly moved by the Ministry of Public Works and Housing following a fatal embankment collapse at Al-Ribat. Remaining families urged to evacuate. No number of deaths from collapse or total remaining households established.",
+      "exact_supporting_passage": "نقلت وزارة الأشغال العامة والإسكان، اليوم الثلاثاء، خمس عائلات نازحة من مركز الرباط في مدينة دير البلح إلى مخيم الحرية (نتساريم سابقاً)",
+      "source_type": "Local government news outlet reporting attributed ministry action",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-01T20:46:21-08:00",
+          "2026-12-01T21:51:00-08:00"
+        ],
+        "method": "Followed link on Al-Ray fuel warning returned by Arabic search; read full government news report 287033; compared all 45 prior November 30 and December 1 heartbeat finding sets.",
+        "novelty": "Specific completed relocation of five households was not previously logged; distinct from general flood mitigation and risk reports.",
+        "publication_time_caveat": "Displays December 1 11:24, timezone not specified; newly recovered earlier report, not an event occurring in this hour.",
+        "limitations": "Single-source attributed report; no independent confirmation, fatality count or verified relocation outcome."
+      }
+    },
+    {
+      "finding_id": "gaza-20261201-alray-287035-education-ministry-child-qasem-nawfal",
+      "canonical_source_url": "https://alray.ps/ar/post/287035/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A8%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D8%A7%D9%84%D8%B7%D9%81%D9%84-%D9%82%D8%A7%D8%B3%D9%85-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-%D8%A5%D9%84%D9%89-18-%D8%AE%D9%84%D8%A7%D9%84-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1",
+      "title": "التعليم: باستشهاد الطفل قاسم.. حصيلة الأطفال ترتفع إلى 18 خلال نوفمبر",
+      "publisher": "Al-Ray Palestinian News Agency",
+      "source_date": "2026-11-30",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "North of Deir al-Balah, central Gaza Strip",
+      "affected_population_system": "Education Ministry statement dated November 30 reports the death of Qasem Mahmoud Samir Nawfal (14), a displaced ninth-grade student, in a strike on a home's courtyard. The ministry describes him as the eighteenth child killed in November. Exact incident date and overlap with previously logged aggregate casualty figures not established; do not add to counts.",
+      "exact_supporting_passage": "وبحسب المعطيات الواردة في البيان، يُعد الطفل قاسم الضحية الثامن عشر من الأطفال منذ مطلع شهر نوفمبر/تشرين الثاني 2026.",
+      "source_type": "Local government news outlet reporting dated Education Ministry statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-01T20:46:21-08:00",
+          "2026-12-01T21:51:00-08:00"
+        ],
+        "method": "Followed related article link on Arabic Al-Ray fuel report; read full report 287035 and screened all 45 prior heartbeat finding sets.",
+        "novelty": "Named child and ministry-specific monthly tally absent from reviewed findings; not claimed as an additional fatality beyond daily aggregates.",
+        "publication_time_caveat": "Article displays December 1 11:43 without timezone; underlying statement dated November 30; newly recovered earlier reporting.",
+        "limitations": "Original ministry statement not independently retrieved; exact event date, count methodology, and overlap with previously reported deaths unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "November 26 situation report remains latest listed."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "HTTP 502 Bad Gateway."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza release listed."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 December 1 2026 latest casualties injured displacement WAFA",
+      "Gaza December 1 2 2026 hospital fuel services suspended ambulance medical evacuation Rafah PRCS",
+      "Gaza December 1 2 2026 UN humanitarian aid access water food crossings OCHA WFP UNICEF UNRWA",
+      "Gaza December 1 2 2026 MSF ICRC hospital health humanitarian",
+      "Gaza December 1 2 2026 ceasefire negotiations detainees hostages crossings Reuters AP",
+      "غزة 2 ديسمبر 2026 1 ديسمبر 2026 إصابات شهداء المستشفيات الوقود معبر رفح",
+      "Gaza after:2026-11-30 before:2026-12-03 December 2 December 1 latest casualties displacement site:english.wafa.ps",
+      "Gaza after:2026-11-30 before:2026-12-03 medical evacuation fuel hospitals ambulance funding suspension December 2",
+      "Gaza after:2026-11-30 before:2026-12-03 aid crossings water food UN humanitarian briefing displacement",
+      "Gaza after:2026-11-30 before:2026-12-03 ceasefire detainees negotiations Reuters AP Al Jazeera Anadolu",
+      "Gaza after:2026-11-30 before:2026-12-03 MSF ICRC PRCS UNICEF healthcare access",
+      "غزة بعد 1 ديسمبر 2026 2 ديسمبر 2026 نزوح انهيار وقود شهداء إصابات معبر رفح after:2026-11-30 before:2026-12-03"
+    ],
+    "duplicate_review": "Retrieved and parsed all 24 November 30 and 21 December 1 preceding heartbeat files in bounded batches, screened findings and relevant exclusions. No production deduplication claimed.",
+    "exclusions": [
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-despite-deal-send-foreign-peacekeepers-2026-12-01/",
+        "reason": "Five-fatality revision already logged December 1 09:44; peacekeeper plan already logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177484",
+        "reason": "Emergency fuel warning previously logged; no confirmation of implemented shutdown or funding extension."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/germany-fund-treatment-sick-injured-gaza-children-source-says-2026-12-01/",
+        "reason": "European pledge already logged; no new actual evacuation established."
+      },
+      {
+        "url": "https://alray.ps/ar/post/287018/",
+        "reason": "Rehabilitated Al-Hurriya health center reopening already logged November 30 10:44."
+      },
+      {
+        "url": "https://alray.ps/ar/post/287029/",
+        "reason": "Advocacy appeal, no new operational change."
+      },
+      {
+        "url": "https://alray.ps/ar/post/287031/",
+        "reason": "Municipal flood-risk warning and appeal, no verified new flooding or service change; incremental site-risk estimate not established against prior reporting."
+      },
+      {
+        "url": "https://alray.ps/ar/post/287020/",
+        "reason": "Generic secondhand WHO warning previously excluded."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "HTTP 502",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Search indexing returns stale documents despite date constraints; dated article text used.",
+      "No new confirmation of healthcare fuel funding, actual service suspensions or additional medical evacuations.",
+      "Both positive findings are newly recovered earlier reports, not confirmed events within the observation hour."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

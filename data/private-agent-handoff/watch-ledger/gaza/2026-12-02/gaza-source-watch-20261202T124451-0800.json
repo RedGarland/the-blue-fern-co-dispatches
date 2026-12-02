@@ -1,0 +1,157 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T124451-0800",
+  "scheduled_for": "2026-12-02T12:44:51-08:00",
+  "started_at": "2026-12-02T12:44:17-08:00",
+  "completed_at": "2026-12-02T12:45:19-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T11:51:23-08:00",
+    "end": "2026-12-02T12:45:19-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T114451-0800.json",
+    "basis": "Prior heartbeat completion through current evidence cutoff; newly recovered nonduplicate reporting eligible."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation",
+      "title": "Gaza storm updates: 20,000 tents flooded, 2,000 buildings at collapse risk",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": null,
+      "event_date": "2026-12-02",
+      "event_timestamp": null,
+      "classification": "follow-up",
+      "confidence": "medium",
+      "finding_id": "gaza-20261202-al-aqsa-martyrs-maximum-emergency-plan",
+      "location": "Al-Aqsa Martyrs Hospital, Deir al-Balah, Gaza Strip",
+      "affected_population_system": "Hospital spokesperson Dr Khalil al-Daqran told Al Jazeera that the facility had activated its maximum emergency plan following the fuel supply interruption. This is facility-specific implementation, distinct from previously logged general ministry restrictions, Al-Shifa, Nasser and PMRS mobile clinics. Specific cuts, duration and patients affected are unknown.",
+      "exact_supporting_passage": "the facility had begun its maximum emergency plan",
+      "source_type": "Established reporting; named hospital spokesperson interview",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-02T11:51:23-08:00",
+          "2026-12-02T12:45:19-08:00"
+        ],
+        "method": "Targeted search for December 2 evening live reporting; canonical liveblog title and date verified; indexed article body available on alternate host.",
+        "indexed_source_url": "https://aljazeeranews-3fuh52rgrl.edgeone.app/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation",
+        "novelty": "No Al-Aqsa-specific activation in 36 prior heartbeat finding sets.",
+        "limitations": "Canonical page no longer exposes individual entries in retrieved text; alternate host direct open failed but indexed body available. No individual entry time or primary hospital statement retrieved; newly recovered, not established as occurring in the observation hour."
+      }
+    },
+    {
+      "canonical_source_url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation",
+      "title": "Gaza storm updates: 20,000 tents flooded, 2,000 buildings at collapse risk",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": null,
+      "event_date": "2026-12-02",
+      "event_timestamp": null,
+      "classification": "follow-up",
+      "confidence": "medium",
+      "finding_id": "gaza-20261202-who-chief-fuel-funding-confirmation",
+      "location": "Gaza Strip",
+      "affected_population_system": "Al Jazeera quotes WHO Director-General Tedros Adhanom Ghebreyesus warning that restricted fuel and energy access is exacerbated by funding shortages, threatening intensive care, life support and maternal services. This adds a named WHO leadership statement to previously attributed ministry warnings; not proof that all facilities have stopped operating or that financing has been restored.",
+      "exact_supporting_passage": "life support, intensive care and maternal health services are at risk of shutting down",
+      "source_type": "Established reporting quoting named WHO official's public statement; primary post not independently retrieved",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-02T11:51:23-08:00",
+          "2026-12-02T12:45:19-08:00"
+        ],
+        "method": "Same indexed liveblog, separate entry quoting WHO chief; canonical title/date verified.",
+        "indexed_source_url": "https://aljazeeranews-3fuh52rgrl.edgeone.app/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation",
+        "novelty": "Named WHO leadership acknowledgment not in 36 prior finding sets.",
+        "limitations": "Individual entry time and original WHO statement URL unknown; statement is a warning, not confirmation of actual shutdown. No claim of new funding."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26, 2026."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "URL inaccessible; persistent."
+      },
+      {
+        "source": "WHO official domain search",
+        "url": "https://www.who.int/",
+        "status": "ACCESSIBLE",
+        "result": "No current dated Gaza release retrieved; WHO Health Cluster page accessible in search."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 latest evening hospital fuel Nasser medical evacuation ambulance",
+      "Gaza December 2 2026 latest evening casualties civilians WAFA strikes",
+      "Gaza December 2 2026 UN humanitarian briefing aid water food crossing displacement",
+      "Gaza December 2 2026 Reuters AP ceasefire negotiations detainees hostages latest",
+      "Gaza December 2 2026 UNRWA UNICEF WFP ICRC MSF flooding shelter aid",
+      "غزة 2 ديسمبر 2026 مساء وقود مستشفيات معابر شهداء مساعدات",
+      "Gaza December 2 2026 UN daily press briefing fuel floods humanitarian aid",
+      "Gaza December 2 2026 latest evening live updates Al Jazeera WAFA wounded hospital fuel",
+      "غزة 2 ديسمبر 2026 مساء عاجل مستشفيات الوقود قصف النازحين",
+      "Gaza December 2 2026 humanitarian reliefweb UNRWA Oxfam IOM water shelter medical",
+      "Gaza December 2 2026 crossings evacuation fuel aid delivered Gaza latest",
+      "Gaza December 2 2026 ceasefire detainees hostage military civilian Reuters AP latest"
+    ],
+    "duplicate_review": "36 preceding December 1–2 heartbeat files successfully read in three batches of 12; finding sets screened. Initial oversized call failed and was recovered. Production ledger not directly reread.",
+    "exclusions": [
+      {
+        "url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/",
+        "reason": "Previously logged shelter and flooding figures."
+      },
+      {
+        "url": "https://english.ahram.org.eg/NewsContentP/58/584952/War-on-Gaza/Egypt-dispatches-th-Gaza-aid-convoy-with-food-and-.aspx",
+        "reason": "Previously logged 325th convoy."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/01/21-patients-evacuated-from-gaza-via-rafah-crossing-41-return-from-egypt",
+        "reason": "Previously logged evacuation and return movement."
+      },
+      {
+        "url": "https://doctorswithoutborders-apac.org/en/news/gaza-israels-obstruction-aid-exposes-people-illness-death-amid-another-harsh-winter",
+        "reason": "December 1 statement overlaps previous MSF reporting and funding warning; direct open unavailable."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation",
+        "reason": "Previously logged Nasser shutdown and flooding; building-collapse location/count may overlap prior report, excluded pending distinct incident verification."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Inaccessible, persistent.",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Al Jazeera liveblog alternate host and MSF APAC",
+        "error": "Direct opens failed; indexed text returned. Canonical Al Jazeera page accessible but individual entries not rendered.",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No newly verified fuel funding resolution, distinct casualty increment, crossing or evacuation change, or detention/hostage/negotiation change. No inference of absence of events.",
+      "Individual liveblog entries have unverified timestamps; newly recovered findings, not necessarily newly occurring within the hour."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

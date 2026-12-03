@@ -1,0 +1,102 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T004451-0800",
+  "scheduled_for": "2026-12-03T00:44:51-08:00",
+  "started_at": "2026-12-03T00:40:01-08:00",
+  "completed_at": "2026-12-03T00:41:01-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-02T23:44:57-08:00",
+    "end": "2026-12-03T00:41:01-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T234451-0800.json",
+    "basis": "Prior verified evidence cutoff through current evidence cutoff; earlier distinct missed developments eligible."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26; homepage social excerpts older."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Regional situation reports inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "WHO-specific search and situation page returned older material; no current dated fuel or evacuation update."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 December 2 civilian killed injured strikes displacement",
+      "Gaza December 2 2026 hospitals fuel ambulance medical evacuation health ministry",
+      "Gaza December 2 2026 aid access crossings Rafah Kerem Shalom",
+      "Gaza December 2 2026 UN humanitarian water food flooding shelter",
+      "Gaza December 2 2026 ceasefire negotiations detainees hostages Reuters AP",
+      "site:unicef.org Gaza December 2026 humanitarian update",
+      "Gaza December 3 2026 December 2 Palestine WAFA killed hospital fuel",
+      "Gaza December 2 2026 UN OCHA UNRWA aid humanitarian briefing",
+      "Gaza December 2 2026 PRCS MSF hospitals emergency fuel",
+      "Gaza December 2 2026 WFP water food aid access",
+      "Gaza December 2 2026 Al Jazeera Anadolu civilian attacks crossing",
+      "غزة 3 ديسمبر 2026 شهداء مستشفيات الوقود معبر رفح 3 كانون الأول"
+    ],
+    "duplicate_review": "Directly read previous 23:44 heartbeat and December 2 01:44, 07:44, 11:44 and 16:44 records. Previous records document wider duplicate screening. Full historical and production ledger not independently reread.",
+    "exclusions": [
+      {
+        "url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/",
+        "reason": "Published December 2 13:41 UTC; directly matched 07:44 finding and prior flooding, building risk and shelter figures."
+      },
+      {
+        "url": "https://www.dropsitenews.com/p/winter-floods-gaza-trump-baaja-ice-surveillance",
+        "reason": "December 2 recap repeats documented tent flooding, building collapse, Nasser service disruption and hospital emergency fuel rationing."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-situation-update-and-humanitarian-response",
+        "reason": "November 27 report; retrospective storm impacts already reviewed."
+      },
+      {
+        "url": "https://www.wfp.org/stories/hunger-gaza-aid-delivers-fragile-gains-families-remain-crisis",
+        "reason": "July 23 report, stale."
+      },
+      {
+        "url": "https://www.nad.ps/ar/violations-reports/%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A%D8%A9-%D9%83%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D9%88%D9%84-02-2026",
+        "reason": "December 2 retrospective; casualty figures overlap previously logged health ministry intake and no new crossing change established."
+      },
+      {
+        "url": "https://royanews.tv/news/401981",
+        "reason": "December 1 report; earlier casualty and fuel warnings."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional situation reports inaccessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Results predominantly stale or duplicative; no newly verified hospital fuel funding, functioning-capacity change, medical evacuation, crossing or ceasefire change.",
+      "December 1 and full December 2 ledgers and primary production ledger not independently screened.",
+      "Completed_at is evidence cutoff before persistence. Run began before nominal scheduled timestamp, as indicated by supplied runtime clock."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

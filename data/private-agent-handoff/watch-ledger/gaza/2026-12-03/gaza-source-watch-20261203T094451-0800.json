@@ -1,0 +1,175 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T094451-0800",
+  "scheduled_for": "2026-12-03T09:44:51-08:00",
+  "started_at": "2026-12-03T09:42:41-08:00",
+  "completed_at": "2026-12-03T09:44:31-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T08:44:59-08:00",
+    "end": "2026-12-03T09:44:31-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T084451-0800.json",
+    "basis": "Prior verified evidence cutoff through current evidence cutoff; distinct earlier newly recovered disclosures and primary-source corrections eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261203-erc-326th-convoy-1982-tonnes",
+      "canonical_source_url": "https://english.ahram.org.eg/News/585019.aspx",
+      "title": "Egypt sends 1,982 tonnes of aid to Gaza as rains flood displacement camps",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": "2026-12-03",
+      "event_timestamp": null,
+      "location": "Egypt; Gaza-bound aid pipeline",
+      "affected_population_system": "Egyptian Red Crescent reported dispatch of convoy 326 with approximately 1,982 tonnes of food, medical supplies, fuel and winter relief; additional tents and winter clothing. Distinct dispatch from convoys 324 and 325. No confirmation of crossing, receipt, distribution or restoration of hospital fuel funding.",
+      "exact_supporting_passage": "dispatched its 326th aid convoy to Gaza early Thursday, carrying about 1,982 tonnes of food, medical supplies, fuel, and winter relief",
+      "source_type": "Established Egyptian news reporting an attributed Egyptian Red Crescent statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T08:44:59-08:00",
+          "2026-12-03T09:44:31-08:00"
+        ],
+        "method": "Targeted aid search and full dated Ahram article review; compared prior ledger entries.",
+        "novelty": "New numbered shipment subsequent to previously logged convoys 324 and 325.",
+        "limitations": "Original ERC statement not independently retrieved; no exact publication time or crossing confirmation. Newly recovered disclosure, not asserted to have occurred during observation hour."
+      }
+    },
+    {
+      "finding_id": "gaza-20261203-isf-commander-deployment-agreements",
+      "canonical_source_url": "https://apnews.com/article/mideast-israel-iran-saudi-yemen-december-3-2026-be41149543a64bbe6f48dde616505b0d",
+      "title": "US general says 500 troops could deploy to Gaza within 60 days",
+      "publisher": "Associated Press",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": "2026-12-03",
+      "event_timestamp": null,
+      "location": "Gaza Strip; briefing in Kiryat Gat, Israel",
+      "affected_population_system": "Ceasefire implementation and prospective international stabilization force. Commander announced agreements with Morocco, Kosovo and Albania and possible initial deployment of roughly 500 personnel within 60 days. This is a diplomatic and implementation milestone, not confirmed deployment or improvement in civilian protection or access.",
+      "exact_supporting_passage": "Maj. Gen. Jasper Jeffers said agreements with Morocco, Kosovo and Albania marked major progress in implementing President Donald Trump’s 20-point peace plan",
+      "source_type": "Established wire reporting from a named commander's press briefing; corroborated by Anadolu",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T08:44:59-08:00",
+          "2026-12-03T09:44:31-08:00"
+        ],
+        "method": "Targeted ceasefire and stabilization-force searches; full AP and Anadolu reports reviewed.",
+        "corroborating_url": "https://www.aa.com.tr/en/middle-east/gaza-stabilization-force-aims-to-deploy-up-to-500-troops-within-60-days-commander/4146798",
+        "novelty": "December 3 briefing, three formal agreements, prospective timeline not present in reviewed December 2–3 heartbeat findings.",
+        "limitations": "No deployment, protection improvement, new crossing arrangement or withdrawal verified. Exact publication and briefing times unknown; newly recovered disclosure."
+      }
+    },
+    {
+      "finding_id": "gaza-20261203-moh-primary-casualty-intake-clarification",
+      "canonical_source_url": "https://t.me/MOHMediaGaza/7786",
+      "title": "December 3 hospital casualty intake statistical report (Gaza Health Ministry)",
+      "publisher": "Palestinian Ministry of Health – Gaza",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Primary ministry report clarifies preceding 24-hour intake as one person who died of injuries and one rainwater drowning, identifying the deceased five-year-old child. No new injury count is listed; cumulative conflict injury count unchanged. Prior 04:44 heartbeat described two fatalities and one injured person; this primary source does not support the injury assertion or treating both deaths as conflict fatalities. This is a clarification of overlapping records, not additional casualties.",
+      "exact_supporting_passage": "▪️التقرير الاحصائي لإجمالي ما وصل إلى مستشفيات قطاع غزة خلال الـ24 ساعة الماضية:\n1 شهيد متاثر بجراحه\n1 غريق مياه امطار.",
+      "source_type": "Primary official ministry media-office bulletin, directly retrieved from public channel archive",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T08:44:59-08:00",
+          "2026-12-03T09:44:31-08:00"
+        ],
+        "method": "Opened ministry public channel following targeted medical transport search; matched dated bulletin to permanent message URL.",
+        "retrieved_url": "https://t.me/s/MOHMediaGaza",
+        "novelty": "Primary-source clarification of previously recorded hospital intake and drowning; no new casualty incident claimed.",
+        "limitations": "Direct permanent post renders widget only; full dated text retrieved from channel archive. Exact posting timezone unknown. No independent verification of individual casualty circumstances."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated Gaza update verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Persistent inaccessible regional situation report page."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 today casualties Khan Younis Gaza humanitarian",
+      "Gaza December 3 2026 hospitals ambulance fuel evacuation health ministry",
+      "Gaza December 3 2026 aid crossing food water displaced flood UN UNICEF",
+      "Gaza December 3 2026 ceasefire negotiations detainees hostages Rafah Reuters AP",
+      "Gaza December 3 2026 health ministry توقف النقل الطبي الطواقم الوقود غزة 3 ديسمبر 2026",
+      "Gaza December 3 2026 Jasper Jeffers stabilization force Morocco Kosovo Albania 500 troops",
+      "غزة \"توقف خدمات النقل الطبي\" \"ديسمبر\" 2026",
+      "Gaza December 3 2026 humanitarian update UN news Oxfam aid transport",
+      "غزة 3 ديسمبر 2026 مساعدات معبر إصابة شهيد اليوم",
+      "Gaza December 3 2026 \"medical transport\" fuel suspended ministry",
+      "Gaza December 3 2026 \"transport\" fuel staff hospitals WAFA",
+      "Gaza December 3 2026 UN relief health fuel transport aid latest"
+    ],
+    "duplicate_review": "All 33 prior December 2–3 heartbeat files directly retrieved and finding lists inspected in two batches plus prior-hour record. First batch hit call cap after 16 reads; remaining 17 retrieved separately. Earlier historical and production ledgers not screened.",
+    "exclusions": [
+      {
+        "url": "https://t.me/MOHMediaGaza/7788",
+        "reason": "Primary confirmation of already recorded central ambulance generator shutdown; no new shutdown. Prior confidence can be strengthened but no duplicate finding."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=iFCLEeMikx8",
+        "reason": "Al Jazeera Arabic description reports suspension of medical/staff transport; original corresponding dated statement and scope not established, so withheld as a separate finding."
+      },
+      {
+        "url": "https://www.cctvplus.com/news/20261203/8511088.shtml",
+        "reason": "Previously recorded emergency rationing plan."
+      },
+      {
+        "url": "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs",
+        "reason": "Previously recorded storm developments and contextual analysis."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional situation report page inaccessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Search results frequently stale; no newly verified resolution of health fuel financing, completed medical evacuation or crossing changes.",
+      "The first GitHub read batch reached per-call cap; remainder successfully retrieved.",
+      "Completed_at denotes evidence cutoff before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T014451-0800",
+  "scheduled_for": "2026-12-03T01:44:51-08:00",
+  "started_at": "2026-12-03T01:49:42-08:00",
+  "completed_at": "2026-12-03T01:51:42.684-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T00:41:01-08:00",
+    "end": "2026-12-03T01:51:42.684-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T004451-0800.json",
+    "basis": "Prior verified evidence cutoff through current evidence cutoff; earlier distinct missed developments eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261201-palestinian-cabinet-50000-permanent-disabilities",
+      "canonical_source_url": "https://aa.com.tr/en/middle-east/50-000-palestinians-suffer-permanent-disabilities-in-gaza-amid-israeli-blockade/4146453",
+      "title": "50,000 Palestinians suffer permanent disabilities in Gaza amid Israeli blockade",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": "2026-12-01",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "People injured in Gaza requiring long-term rehabilitation and assistive devices. Anadolu attributes to the Palestinian Cabinet an estimate of around 50,000 injured people living with permanent disabilities, most children. This is a reported cumulative estimate, not newly injured people or a change in facility functioning.",
+      "exact_supporting_passage": "around 50,000 people injured in Gaza were living with permanent disabilities, most of them children.",
+      "source_type": "Established wire reporting attributing figures to Palestinian Cabinet statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T00:41:01-08:00",
+          "2026-12-03T01:51:42.684-08:00"
+        ],
+        "method": "Targeted date-specific searches; opened full dated Anadolu report; searched for primary corroboration without locating it; checked prior watch records.",
+        "novelty": "Distinct newly recovered estimate not found in all 24 December 2 records, December 3 00:44 record, or nine December 1 records (11:44–19:44).",
+        "timing": "Article dated December 3 without clock time; Tuesday Cabinet statement corresponds to December 1. New to this reviewed ledger, not necessarily published or occurring within hourly window.",
+        "limitations": "Original Cabinet statement not independently retrieved; definition, methodology, age distribution and comparison with earlier estimates unverified. Other article figures are older; not treated as current changes. No assertion that rehabilitation capacity fell newly in this hour. Production and remaining December 1 records not independently screened."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26; homepage social excerpts older."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "Regional site inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Search returned older dated material; no current dated fuel or evacuation update."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 December 2 latest killed injured civilian strikes displacement",
+      "Gaza December 3 2026 hospitals fuel ambulance medical evacuation health ministry",
+      "Gaza December 3 2026 aid access crossings Rafah Kerem Shalom",
+      "Gaza December 3 2026 UN humanitarian water food flooding shelter infrastructure",
+      "Gaza December 3 2026 ceasefire negotiations detainees hostages Reuters AP",
+      "Gaza December 2 3 2026 UNICEF UNRWA humanitarian update aid",
+      "Gaza December 3 2026 WAFA health ministry permanent disabilities rehabilitation 50000",
+      "غزة 3 ديسمبر 2026 وزارة الصحة شهداء معابر تأهيل إعاقة",
+      "Gaza December 3 2026 Palestine Red Crescent MSF hospital fuel operations",
+      "Gaza December 3 2026 UN WFP humanitarian aid water crossing update",
+      "Gaza December 3 2026 latest news site:english.wafa.ps",
+      "Gaza December 3 2026 military civilian impact latest site:aa.com.tr"
+    ],
+    "duplicate_review": "Directly inspected all 24 December 2 hourly heartbeat records, December 3 00:44 and nine December 1 records (11:44–19:44). No matching disability estimate. Full historical and production ledger not independently reread.",
+    "exclusions": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+        "reason": "Previously logged flooding, Nasser service disruption, PMRS restrictions and disease risks; no newly established disease increment."
+      },
+      {
+        "url": "https://en.abna24.com/news/1896873/Gaza-hospitals-face-imminent-fuel-shortage-as-deliveries-set",
+        "reason": "Repeats prior fuel warnings."
+      },
+      {
+        "url": "https://newscord.org/article/trump-meets-peace-council-officials-israel-approves-pilot-international-stabiliz--Story_20261201_6b06f0a6",
+        "reason": "Aggregation of older reporting, no independently established new civilian impact or ceasefire change."
+      },
+      {
+        "url": "https://www.unicef.org/press-releases/food-security-and-child-nutrition-crises-persist-gaza-despite-fragile-gains-due",
+        "reason": "July 23 report; stale."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional site inaccessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Search results predominantly stale or duplicative; no newly verified healthcare fuel funding, medical evacuation, crossing or ceasefire changes.",
+      "Cabinet statement not independently retrieved; publication time unknown.",
+      "Full historical and production ledgers not independently screened.",
+      "Completed_at is evidence cutoff immediately before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

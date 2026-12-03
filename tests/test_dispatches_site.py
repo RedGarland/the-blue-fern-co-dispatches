@@ -1243,6 +1243,82 @@ def add_gaza_site_edition(
     archive.write_text(archive.read_text(encoding="utf-8") + f"\n{edition_date}\n", encoding="utf-8")
 
 
+def test_gaza_aggregate_render_preserves_verified_archive_row_and_indent(tmp_path, monkeypatch):
+    site_root = tmp_path / "site"
+    edition_date = "2026-09-05"
+    (site_root / "gaza").mkdir(parents=True)
+    (site_root / "gaza" / "archive.html").write_text("bootstrap\n", encoding="utf-8")
+    add_gaza_site_edition(
+        site_root,
+        edition_date,
+        title="New Gaza briefing",
+        summary="A newly published Gaza briefing.",
+    )
+    dispatch = DispatchConfig(
+        slug="gaza",
+        name="Dispatches From Gaza",
+        edition_date=edition_date,
+        tagline="Daily briefing",
+        logo="gaza-logo.png",
+        sources=[],
+        stories=[],
+        detail_artifacts=[],
+    )
+    pages_repo = tmp_path / "bluefern-dispatches-pages"
+    gaza = pages_repo / "gaza"
+    gaza.mkdir(parents=True)
+    incumbent = '      <li class="archive-row archive-row--daily incumbent"><p class="edition-date">2026-09-04</p>incumbent wording</li>'
+    archive = f'''<!doctype html>
+<html><head><title>Archive</title></head><body>
+  <section class="archive-latest" aria-label="Latest archive entry"><p class="edition-date">2026-09-04</p></section>
+  <p><a href="/gaza/audio/index.html">Audio</a></p>
+  <section class="archive-month"><h2>September 2026</h2>
+    <ul class="edition-list archive-list">
+{incumbent}
+    </ul>
+  </section>
+</body></html>
+'''
+    index = '''<!doctype html>
+<html><head><title>Gaza</title></head><body>
+  <article class="gaza-latest-card"><p class="edition-date">2026-09-04</p><h3>Incumbent</h3><p class="topic-badge topic-badge--gaza">Gaza</p><a class="briefing-card-cta" href="/gaza/editions/2026-09-04/">Read</a></article>
+  <ul class="edition-list gaza-readable-list">
+    <li class="briefing-row"><a href="/gaza/editions/2026-09-04/"><p class="edition-date">2026-09-04</p>incumbent wording</a></li>
+  </ul>
+</body></html>
+'''
+    rss = '''<?xml version="1.0"?><rss><channel>
+  <description>Gaza briefings</description>
+  <item><title>Old</title><link>https://thebluefernco.com/gaza/editions/2026-09-04/</link><guid>https://thebluefernco.com/gaza/editions/2026-09-04/</guid><description>old</description></item>
+</channel></rss>
+'''
+    (gaza / "archive.html").write_text(archive, encoding="utf-8")
+    (gaza / "index.html").write_text(index, encoding="utf-8")
+    (gaza / "rss.xml").write_text(rss, encoding="utf-8")
+
+    import bluefern_dispatches.gaza_public_history_reconciliation as reconciliation
+
+    monkeypatch.setattr(reconciliation, "aggregate_history_proof", lambda *args, **kwargs: None)
+    wrote = []
+    assert generator._gaza_aggregate_render_from_pages_history(
+        site_root,
+        dispatch,
+        edition_date,
+        pages_repo,
+        dry_run=False,
+        wrote=wrote,
+    ) is True
+
+    rendered_archive = (site_root / "gaza" / "archive.html").read_text(encoding="utf-8")
+    assert incumbent in rendered_archive
+    assert "archive-record--briefing" in rendered_archive
+    assert rendered_archive.index(edition_date) < rendered_archive.index("2026-09-04")
+    assert "\n      \n" not in rendered_archive
+    rendered_rss = (site_root / "gaza" / "rss.xml").read_text(encoding="utf-8")
+    assert "\n  <item><title>Old</title>" in rendered_rss
+    assert "\n  \n" not in rendered_rss
+
+
 def add_gaza_no_update_status(site_root: Path, edition_date: str, source_count: int = 5) -> None:
     status_dir = site_root / "gaza" / "status" / "no-updates"
     status_dir.mkdir(parents=True, exist_ok=True)

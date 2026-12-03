@@ -259,11 +259,13 @@ def test_aggregate_history_tampering_is_rejected(public_active, surface, mutatio
 
 def test_aggregate_transform_failure_occurs_before_any_aggregate_write(public_active, monkeypatch):
     pages, site, dispatch = aggregate_context(public_active)
-    # Ensure the generator invokes its existing layout transform in this fixture.
-    p = pages / 'gaza/archive.html'
-    p.write_text(p.read_text().replace('<html>', '<html><head></head>'))
-    commit(pages)
-    monkeypatch.setattr(generator, 'apply_gaza_archive_layout', lambda text: text.replace('Fictional narrowed headline', 'Unapproved old framing'))
+    original_insert = generator._gaza_insert_date_ordered_list_item
+
+    def corrupt_retained_row(document, list_open, new_row, edition_date):
+        rendered = original_insert(document, list_open, new_row, edition_date)
+        return rendered.replace('Fictional narrowed headline', 'Unapproved old framing', 1)
+
+    monkeypatch.setattr(generator, '_gaza_insert_date_ordered_list_item', corrupt_retained_row)
     with pytest.raises(reader.CorrectedManifestError, match='projection'):
         generator._gaza_aggregate_render_from_pages_history(site, dispatch, '2026-10-28', pages, dry_run=False, wrote=[])
     assert not any((site / 'gaza' / name).exists() for name in ('index.html', 'archive.html', 'rss.xml'))

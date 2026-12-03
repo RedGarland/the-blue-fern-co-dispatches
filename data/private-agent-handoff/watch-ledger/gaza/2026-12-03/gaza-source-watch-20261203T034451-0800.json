@@ -1,0 +1,127 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T034451-0800",
+  "scheduled_for": "2026-12-03T03:44:51-08:00",
+  "started_at": "2026-12-03T03:46:12-08:00",
+  "completed_at": "2026-12-03T03:47:37-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T02:47:17.460-08:00",
+    "end": "2026-12-03T03:47:37-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T024451-0800.json",
+    "basis": "Previous verified evidence cutoff to current cutoff; distinct earlier missed developments eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261202-unrwa-70-staff-dismissals-security-disclosure",
+      "canonical_source_url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
+      "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
+      "publisher": "The Guardian",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": "2026-12-02T13:30:00+01:00",
+      "event_date": "2026-06-11",
+      "event_timestamp": null,
+      "location": "Gaza Strip; Khan Younis",
+      "affected_population_system": "UNRWA workforce and humanitarian service continuity; acting commissioner general Christian Saunders disclosed that 70 staff were dismissed on security grounds rather than substantiated Hamas affiliation. Dismissal notices dated June 11; current protest by former staff in Khan Younis. No quantified change in service capacity established.",
+      "exact_supporting_passage": "They got separated [contract terminated with a severance payment] for safety and security reasons",
+      "source_type": "Established reporting based on direct interview with UNRWA acting commissioner general, staff interviews and dismissal correspondence",
+      "classification": "new",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T02:47:17.460-08:00",
+          "2026-12-03T03:47:37-08:00"
+        ],
+        "method": "Targeted humanitarian operations searches returned Guardian interview; article body and dates inspected; all 27 preceding December 2–3 watch records directly inspected for findings and relevant notes.",
+        "corroborating_urls": [],
+        "timing": "First published December 2 13:30 CET (04:30 PST), updated December 3 09:59 CET (00:59 PST), both before current observation window. Newly recovered disclosure concerning June dismissals, not a new dismissal today. Current protest start date unknown.",
+        "limitations": "UNRWA chief's explanation is attributed; alleged Israeli targeting list not independently verified. Israeli military reiterated its position that it acts against personnel involved in terrorism. No verified new operational capacity figure. Production ledger not checked."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26; no newer report retrieved."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Regional page inaccessible; recurring failure."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly verified update in targeted search; October HeRAMS material is stale."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 killed injured strike WAFA today",
+      "Gaza December 3 2026 hospital fuel ambulance evacuation health ministry",
+      "Gaza December 3 2026 aid crossings food water UN WFP UNICEF",
+      "Gaza December 3 2026 displaced flooding shelter infrastructure",
+      "Gaza December 3 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "غزة 3 ديسمبر 2026 مستشفى وقود شهداء معابر",
+      "Gaza December 3 2026 latest news Palestinian killed Thursday morning Gaza Strip",
+      "Gaza December 3 2026 PRCS MSF ICRC UNRWA medical humanitarian operations",
+      "Gaza December 3 2026 site:english.wafa.ps",
+      "Gaza December 3 2026 site:aa.com.tr/en/middle-east Gaza",
+      "Gaza December 3 2026 site:aljazeera.com/news Gaza",
+      "غزة الخميس 3 ديسمبر 2026 قصف إصابات مستشفيات الدفاع المدني"
+    ],
+    "duplicate_review": "Directly inspected all 24 December 2 and 3 preceding December 3 watch records; no matching 70 staff dismissal disclosure. Production and earlier historical ledger not independently screened.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177534",
+        "reason": "Already logged casualty intake."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+        "reason": "Storm damage, hospital flooding and PMRS 15 mobile clinic reductions already logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177538",
+        "reason": "OIC appeal previously screened, no verified delivery or funding change."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177545",
+        "reason": "General advocacy warning without distinct documented operational development."
+      },
+      {
+        "url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/",
+        "reason": "Previously logged shelter and flooding reports."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional situation reports inaccessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No newly verified changes in hospital fuel funding, medical evacuation, crossings or ceasefire arrangements.",
+      "Guardian disclosure is a bounded recall of older events, not evidence of a new dismissal or immediate service shutdown.",
+      "Complete historical and production ledgers not independently screened.",
+      "Completed_at denotes evidence cutoff immediately before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

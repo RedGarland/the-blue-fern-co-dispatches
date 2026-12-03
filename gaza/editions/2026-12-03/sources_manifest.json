@@ -1,0 +1,59 @@
+[
+  {
+    "source_record_id": "manual-aljazeera-20261203-gaza-flood-response",
+    "source_id": "manual-aljazeera-20261203-gaza-flood-response",
+    "title": "Gaza emergency committee reports a child drowned amid flooding",
+    "url": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen",
+    "canonical_url": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen",
+    "canonical_url_attempted": false,
+    "canonicalization_status": "not_wrapper",
+    "wrapper_url": null,
+    "publisher": "Al Jazeera",
+    "published_at": "2026-12-03",
+    "event_date": null,
+    "event_date_precision": "unknown",
+    "event_date_basis": null,
+    "location": null,
+    "modified_at": null,
+    "retrieved_at": "2026-12-03T19:11:36Z",
+    "retrieved_local_date": "2026-12-03",
+    "post_edition_date_source": false,
+    "summary_or_snippet": "Al Jazeera reported on December 3 that Gaza's Winter Emergency Committee said a five-year-old boy drowned in an agricultural pond in al-Qarara, north of Khan Younis, amid heavy rain. The committee's initial assessment reported flooding damage at 67 displacement sites, affecting 4,902 families. The drowning and the assessment are part of the same storm already reported in the December 2 edition; the assessment was newly reported on December 3. The figures are attributed to the committee and not independently verified.",
+    "source_type": "manual",
+    "region_scope": "Gaza",
+    "category_hint": "humanitarian",
+    "reliability_tier": "reported-public-source",
+    "provider_id": "manual-supplement",
+    "attribution_mode": "reported_public_source",
+    "claim_status": "reported_public_source",
+    "traceability_note": "Traceable to the listed public URL, title, publisher, and published_at retained in this manual source record.",
+    "dispatch_slug": "gaza",
+    "edition_date": "2026-12-03",
+    "used_in_story_ids": [
+      "gaza-story-2026-12-03-001"
+    ],
+    "claim_ids": [],
+    "story_selection_excluded_reason": null,
+    "candidate_score": 44,
+    "candidate_score_breakdown": {
+      "humanitarian_impact": 12,
+      "aid_access": 0,
+      "ceasefire_diplomacy": 0,
+      "civilian_harm": 0,
+      "displacement": 0,
+      "health_infrastructure": 0,
+      "accountability_legal": 0,
+      "source_reliability": 14,
+      "date_confidence": 18
+    },
+    "ranking_reasons": [
+      "humanitarian_impact",
+      "source_reliability",
+      "date_confidence"
+    ],
+    "relevance_band": "core",
+    "dedupe_key": "gaza|al jazeera|gaza emergency committee reports a child drowned amid flooding|humanitarian|2026-12-03",
+    "title_fingerprint": "gaza emergency committee reports a child drowned amid flooding",
+    "claim_fingerprint": "gaza|al jazeera|gaza emergency committee reports a child drowned amid flooding|humanitarian|2026-12-03"
+  }
+]

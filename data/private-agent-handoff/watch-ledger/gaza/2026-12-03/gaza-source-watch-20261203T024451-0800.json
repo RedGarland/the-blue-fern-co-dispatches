@@ -1,0 +1,166 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T024451-0800",
+  "scheduled_for": "2026-12-03T02:44:51-08:00",
+  "started_at": "2026-12-03T02:45:25-08:00",
+  "completed_at": "2026-12-03T02:47:17.460-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T01:51:42.684-08:00",
+    "end": "2026-12-03T02:47:17.460-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T014451-0800.json",
+    "basis": "Previous verified evidence cutoff through current evidence cutoff; earlier distinct missed developments eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261202-al-qarara-displaced-child-drowning",
+      "canonical_source_url": "https://www.dailysabah.com/world/mid-east/child-dead-4900-families-affected-by-gaza-winter-storm-havoc/amp",
+      "title": "Child dead, 4,900 families affected by Gaza winter storm havoc",
+      "publisher": "Daily Sabah with Agencies",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": "2026-12-02",
+      "event_timestamp": null,
+      "location": "Al-Qarara, north of Khan Younis, southern Gaza Strip",
+      "affected_population_system": "A five-year-old displaced child drowned in an agricultural pond; winter storm and unsafe water infrastructure exposure among displaced children. Committee assessment as of Wednesday evening.",
+      "exact_supporting_passage": "drowned in a pool of agricultural water in al-Qarara, north of Khan Younis in southern Gaza.",
+      "source_type": "Established reporting citing Gaza Winter Emergency Committee",
+      "classification": "new",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T01:51:42.684-08:00",
+          "2026-12-03T02:47:17.460-08:00"
+        ],
+        "method": "Date-specific storm/civilian impact searches; corroborated through Al Jazeera, Daily Sabah and local reporting from Safa and Roya; reviewed full prior-day and current-day watch findings.",
+        "corroborating_urls": [
+          "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen",
+          "https://en.royanews.tv/news/76783",
+          "https://safa.ps/post/425364"
+        ],
+        "timing": "Event Wednesday evening December 2, newly recovered in this watch, not necessarily occurring in the hourly window. Daily Sabah displayed 10:46 am Dec 3 without verified timezone.",
+        "limitations": "Original committee statement not independently retrieved as a standalone document; no claim of direct military causation; production ledger not checked."
+      }
+    },
+    {
+      "finding_id": "gaza-20261202-winter-committee-4902-families-67-sites",
+      "canonical_source_url": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen",
+      "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": "2026-12-02",
+      "event_timestamp": null,
+      "location": "Gaza Strip, 67 displacement sites and camps",
+      "affected_population_system": "Gaza Winter Emergency Committee reported flood damage affecting 4,902 families, 4,575 inside shelter sites and 327 outside. Distinct preliminary assessment, not additive to the previously reported 20,000 damaged tents. Committee also reported 1,489 Civil Defence distress reports and interventions begun on 275; these are not additive to the separately reported 3,100 appeals and 558 responses.",
+      "exact_supporting_passage": "A total of 67 sites and camps for displaced people have been damaged due to water accumulation and flooding, affecting 4,902 families",
+      "source_type": "Established reporting attributing preliminary figures to Gaza Winter Emergency Committee",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T01:51:42.684-08:00",
+          "2026-12-03T02:47:17.460-08:00"
+        ],
+        "method": "Opened dated Al Jazeera and Daily Sabah reporting; additional query for committee figures returned Shehab report attributing same assessment to Gaza Ministry of Social Development and official Government Media Office channel excerpt. Screened prior watch ledger.",
+        "corroborating_urls": [
+          "https://www.dailysabah.com/world/mid-east/child-dead-4900-families-affected-by-gaza-winter-storm-havoc/amp",
+          "https://shehabnews.net/en/post?id=171507&slug=gaza-social-development-ministry-4902-families-affected-in-67-sheltering-centers-and-displacement-sites-by-cold-front"
+        ],
+        "timing": "Assessment relates to December 2, reported December 3 by Al Jazeera; precise publication time unknown.",
+        "limitations": "Preliminary figures; scope and overlap with older storm totals are not fully established. Separate Civil Defence figures may overlap other appeals. No verified primary standalone statement or production deduplication."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26; targeted official search yielded older material."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Regional page inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/",
+        "status": "ACCESSIBLE",
+        "result": "WHO-specific search returned homepage and older material; no current verified update."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 latest civilian casualties strikes displaced WAFA",
+      "Gaza December 3 2026 hospitals fuel ambulance medical evacuation PRCS MSF",
+      "Gaza December 3 2026 aid crossings Rafah Kerem Shalom COGAT",
+      "Gaza December 3 2026 UN humanitarian food water shelter sewage infrastructure",
+      "Gaza December 3 2026 ceasefire negotiations detention hostages Reuters AP",
+      "Gaza December 3 2026 UNICEF UNRWA WFP ICRC operational updates",
+      "Gaza December 3 2026 child drowned water pool Khan Younis civil defense",
+      "Gaza after:2026-12-02 civilian casualties hospital humanitarian Gaza December 3",
+      "غزة 3 ديسمبر 2026 شهداء مستشفيات الوقود غرق طفل معبر رفح",
+      "Gaza \"4,902\" \"67\" winter emergency committee December 3 2026 official",
+      "Gaza December 3 2026 site:english.wafa.ps Gaza attacks hospitals aid",
+      "site:savethechildren.net Gaza December 1 2026 children flooding meningitis 200000"
+    ],
+    "duplicate_review": "All 24 December 2 records and both preceding December 3 records directly inspected for findings and relevant notes; no match for drowning or 4,902 assessment. Prior 13:44 record confirms 3,100 appeals and 558 responses already logged. December 1 and production ledger not independently screened.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177541",
+        "reason": "Existing storm response appeals 3,100/558, flooding and hospital disruption recorded previously."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177534",
+        "reason": "Daily casualty intake already logged."
+      },
+      {
+        "url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/",
+        "reason": "Previously logged storm and shelter pipeline."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177527",
+        "reason": "Previously reported MSF respiratory morbidity and fuel warning."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen",
+        "reason": "Excluded older Save the Children figures and previously logged collapse, hospital disruption and tent backlog from new findings."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional situation reports inaccessible",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Anadolu",
+        "error": "Candidate article body not accessible; substantive details verified with alternative reporting.",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No newly verified change to healthcare fuel funding, medical evacuation, crossings or ceasefire in returned results.",
+      "Many results stale or duplicative. Exact publication clocks and standalone committee statement unavailable.",
+      "Complete historical and production ledgers not independently screened.",
+      "Completed_at denotes evidence cutoff immediately before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

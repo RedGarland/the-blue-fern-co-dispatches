@@ -1,0 +1,134 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T064451-0800",
+  "scheduled_for": "2026-12-03T06:44:51-08:00",
+  "started_at": "2026-12-03T06:42:04-08:00",
+  "completed_at": "2026-12-03T06:43:27-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T05:45:57-08:00",
+    "end": "2026-12-03T06:43:27-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T054451-0800.json",
+    "basis": "Previous verified evidence cutoff through current evidence cutoff; distinct earlier missed developments eligible. Runtime began before nominal scheduled time."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261201-sheikh-radwan-alternative-repair-approval-delivery-pending",
+      "canonical_source_url": "https://www.timesofisrael.com/floods-hit-gaza-for-fourth-winter-straight-as-solutions-stall-along-with-reconstruction/",
+      "title": "Floods hit Gaza for fourth winter straight as solutions stall, along with reconstruction",
+      "publisher": "The Times of Israel",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": "2026-12-01",
+      "event_timestamp": null,
+      "location": "Sheikh Radwan stormwater basin, Gaza City, Gaza Strip",
+      "affected_population_system": "Flood-prone displaced communities surrounding sewage-contaminated basin; COGAT says an alternative emergency repair package was approved December 1, expected to enter the following week subject to UNICEF decision. The December 3 report says equipment approved November 24 had yet to enter as of early December. UNICEF spokesperson confirms scaling down full rehabilitation to emergency repairs to accelerate implementation; pumping capacity improvement will still take weeks. Approval is not delivery or restored functionality.",
+      "exact_supporting_passage": "This solution was approved on December 1 and is expected to enter next week, subject to UNICEF’s decision",
+      "source_type": "Established reporting with direct UNICEF spokesperson interview and attributed COGAT statement",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T05:45:57-08:00",
+          "2026-12-03T06:43:27-08:00"
+        ],
+        "method": "Date-specific flood/infrastructure search, full article inspection, targeted corroboration search, and review of all 30 preceding December 2–3 heartbeats.",
+        "corroborating_urls": [
+          "https://israel.fm/politics/israel-approves-new-gaza-infrastructure-winterization-aid-projects/",
+          "https://www.reuters.com/business/environment/unicef-says-israel-blocks-gaza-basin-repairs-warns-flood-risk-2026-11-10/"
+        ],
+        "timing": "December 3 article displays 1:11 pm without an explicitly verified timezone. December 1 approval is newly recovered, not an event within the observation hour.",
+        "limitations": "Original COGAT statement not independently retrieved from official site; no shipment arrival, repair completion, restored pumping capacity or affected population count established. Earlier historical and production ledgers not screened."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Recurring regional page inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "WHO-specific search retrieved emergency page; no current update verified."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 latest killed injured Gaza WAFA today",
+      "Gaza December 3 2026 hospital ambulance fuel oxygen evacuation healthcare latest",
+      "Gaza December 3 2026 aid water food flooding displacement UN humanitarian",
+      "Gaza December 3 2026 ceasefire crossings hostages detainees negotiations Reuters AP",
+      "site:english.wafa.ps Gaza December 3, 2026 ambulance hospital killed",
+      "site:aa.com.tr Gaza 03.12.2026 aid hospitals casualties",
+      "Gaza December 3 2026 site:un.org OR site:unrwa.org OR site:msf.org OR site:icrc.org humanitarian",
+      "غزة 3 ديسمبر 2026 اليوم مستشفيات الوقود إصابات معابر",
+      "Gaza December 3 2026 aid fuel medical evacuation UN update today after December 2",
+      "Gaza December 3 2026 Palestinian Red Crescent ambulance hospital flooding water",
+      "Gaza December 3 2026 latest crossings humanitarian detainees ceasefire today",
+      "Gaza Sheikh Radwan basin UNICEF COGAT December 1 2026 alternative equipment approved December 3 2026"
+    ],
+    "duplicate_review": "All 30 preceding December 2–3 heartbeats directly fetched and screened for findings and basin mentions; no matching basin approval/delivery status. Earlier historical and production ledgers not independently screened.",
+    "exclusions": [
+      {
+        "url": "https://www.cbsnews.com/news/israel-gaza-trump-peace-stalls-palestinians-tent-camps-floods/",
+        "reason": "New publication, but shelter and sewage exposure already documented; no new discrete operational change established."
+      },
+      {
+        "url": "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs",
+        "reason": "Previously logged drowning, hospital shutdown, respiratory morbidity and WHO fuel warning."
+      },
+      {
+        "url": "https://www.cctvplus.com/news/20261203/8511088.shtml",
+        "reason": "Previously logged maximum emergency plan."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177526",
+        "reason": "Previously logged building collapse and Nasser flooding."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177541",
+        "reason": "Previously logged rescue response figures."
+      },
+      {
+        "url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/",
+        "reason": "Previously logged storm damage and aid backlog."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional page inaccessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No newly verified medical evacuation, crossing or ceasefire changes, or resolution of healthcare fuel funding.",
+      "Search results frequently stale or duplicative.",
+      "Full historical and production ledger not independently screened.",
+      "Completed_at denotes evidence cutoff before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

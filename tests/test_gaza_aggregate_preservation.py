@@ -19,7 +19,9 @@ OLD_DAILY_SUMMARY = "Historical daily summary that must not be regenerated."
 
 def write(path: Path, text: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(text, encoding="utf-8")
+    # Keep the authoritative fixture bytes LF-normalized on Windows too.
+    with path.open("w", encoding="utf-8", newline="\n") as handle:
+        handle.write(text)
 
 
 def fixture_roots(tmp_path: Path) -> tuple[Path, Path, DispatchConfig]:

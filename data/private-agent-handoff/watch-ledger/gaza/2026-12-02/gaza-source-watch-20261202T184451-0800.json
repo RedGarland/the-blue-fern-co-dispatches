@@ -1,0 +1,110 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T184451-0800",
+  "scheduled_for": "2026-12-02T18:44:51-08:00",
+  "started_at": "2026-12-02T18:43:28-08:00",
+  "completed_at": "2026-12-02T18:44:24-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T17:47:16-08:00",
+    "end": "2026-12-02T18:44:24-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T174451-0800.json",
+    "basis": "Prior authenticated completion cutoff to observed local clock; newly recovered earlier reports considered only if distinct."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report listed November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated Gaza update on overview."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "Regional site inaccessible via web retrieval."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 latest hospital fuel ambulance evacuation health ministry December 3",
+      "Gaza December 2 2026 latest civilians killed injured displacement WAFA Anadolu December 3",
+      "Gaza December 2 2026 UN humanitarian briefing aid water sanitation WFP UNRWA",
+      "Gaza December 2 2026 aid crossing Rafah COGAT medical evacuation December 3",
+      "Gaza December 2 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza December 2 2026 ICRC PRCS MSF emergency healthcare fuel flooding",
+      "Gaza after:2026-12-01 December 2 2026 hospital fuel emergency services",
+      "Gaza after:2026-12-01 December 2 2026 casualties strikes flooding displacement WAFA",
+      "Gaza after:2026-12-01 humanitarian aid water food December 2 2026 UN UNICEF UNRWA",
+      "Gaza after:2026-12-01 December 2 2026 Rafah crossings medical evacuation humanitarian convoy",
+      "Gaza after:2026-12-01 December 2 2026 ceasefire negotiations detainees hostages",
+      "Gaza after:2026-12-01 December 2 2026 ambulance civil defence rescue fuel hospital Palestinian Red Crescent"
+    ],
+    "duplicate_review": "All 18 preceding December 2 heartbeat files retrieved and screened; December 1 and production ledgers not independently reread this execution. December 1 overlap checked against explicit prior exclusions.",
+    "exclusions": [
+      {
+        "url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/",
+        "reason": "Previously recorded shelter flooding and tent approvals; school suspension previously logged at 00:44."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177541",
+        "reason": "Previously recorded rescue shortfall and collapse injuries."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+        "reason": "Previously recorded Nasser department suspension, PMRS mobile clinic disruption and storm."
+      },
+      {
+        "url": "https://en.safa.news/post/11054/Gaza-Health-Ministry-Activates-Highest-Level-Emergency-Plan-as-Fuel-Deliveries-Halt",
+        "reason": "Previously recorded emergency hospital plan."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/01/21-patients-evacuated-from-gaza-via-rafah-crossing-41-return-from-egypt",
+        "reason": "Prior ledger explicitly identifies December 1 evacuation and return movements as already logged."
+      },
+      {
+        "url": "https://www.egyptindependent.com/egyptian-red-crescent-sends-over-2596-tonnes-of-humanitarian-aid-to-gaza/",
+        "reason": "324th convoy and patient group already reviewed."
+      },
+      {
+        "url": "https://www.doctorswithoutborders.org/latest/our-response-israel-gaza-war",
+        "reason": "December 1 winter illness statement previously logged; overview historical metrics not a new operational change."
+      },
+      {
+        "url": "https://news.antiwar.com/2026/12/02/gaza-devastated-by-heavy-rains-as-israel-continues-attacks/",
+        "reason": "Retrospective 48-hour casualty reporting and storm recap; no distinct verified increment beyond prior daily intake."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional site inaccessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "First six searches largely returned stale or irrelevant results; second six recovered current reporting, predominantly duplicates.",
+      "No newly verified healthcare fuel funding resolution, additional hospital capacity change, crossing or ceasefire change in returned results.",
+      "Completion timestamp is evidence cutoff before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

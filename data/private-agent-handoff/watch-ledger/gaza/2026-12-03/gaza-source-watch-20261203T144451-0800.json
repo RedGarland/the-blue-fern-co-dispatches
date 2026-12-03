@@ -1,0 +1,103 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T144451-0800",
+  "scheduled_for": "2026-12-03T14:44:51-08:00",
+  "started_at": "2026-12-03T14:42:28-08:00",
+  "completed_at": "2026-12-03T14:43:41-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T13:45:59-08:00",
+    "end": "2026-12-03T14:43:41-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T134451-0800.json",
+    "basis": "Prior evidence cutoff to current cutoff; earlier distinct newly recovered disclosures eligible."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production remains authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26, no newer report listed."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "Direct retrieval inaccessible; persistent."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "status": "FAILED",
+        "result": "Previously identified December 3 release still inaccessible."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "url": "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza",
+        "status": "FAILED",
+        "result": "Previously identified technical publication still inaccessible."
+      }
+    ],
+    "other_official_checks": [
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE"
+      },
+      {
+        "source": "Gaza Health Ministry official channel",
+        "url": "https://telegram.me/s/MOHMediaGaza",
+        "status": "ACCESSIBLE",
+        "result": "Direct ministry posts confirm previously recorded fuel emergency plan, daily casualty report and ambulance generator shutdown; no distinct update recovered."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 latest casualties shooting displaced flooding aid crossing Gaza December 3",
+      "Gaza December 3 2026 WHO health cluster fuel funding crisis without power hospitals details",
+      "Gaza December 3 2026 UN OCHA humanitarian update water food shelter aid",
+      "Gaza December 3 2026 WAFA casualties Khan Younis Gaza latest evening",
+      "Gaza December 3 2026 medical evacuation Rafah hospital fuel ambulance ministry update",
+      "Gaza December 3 2026 Reuters AP ceasefire negotiations detainees hostages crossing",
+      "Gaza December 3 2026 site:un.org humanitarian spokesperson briefing Gaza December 3",
+      "Gaza December 3 2026 site:unicef.org OR site:wfp.org OR site:icrc.org OR site:unrwa.org Gaza aid health",
+      "غزة 3 ديسمبر 2026 مساء الوقود المستشفيات معبر رفح إصابات",
+      "غزة 3 ديسمبر 2026 أسرى معتقلين معبر مساعدات مياه اليوم",
+      "Gaza December 3 2026 health cluster fuel funding crisis WHO reliefweb hospitals",
+      "Gaza December 3 2026 late news Gaza health fuel aid funding restored hospital shutdown"
+    ],
+    "duplicate_review": "All 38 preceding December 2–3 hourly records fetched and screened by finding ID/title and available details. Initial oversized call stopped at 16 December 2 records; remaining eight retrieved separately. Earlier history and production ledger not screened.",
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "material_new_degradation": false
+      },
+      {
+        "source": "WHO Health Cluster December 3 release and technical document",
+        "material_new_degradation": false
+      }
+    ],
+    "exclusions": [
+      "Repeated casualty reports, Khan Younis shooting, winter flooding, Nasser department suspension, ambulance generator shutdown, fuel rationing and stabilization force plans already logged.",
+      "Al Jazeera December 3 al-Shifa dialysis figures (270 patients, 58 machines) describe capacity context without a verified new change; excluded as not a distinct development.",
+      "Second group of searches returned mostly irrelevant or older results; no usable new primary humanitarian update recovered."
+    ],
+    "limitations": [
+      "WHO technical materials remain inaccessible. No new verified funding restoration, evacuation, crossing, casualty, aid access, detention or negotiation development found within bounded coverage; not proof of absence.",
+      "Earlier history and production ledger not independently screened.",
+      "Completion timestamp reflects evidence cutoff before persistence; execution began before nominal scheduled time."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

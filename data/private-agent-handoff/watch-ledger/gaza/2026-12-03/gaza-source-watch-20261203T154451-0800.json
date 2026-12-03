@@ -1,0 +1,117 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T154451-0800",
+  "scheduled_for": "2026-12-03T15:44:51-08:00",
+  "started_at": "2026-12-03T15:42:01-08:00",
+  "completed_at": "2026-12-03T15:43:27-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T14:43:41-08:00",
+    "end": "2026-12-03T15:43:27-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T144451-0800.json",
+    "basis": "Prior evidence cutoff to current cutoff; earlier distinct newly recovered disclosures eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261203-who-health-cluster-fuel-stock-depletion",
+      "canonical_source_url": "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza",
+      "title": "Fuel: a funding crisis threatening lifesaving care in Gaza",
+      "publisher": "WHO / occupied Palestinian territory Health Cluster",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": "2026-12-03",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Patients and health workers relying on 40 facilities previously receiving WHO-funded fuel (16 hospitals, one field hospital, 20 primary care centres, three community mental health centres). WHO fuel team reports 57,109 litres held on December 3, down 21% in one day; nine facilities including five hospitals had less than one day of fuel, 25 of 40 less than three days. WHO confirms funding-backed allocations stopped December 2, estimates $1.7 million per month required, and conditionally projects 20 facilities without fuel by December 4 and 30 by December 8 if no new deliveries arrive at current consumption. October HeRAMS data show 69% of reporting inpatient beds, 63% of ICU beds and 75% of incubators are in the affected facilities. Separate maintenance assessment: 20 of 47 assessed ministry generators overdue for oil changes; ministry engine oil stocks reported depleted; 8,500 litres/month sector-wide estimated oil need. No evidence that all affected facilities have already closed or that the funding gap has been resolved.",
+      "exact_supporting_passage": "On 3 December, the 40 facilities held 57,109 litres: about 3 days at current allocations. Stocks fell 21% in a single day.",
+      "source_type": "Primary humanitarian agency technical infographic based on WHO fuel team stock data, HeRAMS and Health Cluster sources",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T14:43:41-08:00",
+          "2026-12-03T15:43:27-08:00"
+        ],
+        "method": "WHO official search first, opened formerly inaccessible December 3 release and technical landing page; followed linked PDF and visually verified all three pages.",
+        "pdf_url": "https://healthcluster.who.int/docs/librariesprovider16/meeting-reports/opt-health-cluster-fuel-engineoil-031226.pdf?download=true",
+        "related_release_url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "novelty": "Direct WHO confirmation and new measured December 3 stock depletion and days-of-fuel distribution, not a repeat of earlier ministry warning, emergency rationing, ambulance shutdown or MSF risk warning. Previous two heartbeats could not retrieve the WHO publications.",
+        "limitations": "Publication time unspecified; newly recovered disclosure, not asserted to have occurred this hour. Forecasts conditional on no new deliveries; capacity percentages use October reporting denominator, not current closure counts. PDF footer references 43 facilities in funding flow diagram while stock analysis consistently covers 40; report the stock cohort only. November 25 generator incident not asserted as a new event."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "status": "ACCESSIBLE",
+        "result": "Previously inaccessible release recovered in full."
+      },
+      {
+        "source": "WHO Health Cluster technical document",
+        "url": "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza",
+        "status": "ACCESSIBLE",
+        "result": "Previously inaccessible landing page and linked three-page PDF retrieved and visually checked."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "Persistent regional site retrieval failure."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 latest humanitarian aid casualties displacement Reuters AP WAFA",
+      "Gaza December 3 2026 WHO fuel 40 facilities funding $1.7 million hospitals",
+      "Gaza December 3 2026 UN humanitarian briefing aid flooding UNRWA UNICEF",
+      "Gaza December 3 2026 crossings Rafah medical evacuation aid COGAT",
+      "Gaza December 3 2026 water sanitation pumping station infrastructure Oxfam ICRC",
+      "Gaza December 3 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "غزة 3 ديسمبر 2026 مساء شهيد إصابة قصف مستشفى",
+      "غزة 3 ديسمبر 2026 الوقود المستشفيات منظمة الصحة العالمية",
+      "site:un.org Gaza \"3 December 2026\" humanitarian",
+      "site:unicef.org Gaza \"December 2026\" water shelter aid",
+      "site:msf.org Gaza December 2026 fuel December 3",
+      "غزة 3 ديسمبر 2026 معبر مساعدات أسرى مياه"
+    ],
+    "duplicate_review": "Screened all 39 preceding December 2–3 records; initial oversized retrieval stopped at connector call limit, remaining files recovered separately. Earlier historical and primary production ledgers not independently screened.",
+    "exclusions": [
+      "Anadolu Mahmoud Ashour death from prior injuries matches previously recorded December 3 casualty intake and Khan Younis death; not counted again.",
+      "Egyptian Red Crescent convoy 326, December 3 evacuation group, Oxfam sewage overflow, ministry ambulance shutdown and emergency rationing previously recorded.",
+      "MENA Today purported December 3 Rafah reopening report contains inconsistent weekday and historical context; not independently corroborated, excluded as likely recycled.",
+      "AI-generated crossing status aggregation excluded.",
+      "Reuters displaced family feature repeats known storm effects, no distinct operational development verified."
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Other searches sparse, often stale or duplicative; no verified funding restoration or distinct new crossing, detention, casualty, aid delivery or negotiation change.",
+      "Earlier historical and production ledgers not independently screened.",
+      "Completed_at denotes evidence cutoff immediately before persistence; execution began before nominal scheduled time."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

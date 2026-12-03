@@ -1,0 +1,106 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T174451-0800",
+  "scheduled_for": "2026-12-02T17:44:51-08:00",
+  "started_at": "2026-12-02T17:46:34-08:00",
+  "completed_at": "2026-12-02T17:47:16-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T16:42:23-08:00",
+    "end": "2026-12-02T17:47:16-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T164451-0800.json",
+    "basis": "Previous authenticated completion cutoff to observed local clock; earlier newly recovered reports considered only if distinct."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report listed November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new dated Gaza statement on overview."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/pse/palestine-news/index.html",
+        "status": "FAILED",
+        "result": "Regional news page inaccessible via web retrieval."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 latest hospital fuel ambulance medical evacuation Nasser WHO",
+      "Gaza December 2 2026 civilian casualties strikes displacement WAFA latest",
+      "Gaza December 2 2026 aid crossing Rafah medical evacuation COGAT",
+      "Gaza December 2 2026 UN briefing humanitarian food water sanitation UNRWA WFP",
+      "Gaza December 2 2026 PRCS ICRC MSF hospital fuel rescue",
+      "Gaza December 2 2026 ceasefire negotiations hostages detention Reuters AP",
+      "Gaza after:2026-12-01 hospital fuel services Gaza December 2 2026 newarab health ministry",
+      "Gaza after:2026-12-01 UN spokesperson daily briefing Gaza December 2 2026 humanitarian",
+      "Gaza after:2026-12-01 aid delivery water infrastructure UNICEF UNRWA IOM Gaza December 2",
+      "Gaza after:2026-12-01 Gaza Israeli attacks civilian injuries detention December 2 2026 Anadolu WAFA",
+      "Gaza after:2026-12-01 medical evacuation crossings fuel Gaza Palestinian Red Crescent December 2",
+      "Gaza after:2026-12-01 Gaza ceasefire negotiations military operations civilian impact December 2 2026"
+    ],
+    "duplicate_review": "Fetched all 17 preceding December 2 hourly records (00–16); all plausible current candidates matched existing entries or exclusions. December 1 ledger not independently re-read this execution; previous heartbeat records prior full review. Production ledger not screened.",
+    "exclusions": [
+      {
+        "url": "https://www.newarab.com/news/amid-rain-and-israeli-strikes-gaza-hospitals-fuel-crisis-grows",
+        "reason": "System-wide surgery/oxygen rationing previously logged at 02:44; sewage exposure at 05:44."
+      },
+      {
+        "url": "https://en.safa.news/post/11054/Gaza-Health-Ministry-Activates-Highest-Level-Emergency-Plan-as-Fuel-Deliveries-Halt",
+        "reason": "Same ministry emergency plan; already recorded."
+      },
+      {
+        "url": "https://www.sadanews.ps/en/news/358562.html",
+        "reason": "Same emergency plan and five-to-six-day warning, not a new operational change."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177541",
+        "reason": "Emergency response and renewed flooding previously recorded at 13:44."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+        "reason": "Prior shelter damage and mobile clinic disruption."
+      },
+      {
+        "url": "https://www.egyptindependent.com/egyptian-red-crescent-sends-over-2596-tonnes-of-humanitarian-aid-to-gaza/",
+        "reason": "324th convoy and patient group previously recorded or excluded as duplicate."
+      },
+      {
+        "url": "https://www.dailyfinland.fi/worldwide/52592/Gaza-storm-floods-over-20000-displacement-tents",
+        "reason": "Recycled 20,000-tent estimate."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional news page inaccessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Searches largely returned repetitive, stale or unrelated material; no new qualifying development verified.",
+      "No newly verified fuel funding resolution, medical evacuation, crossing or ceasefire change in returned results.",
+      "Completion timestamp is evidence cutoff immediately before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

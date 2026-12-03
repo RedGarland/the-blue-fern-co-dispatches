@@ -1,0 +1,152 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T074451-0800",
+  "scheduled_for": "2026-12-03T07:44:51-08:00",
+  "started_at": "2026-12-03T07:46:40-08:00",
+  "completed_at": "2026-12-03T07:48:50.609-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T06:43:27-08:00",
+    "end": "2026-12-03T07:48:50.609-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T064451-0800.json",
+    "basis": "Prior verified evidence cutoff through current cutoff; distinct earlier missed developments eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261203-khan-younis-abu-ajina-fatal-shooting",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177558",
+      "title": "Palestinian man killed by Israeli gunfire north of Khan Younis",
+      "publisher": "WAFA",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": "2026-12-03",
+      "event_timestamp": null,
+      "location": "North of Khan Younis, southern Gaza Strip",
+      "affected_population_system": "WAFA citing local sources reports that 38-year-old Ahmed Khalil Abu Ajina, a resident of Beit Lahia, died after Israeli forces shot him in Khan Younis. Civilian status not independently established; no evidence of overlap or non-overlap with earlier hospital intake numbers.",
+      "exact_supporting_passage": "A Palestinian man was killed by Israeli occupation forces' gunfire north of Khan Younis, in the southern Gaza Strip, on Thursday.",
+      "source_type": "Palestinian official news agency reporting local sources",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T06:43:27-08:00",
+          "2026-12-03T07:48:50.609-08:00"
+        ],
+        "method": "WAFA targeted search and linked latest-news article opened; all 31 preceding December 2–3 watch records reviewed for finding identifiers and relevant duplicate terms.",
+        "timing": "WAFA displays December 3 05:28 PM without explicit timezone; if Palestine local time, 07:28 PT. Exact event time unknown.",
+        "limitations": "Single attributed report; civilian status and casualty-intake overlap unknown. Distinct reported mechanism from previously logged death from earlier strike injuries. Production ledger not checked."
+      }
+    },
+    {
+      "finding_id": "gaza-20261202-al-bassa-wastewater-pumping-station-overflow",
+      "canonical_source_url": "https://www.oxfamamerica.org/press/days-after-oxfam-warning-gaza-floods-see-raw-sewage-engulf-tents-and-threaten-water-supplies/",
+      "title": "Days after Oxfam warning, Gaza floods see raw sewage engulf tents and threaten water supplies",
+      "publisher": "Oxfam",
+      "source_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "publication_timestamp": null,
+      "event_date": "2026-12-02",
+      "event_timestamp": null,
+      "location": "Al-Bassa wastewater pumping station and surrounding tents, Gaza Strip",
+      "affected_population_system": "Oxfam reports receiving confirmation from Coastal Municipalities Water Utility (CMWU) that wastewater overflow from the named pumping station reached nearby tents. Specific confirmed infrastructure failure and exposure site, not an additional count or a new hour of flooding.",
+      "exact_supporting_passage": "sewage overflow has already occurred from the Al-Bassa wastewater pumping station, reaching the surrounding area and nearby tents.",
+      "source_type": "Primary humanitarian organization statement reporting direct confirmation from local water utility",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T06:43:27-08:00",
+          "2026-12-03T07:48:50.609-08:00"
+        ],
+        "method": "Targeted flood/infrastructure search; opened original Oxfam statement and inspected notes to editors; compared prior Oxfam-related finding and all 31 December 2–3 heartbeat finding identifiers and relevant terms.",
+        "timing": "Oxfam statement dated December 2, says confirmation received that morning; precise timing unknown. Newly recovered site-specific confirmation, not new flooding in this hour.",
+        "limitations": "General sewage exposure already logged December 2; only new named infrastructure detail retained. No verified population count, measured contamination, illness or restoration status. Underlying utility statement not separately retrieved; production ledger not checked."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26, no new report verified."
+      },
+      {
+        "source": "WHO global and Health Cluster",
+        "url": "https://healthcluster.who.int/countries-and-regions/occupied-palestinian-territory",
+        "status": "ACCESSIBLE",
+        "result": "WHO-specific search returned older materials; no current update verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Persistent regional page accessibility failure."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 casualties strikes displaced today WAFA",
+      "Gaza December 3 2026 hospital fuel ambulance evacuation medical",
+      "Gaza December 3 2026 humanitarian aid crossings food water UNICEF UNRWA WFP",
+      "Gaza December 3 2026 flooding sewage shelter infrastructure",
+      "Gaza December 3 2026 ceasefire negotiations detainees hostages Reuters AP",
+      "غزة 3 ديسمبر 2026 اليوم شهيد إصابات وقود مستشفيات مساعدات",
+      "Gaza December 3 2026 site:english.wafa.ps Gaza today",
+      "Gaza December 3 2026 site:aa.com.tr Gaza aid health casualties",
+      "Gaza December 3 2026 site:un.org Gaza aid humanitarian briefing",
+      "Gaza December 3 2026 site:icrc.org OR site:msf.org OR site:reliefweb.int Gaza",
+      "Gaza December 3 2026 site:aljazeera.com OR site:reuters.com OR site:apnews.com Gaza today",
+      "Gaza December 3 2026 Rafah crossing evacuation prisoners hostage ceasefire latest"
+    ],
+    "duplicate_review": "All 24 December 2 and seven December 3 preceding hourly heartbeat files directly fetched. Finding identifiers and targeted duplicate terms reviewed; previous Oxfam finding inspected in full. Earlier historical and production ledgers not independently screened.",
+    "exclusions": [
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/oxygen-production-halts-at-central-ambulance-station-due-to-fuel-shortage-gaza-health-ministry-says/4146953",
+        "reason": "Previously logged central ambulance oxygen shutdown; Anadolu describes refrigeration failure as a risk rather than confirmed spoilage. No new shutdown."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+        "reason": "Previously logged PMRS mobile clinic service reductions, Nasser flooding and storm harm."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177554",
+        "reason": "Specific body release decisions concern West Bank residents; general Gaza unidentified bodies statement lacks new discrete Gaza change."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177537",
+        "reason": "West Bank detention, outside Gaza scope."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177545",
+        "reason": "General advocacy without discrete new development."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional page inaccessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No new verified fuel funding resolution, medical evacuation, crossing or ceasefire changes.",
+      "Search results predominantly older or duplicative; primary confirmation of named shooting unavailable.",
+      "Earlier historical and production ledger not checked.",
+      "Completed_at denotes evidence cutoff before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

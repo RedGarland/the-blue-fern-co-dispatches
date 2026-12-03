@@ -1,0 +1,132 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T164451-0800",
+  "scheduled_for": "2026-12-02T16:44:51-08:00",
+  "started_at": "2026-12-02T16:40:55-08:00",
+  "completed_at": "2026-12-02T16:42:23-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T15:45:58-08:00",
+    "end": "2026-12-02T16:42:23-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T154451-0800.json",
+    "basis": "Previous authenticated cutoff to current observed clock; scheduled run began early; newly recovered primary reporting may precede the observation interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261201-unicef-75-incubators-10-nicu-sites",
+      "canonical_source_url": "https://www.unicef.org/sop/stories/how-unicef-helping-children-gaza-strip-survive-winter",
+      "title": "How UNICEF is helping children in the Gaza Strip survive the winter",
+      "publisher": "UNICEF State of Palestine",
+      "source_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip; 10 NICU sites including Al-Quds Hospital",
+      "affected_population_or_system": "Newborns requiring neonatal intensive care; neonatal equipment capacity",
+      "affected_population_system": "Newborns requiring neonatal intensive care; neonatal equipment capacity",
+      "summary": "UNICEF reports recent delivery of 75 incubators to 10 neonatal intensive care sites. Actual installation, functioning capacity, facility-level allocation and delivery dates are unverified; not evidence of resolved fuel shortage.",
+      "supporting_passage": "75 new incubators were recently delivered to 10 Neonatal Intensive Care Unit (NICU) sites",
+      "source_type": "primary humanitarian agency operational report",
+      "classification": "new",
+      "confidence": "high",
+      "discovery_context": {
+        "method": "bounded supplementary recall; second batch query targeting UNRWA UNICEF MSF winter water and hospital conditions; primary page opened",
+        "first_observed_at": "2026-12-02T16:41:55-08:00",
+        "prior_ledger_screen": "40 preceding Dec 1–2 heartbeat findings and notes checked; no matching incubator delivery or source in inspected notes; production ledger not checked",
+        "timing": "December 1 publication; earlier newly recovered report, not a newly occurring event this hour."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Homepage lists November 26 as latest humanitarian situation report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "Regional site inaccessible via web retrieval."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Overview accessible; no new dated Gaza statement retrieved."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 latest fuel hospitals emergency ambulance Nasser WHO",
+      "Gaza December 2 2026 casualties displacement Israeli strikes civilians WAFA",
+      "Gaza December 2 2026 aid crossings medical evacuation Rafah COGAT",
+      "Gaza December 2 2026 UN humanitarian briefing OCHA UNRWA UNICEF WFP water food",
+      "Gaza December 2 2026 PRCS ICRC hospital ambulance fuel MSF",
+      "Gaza December 2 2026 ceasefire talks hostages detention Reuters AP",
+      "Gaza December 2 2026 after:2026-12-01 fuel hospital evacuation ambulance Gaza latest site:aljazeera.com",
+      "Gaza December 2 2026 after:2026-12-01 aid flood casualties site:english.wafa.ps",
+      "Gaza December 2 2026 after:2026-12-01 humanitarian UN briefing Gaza fuel shelters",
+      "Gaza December 2 2026 after:2026-12-01 Gaza crossing aid medical evacuation Palestinian Red Crescent",
+      "Gaza December 2 2026 after:2026-12-01 Gaza ceasefire detention negotiations military civilian",
+      "Gaza December 2 2026 after:2026-12-01 Gaza winter water sanitation hospital UNRWA UNICEF MSF"
+    ],
+    "duplicate_review": "All 40 existing December 1–2 heartbeats read for findings; targeted check of coverage notes for UNICEF incubator and winter report references. Initial connector per-call limit interrupted batch after 16 results; remaining 24 fetched in subsequent batches. No missing records. Production ledger not separately reread.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177534",
+        "reason": "Daily casualty intake previously logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177524",
+        "reason": "20,000 flooded tents previously logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177526",
+        "reason": "Building collapse and Nasser flooding previously logged."
+      },
+      {
+        "url": "https://www.msf.org/israeli-aid-obstruction-exposes-people-illness-gaza-enters-another-harsh-winter",
+        "reason": "December 1 MSF statement previously covered; October respiratory figures retrospective and fuel warning not new."
+      },
+      {
+        "url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/",
+        "reason": "Previously logged shelter approval and storm information."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/01/21-patients-evacuated-from-gaza-via-rafah-crossing-41-return-from-egypt",
+        "reason": "Previously logged medical evacuations."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+        "reason": "Previously logged PMRS reductions, shelter damage and disease risks."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional landing inaccessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Newly recovered UNICEF report published December 1; exact delivery date and operating status unknown.",
+      "No newly verified fuel funding resolution, additional medical evacuation, crossing change, or new casualty or ceasefire development in returned results.",
+      "Searches yielded mostly repetitive or stale items; bounded recall cannot establish absence of developments.",
+      "Completion timestamp is evidence cutoff immediately before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

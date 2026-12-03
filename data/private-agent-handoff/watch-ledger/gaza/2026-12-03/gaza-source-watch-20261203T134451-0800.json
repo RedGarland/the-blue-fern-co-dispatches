@@ -1,0 +1,91 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T134451-0800",
+  "scheduled_for": "2026-12-03T13:44:51-08:00",
+  "started_at": "2026-12-03T13:44:30-08:00",
+  "completed_at": "2026-12-03T13:45:59-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T12:46:35-08:00",
+    "end": "2026-12-03T13:45:59-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T124451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff; older newly recovered evidence eligible."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26; targeted OCHA search produced older material."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Regional situation reports inaccessible; persistent."
+      },
+      {
+        "source": "WHO global and Health Cluster",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "PARTIAL",
+        "result": "Official-domain search surfaced two December 3 Health Cluster publications; direct retrieval of both failed. Indexed news excerpt establishes an urgent funding appeal but not a new operational change."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 latest hospital fuel ambulance medical evacuation health cluster",
+      "Gaza December 3 2026 latest civilian killed displaced flooding shelter WAFA",
+      "Gaza December 3 2026 UN humanitarian aid access water food crossing latest",
+      "Gaza December 3 2026 ceasefire hostage detention negotiations Reuters AP",
+      "Gaza December 3 2026 UNICEF UNRWA WFP ICRC humanitarian update",
+      "Gaza December 3 2026 fuel Health Cluster funding hospitals December 3",
+      "Gaza December 3 2026 latest aid health crossings water humanitarian UN briefing December 3",
+      "Gaza December 3 2026 Palestinian killed injured latest evening Gaza WAFA December 3",
+      "Gaza December 3 2026 detention released prisoners Rafah crossing latest",
+      "Gaza December 3 2026 fuel Health Cluster Gaza funding crisis 2026 hospitals WHO",
+      "Gaza اليوم 3 ديسمبر 2026 غزة الوقود المستشفيات معبر رفح مساء",
+      "Gaza December 3 2026 health cluster fuel funding appeal WHO hospital diesel cost"
+    ],
+    "duplicate_review": "All 37 preceding December 2–3 hourly heartbeat files retrieved and screened; oversized batch calls failed but were recovered using smaller batches. Earlier history and production ledger not directly screened.",
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Direct URL inaccessible.",
+        "material_new_degradation": false
+      },
+      {
+        "source": "WHO Health Cluster technical document",
+        "url": "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza",
+        "error": "December 3 technical document landing page surfaced in index, direct retrieval inaccessible; technical content not examined.",
+        "material_new_degradation": true
+      },
+      {
+        "source": "WHO Health Cluster news release",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "error": "December 3 indexed release confirms urgent support appeal, direct retrieval inaccessible; full details unverified.",
+        "material_new_degradation": true
+      }
+    ],
+    "exclusions": [
+      "Previously recorded flooding, hospital emergency plans, ambulance oxygen shutdown, medical transport disruption, MSF respiratory/fuel warnings, casualties, stabilization-force plans and tent delivery gaps. WHO Health Cluster appeal is a related primary-source lead but no distinct operational change or funding commitment is established by the indexed excerpt. Older search results excluded."
+    ],
+    "limitations": [
+      "No newly verified fuel funding resolution, crossing change, distinct additional medical evacuation, civilian casualty development or detention/hostage/negotiation change within bounded results. No inference of absence of events.",
+      "Full text of two current WHO Health Cluster releases unavailable, materially limiting priority healthcare coverage. Publication times not verified.",
+      "Evidence cutoff before persistence."
+    ],
+    "material_failure_or_new_degradation": true,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

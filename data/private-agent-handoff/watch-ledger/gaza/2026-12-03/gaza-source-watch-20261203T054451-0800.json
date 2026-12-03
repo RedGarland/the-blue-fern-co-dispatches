@@ -1,0 +1,143 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T054451-0800",
+  "scheduled_for": "2026-12-03T05:44:51-08:00",
+  "started_at": "2026-12-03T05:45:03-08:00",
+  "completed_at": "2026-12-03T05:45:57-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T04:46:35-08:00",
+    "end": "2026-12-03T05:45:57-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T044451-0800.json",
+    "basis": "Previous verified evidence cutoff through current evidence cutoff; newly recovered earlier developments eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261203-central-ambulance-generator-oxygen-shutdown",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177555",
+      "title": "Main generator at Gaza Central Ambulance Station shuts down due to fuel shortage",
+      "publisher": "WAFA",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": "2026-12-03",
+      "event_timestamp": null,
+      "location": "Central Ambulance Station, Gaza City, Gaza Strip",
+      "affected_population_system": "Medical sources report diesel shortage stopped the main generator, central oxygen production and cylinder refilling, and refrigeration of temperature-sensitive medicines, serums and vaccines. Actual spoilage, number of patients affected and restoration time unknown. This is a reported operational shutdown, distinct from prior fuel exhaustion warnings and rationing.",
+      "exact_supporting_passage": "the station's central oxygen plant, which has also ceased producing oxygen and refilling cylinders for patients.",
+      "source_type": "Palestinian official news agency reporting a medical-source statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T04:46:35-08:00",
+          "2026-12-03T05:45:57-08:00"
+        ],
+        "method": "Targeted WAFA date search; opened full article and inspected preceding seven heartbeats for duplicates.",
+        "corroborating_urls": [],
+        "timing": "Article displays December 3 at 15:17 without verified timezone; if Palestine local time, equivalent to 05:17 Pacific. Exact shutdown clock unknown.",
+        "limitations": "Underlying medical statement not independently retrieved; independent confirmation absent; no evidence that all ambulances stopped or supplies already spoiled."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26; date-targeted search returned no newer verified report."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Search returned accessible global emergency page; no December 3 update verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Recurring regional page access failure."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 latest civilian killed wounded WAFA strike humanitarian",
+      "Gaza December 3 2026 hospital fuel ambulance medical evacuation health ministry",
+      "Gaza December 3 2026 UN humanitarian aid crossings water food WFP UNICEF",
+      "Gaza December 3 2026 ceasefire negotiations detainees hostages Rafah",
+      "غزة الخميس 3 ديسمبر 2026 قصف إصابات مستشفيات وقود",
+      "Gaza December 3 2026 UNRWA MSF ICRC PRCS displacement flooding",
+      "Gaza December 3 2026 latest news today Palestinian humanitarian hospitals fuel flooding",
+      "Gaza December 3 2026 WAFA Palestinian civilians injured today",
+      "Gaza December 3 2026 aid access hospital medical evacuation crossings news",
+      "site:english.wafa.ps/Pages/Details/ Gaza \"December 3, 2026\"",
+      "غزة \"3 ديسمبر 2026\" اليوم شهيد مصاب مساعدات معابر",
+      "Gaza \"December 3, 2026\" aid shelter hospital Palestinian latest"
+    ],
+    "duplicate_review": "Directly inspected seven preceding heartbeat records (Dec 2 22:44–23:44 and Dec 3 00:44–04:44), including prior exclusion and finding notes. No match for Central Ambulance Station shutdown. Complete historical and production ledgers not independently screened.",
+    "exclusions": [
+      {
+        "url": "https://www.cctvplus.com/news/20261203/8511088.shtml",
+        "reason": "Repeats December 2 fuel emergency plan and capacity reductions already recorded."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177541",
+        "reason": "Prior storm rescue capacity assessment and flooding already logged."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+        "reason": "Prior storm and mobile clinic restrictions already logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177527",
+        "reason": "Prior MSF respiratory morbidity and fuel warning."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177534",
+        "reason": "Previously logged casualty intake."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177552",
+        "reason": "Previously logged drowning."
+      },
+      {
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/03/five-year-old-drowns-and-22500-tents-damaged-in-gaza-floods/",
+        "reason": "Prior drowning and revised tent damage count already logged."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/battered-tent-gaza-father-struggles-shelter-family-winter-rains-2026-12-03/",
+        "reason": "Personal account of already documented storm and shelter crisis; publication 11:15 UTC before current observation window."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177545",
+        "reason": "General advocacy warning, no discrete new operational change."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional page inaccessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No newly verified medical evacuation, crossing or ceasefire changes, or resolution of healthcare fuel funding.",
+      "Many search returns were stale or duplicative.",
+      "Complete historical and production ledgers not independently reviewed.",
+      "Completed_at denotes evidence cutoff before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T114451-0800",
+  "scheduled_for": "2026-12-03T11:44:51-08:00",
+  "started_at": "2026-12-03T11:41:10-08:00",
+  "completed_at": "2026-12-03T11:43:54.723-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T10:43:23-08:00",
+    "end": "2026-12-03T11:43:54.723-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T104451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff; newly recovered earlier reporting eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261203-pmrs-seven-health-points-storm-damage",
+      "canonical_source_url": "https://www.fatehgaza.com/ar/post/78140/%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D8%B5%D8%AD%D9%8A%D8%A9-%D8%AA%D9%84%D9%88%D8%AD-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF-%D8%AA%D9%87%D8%AF%D8%AF-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D9%88%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D9%85%D9%82%D9%84%D9%82-%D9%81%D9%8A-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D9%8A%D8%A7",
+      "title": "كارثة صحية تلوح في غزة.. أزمة الوقود تهدد المستشفيات وارتفاع مقلق في إصابات السحايا",
+      "publisher": "Fateh Media",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Dr Bassam Zaqout, identified as Gaza medical relief director, reportedly said at least seven health units, points and centers were damaged by the recent storm and some mobile clinics were disrupted by muddy flooded roads, preventing teams from reaching patients including older people and people with disabilities. He also reported over 500 meningitis cases, roughly three times usual levels, without a specified reporting period or case definition. Not a claim of 500 new cases this hour or a verified outbreak count. The seven affected health points are not necessarily all closed and may overlap other logged facility damage.",
+      "exact_supporting_passage": "تضرر سبع وحدات ونقاط ومراكز صحية على الأقل",
+      "source_type": "Politically affiliated Palestinian media report attributing statements to a named medical relief director; primary statement not retrieved",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T10:43:23-08:00",
+          "2026-12-03T11:43:54.723-08:00"
+        ],
+        "method": "Arabic targeted search; full dated article retrieved; OCHA and WHO first; recent heartbeat finding review",
+        "novelty": "Specific seven-point storm damage estimate and weather-related mobile clinic access disruption distinct from earlier PMRS fuel-related reductions; meningitis figure context only, not an independently verified new incidence count.",
+        "limitations": "Single politically affiliated secondary source; no independent corroboration, facility list, damage severity, restoration timing, meningitis period or case definition. Production should verify before use."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Official search returned global emergency page; no newly dated Gaza update verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Regional situation reports inaccessible."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 latest humanitarian aid UN UNICEF UNRWA OCHA",
+      "Gaza December 3 2026 hospital fuel ambulance evacuation medical health ministry",
+      "Gaza December 3 2026 casualties displacement WAFA Khan Younis",
+      "Gaza December 3 2026 food water sanitation flooding WFP ICRC",
+      "Gaza December 3 2026 Rafah crossings aid trucks detention hostages",
+      "Gaza December 3 2026 ceasefire negotiations military civilian Reuters AP",
+      "غزة 3 ديسمبر 2026 شهيد إصابة قصف مستشفى وقود مساعدات اليوم",
+      "غزة 3 ديسمبر 2026 معبر رفح مياه صرف صحي نزوح مساعدات",
+      "Gaza latest December 3 2026 after:2026-12-02 before:2026-12-04",
+      "site:english.wafa.ps Gaza December 3 2026 after:2026-12-02",
+      "site:un.org Gaza December 3 2026 humanitarian briefing after:2026-12-02",
+      "Gaza December 3 2026 health fuel crossings humanitarian after:2026-12-02"
+    ],
+    "duplicate_review": "All 35 preceding December 2–3 heartbeat finding lists directly retrieved, after initial oversized batch was split. Earlier historical and production records not independently screened.",
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional situation reports inaccessible; recurring failure."
+      },
+      {
+        "source": "Search batch",
+        "error": "First six additional targeted searches yielded no visible results; remaining batch supplied sparse usable results; direct WAFA index and linked articles checked."
+      }
+    ],
+    "exclusions": [
+      "Previously logged drowning, collapse injuries, ambulance oxygen shutdown, casualty totals, flooding and evacuation cohort; old WHO rehabilitation data re-reported December 3; generic Geneva briefing without new operational change; West Bank-specific release decisions."
+    ],
+    "limitations": [
+      "No new verified fuel financing resolution, crossing or ceasefire change found within bounded coverage.",
+      "Evidence cutoff before persistence; started before nominal scheduled timestamp.",
+      "Single attributed source for retained finding; no primary confirmation."
+    ],
+    "material_failure_or_new_degradation": true,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

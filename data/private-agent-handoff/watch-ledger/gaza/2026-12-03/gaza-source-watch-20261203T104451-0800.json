@@ -1,0 +1,134 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T104451-0800",
+  "scheduled_for": "2026-12-03T10:44:51-08:00",
+  "started_at": "2026-12-03T10:41:58-08:00",
+  "completed_at": "2026-12-03T10:43:23-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T09:44:31-08:00",
+    "end": "2026-12-03T10:43:23-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T094451-0800.json",
+    "basis": "Prior heartbeat evidence cutoff to current cutoff; newly recovered earlier disclosures eligible, not represented as events occurring in this hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261203-moh-medical-staff-transport-suspension",
+      "canonical_source_url": "https://www.shorouknews.com/news/view.aspx?cdate=03122026&id=7c015d8d-70e0-48f1-8602-4856b49f7379",
+      "title": "غزة: توقف خدمات النقل الطبي جراء نفاد الوقود وتحذير من شلل صحي",
+      "publisher": "Al-Shorouk",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": "2026-12-03",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Gaza Health Ministry reportedly announced suspension of medical transport and transport of medical and administrative staff to and from hospitals and primary care centers because ambulances and contracted transport firms lack operating fuel. Ministry says thousands of staff cannot reach workplaces and interfacility patient transfers are disrupted. No exact affected count, restoration timing or independent confirmation of universal cessation. Distinct from the central ambulance station generator and oxygen shutdown.",
+      "exact_supporting_passage": "التوقف التام لخدمات النقل الطبي ونقل الطواقم الطبية والإدارية من وإلى المستشفيات ومراكز الرعاية الأولية",
+      "source_type": "Established Egyptian newspaper reporting attributed ministry statement via Shehab; corroborated by Palestinian Masdar News reporting the same statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T09:44:31-08:00",
+          "2026-12-03T10:43:23-08:00"
+        ],
+        "method": "Arabic targeted search; full Al-Shorouk and Masdar reports retrieved; ministry public archive checked.",
+        "corroborating_url": "https://msdrnews.com/132378/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D9%88%D9%82%D9%81-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A",
+        "novelty": "Prior 09:44 record explicitly withheld this separate development for insufficient evidence; dated attributed written reporting now supports inclusion.",
+        "limitations": "Original ministry statement not found in retrieved archive; reports may share underlying statement. Publication time displayed as 16:28, timezone not explicitly stated; not asserted to have occurred during the observation hour."
+      }
+    },
+    {
+      "finding_id": "gaza-20261203-rafah-20-patients-24-companions",
+      "canonical_source_url": "https://snd.ps/post/172210/20-%D9%85%D8%B1%D9%8A%D8%B6%D8%A7-%D9%8A%D8%BA%D8%A7%D8%AF%D8%B1%D9%88%D9%86-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9-%D9%84%D9%84%D8%B9%D9%84%D8%A7%D8%AC",
+      "title": "20 مريضا يغادرون قطاع غزة للعلاج",
+      "publisher": "Sanad News Agency",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": "2026-12-03",
+      "event_timestamp": null,
+      "location": "Rafah crossing, Gaza–Egypt",
+      "affected_population_system": "Sanad reports 20 patients and 24 companions departed Gaza via Rafah for treatment abroad, citing the Crossings and Borders Authority; authority statement describes travel toward the crossing to complete procedures. Al-Shorouk separately reports Egyptian Red Crescent received its 109th patient group at Rafah and assisted recovered returnees on December 3, without a matching headcount. Exact cohort linkage, completed crossing of all 44, and treatment arrival not independently verified.",
+      "exact_supporting_passage": "غادر 44 مسافرًا قطاع غزة، صباح اليوم الخميس، عبر معبر رفح البري جنوبي القطاع، بينهم 20 مريضًا و24 مرافقًا لهم",
+      "source_type": "Palestinian news agency reporting attributed crossings authority statement; Egyptian established newspaper reporting Red Crescent reception",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T09:44:31-08:00",
+          "2026-12-03T10:43:23-08:00"
+        ],
+        "method": "Two targeted Arabic/English Rafah evacuation searches and full reports; related Egyptian report followed from Al-Shorouk.",
+        "corroborating_url": "https://www.shorouknews.com/news/view.aspx?cdate=03122026&id=74b78b85-a4d9-44ad-8d91-513b47b634e4",
+        "novelty": "December 3 specific medical departure cohort absent from 34 previous December 2–3 heartbeat findings.",
+        "limitations": "Neither primary authority nor Red Crescent statement independently obtained. Sanad displays 10:48 without explicit timezone; earlier event newly recovered. Egyptian reports elsewhere give inconsistent batch numbers; do not aggregate or assume cohort identity."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Official search returned global emergency page; no new dated Gaza update verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Persistent accessibility failure."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 latest casualties displaced aid crossing today",
+      "Gaza December 3 2026 hospital ambulance fuel staff medical transport evacuation",
+      "Gaza December 3 2026 UNICEF UNRWA OCHA WFP water food flood humanitarian",
+      "Gaza December 3 2026 ceasefire negotiations hostages detention crossing Reuters AP",
+      "غزة 3 ديسمبر 2026 توقف خدمات النقل الطبي الوقود وزارة الصحة",
+      "غزة 3 ديسمبر 2026 شهيد إصابة قصف مساعدات معبر",
+      "Gaza December 3 2026 medical transport fuel health ministry staff suspended",
+      "site:english.wafa.ps Gaza December 3 2026 medical transport fuel killed",
+      "Gaza December 3 2026 humanitarian news UN briefing aid Gaza latest",
+      "Gaza December 3 2026 latest Gaza injuries shooting aid water hospital today Reuters",
+      "غزة 3 ديسمبر 2026 معبر رفح الدفعة 109 الهلال الأحمر المرضى",
+      "Gaza December 3 2026 Rafah 109th patients Egyptian Red Crescent evacuation"
+    ],
+    "duplicate_review": "Directly retrieved all 34 preceding December 2–3 heartbeat files and inspected their finding lists. Earlier historical and production records not independently screened.",
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional situation reports unavailable",
+        "material_new_degradation": false
+      }
+    ],
+    "exclusions": [
+      "Previously logged ambulance generator shutdown, winter flooding, disability counts, convoy 326, and prospective stabilization force deployment excluded as duplicates.",
+      "Opinion and stale search hits excluded; conflicting Egyptian evacuation batch numbers not combined."
+    ],
+    "limitations": [
+      "Search results often stale; no new verified resolution of health fuel financing or ceasefire changes.",
+      "Completed_at denotes evidence cutoff before persistence; scheduled run began shortly before nominal scheduled timestamp."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

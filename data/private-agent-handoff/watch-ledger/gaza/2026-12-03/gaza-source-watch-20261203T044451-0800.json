@@ -1,0 +1,155 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T044451-0800",
+  "scheduled_for": "2026-12-03T04:44:51-08:00",
+  "started_at": "2026-12-03T04:45:39-08:00",
+  "completed_at": "2026-12-03T04:46:35-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T03:47:37-08:00",
+    "end": "2026-12-03T04:46:35-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T034451-0800.json",
+    "basis": "Prior verified evidence cutoff to current cutoff; newly recovered earlier developments eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261203-storm-22500-tents-updated-assessment",
+      "canonical_source_url": "https://www.aa.com.tr/en/world/gaza-storm-floods-damages-22-500-tents-kills-5-year-old-boy-officials/4146266",
+      "title": "Gaza storm floods, damages 22,500 tents, kills 5-year-old boy: Officials",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": "2026-12-03",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Displaced families and shelter capacity; Government Media Office updated estimate to 22,500 tents flooded or damaged as of Thursday morning. Replaces earlier figure of more than 20,000; not additive. Previously logged drowning, 67 sites and building collapse excluded as duplicates.",
+      "exact_supporting_passage": "22,500 tents had been directly flooded or damaged at displacement sites and camps and in areas outside them as of Thursday morning.",
+      "source_type": "Established wire reporting citing government statement",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T03:47:37-08:00",
+          "2026-12-03T04:46:35-08:00"
+        ],
+        "method": "Targeted storm update search and full article inspection; corroborated by The National and Al Jazeera Arabic.",
+        "corroborating_urls": [
+          "https://www.thenationalnews.com/news/mena/2026/12/03/five-year-old-drowns-and-22500-tents-damaged-in-gaza-floods/"
+        ],
+        "timing": "Thursday morning assessment reported December 3; exact publication and update clock unknown; newly recovered update, not necessarily new damage within hour.",
+        "limitations": "Government estimate not independently enumerated; overlap with 4,902 family assessment unknown; production and full historical ledger not screened."
+      }
+    },
+    {
+      "finding_id": "gaza-20261203-health-ministry-24h-casualty-intake",
+      "canonical_source_url": "https://www.arab48.com/فلسطينيات/الحرب-على-غزة-2023/2026/12/03/الأمطار-تفاقم-معاناة-النازحين-بغزة-وشهيد-متأثرا-بإصابته-بقصف-إسرائيلي",
+      "title": "74,809 شهيدا و176,416 مصابا حصيلة العدوان الإسرائيلي على غزة",
+      "publisher": "Arab48",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": "2026-12-03",
+      "event_timestamp": null,
+      "location": "Gaza Strip; Khan Younis",
+      "affected_population_system": "Gaza health ministry reported two fatalities and one injured person received by hospitals over the preceding 24 hours. Nasser Medical Complex sources separately reported a Palestinian died Thursday morning of injuries sustained in an earlier strike on a Khan Younis house. Civilian status unknown; possible overlap with intake, not additive; no claim of two new strike deaths during observation hour.",
+      "exact_supporting_passage": "وصول شهيدين ومصاب واحد إلى مستشفيات القطاع خلال الساعات الأربع والعشرين الماضية",
+      "source_type": "Established regional reporting citing health ministry and hospital medical sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T03:47:37-08:00",
+          "2026-12-03T04:46:35-08:00"
+        ],
+        "method": "Arabic date-specific casualty search; opened article with December 3 12:57 displayed date/time and 12:53 intake entry; timezone not independently established.",
+        "corroborating_urls": [],
+        "timing": "December 3 hospital intake and death from previous injuries, newly recovered; exact death and earlier strike dates/times unknown.",
+        "limitations": "Ministry statement not directly retrieved; civilian status and overlap unknown; exclude cumulative war totals and previously logged drowning; seven recent heartbeats inspected, not complete historical or production ledger."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed report November 26; targeted search no newer report."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly verified update in targeted search."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Recurring regional access failure."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 killed injured strike civilians WAFA Reuters AFP",
+      "Gaza December 3 2026 hospital fuel ambulance health ministry medical evacuation",
+      "Gaza December 3 2026 UN aid water food crossings WFP UNICEF",
+      "Gaza December 3 2026 ceasefire negotiations hostages detainees Rafah",
+      "site:english.wafa.ps Gaza December 3, 2026",
+      "غزة الخميس 3 ديسمبر 2026 قصف إصابات مستشفيات الدفاع المدني",
+      "Gaza December 3 2026 PRCS MSF ICRC UNRWA humanitarian flooding displacement",
+      "Gaza December 3 2026 latest news aid hospital site:aa.com.tr",
+      "site:pcbs.gov.ps December 3 2026 disability Gaza 43011",
+      "Gaza December 3 2026 wounded died injuries building collapse Gaza City Thursday Palestinian news",
+      "غزة 3 ديسمبر 2026 الجهاز المركزي للإحصاء الفلسطيني 43011 إعاقة",
+      "Gaza December 3 2026 22500 tents government media office storm updated"
+    ],
+    "duplicate_review": "Directly inspected seven preceding December 2–3 heartbeats (Dec 2 21:44–23:44 and Dec 3 00:44–03:44); prior records and their exclusions establish known shelter, child death, fuel and hospital disruption. No full historical or production review.",
+    "exclusions": [
+      {
+        "url": "https://aa.com.tr/en/middle-east/50-000-palestinians-suffer-permanent-disabilities-in-gaza-amid-israeli-blockade/4146453",
+        "reason": "Previously recorded Cabinet estimate."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177552",
+        "reason": "Previously recorded drowning."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177526",
+        "reason": "Previously recorded building collapse and Nasser flooding."
+      },
+      {
+        "url": "https://msdrnews.com/132360/",
+        "reason": "PCBS Dec 3 release cites WHO injuries through April 1 and rehabilitation equipment through April 14; no new dated operational change established; historical figures not additive to Cabinet estimate."
+      },
+      {
+        "url": "https://www.sadanews.ps/en/news/358562.html",
+        "reason": "Previously recorded fuel restrictions and shutdown warning."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional page inaccessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "No newly verified fuel funding, medical evacuation, crossing or ceasefire changes.",
+      "Production and full historical ledger not independently screened.",
+      "Completed_at denotes evidence cutoff immediately before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

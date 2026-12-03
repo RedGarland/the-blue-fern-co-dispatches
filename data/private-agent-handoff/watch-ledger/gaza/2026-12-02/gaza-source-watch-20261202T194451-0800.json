@@ -1,0 +1,107 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T194451-0800",
+  "scheduled_for": "2026-12-02T19:44:51-08:00",
+  "started_at": "2026-12-02T19:45:31-08:00",
+  "completed_at": "2026-12-02T19:46:23-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T18:44:24-08:00",
+    "end": "2026-12-02T19:46:23-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T184451-0800.json",
+    "basis": "Prior recorded completion to observed clock at evidence cutoff; earlier distinct recovered reports eligible."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26; no new report."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "Official search first, overview later verified; no new dated Gaza item."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "Regional site inaccessible."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 latest hospital fuel emergency WHO Tedros",
+      "Gaza December 2 2026 casualties displacement flooding rescue WAFA",
+      "Gaza December 2 2026 aid water food crossing humanitarian UN UNICEF WFP",
+      "Gaza December 2 2026 medical evacuation ambulance PRCS ICRC",
+      "Gaza December 2 2026 ceasefire negotiations hostages detention Reuters AP",
+      "Gaza December 2 2026 latest Israeli strikes civilians Al Jazeera",
+      "Gaza latest December 2 2026 fuel hospitals flooding aid",
+      "Gaza December 2 2026 news casualties humanitarian crossings",
+      "Gaza December 2 2026 site:english.wafa.ps",
+      "Gaza December 2 2026 site:aljazeera.com",
+      "Gaza December 2 2026 site:un.org OR site:unicef.org OR site:reliefweb.int",
+      "Gaza December 2 2026 ceasefire detainees medical evacuation water food"
+    ],
+    "duplicate_review": "All 19 preceding December 2 heartbeat files successfully retrieved and screened. December 1 re-read attempted but connector call limit prevented completion; prior heartbeat explicitly documents December 1 MSF winter illness statement as logged. Production ledger not independently screened.",
+    "exclusions": [
+      {
+        "url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/",
+        "reason": "Prior recorded storm, shelter approvals and hospital flooding."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177524",
+        "reason": "Prior recorded shelter flooding."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177526",
+        "reason": "Prior recorded collapse injuries and Nasser flooding."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177527",
+        "reason": "MSF winter illness statement previously logged per prior heartbeat; fuel warning already documented, not confirmed new operational change."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177534",
+        "reason": "Daily casualty update already recorded in Arabic-language WAFA version."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177541",
+        "reason": "Prior recorded rescue shortfall."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+        "reason": "Prior recorded storm and mobile clinic reductions."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional site inaccessible",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "First six additional searches returned no usable results; second six returned current but duplicate reporting. Coverage for crossings, detention, ceasefire and other classes remains limited.",
+      "December 1 full re-screen exceeded connector call limit; production ledger not independently screened; both were already limitations in prior run.",
+      "No newly verified healthcare fuel funding resolution or other qualifying change in returned sources.",
+      "Completion timestamp is evidence cutoff before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T124451-0800",
+  "scheduled_for": "2026-12-03T12:44:51-08:00",
+  "started_at": "2026-12-03T12:45:02-08:00",
+  "completed_at": "2026-12-03T12:46:35-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T11:43:54.723-08:00",
+    "end": "2026-12-03T12:46:35-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T114451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff; earlier newly recovered evidence eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261203-un-winter-response-distributions-drainage",
+      "canonical_source_url": "https://www.arabnews.com/middle-east/stop-blocking-aid-to-gaza-un-chief-tells-israel-as-5-year-old-drowns-in-floodwaters-3015138",
+      "title": "Stop blocking aid to Gaza, UN chief tells Israel as 5-year-old drowns in floodwaters",
+      "publisher": "Arab News",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": "2026-12-01",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "UN humanitarian partners reportedly distributed emergency shelter supplies to more than 1,500 families at 58 locations on Tuesday, December 1. The December 3 briefing also reported nearly 300 drainage/sewer clearance operations and more than 61,500 sandbags placed within a 12-hour period; precise date for the latter operations is not established. This documents actual emergency response, not new crossing approvals, sufficient coverage or permanent repairs. The reported 2,800 damaged shelters is not added to previous estimates because scope and overlap are unknown.",
+      "exact_supporting_passage": "aid workers distributed tents, solar lights, plastic sheeting and sleeping mats to more than 1,500 families at 58 sites.",
+      "source_type": "Established media report of named UN spokesperson briefing; official transcript inaccessible",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T11:43:54.723-08:00",
+          "2026-12-03T12:46:35-08:00"
+        ],
+        "method": "Targeted current humanitarian news search, full article review, attempted official UN briefing retrieval and duplicate review against 36 preceding heartbeat records.",
+        "novelty": "Quantified completed shelter distributions and drainage operations, distinct from earlier tent damage estimates, convoy dispatches and rescue calls.",
+        "limitations": "Publication page lists December 3 23:35 but does not specify timezone. UN transcript blocked by JavaScript verification; figures attributed to briefing and not independently audited. Date assigned to shelter distribution only; no assumption on drainage operation dates."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26, 2026."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "Regional landing page and emergency situation reports inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No newly dated Gaza update verified in listed news or speeches."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 latest casualties aid crossing health fuel December 3",
+      "Gaza December 3 2026 UN humanitarian briefing OCHA UNICEF UNRWA WFP",
+      "Gaza December 3 2026 hospital ambulance fuel medical evacuation WHO",
+      "Gaza December 3 2026 displacement flood water sewage food aid",
+      "Gaza December 3 2026 ceasefire hostages detainees crossing negotiations",
+      "site:wafa.ps Gaza December 3 2026 killed injured",
+      "Gaza December 3 2026 Save the Children 23 children storm humanitarian",
+      "Gaza December 3 2026 United Nations spokesperson daily briefing Gaza aid December 3",
+      "Gaza 3 December 2026 site:reliefweb.int humanitarian health protection",
+      "Gaza 3 December 2026 site:unicef.org OR site:unrwa.org OR site:wfp.org",
+      "غزة 3 ديسمبر 2026 إصابات مستشفيات وقود معبر مساعدات",
+      "Gaza December 3 2026 latest today Reuters AP civilian aid hospital"
+    ],
+    "duplicate_review": "All 36 December 2–3 preceding records read in smaller batches after oversized initial call failed; earlier historical and production ledgers not independently screened.",
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Recurring regional site and reports inaccessible."
+      },
+      {
+        "source": "UN briefing index",
+        "error": "JavaScript verification prevented original transcript retrieval."
+      },
+      {
+        "source": "WAFA prior ambulance article",
+        "error": "Direct recheck inaccessible."
+      }
+    ],
+    "exclusions": [
+      "Previously logged drowning, tent flooding, Nasser emergency/radiology shutdown, ambulance oxygen shutdown, disability estimates, repair approval, medical transport suspension, international troop deployment and medical evacuation cohort.",
+      "Save the Children aggregate on child deaths published earlier; not a new incident count; underlying periods and overlap prevent adding counts.",
+      "Anadolu describes refrigeration loss as a risk rather than confirmed failure; earlier WAFA article unavailable for adjudication. Treat prior refrigerator shutdown claim as not independently corroborated by this report."
+    ],
+    "limitations": [
+      "No new verified fuel financing resolution, additional crossing change, detention/hostage change or new completed medical evacuation found in bounded results.",
+      "Evidence cutoff precedes heartbeat persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

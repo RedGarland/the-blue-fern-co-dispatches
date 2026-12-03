@@ -1,0 +1,139 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T084451-0800",
+  "scheduled_for": "2026-12-03T08:44:51-08:00",
+  "started_at": "2026-12-03T08:43:46-08:00",
+  "completed_at": "2026-12-03T08:44:59-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T07:48:50.609-08:00",
+    "end": "2026-12-03T08:44:59-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T074451-0800.json",
+    "basis": "Prior verified evidence cutoff through current evidence cutoff; earlier distinct newly recovered disclosures eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261203-mosd-disability-registry-57062-assistive-device-repairs",
+      "canonical_source_url": "https://qudsn.co/post?id=219228&slug=%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-57-%D8%A3%D9%84%D9%81-%D8%B4%D8%AE%D8%B5-%D9%85%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%85%D8%B3%D8%AC%D9%84%D9%88%D9%86-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+      "title": "التنمية الاجتماعية: 57 ألف شخص من ذوي الإعاقة مسجلون في غزة",
+      "publisher": "Quds News Network",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": "2026-12-03",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "The Palestinian Ministry of Social Development reportedly disclosed 57,062 registered people with disabilities in Gaza in a December 3 statement; actual total may be higher. The ministry also reports helping repair over 300 assistive devices and reopen damaged association premises; dates and resulting service capacity not specified. Registry count covers people with disabilities, not only war injuries; not additive to the earlier Cabinet estimate of 50,000 permanent war-related disabilities.",
+      "exact_supporting_passage": "أعلنت وزارة التنمية الاجتماعية أن عدد الأشخاص ذوي الإعاقة المسجلين في نظام إدارة بياناتها بقطاع غزة بلغ 57 ألفا و62 شخصا",
+      "source_type": "Local news reporting an attributed official ministry press statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T07:48:50.609-08:00",
+          "2026-12-03T08:44:59-08:00"
+        ],
+        "method": "Arabic targeted search returned Quds roundup; followed related article and read attributed ministry statement. Reviewed finding identifiers and titles in 24 December 2 and eight December 3 prior heartbeats; December 3 findings also reviewed for substance.",
+        "timing": "December 3 publication and statement date; exact publication time and dates of repairs unknown. Newly recovered disclosure, not a newly occurring disability count.",
+        "limitations": "Original ministry and PCBS sites inaccessible; no independent confirmation of registry figure or repair completion dates. No claim that 57,062 were newly injured or that all are war-related. Production ledger not checked."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "ACCESSIBLE",
+        "result": "No new current dated Gaza update verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/palestine/index.html",
+        "status": "FAILED",
+        "result": "Persistent regional accessibility problem."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 today hospital ambulance fuel oxygen medical evacuation",
+      "Gaza December 3 2026 aid access food water crossing UN humanitarian",
+      "Gaza December 3 2026 casualties attack displacement WAFA Reuters AP",
+      "Gaza December 3 2026 flooding sewage shelters UNICEF Oxfam ICRC",
+      "Gaza December 3 2026 ceasefire negotiations hostages detention crossings",
+      "غزة 3 ديسمبر 2026 اليوم مستشفى وقود إسعاف شهداء",
+      "Gaza December 3 2026 latest humanitarian casualties hospital fuel WAFA Anadolu",
+      "Gaza December 3 2026 UN aid water flooding UNICEF Oxfam WFP UNRWA",
+      "Gaza December 3 2026 Reuters AP ceasefire crossings hostage detainee",
+      "غزة 3 ديسمبر 2026 اليوم مستشفيات وقود شهداء نزوح",
+      "site:english.wafa.ps Gaza December 3 2026",
+      "Gaza December 3 2026 MSF ICRC medical evacuation health humanitarian"
+    ],
+    "duplicate_review": "32 earlier December 2–3 heartbeat records directly retrieved; finding titles and identifiers screened; December 3 substantive finding descriptions inspected. Earlier historical and production ledgers not screened.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177558",
+        "reason": "Previously logged fatal shooting."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177555",
+        "reason": "Previously logged oxygen shutdown."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177552",
+        "reason": "Previously logged child drowning."
+      },
+      {
+        "url": "https://qudsn.co/post?id=219229",
+        "reason": "December 3 recirculation of WHO April–May rehabilitation estimates; no evidence of current change."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177538",
+        "reason": "General appeal, no confirmed new aid delivery or funding."
+      },
+      {
+        "url": "https://qudsn.co/post?id=219234",
+        "reason": "Previously recorded storm, casualty and oxygen developments; no sufficiently sourced additional incident."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional page inaccessible",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Palestinian Ministry of Social Development and PCBS",
+        "error": "Both homepages inaccessible; attributed press statement could not be independently confirmed.",
+        "material_new_degradation": false
+      },
+      {
+        "source": "First six additional targeted searches",
+        "error": "Mixed open/search batch returned visible open results only; six further targeted searches returned useful results; all 12 attempts counted conservatively.",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Search output limited and often stale; no newly verified changes in fuel funding, medical evacuation, crossings or ceasefire.",
+      "Original ministry statement not independently retrieved; single attributed local news report retained with medium confidence.",
+      "Completed_at denotes evidence cutoff before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261202T234451-0800",
+  "scheduled_for": "2026-12-02T23:44:51-08:00",
+  "started_at": "2026-12-02T23:43:45-08:00",
+  "completed_at": "2026-12-02T23:44:57-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-02",
+    "start": "2026-12-02T22:44:50-08:00",
+    "end": "2026-12-02T23:44:57-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-02/gaza-source-watch-20261202T224451-0800.json",
+    "basis": "Previous verified evidence cutoff to current evidence cutoff; 2-day search discovery with earlier distinct recoveries eligible."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26; no new dated update in targeted search."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://healthcluster.who.int/countries-and-regions/occupied-palestinian-territory",
+        "status": "ACCESSIBLE",
+        "result": "Targeted official search returned older material; no new dated December 2–3 update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Regional situation report page inaccessible."
+      }
+    ],
+    "additional_targeted_search_count": 10,
+    "additional_targeted_search_queries": [
+      "Gaza December 2 2026 hospital fuel ambulance medical evacuation PRCS",
+      "Gaza December 2 2026 civilian killed injured WAFA strikes",
+      "Gaza December 2 2026 flooding displaced shelters water sanitation IOM UNICEF",
+      "Gaza December 2 2026 food aid WFP UNRWA crossings trucks",
+      "Gaza December 2 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza December 2 2026 UN humanitarian briefing aid access",
+      "Gaza December 3 2026 latest developments hospital attack humanitarian",
+      "Gaza December 2 2026 infrastructure water power destruction humanitarian",
+      "Gaza December 2 2026 medical supplies hospital functioning MSF ICRC",
+      "Gaza December 2 2026 crossing Rafah Kerem Shalom evacuation"
+    ],
+    "duplicate_review": "Read previous 22:44 heartbeat and seven targeted earlier December 2 records (01, 03, 07, 09, 11, 13, 16). Prior 22:44 record reports screening all 22 preceding December 2 records. Did not independently repeat entire historical or production ledger scan.",
+    "exclusions": [
+      {
+        "url": "https://www.arabnews.com/middle-east/heavy-rain-sends-sewage-into-gaza-tents-as-aid-groups-blame-israeli-restrictions-3014917",
+        "reason": "07:44 findings directly match sewage intrusion, food loss and COGAT shelter pipeline. Oxfam damage statistics from previous week; MSF October morbidity figures historical."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261202-gaza-storm-floods-20000-tents-sheltering-displaced-palestinians/",
+        "reason": "20,000 tents and 25 distress calls previously logged at 01:44. Emergency hospital fuel restrictions and flooding already recorded."
+      },
+      {
+        "url": "https://www.straitstimes.com/world/middle-east/heavy-rain-floods-tents-hospitals-in-war-battered-gaza",
+        "reason": "Reuters syndicated coverage of storm, hospital flooding, shelter approval and building risk previously recorded."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-situation-update-and-humanitarian-response",
+        "reason": "Report dated November 27, with December month-level publication metadata; retrospective November storms and existing risk indicators, no distinct current change established."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "error": "Regional situation reports inaccessible",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Web search",
+        "error": "Initial ten-query batch returned no tool response; recovered the same ten unique queries in two smaller batches, without expanding query scope.",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Results predominantly stale or duplicate; no newly verified healthcare fuel funding, hospital functioning changes, medical evacuations, crossings, detention or ceasefire changes.",
+      "December 1 and primary production ledger not directly screened.",
+      "Completed_at denotes evidence cutoff immediately before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

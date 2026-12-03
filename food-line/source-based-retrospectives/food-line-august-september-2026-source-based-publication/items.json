@@ -1,67 +1,8 @@
 [
-  {
-    "event": "2026-08-04",
-    "event_or_effective_date_or_range": "2026-08-04",
-    "location": "2026-08-04",
-    "pressure_type": "",
-    "public_chronology": "August report observation",
-    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-august-september-2026-source-based-publication/",
-    "public_wording_constraints": "No onset date or daily count beyond the source-qualified wording is claimed.",
-    "publisher": "retained source record",
-    "source_publication_date": "2026-08-04",
-    "source_url": "https://www.northcarolinahealthnews.org/2026/08/04/snap-food-insecurity-pantries-guilford/",
-    "state_or_territory": ""
-  },
-  {
-    "event": "2026-08-26",
-    "event_or_effective_date_or_range": "2026-08-26",
-    "location": "2026-08-26",
-    "pressure_type": "",
-    "public_chronology": "August report observation",
-    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-august-september-2026-source-based-publication/",
-    "public_wording_constraints": "No onset date or daily count beyond the source-qualified wording is claimed.",
-    "publisher": "retained source record",
-    "source_publication_date": "2026-08-26",
-    "source_url": "https://www.audacy.com/wwl/news/local/local-food-banks-are-struggling-under-current-conditions",
-    "state_or_territory": ""
-  },
-  {
-    "event": "2026-08-27",
-    "event_or_effective_date_or_range": "2026-08-27",
-    "location": "2026-08-27",
-    "pressure_type": "",
-    "public_chronology": "August report observation",
-    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-august-september-2026-source-based-publication/",
-    "public_wording_constraints": "No onset date or daily count beyond the source-qualified wording is claimed.",
-    "publisher": "retained source record",
-    "source_publication_date": "2026-08-27",
-    "source_url": "https://www.wesanews.org/economy-business/2026-08-27/pa-food-banks-struggling-snap-cuts-economic-pain",
-    "state_or_territory": ""
-  },
-  {
-    "event": "2026-08-28",
-    "event_or_effective_date_or_range": "2026-08-28",
-    "location": "2026-08-28",
-    "pressure_type": "",
-    "public_chronology": "August report observation",
-    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-august-september-2026-source-based-publication/",
-    "public_wording_constraints": "No onset date or daily count beyond the source-qualified wording is claimed.",
-    "publisher": "retained source record",
-    "source_publication_date": "2026-08-28",
-    "source_url": "https://www.newsradiokkob.com/2026/08/28/food-banks-see-growing-demand-as-snap-changes-inflation-strain-new-mexico-families/",
-    "state_or_territory": ""
-  },
-  {
-    "event": "2026-09-01",
-    "event_or_effective_date_or_range": "2026-09-01",
-    "location": "2026-09-01",
-    "pressure_type": "",
-    "public_chronology": "September report observation",
-    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-august-september-2026-source-based-publication/",
-    "public_wording_constraints": "No onset date or daily count beyond the source-qualified wording is claimed.",
-    "publisher": "retained source record",
-    "source_publication_date": "2026-09-01",
-    "source_url": "https://www.kwqc.com/2026/09/01/snap-enrollment-drop-strains-local-food-pantries/",
-    "state_or_territory": ""
-  }
+  {"event":"Guilford County food-access demand rises 20% as nonprofits struggle to keep pace","event_or_effective_date_or_range":"2026-08-04","location":"Guilford County","pressure_type":"food access","public_chronology":"August report observation","public_edition_date_or_placement":"/food-line/source-based-retrospectives/food-line-august-september-2026-source-based-publication/","public_wording_constraints":"No onset date or daily count beyond the source-qualified wording is claimed.","publisher":"North Carolina Health News","source_publication_date":"2026-08-04","source_url":"https://www.northcarolinahealthnews.org/2026/08/04/snap-food-insecurity-pantries-guilford/","state_or_territory":"North Carolina"},
+  {"event":"New Orleans-area food banks report increased need","event_or_effective_date_or_range":"2026-08-26","location":"New Orleans area","pressure_type":"food access","public_chronology":"August report observation","public_edition_date_or_placement":"/food-line/source-based-retrospectives/food-line-august-september-2026-source-based-publication/","public_wording_constraints":"No onset date or daily count beyond the source-qualified wording is claimed.","publisher":"WWL","source_publication_date":"2026-08-26","source_url":"https://www.audacy.com/wwl/news/local/local-food-banks-are-struggling-under-current-conditions","state_or_territory":"Louisiana"},
+  {"event":"Pennsylvania food banks report pressure from SNAP cuts","event_or_effective_date_or_range":"2026-08-27","location":"Pennsylvania","pressure_type":"food access","public_chronology":"August report observation","public_edition_date_or_placement":"/food-line/source-based-retrospectives/food-line-august-september-2026-source-based-publication/","public_wording_constraints":"No onset date or daily count beyond the source-qualified wording is claimed.","publisher":"WESA","source_publication_date":"2026-08-27","source_url":"https://www.wesanews.org/economy-business/2026-08-27/pa-food-banks-struggling-snap-cuts-economic-pain","state_or_territory":"Pennsylvania"},
+  {"event":"Santa Fe-area food distributions report growing demand","event_or_effective_date_or_range":"2026-08-28","location":"Santa Fe area","pressure_type":"food access","public_chronology":"August report observation","public_edition_date_or_placement":"/food-line/source-based-retrospectives/food-line-august-september-2026-source-based-publication/","public_wording_constraints":"No onset date or daily count beyond the source-qualified wording is claimed.","publisher":"KKOB","source_publication_date":"2026-08-28","source_url":"https://www.newsradiokkob.com/2026/08/28/food-banks-see-growing-demand-as-snap-changes-inflation-strain-new-mexico-families/","state_or_territory":"New Mexico"},
+  {"event":"Quad Cities pantry reports increased demand as SNAP enrollment falls","event_or_effective_date_or_range":"2026-09-01","location":"Quad Cities","pressure_type":"food access","public_chronology":"September report observation","public_edition_date_or_placement":"/food-line/source-based-retrospectives/food-line-august-september-2026-source-based-publication/","public_wording_constraints":"No onset date or daily count beyond the source-qualified wording is claimed.","publisher":"KWQC","source_publication_date":"2026-09-01","source_url":"https://www.kwqc.com/2026/09/01/snap-enrollment-drop-strains-local-food-pantries/","state_or_territory":"Iowa/Illinois"}
 ]
+

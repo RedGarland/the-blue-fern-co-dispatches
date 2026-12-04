@@ -1,0 +1,172 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261204T044451-0800",
+  "scheduled_for": "2026-12-04T04:44:51-08:00",
+  "started_at": "2026-12-04T04:47:34-08:00",
+  "completed_at": "2026-12-04T04:49:18-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-04",
+    "start": "2026-12-04T03:49:46.274-08:00",
+    "end": "2026-12-04T04:49:18-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-04/gaza-source-watch-20261204T034451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff; newly recovered distinct disclosures eligible; publication/event timing not assumed to coincide with discovery."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177567",
+      "title": "Several injuries in Israeli gunfire, artillery across Gaza",
+      "publisher": "WAFA (Palestinian official news agency)",
+      "source_date": "2026-12-04",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": "2026-12-04",
+      "event_timestamp": null,
+      "source_type": "Established official news agency reporting local sources",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T03:49:46.274-08:00",
+          "2026-12-04T04:49:18-08:00"
+        ],
+        "method": "Targeted WAFA search; full article retrieved; all 28 preceding December 3–4 heartbeats screened.",
+        "limitations": "Page displays 13:11 but does not specify timezone; publication may precede prior evidence cutoff. Newly recovered report, not necessarily an event in the past hour. Independent corroboration not obtained; older historical and production ledgers not screened."
+      },
+      "finding_id": "gaza-20261204-wafa-al-mawasi-reported-injuries",
+      "location": "Al-Mawasi, Khan Younis, Gaza Strip",
+      "affected_population_system": "Local sources reported three Palestinians injured by Israeli gunfire, including a woman. Civilian status of each person is not independently verified. No additional casualty totals inferred.",
+      "exact_supporting_passage": "injuring three Palestinians, including a woman."
+    },
+    {
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177567",
+      "title": "Several injuries in Israeli gunfire, artillery across Gaza",
+      "publisher": "WAFA (Palestinian official news agency)",
+      "source_date": "2026-12-04",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "source_type": "Established official news agency reporting local sources",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T03:49:46.274-08:00",
+          "2026-12-04T04:49:18-08:00"
+        ],
+        "method": "Targeted WAFA search; full article retrieved; all 28 preceding December 3–4 heartbeats screened.",
+        "limitations": "Page displays 13:11 but does not specify timezone; publication may precede prior evidence cutoff. Newly recovered report, not necessarily an event in the past hour. Independent corroboration not obtained; older historical and production ledgers not screened."
+      },
+      "finding_id": "gaza-20261204-wafa-deir-al-balah-charcoal-heating-death",
+      "location": "Deir al-Balah, Gaza Strip",
+      "affected_population_system": "WAFA reports a displaced 50-year-old woman died after inhaling charcoal fumes while heating her tent. Exact time and independent medical confirmation unavailable. Distinct from the previously reported child drowning; not counted as a conflict fatality.",
+      "exact_supporting_passage": "inhaling fumes while burning charcoal for heating inside her tent"
+    },
+    {
+      "finding_id": "gaza-20261204-ocha-who-meningitis-surveillance-and-testing",
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+      "title": "Humanitarian Situation Report | 3 December 2026",
+      "publisher": "UN OCHA occupied Palestinian territory, citing WHO",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "WHO surveillance reported 76 suspected meningitis cases during November 22–28 versus 106 two weeks earlier. Since September, 429 suspected cases had been hospitalized; 73% were infants under one year and 73% were displaced. Only 6% of collected samples received PCR testing. These are suspected cases and hospitalization counts, not confirmed infections or additive to the earlier reported estimate of over 500 cases with unspecified period. Distinct surveillance and diagnostic-capacity disclosure.",
+      "exact_supporting_passage": "only six per cent of collected samples undergoing polymerase chain reaction (PCR) testing",
+      "source_type": "Primary official humanitarian report citing WHO surveillance",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T03:49:46.274-08:00",
+          "2026-12-04T04:49:18-08:00"
+        ],
+        "method": "Reopened OCHA report and reviewed health section; compared with 28 preceding heartbeats including December 3 11:44 report of unspecified meningitis estimate.",
+        "limitations": "Earlier reporting period; no claim of new cases during this hour. The OCHA report was already retrieved in previous run; this is a newly extracted distinct surveillance disclosure, not a newly published article. Original WHO dataset not separately retrieved."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://www.ochaopt.org/",
+          "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+          "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-2-december-2026"
+        ],
+        "result": "Situation report first direct attempt failed, then recovered in full via indexed result; impact snapshot page accessible but underlying graphic not inspected."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://healthcluster.who.int/countries-and-regions/occupied-palestinian-territory",
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza"
+        ],
+        "result": "Both specific December 3 publications accessible; no verified fuel funding restoration. Technical PDF not reopened. General country page links an older bulletin that failed retrieval."
+      },
+      {
+        "source": "WHO EMRO",
+        "status": "FAILED",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Persistent direct retrieval failure."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 4 2026 OCHA humanitarian situation report December 3 aid water shelter",
+      "Gaza December 4 2026 WHO health cluster fuel hospital ambulances medical evacuation",
+      "Gaza December 4 2026 UN humanitarian aid crossings displacement UNICEF WFP UNRWA",
+      "Gaza December 4 2026 casualties civilians airstrike Reuters AP AFP",
+      "Gaza December 4 2026 Palestine Red Crescent hospital fuel ambulance",
+      "Gaza December 4 2026 ceasefire negotiations hostages detainees crossing Reuters",
+      "site:healthcluster.who.int Gaza fuel December 2026 26 facilities",
+      "Gaza December 4 2026 site:aa.com.tr",
+      "Gaza December 4 2026 site:english.wafa.ps",
+      "Gaza December 4 2026 humanitarian site:un.org OR site:unicef.org OR site:wfp.org OR site:icrc.org",
+      "Gaza December 4 2026 latest site:aljazeera.com OR site:theguardian.com OR site:bbc.com",
+      "Gaza December 4 2026 aid workers clinic water fuel site:reliefweb.int OR site:msf.org OR site:unrwa.org"
+    ],
+    "duplicate_review": "All 24 December 3 and four preceding December 4 heartbeats fetched and parsed in smaller batches after initial oversized batch rejected. No older historical or production ledger screening.",
+    "exclusions": [
+      "Previously logged central ambulance generator/oxygen shutdown, WHO fuel funding crisis, international stabilization force announcement and seven OCHA findings excluded as duplicates.",
+      "November 27 MSF aid-worker deaths excluded as older event already public; other routine retrospective casualties not promoted without stronger novelty evidence.",
+      "Older or irrelevant search results and aggregators excluded."
+    ],
+    "limitations": [
+      "Search results sparse; BBC blocked by robots.txt; WHO EMRO unavailable; old WHO bulletin failed; snapshot graphic and technical PDF not analyzed.",
+      "WAFA claims not independently corroborated. Exact publication timezones not verified.",
+      "Completed_at is evidence cutoff prior to persistence."
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "material_new_degradation": false
+      },
+      {
+        "source": "BBC",
+        "material_new_degradation": false
+      },
+      {
+        "source": "WHO country page linked November 2025 bulletin",
+        "material_new_degradation": false
+      }
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T194451-0800",
+  "scheduled_for": "2026-12-03T19:44:51-08:00",
+  "started_at": "2026-12-03T19:43:22-08:00",
+  "completed_at": "2026-12-03T19:45:15.549-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T18:48:16.117-08:00",
+    "end": "2026-12-03T19:45:15.549-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T184451-0800.json",
+    "basis": "Prior evidence cutoff to current cutoff; date-scoped recall searches also allow newly recovered distinct disclosures."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest situation report listed November 26; no new December 3 report surfaced."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza",
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/docs/librariesprovider16/meeting-reports/opt-health-cluster-fuel-engineoil-031226.pdf?download=true"
+        ],
+        "result": "Both December 3 pages returned substantive content. Technical PDF reopened; fuel-status page visually inspected. Previously recorded fuel depletion, emergency rationing and maintenance crisis; no new dated stock measurement or funding restoration."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Regional situation-report page inaccessible; continuing regional accessibility limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 latest casualties strikes civilian displacement WAFA Reuters AP",
+      "Gaza December 3 2026 fuel hospitals ambulance medical evacuation health ministry PRCS",
+      "Gaza December 3 2026 humanitarian aid crossing trucks food water WFP UNICEF UNRWA",
+      "Gaza December 3 2026 IOM displacement sites flooding assessment",
+      "Gaza December 3 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza December 3 2026 UN humanitarian briefing Gaza humanitarian partners",
+      "Gaza December 3 2026 latest Gaza December 4 2026 Palestinian casualties humanitarian",
+      "Gaza December 3 2026 hospital fuel funding medical evacuation crossings latest",
+      "Gaza December 3 2026 aid food water displacement IOM site management UN",
+      "Gaza December 3 2026 ceasefire negotiations detention hostages latest",
+      "Gaza December 3 2026 WAFA Palestinian news Gaza tonight",
+      "Gaza December 3 2026 UN OCHA ICRC UNICEF WFP humanitarian updates"
+    ],
+    "duplicate_review": "All 43 preceding December 2–3 heartbeat files retrieved in batches and findings screened; earlier historical and production ledgers not independently screened.",
+    "exclusions": [
+      "Anadolu IOM displacement-site assessment duplicates prior hourly finding.",
+      "WHO stock assessment, ambulance generator outage, winter storm drowning and damaged shelters, convoy 326 and Nasser department flooding duplicate previous records. No evidence of completed new evacuation, new crossing change or restored funding in returned material.",
+      "Older and unrelated results excluded."
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Searches returned sparse relevant material, sometimes no visible results; bounded recall cannot establish absence of developments.",
+      "Earlier historical and production ledgers not screened.",
+      "Completed_at is evidence cutoff immediately before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

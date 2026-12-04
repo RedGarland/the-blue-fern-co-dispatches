@@ -1,0 +1,96 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T164451-0800",
+  "scheduled_for": "2026-12-03T16:44:51-08:00",
+  "started_at": "2026-12-03T16:49:18-08:00",
+  "completed_at": "2026-12-03T16:50:58-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T15:43:27-08:00",
+    "end": "2026-12-03T16:50:58-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T154451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff; distinct newly recovered disclosures eligible; publication dates alone do not establish hourly novelty."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed report November 26; date-targeted search yielded older reports."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Persistent access error."
+      },
+      {
+        "source": "WHO main site",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "INDEXED",
+        "result": "Date-targeted search yielded general and older material, no new operational disclosure."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 latest casualties aid crossings Rafah December 4",
+      "Gaza December 3 2026 hospital fuel supply delivered funding WHO health ministry",
+      "Gaza December 3 2026 UN humanitarian briefing water flood displacement aid",
+      "Gaza December 3 2026 WAFA killed injured Gaza evening",
+      "Gaza December 3 2026 Reuters AP ceasefire crossings detainees",
+      "Gaza December 3 2026 UNICEF UNRWA WFP ICRC Gaza aid shelter",
+      "Gaza December 4 2026 Gaza injured hospital aid fuel overnight",
+      "Gaza December 3 2026 UN spokesperson humanitarian Gaza fuel latest",
+      "غزة 3 ديسمبر 2026 مساء إصابة مستشفى وقود معبر",
+      "Gaza December 3 2026 Nasser hospital flooded emergency radiology update",
+      "Gaza December 3 2026 humanitarian water sanitation Oxfam ICRC UNICEF latest",
+      "Gaza December 3 2026 detainees released crossing medical evacuations latest"
+    ],
+    "duplicate_review": "All 40 preceding December 2–3 heartbeat records retrieved and screened, initial oversized request exceeded call limit but all records recovered in smaller batches. Earlier historical and production ledgers not independently screened.",
+    "exclusions": [
+      "WAFA shooting, child drowning, ministry casualty intake, ambulance oxygen/refrigeration shutdown, flooding at Nasser Hospital, Egyptian convoy 326, Rafah medical evacuation group, Oxfam Al-Bassa overflow, prospective stabilization force deployment and WHO fuel crisis already recorded.",
+      "QNA reports routine daily transport service carries over 5,000 workers; corroborates existing transport suspension but does not establish a distinct new operational change or exact number now unable to reach work.",
+      "CARE and CBS coverage describe known storm impacts without verified distinct new operational development.",
+      "No verified restoration of fuel allocations, new crossing changes or newly completed medical evacuations. Stale, aggregative and unsupported results excluded."
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "material_new_degradation": false
+      },
+      {
+        "source": "WHO Health Cluster release",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "material_new_degradation": true
+      },
+      {
+        "source": "WHO Health Cluster technical landing page",
+        "url": "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza",
+        "material_new_degradation": true
+      },
+      {
+        "source": "WHO technical PDF",
+        "url": "https://healthcluster.who.int/docs/librariesprovider16/meeting-reports/opt-health-cluster-fuel-engineoil-031226.pdf?download=true",
+        "material_new_degradation": true
+      }
+    ],
+    "limitations": [
+      "Previously recovered WHO Health Cluster documents are inaccessible again. Prior verified findings remain preserved; current re-verification or change detection from those documents could not be completed.",
+      "Completed_at denotes evidence cutoff immediately before persistence.",
+      "Search results include earlier developments and imprecise indexing dates; explicit dates checked where applicable."
+    ],
+    "material_failure_or_new_degradation": true,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

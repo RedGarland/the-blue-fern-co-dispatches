@@ -1,0 +1,115 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261204T064451-0800",
+  "scheduled_for": "2026-12-04T06:44:51-08:00",
+  "started_at": "2026-12-04T06:43:00-08:00",
+  "completed_at": "2026-12-04T14:44:20.119Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-04",
+    "start": "2026-12-04T05:45:18.868-08:00",
+    "end": "2026-12-04T14:44:20.119Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-04/gaza-source-watch-20261204T054451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current evidence cutoff; distinct newly recovered disclosures eligible. Current run initiated before nominal scheduled time."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://www.ochaopt.org/",
+          "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+          "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-2-december-2026"
+        ],
+        "result": "Homepage and snapshot landing page retrieved; initial direct situation report access failed but indexed result and subsequent full open succeeded. December 4 report reviewed; previously recovered operational disclosures not repeated."
+      },
+      {
+        "source": "WHO",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza"
+        ],
+        "result": "WHO emergency page and both December 3 Health Cluster publications retrieved; no restoration of fuel funding or confirmed new service suspension recovered."
+      },
+      {
+        "source": "WHO EMRO",
+        "status": "FAILED",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Persistent direct access failure."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "site:ochaopt.org \"3 December 2026\" Gaza humanitarian situation report",
+      "Gaza December 4 2026 hospital fuel ambulance dialysis medical evacuation PRCS MSF",
+      "Gaza December 4 2026 killed injured WAFA Khan Younis latest",
+      "Gaza December 4 2026 humanitarian aid crossing food water WFP UNICEF UNRWA",
+      "Gaza December 4 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza December 4 2026 displacement flood shelter sewage infrastructure",
+      "Gaza December 4 2026 Al Jazeera Guardian Anadolu civilian impact",
+      "Gaza December 4 2026 COGAT fuel humanitarian crossings vaccines",
+      "Gaza December 4 2026 UN News humanitarian situation",
+      "Gaza December 4 2026 health ministry hospitals fuel emergency update",
+      "site:emro.who.int Gaza December 2026 fuel",
+      "Gaza December 4 2026 ICRC medical evacuation detention aid access"
+    ],
+    "duplicate_review": "Ten preceding heartbeat records independently fetched and parsed: December 4 00:44–05:44 and December 3 20:44–23:44. Earlier records and production ledger not independently screened.",
+    "exclusions": [
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+        "reason": "Already retrieved and screened; known fuel, shelter, water, aid, bread and meningitis disclosures repeated. Additional older reporting-period figures not treated as new without demonstrated novelty."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177558",
+        "reason": "December 3 report already excluded in preceding heartbeat."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177564",
+        "reason": "Previously screened storm and UN briefing."
+      },
+      {
+        "url": "https://www.timesofisrael.com/floods-hit-gaza-for-fourth-winter-straight-as-solutions-stall-along-with-reconstruction/",
+        "reason": "Prior drainage and flood coverage; no verified repair completion."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance",
+        "reason": "December 3 fuel crisis coverage; no verified new operational development in retrieved material."
+      },
+      {
+        "url": "https://healthcluster.who.int/publications/m/item/health-cluster-dashboard--q3-january-2026",
+        "reason": "Newly published global quarterly dashboard overview, not a verified new Gaza operational change."
+      }
+    ],
+    "limitations": [
+      "Sparse current results, many targeted searches did not yield relevant fresh reporting.",
+      "Ten recent heartbeats independently screened; earlier watch and production ledgers not independently screened.",
+      "WHO EMRO inaccessible; WHO technical PDF and OCHA impact snapshot graphic not analyzed. Snapshot landing page retrieved.",
+      "Completed_at denotes evidence cutoff before persistence."
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "material_new_degradation": false
+      },
+      {
+        "source": "OCHA situation report initial direct retrieval",
+        "material_new_degradation": false,
+        "recovered": true
+      }
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

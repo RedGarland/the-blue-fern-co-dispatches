@@ -1,0 +1,97 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T234451-0800",
+  "scheduled_for": "2026-12-03T23:44:51-08:00",
+  "started_at": "2026-12-03T23:48:09-08:00",
+  "completed_at": "2026-12-03T23:49:35-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T22:48:43-08:00",
+    "end": "2026-12-03T23:49:35-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T224451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current cutoff; distinct newly recovered disclosures eligible."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Homepage latest listed situation report November 26, 2026; first targeted search returned older situation reports."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza"
+        ],
+        "result": "Both December 3 pages returned substantive indexed text, confirming already logged fuel allocation interruption. No verified restoration. Technical PDF surfaced but not reopened."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Persistent access error."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 4 2026 latest casualties strikes civilians",
+      "Gaza December 3 4 2026 aid crossing food water UN",
+      "Gaza December 3 4 2026 hospital fuel ambulance medical evacuation",
+      "Gaza December 3 4 2026 displacement IOM flood shelter",
+      "Gaza December 3 4 2026 ceasefire negotiations hostages detainees",
+      "Gaza December 3 4 2026 Reuters AP civilian humanitarian",
+      "Gaza December 4 2026 WAFA Palestinian civilian injuries hospital",
+      "Gaza December 4 2026 UN UNICEF ICRC MSF humanitarian fuel",
+      "Gaza December 4 2026 Rafah crossing evacuation aid",
+      "Gaza December 3 2026 Sheikh Radwan basin UNICEF COGAT December 1 repair approval",
+      "Gaza December 4 2026 Anadolu Al Jazeera latest humanitarian",
+      "Gaza December 4 2026 PRCS ambulances hospital fuel health ministry"
+    ],
+    "duplicate_review": "All 23 preceding December 3 heartbeats (00–22 hours) fetched and parsed in smaller batches after oversized retrieval hit tool-call limit. December 2 and earlier historical and production ledgers not independently screened in this execution.",
+    "exclusions": [
+      {
+        "url": "https://www.timesofisrael.com/floods-hit-gaza-for-fourth-winter-straight-as-solutions-stall-along-with-reconstruction/",
+        "reason": "December 1 alternative repair package approval and pending delivery already logged in 06:44 heartbeat (gaza-20261201-sheikh-radwan-alternative-repair-approval-delivery-pending). No subsequent delivery or restored functionality verified."
+      },
+      {
+        "url": "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs",
+        "reason": "Previously reported storm drowning, hospital flooding, fuel shortage and shelter damage; analysis article excluded."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+        "reason": "December 2 reporting predates observation window; known storm and service impacts."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid",
+        "reason": "December 1 report predates window; no new evacuation completion or military event verified."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Sparse relevant search results across targeted queries; bounded recall cannot establish absence of developments.",
+      "Earlier historical and production ledgers not independently screened.",
+      "WHO technical PDF not reopened; substantive landing page indexed text available.",
+      "Completed_at is evidence cutoff immediately before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

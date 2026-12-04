@@ -1,0 +1,127 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261204T134451-0800",
+  "scheduled_for": "2026-12-04T13:44:51-08:00",
+  "started_at": "2026-12-04T13:49:25-08:00",
+  "completed_at": "2026-12-04T21:50:59.023+00:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-04",
+    "start": "2026-12-04T12:43:20-08:00",
+    "end": "2026-12-04T21:50:59.023+00:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-04/gaza-source-watch-20261204T124451-0800.json",
+    "basis": "Prior recorded evidence cutoff to current evidence cutoff; newly recovered distinct disclosures eligible; publication hour unknown."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261204-un-eight-community-kitchens-reopened",
+      "canonical_source_url": "https://www.un.org/sg/en/spokesperson",
+      "title": "Office of the Spokesperson for the UN Secretary-General — 4 December 2026 noon briefing",
+      "publisher": "United Nations",
+      "source_date": "2026-12-04",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "UN and partner food assistance: eight kitchens reopened with combined capacity for 94,000 meals per day; repairs to five still-closed kitchens are planned, not confirmed. The same briefing reports needs assessments among approximately 7,400 households and continued relief distributions to flood-affected families. Capacity is not actual meal deliveries.",
+      "exact_supporting_passage": "Eight kitchens have reopened, with capacity for 94,000 meals daily.",
+      "source_type": "Official UN spokesperson briefing index, indexed text; full briefing transcript unavailable",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T12:43:20-08:00",
+          "2026-12-04T21:50:59.023+00:00"
+        ],
+        "method": "Targeted UN domain search returned the official spokesperson index in two URL variants with identical date and text. Direct page and full briefing attempts failed. All 37 preceding December 3–4 ledger entries independently parsed.",
+        "novelty": "Specific restored kitchen capacity distinct from previous flood response distributions and earlier general food availability findings; no prior ledger finding identified for these reopenings.",
+        "limitations": "Official index is mutable; dated briefing excerpt recovered from search only. No kitchen locations, reopening date, publication hour or actual output verified. No independent corroboration."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "ACCESSIBLE_INDEXED",
+        "urls": [
+          "https://www.ochaopt.org/",
+          "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
+        ],
+        "result": "Latest report dated December 3 and published December 4, substantive indexed text; no later report identified."
+      },
+      {
+        "source": "WHO",
+        "status": "ACCESSIBLE_INDEXED",
+        "urls": [
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza"
+        ],
+        "result": "December 3 fuel warning and publication records retrieved in search; no verified restoration."
+      },
+      {
+        "source": "WHO EMRO",
+        "status": "FAILED",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct access failed, persistent limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 4 2026 latest killed injured civilian Gaza WAFA Reuters AP",
+      "Gaza December 4 2026 hospital fuel ambulance medical evacuation WHO MSF PRCS",
+      "Gaza December 4 2026 aid crossing humanitarian trucks food water UNRWA WFP",
+      "Gaza December 4 2026 displacement flooding shelter IOM UNICEF",
+      "Gaza December 4 2026 ceasefire negotiations hostages detention crossings",
+      "site:english.wafa.ps Gaza December 4 2026 evening injuries",
+      "site:emro.who.int Gaza December 2026 fuel meningitis",
+      "site:un.org Gaza \"4 December 2026\" aid",
+      "site:reliefweb.int Gaza \"4 Dec 2026\"",
+      "site:aljazeera.com Gaza \"December 4, 2026\" latest",
+      "Gaza \"December 4, 2026\" fuel hospital closure ambulance",
+      "Gaza \"December 4, 2026\" aid crossing detention negotiations civilian"
+    ],
+    "duplicate_review": "All 13 preceding December 4 and all 24 December 3 heartbeats successfully parsed in three batches; earlier historical and production ledgers not screened.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177574",
+        "reason": "Previously recorded Nuseirat home collapse."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza",
+        "reason": "Previously recorded disaster-zone designation and recycled flood coverage."
+      },
+      {
+        "url": "https://www.globalvillagespace.com/a-us-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-mideast-news/",
+        "reason": "Previously recorded prospective ISF deployment December 3."
+      },
+      {
+        "url": "https://healthcluster.who.int/docs/librariesprovider16/meeting-reports/opt-health-cluster-fuel-engineoil-031226.pdf?download=true",
+        "reason": "Indexed fuel stock figures previously captured December 3; PDF not independently analyzed."
+      },
+      {
+        "url": "https://news.un.org/en/story/2026/12/1168930",
+        "reason": "Full article inaccessible; indexed description overlaps flood coverage and does not establish distinct system change."
+      },
+      "Stale search results, general fuel warnings, and recycled casualty/flood reports excluded. No verified fuel restoration, new hospital closure, crossing change or ceasefire change."
+    ],
+    "limitations": [
+      "Official UN spokesperson index direct access and attempted briefing transcript URLs failed; dated official indexed excerpt preserved, confidence medium.",
+      "WHO EMRO and UN News direct access failed.",
+      "WHO technical PDF and OCHA impact graphic not analyzed.",
+      "Earlier historical and production ledgers not screened.",
+      "completed_at records evidence cutoff before persistence, in UTC; observation date and start are Pacific local."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

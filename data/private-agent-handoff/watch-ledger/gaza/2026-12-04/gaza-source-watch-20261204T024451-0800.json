@@ -1,0 +1,164 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261204T024451-0800",
+  "scheduled_for": "2026-12-04T02:44:51-08:00",
+  "started_at": "2026-12-04T02:49:07-08:00",
+  "completed_at": "2026-12-04T10:50:58.861+00:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-04",
+    "start": "2026-12-04T01:45:10.521-08:00",
+    "end": "2026-12-04T02:50:58.861-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-04/gaza-source-watch-20261204T014451-0800.json",
+    "basis": "Prior evidence cutoff through current evidence cutoff; newly recovered distinct disclosures eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261204-al-bassa-desalination-power-connection-wastewater-repair-approvals",
+      "canonical_source_url": "https://www.jpost.com/middle-east/article-917092",
+      "title": "BoP demands Hamas not disrupt Gaza aid after COGAT reveals evidence of storm drain sabotage",
+      "publisher": "The Jerusalem Post (reporting Israeli military announcement)",
+      "source_date": "2026-12-04",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "source_type": "Established news outlet reporting named official military source",
+      "confidence": "medium",
+      "location": "Al-Bassa desalination plant, Gaza Strip; two unnamed wastewater treatment facilities",
+      "affected_population_system": "Water supply and sanitation infrastructure. Israeli military reportedly announced that Al-Bassa desalination plant was connected to electricity to increase fresh water production and repairs at two wastewater treatment facilities were approved. Actual water output, availability to residents, repair locations, completion and sustained functioning remain unverified. Do not conflate with the Al-Bassa wastewater pumping station overflow or Sheikh Radwan drainage package previously logged.",
+      "exact_supporting_passage": "Gaza's Al-Bassa desalination plant was connected to an electricity source",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T01:45:10.521-08:00",
+          "2026-12-04T02:50:58.861-08:00"
+        ],
+        "method": "Targeted displacement and humanitarian access search; full Jerusalem Post article opened, updated December 4 at 12:12 (timezone not explicitly displayed). Compared with all 24 December 3 and two earlier December 4 heartbeats.",
+        "limitations": "Secondary reporting attributes operational information to the Israeli military; original announcement and independent humanitarian confirmation not retrieved. Exact event timing unknown; no claim that changes occurred within the hourly window.",
+        "novelty": "No prior match for desalination power connection or these two unnamed wastewater treatment repair approvals. Prior Al-Bassa pumping station overflow concerns a different system; no verified restoration of that station."
+      }
+    },
+    {
+      "finding_id": "gaza-20261204-reported-12000-flu-vaccine-doses-entered",
+      "canonical_source_url": "https://www.jpost.com/middle-east/article-917092",
+      "title": "BoP demands Hamas not disrupt Gaza aid after COGAT reveals evidence of storm drain sabotage",
+      "publisher": "The Jerusalem Post (reporting Israeli military announcement)",
+      "source_date": "2026-12-04",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "source_type": "Established news outlet reporting named official military source",
+      "confidence": "medium",
+      "location": "Gaza Strip",
+      "affected_population_system": "Health sector and influenza prevention. Israeli military reportedly said 12,000 influenza vaccine doses entered Gaza in recent shipments; dates of entry, receiving organizations, cold-chain status and administration to patients unknown. No inference of restoration of central ambulance station refrigeration or resolution of fuel crisis.",
+      "exact_supporting_passage": "12,000 flu vaccine doses entered Gaza",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T01:45:10.521-08:00",
+          "2026-12-04T02:50:58.861-08:00"
+        ],
+        "method": "Targeted displacement and humanitarian access search; full Jerusalem Post article opened, updated December 4 at 12:12 (timezone not explicitly displayed). Compared with all 24 December 3 and two earlier December 4 heartbeats.",
+        "limitations": "Secondary reporting attributes operational information to the Israeli military; original announcement and independent humanitarian confirmation not retrieved. Exact event timing unknown; no claim that changes occurred within the hourly window.",
+        "novelty": "No matching vaccine shipment disclosure in 26 screened heartbeats; not a count of vaccinations or a newly confirmed delivery within this hour."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "urls": [
+          "https://www.ochaopt.org/",
+          "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-2-december-2026"
+        ],
+        "status": "PARTIAL",
+        "result": "Homepage accessible; latest visible situation report November 26. December 3 publication of December 2 snapshot indexed but direct retrieval failed twice; underlying figures not verified."
+      },
+      {
+        "source": "WHO",
+        "urls": [
+          "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza"
+        ],
+        "status": "ACCESSIBLE",
+        "result": "Both Health Cluster pages directly retrieved. No distinct new fuel funding or confirmed closure verified. Supporting PDF indexed, not reopened or visually inspected this run."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Persistent direct-access failure."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 4 2026 latest killed injured military civilian WAFA",
+      "Gaza December 4 2026 hospitals fuel ambulance medical transport shutdown PRCS",
+      "Gaza December 4 2026 aid crossing food water UN WFP UNICEF",
+      "Gaza December 4 2026 displacement flooding shelters IOM UNRWA",
+      "Gaza December 4 2026 ceasefire negotiations detainees hostages Reuters AP",
+      "Gaza December 4 2026 WHO fuel funding engine oil deliveries hospital MSF ICRC",
+      "Gaza December 4 2026 hospital fuel casualties Friday aid",
+      "Gaza 4 December 2026 humanitarian update UN reliefweb water shelter",
+      "Gaza December 4 2026 latest WAFA Anadolu Al Jazeera civilian strikes",
+      "Gaza December 4 2026 Rafah crossing medical evacuation negotiations",
+      "Gaza December 4 2026 Sheikh Radwan drainage equipment delivery UN flooding",
+      "Gaza December 4 2026 IOM site assessment humanitarian fuel OCHA update"
+    ],
+    "duplicate_review": "All 24 December 3 and both earlier December 4 heartbeats independently fetched and parsed; earlier historical and production ledgers not screened.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177564",
+        "reason": "Recycled December 3 UN briefing, drowning and shelter damage already recorded."
+      },
+      {
+        "url": "https://u.aa.com.tr/en/world/nearly-60-of-gaza-displacement-sites-lack-dedicated-humanitarian-support-un-agency/4147270",
+        "reason": "IOM site management assessment logged December 3 18:44; mirror not directly accessible."
+      },
+      {
+        "url": "https://www.jpost.com/middle-east/article-917092",
+        "reason": "Storm drain sabotage allegations based on anonymous testimony and conditional social statements not independently supported; excluded. UNRWA ongoing drain clearance and UN appeal substantially overlap previous flood response. Cumulative winter aid totals and unfulfilled requests not treated as newly confirmed hourly deliveries; exact reporting periods unknown."
+      },
+      {
+        "url": "https://wenewsenglish.com/un-chief-urges-israel-to-lift-aid-restrictions-as-winter-storm-floods-gaza/",
+        "reason": "Recycled flood impacts and UN appeal; no new verified development."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "material_new_degradation": false
+      },
+      {
+        "source": "OCHA December 2 impact snapshot",
+        "reason": "Indexed title and date only; direct retrieval failed twice. Snapshot contents unverified.",
+        "material_new_degradation": null
+      },
+      {
+        "source": "Humara IOM assessment mirror",
+        "reason": "Direct opening failed; substantive indexed text overlaps already logged IOM report.",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Search results sparse and often historical.",
+      "Earlier historical and production ledgers not independently screened.",
+      "New findings are attributed secondary reports; no primary military announcement or independent confirmation retrieved.",
+      "Completed_at marks evidence cutoff immediately before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

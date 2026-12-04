@@ -1,0 +1,96 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261204T074451-0800",
+  "scheduled_for": "2026-12-04T07:44:51-08:00",
+  "started_at": "2026-12-04T07:47:21-08:00",
+  "completed_at": "2026-12-04T07:48:11-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-04",
+    "start": "2026-12-04T06:44:20.119-08:00",
+    "end": "2026-12-04T07:48:11-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-04/gaza-source-watch-20261204T064451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current evidence cutoff; newly recovered distinct disclosures eligible."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
+        ],
+        "result": "First search returned latest report dated December 4; full direct retrieval confirmed prior fuel, shelter, water, logistics and health disclosures. Older retrospective figures not advanced without established novelty."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza"
+        ],
+        "result": "Second initial search and direct retrieval of both December 3 publications; no confirmed restoration of fuel funding or new service cessation identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "status": "FAILED",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Persistent direct access failure."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 4 2026 latest hospital fuel funding ambulance medical evacuation PRCS MSF",
+      "Gaza December 4 2026 WAFA killed injured displaced latest",
+      "Gaza December 4 2026 UN News UNICEF WFP UNRWA aid food water",
+      "Gaza December 4 2026 Reuters AP ceasefire hostage detention crossing",
+      "Gaza December 4 2026 Al Jazeera Guardian Anadolu civilian casualties",
+      "Gaza December 4 2026 COGAT fuel crossing humanitarian supplies",
+      "Gaza December 4 2026 shelter flood drainage displacement",
+      "Gaza December 4 2026 ICRC medical transport detainees",
+      "Gaza December 4 2026 health ministry fuel hospital stopped services",
+      "site:emro.who.int Gaza December 2026 emergency situation fuel",
+      "Gaza December 4 2026 humanitarian latest news update afternoon",
+      "Gaza December 4 2026 aid workers humanitarian access reliefweb"
+    ],
+    "duplicate_review": "19 preceding heartbeats independently fetched and parsed: December 4 00:44–06:44 and December 3 12:44–23:44. Earlier watch and production ledgers not independently screened.",
+    "exclusions": [
+      {
+        "url": "https://www.euronews.com/video/2026/12/04/gaza-thousands-of-families-battle-floodwaters-as-humanitarian-crisis-deepens",
+        "reason": "December 4 00:13 GMT+1 update predates the observation window; December 3 footage and previously recorded shelter damage, child drowning, emergency sandbag placement and UN appeal. No distinct new change verified."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+        "reason": "Previously reviewed report; no newly established operational change in this bounded review."
+      },
+      {
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "reason": "Previously recorded December 2 fuel funding cessation; no verified restoration or newly confirmed closures. Conditional stock projections are not confirmed closures."
+      }
+    ],
+    "limitations": [
+      "The 12-query batch returned only one visible result; no explicit search service error reported. Sparse search coverage limits recall and cannot establish absence of new events.",
+      "WHO EMRO inaccessible as in preceding runs.",
+      "WHO technical PDF not independently reopened or analyzed; prior findings from it reviewed via ledger.",
+      "Earlier watch and production ledgers not independently screened.",
+      "completed_at represents evidence cutoff immediately before persistence."
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "material_new_degradation": false
+      }
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

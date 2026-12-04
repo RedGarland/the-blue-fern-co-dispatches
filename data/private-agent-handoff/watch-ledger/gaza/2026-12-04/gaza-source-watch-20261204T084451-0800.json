@@ -1,0 +1,125 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261204T084451-0800",
+  "scheduled_for": "2026-12-04T08:44:51-08:00",
+  "started_at": "2026-12-04T08:47:51-08:00",
+  "completed_at": "2026-12-04T08:49:26-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-04",
+    "start": "2026-12-04T07:48:11-08:00",
+    "end": "2026-12-04T08:49:26-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-04/gaza-source-watch-20261204T074451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff; newly recovered distinct disclosures eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261204-winter-emergency-committee-disaster-zone-designation",
+      "canonical_source_url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza",
+      "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-04",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": "2026-12-04",
+      "event_timestamp": null,
+      "location": "Displacement sites across the Gaza Strip",
+      "affected_population_system": "Gaza Winter Emergency Committee reportedly designated displacement sites disaster zones and requested urgent intervention to relocate displaced families to safer ground. This is a newly recovered emergency designation and relocation request, not a new evacuation order or proof of relocation, additional flooding, or new casualties.",
+      "exact_supporting_passage": "displacement sites across the enclave are now “disaster zones”",
+      "source_type": "Established reporting citing named local emergency committee",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T07:48:11-08:00",
+          "2026-12-04T08:49:26-08:00"
+        ],
+        "method": "Targeted search on flooding/displacement; Al Jazeera and Daily Sabah full articles retrieved; compared all 32 prior December 3–4 heartbeats.",
+        "corroborating_url": "https://www.dailysabah.com/world/mid-east/gaza-declares-disaster-zones-as-storms-flood-thousands-of-tents/amp",
+        "novelty": "Distinguishes December 4 reported designation from earlier December 2 flood assessments, December 3 shelter damage totals, and existing relocation needs.",
+        "limitations": "Both outlets attribute the report to the same committee; original statement not retrieved. Exact declaration/publication times and formal legal effect unknown. The event may predate the hourly observation window; older production and historical ledgers not screened."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
+        ],
+        "result": "Latest December 4 report directly reopened; previously recorded findings not repeated."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza"
+        ],
+        "result": "Both December 3 pages directly retrieved. No confirmed funding restoration or newly confirmed closure."
+      },
+      {
+        "source": "WHO EMRO",
+        "status": "FAILED",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Persistent direct access failure."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 4 2026 latest hospital fuel ambulance medical evacuation PRCS MSF",
+      "Gaza December 4 2026 WAFA killed injured displaced latest",
+      "Gaza December 4 2026 UN News UNICEF WFP UNRWA aid food water",
+      "Gaza December 4 2026 Reuters AP ceasefire hostage detention crossing",
+      "Gaza December 4 2026 Al Jazeera Guardian Anadolu civilian casualties",
+      "Gaza December 4 2026 COGAT fuel crossing humanitarian supplies",
+      "Gaza December 4 2026 shelter flooding drainage displacement latest",
+      "Gaza December 4 2026 ICRC medical transport detainees hostages",
+      "Gaza December 4 2026 health ministry hospital fuel suspended services",
+      "Gaza December 4 2026 humanitarian aid reliefweb humanitarian access",
+      "Gaza December 4 2026 latest Gaza news afternoon Friday",
+      "Gaza December 4 2026 crossing evacuation casualties aid update"
+    ],
+    "duplicate_review": "All 32 preceding December 3–4 heartbeats fetched and parsed successfully in batches of eight. Earlier historical and production ledgers not independently screened.",
+    "exclusions": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance",
+        "reason": "Previously documented fuel cutoff and central ambulance generator failure; dialysis machine/patient numbers are capacity context without demonstrated new change."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza",
+        "reason": "Excluded recycled flood casualties, existing supply restrictions, unsupported sabotage allegations and already logged stabilization force deployment proposal; retained distinct emergency designation only."
+      },
+      {
+        "url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/",
+        "reason": "Previously reported flooding and shelter damage; December 2 publication."
+      }
+    ],
+    "limitations": [
+      "First six additional queries returned no visible results; second batch returned current and older material. Search recall incomplete.",
+      "WHO EMRO inaccessible as in preceding runs.",
+      "WHO technical PDF not directly reopened or analyzed in this run; OCHA impact snapshot graphic not analyzed.",
+      "Original Winter Emergency Committee statement not retrieved; independent confirmation of actual relocation absent.",
+      "Earlier historical and production ledgers not independently screened.",
+      "completed_at is evidence cutoff immediately before persistence."
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "material_new_degradation": false
+      }
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

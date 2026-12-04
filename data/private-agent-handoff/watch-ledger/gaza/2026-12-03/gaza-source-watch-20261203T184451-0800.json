@@ -1,0 +1,116 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T184451-0800",
+  "scheduled_for": "2026-12-03T18:44:51-08:00",
+  "started_at": "2026-12-03T18:46:24-08:00",
+  "completed_at": "2026-12-03T18:48:16.117-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T17:48:40-08:00",
+    "end": "2026-12-03T18:48:16.117-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T174451-0800.json",
+    "basis": "Prior evidence cutoff to current cutoff; newly recovered distinct disclosures eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261203-iom-displacement-site-management-gap",
+      "canonical_source_url": "https://aa.com.tr/en/world/nearly-60-of-gaza-displacement-sites-lack-dedicated-humanitarian-support-un-agency/4147270",
+      "title": "Nearly 60% of Gaza displacement sites lack dedicated humanitarian support: UN agency",
+      "publisher": "Anadolu Agency (reporting International Organization for Migration assessment)",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Displaced Palestinians at 1,721 active displacement sites. IOM assessment reportedly finds more than 1,000 sites lack dedicated site management support; nearly 74% reported rainwater accumulation and 67% lacked visible drainage channels before early November flooding. More than four in five prioritized shelter among their top three needs. Site management gaps do not mean all humanitarian aid is absent.",
+      "exact_supporting_passage": "Nearly 60% of Gaza's 1,721 active displacement sites have no dedicated site management support, according to a new assessment by the UN agency.",
+      "source_type": "Established news agency reporting named UN humanitarian agency assessment",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-03T17:48:40-08:00",
+          "2026-12-03T18:48:16.117-08:00"
+        ],
+        "method": "Found in targeted UN humanitarian/displacement search; opened complete Anadolu article. Targeted IOM search returned appeal index, but direct opening failed; original assessment not independently retrieved.",
+        "novelty": "Newly recovered distinct quantitative site-management and drainage assessment, not a repeat of earlier flood damage counts, emergency response distributions, or shelter aid totals. No match in 42 preceding December 2–3 heartbeats.",
+        "limitations": "Article dated December 3; exact publication time and assessment fieldwork dates unknown. Newly discovered disclosure, not asserted to have occurred in this hour. Primary assessment unavailable."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Most recent listed situation report November 26."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/pse/palestine-news/index.html",
+        "status": "FAILED",
+        "result": "Regional news page inaccessible."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza"
+        ],
+        "result": "Both December 3 pages accessible; confirm previously recorded fuel funding interruption; no new operational change. Technical PDF not re-inspected this run."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 latest casualties strikes WAFA December 4",
+      "Gaza December 3 2026 health ministry hospitals fuel funding restoration transport",
+      "Gaza December 3 2026 UN humanitarian briefing displacement flooding",
+      "Gaza December 3 2026 food water aid crossing WFP UNICEF",
+      "Gaza December 3 2026 Rafah medical evacuation Red Crescent",
+      "Gaza December 3 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza December 3 2026 IOM displacement sites humanitarian support winter flooding site:iom.int",
+      "Gaza December 4 2026 killed injured Gaza City Khan Younis Palestinian news",
+      "Gaza December 3 2026 site:un.org humanitarian briefing Gaza aid",
+      "Gaza December 3 2026 site:msf.org OR site:icrc.org OR site:unrwa.org",
+      "غزة 4 ديسمبر 2026 قصف إصابات معبر رفح مستشفيات",
+      "غزة 3 ديسمبر 2026 وقود مستشفيات إجلاء طبي مساعدات"
+    ],
+    "duplicate_review": "All 42 preceding December 2–3 heartbeats fetched and findings screened. Earlier historical and production ledgers not independently screened.",
+    "exclusions": [
+      "Previously recorded ambulance generator shutdown, drowning, Khan Younis fatal shooting, disabilities, flooding counts, Egyptian convoy and stabilization force deployment plans excluded as duplicates.",
+      "Arab News report on planned release of three bodies concerns West Bank residents, not a new Gaza-specific release.",
+      "Generic advocacy and old results excluded. No verified new crossing, medical evacuation or fuel funding restoration in returned material."
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "material_new_degradation": false
+      },
+      {
+        "source": "IOM original assessment",
+        "url": "https://crisisresponse.iom.int/appeal-documents",
+        "material_new_degradation": false,
+        "result": "Original assessment not located; appeal index inaccessible on direct open."
+      }
+    ],
+    "limitations": [
+      "Some search queries yielded no visible relevant results. Bounded search cannot establish absence of events.",
+      "Completed_at denotes evidence cutoff immediately before persistence.",
+      "Earlier historical and production ledgers not screened."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

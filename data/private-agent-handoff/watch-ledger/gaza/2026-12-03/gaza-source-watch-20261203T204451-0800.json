@@ -1,0 +1,97 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T204451-0800",
+  "scheduled_for": "2026-12-03T20:44:51-08:00",
+  "started_at": "2026-12-03T20:42:33-08:00",
+  "completed_at": "2026-12-04T04:43:58.224+00:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T19:45:15.549-08:00",
+    "end": "2026-12-04T04:43:58.224+00:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T194451-0800.json",
+    "basis": "Prior evidence cutoff to present evidence cutoff; date-scoped recall also considers newly discovered distinct disclosures."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest homepage situation report dated November 26; December 3 targeted search returned older documents."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza"
+        ],
+        "result": "Both December 3 pages accessible. Funding stoppage for 40 facilities already recorded; no new confirmed restoration. Technical PDF not separately reopened in this run."
+      },
+      {
+        "source": "WHO EMRO",
+        "status": "FAILED",
+        "urls": [
+          "https://www.emro.who.int/opt/",
+          "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html"
+        ],
+        "result": "Both regional pages inaccessible, continuing prior limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "site:ochaopt.org Gaza December 3 2026 humanitarian update",
+      "site:who.int Gaza December 3 2026 health fuel evacuation",
+      "Gaza December 4 2026 December 3 latest casualties civilian WAFA Reuters AP",
+      "Gaza December 3 4 2026 fuel hospital ambulance medical evacuation health ministry",
+      "Gaza December 3 4 2026 aid crossing Rafah food water displacement UN",
+      "Gaza December 3 4 2026 ceasefire negotiations hostages detention Reuters AP",
+      "site:un.org Gaza December 3 2026 humanitarian briefing",
+      "site:iom.int Gaza December 2026 displacement sites assessment",
+      "Gaza 4 December 2026 flooding shelter water UNICEF WFP",
+      "Gaza December 3 4 2026 Palestinian Red Crescent hospitals",
+      "غزة 4 ديسمبر 2026 قصف مستشفيات وقود",
+      "Gaza December 4 2026 latest Al Jazeera Anadolu WAFA"
+    ],
+    "duplicate_review": "Prior December 2–3 bulk read attempted but exceeded tool-call limit; seven December 3 heartbeat files independently retrieved (09, 10, 11, 12, 15, 18, 19 hours). Immediate prior heartbeat explicitly identifies Nasser department flooding and fuel issues as already recorded. Earlier historical and production ledgers not independently screened.",
+    "exclusions": [
+      {
+        "url": "https://www.latintimes.com/gaza-hospitals-flooded-fuel-shortage-operating-capacity-602174",
+        "reason": "December 3 midday publication, reporting December 2 flooding and previously recorded Nasser emergency/radiology suspension and fuel crisis; direct opening failed. No distinct newly verified development."
+      },
+      "IOM Mozambique results irrelevant; older OCHA and WHO documents excluded. No newly verified changes to crossings, evacuations, aid access, or ceasefire in visible results."
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Latin Times secondary duplicate",
+        "material_new_degradation": false
+      },
+      {
+        "source": "Bulk ledger read",
+        "material_new_degradation": false,
+        "detail": "Partial retrieval sufficient to confirm visible candidate is a previously recorded development; no other plausible new candidate."
+      }
+    ],
+    "limitations": [
+      "Sparse search results; multiple targeted queries returned no visible relevant material. This is not evidence that no events occurred.",
+      "Full historical deduplication not completed; only seven records independently confirmed in this run.",
+      "Completed_at is evidence cutoff just before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "event": "Ten Food Lounge Austin volunteers prepared, inspected, and sorted bags of produce at the food bank. The group reported that the work helped provide 3,200 pounds of food.",
+    "event_or_effective_date_or_range": "2026-07-11",
+    "location": "Central Texas Food Bank",
+    "pressure_type": "food distribution service",
+    "public_chronology": "July event or access condition",
+    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-july-august-2026-three-entry/",
+    "public_wording_constraints": "Ten Food Lounge Austin volunteers prepared, inspected, and sorted bags of produce at the food bank. The group reported that the work helped provide 3,200 pounds of food. Do not add a meal estimate or imply meals served.",
+    "publisher": "The Food Lounge Austin",
+    "source_publication_date": "2026-07-11",
+    "source_url": "https://thefoodlounge.org/austin-events/",
+    "state_or_territory": "Texas"
+  },
+  {
+    "event": "Swan Food Pantry held its first produce pantry at First Baptist Church of Swan. The pantry reported distributing eight pallets of fresh produce and welcoming more than 210 families.",
+    "event_or_effective_date_or_range": "2026-08-10",
+    "location": "First Baptist Church of Swan",
+    "pressure_type": "food distribution service",
+    "public_chronology": "August event or access condition",
+    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-july-august-2026-three-entry/",
+    "public_wording_constraints": "Swan Food Pantry held its first produce pantry at First Baptist Church of Swan. The pantry reported distributing eight pallets of fresh produce and welcoming more than 210 families. Do not broaden this to a first general pantry distribution or infer additional volume.",
+    "publisher": "Swan Food Pantry",
+    "source_publication_date": "2026-08-10",
+    "source_url": "https://swanfoodpantry.org/community-news",
+    "state_or_territory": "Texas"
+  },
+  {
+    "event": "On Aug. 25, UNT Health Fort Worth marked its student food pantry’s 10th anniversary and cut the ribbon on its expanded space on the library’s first floor.",
+    "event_or_effective_date_or_range": "2026-08-25",
+    "location": "UNT Health Fort Worth",
+    "pressure_type": "student food access service",
+    "public_chronology": "August event or access condition",
+    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-july-august-2026-three-entry/",
+    "public_wording_constraints": "On Aug. 25, UNT Health Fort Worth marked its student food pantry’s 10th anniversary and cut the ribbon on its expanded space on the library’s first floor. Keep institutional eligibility, anniversary, and expanded-space opening separate; do not infer first distribution or volume.",
+    "publisher": "UNT Health Fort Worth",
+    "source_publication_date": "2026-08-25",
+    "source_url": "https://www.unthealth.edu/newsroom/story/food_pantry_anniversary.html",
+    "state_or_territory": "Texas"
+  }
+]

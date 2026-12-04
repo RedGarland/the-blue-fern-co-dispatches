@@ -1,0 +1,110 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261204T014451-0800",
+  "scheduled_for": "2026-12-04T01:44:51-08:00",
+  "started_at": "2026-12-04T01:43:41-08:00",
+  "completed_at": "2026-12-04T09:45:10.521+00:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-04",
+    "start": "2026-12-04T00:47:37-08:00",
+    "end": "2026-12-04T01:45:10.521-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-04/gaza-source-watch-20261204T004451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current evidence cutoff; newly recovered distinct disclosures eligible."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Official targeted search and homepage checked first; latest homepage situation report dated November 26."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "urls": [
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza",
+          "https://healthcluster.who.int/docs/librariesprovider16/meeting-reports/opt-health-cluster-fuel-engineoil-031226.pdf?download=true"
+        ],
+        "status": "PARTIAL",
+        "result": "News release direct opening failed twice, but complete substantive indexed text retrieved. Technical landing page and three-page PDF opened; fuel-status page visually inspected. No distinct new fuel supply, funding or confirmed closure verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Persistent direct-access failure."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 4 2026 latest civilian casualties strikes WAFA",
+      "Gaza December 4 2026 hospital fuel ambulance medical evacuation PRCS health ministry",
+      "Gaza December 4 2026 aid access crossings food water UN WFP UNICEF",
+      "Gaza December 4 2026 displacement flooding shelter IOM UNRWA",
+      "Gaza December 4 2026 ceasefire negotiations detainees hostages Reuters AP",
+      "Gaza December 4 2026 healthcare fuel funding engine oil deliveries WHO MSF ICRC",
+      "Gaza December 3 2026 UN daily press briefing Dujarric 2800 shelters drowned Al Qarara",
+      "Gaza December 4 2026 latest Al Jazeera Anadolu civilian humanitarian",
+      "Gaza December 4 2026 Reuters AP military operations civilian impact ceasefire",
+      "Gaza December 4 2026 medical evacuations Rafah crossing hospital fuel update",
+      "Gaza December 3 2026 Sheikh Radwan drainage repair equipment delivery UN UNICEF",
+      "Gaza December 4 2026 WAFA killed injured Gaza latest Friday"
+    ],
+    "duplicate_review": "All 24 December 3 heartbeats and December 4 00:44 heartbeat independently fetched and parsed; earlier historical and production ledgers not screened.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177564",
+        "reason": "December 4 reporting of December 3 UN briefing; drowning and shelter damage estimate already covered in December 3 02:44, 09:44 and 12:44 heartbeats. No distinct change."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177555",
+        "reason": "Ambulance station shutdown already logged December 3 05:44."
+      },
+      {
+        "url": "https://thepeninsulaqatar.com/article/04/12/2026/gaza-health-ministry-halts-medical-transport-over-fuel-shortage",
+        "reason": "Republication of medical transport suspension already logged December 3 10:44."
+      },
+      {
+        "url": "https://www.telesurenglish.net/gaza-hospitals-slash-services-as-fuel-runs-short/",
+        "reason": "Rationing, transport suspension and earlier hospital flooding recycled; November 25 generator failure not new."
+      },
+      {
+        "url": "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza",
+        "reason": "Fuel stock and capacity already logged December 3 15:44; projections are not confirmed shutdowns."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-38",
+        "reason": "Historical December 2025 report."
+      }
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "material_new_degradation": false
+      },
+      {
+        "source": "WHO Health Cluster news release direct URL",
+        "material_new_degradation": false,
+        "reason": "Substantive indexed text and direct technical document preserved coverage."
+      }
+    ],
+    "limitations": [
+      "Sparse current search results; absence of developments cannot be established by bounded watch.",
+      "Earlier historical and production ledgers not independently screened.",
+      "Completed_at is evidence cutoff immediately before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

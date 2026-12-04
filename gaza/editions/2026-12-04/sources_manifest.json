@@ -1,0 +1,60 @@
+[
+  {
+    "source_record_id": "gaza-2026-12-04-ocha-opt-updates-59cb1ebe62d8",
+    "source_id": "gaza-2026-12-04-ocha-opt-updates-59cb1ebe62d8",
+    "title": "Humanitarian Situation Report | 3 December 2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+    "canonical_url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+    "canonical_url_attempted": false,
+    "canonicalization_status": "not_wrapper",
+    "wrapper_url": null,
+    "publisher": "OCHA",
+    "published_at": "2026-12-04",
+    "event_date": null,
+    "event_date_precision": "unknown",
+    "event_date_basis": null,
+    "location": null,
+    "modified_at": null,
+    "retrieved_at": "2026-12-04",
+    "retrieved_local_date": "2026-12-03",
+    "post_edition_date_source": false,
+    "summary_or_snippet": "The Health Cluster warned that at least 26 health facilities in Gaza, including four major referral hospitals, were at risk of exhausting their fuel reserves within seven days. OCHA reported that limited fuel supplies were already restricting essential services.",
+    "source_type": "manual",
+    "region_scope": "Gaza",
+    "category_hint": "humanitarian",
+    "reliability_tier": "reported-public-source",
+    "provider_id": "manual-supplement",
+    "attribution_mode": "reported_public_source",
+    "claim_status": "reported_public_source",
+    "traceability_note": "Traceable to the listed public URL, title, publisher, and published_at retained in this manual source record.",
+    "dispatch_slug": "gaza",
+    "edition_date": "2026-12-04",
+    "used_in_story_ids": [
+      "gaza-story-2026-12-04-001"
+    ],
+    "claim_ids": [],
+    "story_selection_excluded_reason": null,
+    "candidate_score": 52,
+    "candidate_score_breakdown": {
+      "humanitarian_impact": 12,
+      "aid_access": 0,
+      "ceasefire_diplomacy": 0,
+      "civilian_harm": 0,
+      "displacement": 0,
+      "health_infrastructure": 8,
+      "accountability_legal": 0,
+      "source_reliability": 14,
+      "date_confidence": 18
+    },
+    "ranking_reasons": [
+      "humanitarian_impact",
+      "health_infrastructure",
+      "source_reliability",
+      "date_confidence"
+    ],
+    "relevance_band": "core",
+    "dedupe_key": "gaza|ocha|humanitarian situation report 3 december 2026|humanitarian|2026-12-04",
+    "title_fingerprint": "humanitarian situation report 3 december 2026",
+    "claim_fingerprint": "gaza|ocha|humanitarian situation report 3 december 2026|humanitarian|2026-12-04"
+  }
+]

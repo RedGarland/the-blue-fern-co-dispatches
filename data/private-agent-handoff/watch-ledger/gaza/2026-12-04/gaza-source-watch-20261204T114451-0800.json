@@ -1,0 +1,83 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261204T114451-0800",
+  "scheduled_for": "2026-12-04T11:44:51-08:00",
+  "started_at": "2026-12-04T11:45:29-08:00",
+  "completed_at": "2026-12-04T11:46:37-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-04",
+    "start": "2026-12-04T10:44:39-08:00",
+    "end": "2026-12-04T11:46:37-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-04/gaza-source-watch-20261204T104451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current observed cutoff; newly recovered details eligible, not necessarily new events."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://www.ochaopt.org/updates",
+          "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
+        ],
+        "result": "Latest listed report December 4, previously screened; no newer report identified."
+      },
+      {
+        "source": "WHO",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza"
+        ],
+        "result": "WHO first search returned technical document excerpt; both Health Cluster publication pages subsequently retrieved via indexed results. No verified fuel funding restoration."
+      },
+      {
+        "source": "WHO EMRO",
+        "status": "FAILED",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct access failed; persistent limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 4 2026 latest aid hospital fuel evacuation Reuters AP",
+      "Gaza December 4 2026 Palestinians killed injured WAFA",
+      "Gaza December 4 2026 crossings aid food water UNICEF WFP",
+      "Gaza December 4 2026 ceasefire negotiations hostages detainees Reuters",
+      "Gaza December 4 2026 displacement flooding shelter Al Jazeera",
+      "Gaza December 4 2026 hospital fuel ambulance medical evacuation health ministry",
+      "site:un.org Gaza December 4 2026 Guterres humanitarian storms statement aid",
+      "site:healthcluster.who.int Gaza fuel December 4 2026",
+      "site:emro.who.int Gaza December 4 2026 health",
+      "site:english.wafa.ps Gaza December 4 2026 Friday killed injured aid",
+      "Gaza December 4 2026 latest humanitarian updates UNRWA ICRC MSF",
+      "Gaza December 4 2026 Rafah crossing medical evacuation ceasefire latest"
+    ],
+    "duplicate_review": "All eleven preceding December 4 heartbeats successfully parsed. December 3 directory listed but bulk fetch exceeded connector tool-call limit; older and production ledgers not screened.",
+    "exclusions": [
+      "Al Jazeera December 2–4 flood reports and displacement-site designation already reported; unsupported allegation of aid obstruction not retained.",
+      "December 4 Countercurrents republishing prior ambulance generator and transport shutdown excluded as recycled.",
+      "December 3 Christian Science Monitor medical evacuation article (https://www.csmonitor.com/World/Middle-East/2026/1203/Much-of-Gaza-s-healthcare-system-is-destroyed.-Thousands-seek-help-abroad) predates window; retrospective waitlist and evacuation figures not retained because novelty against December 3 ledger not established.",
+      "No verified new fuel restoration, facility closure, drainage completion, crossing or ceasefire change."
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible, as in preceding runs.",
+      "Search results sparse and frequently stale; not proof of absence of new developments.",
+      "WHO technical infographic PDF and OCHA impact snapshot graphic not independently analyzed.",
+      "December 3 bulk ledger read exceeded connector limit; no independent review of older or production ledgers.",
+      "completed_at records observed cutoff before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

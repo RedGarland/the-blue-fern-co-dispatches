@@ -1,0 +1,82 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T224451-0800",
+  "scheduled_for": "2026-12-03T22:44:51-08:00",
+  "started_at": "2026-12-03T22:48:05-08:00",
+  "completed_at": "2026-12-03T22:48:43-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T21:50:21-08:00",
+    "end": "2026-12-03T22:48:43-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T214451-0800.json",
+    "basis": "Prior evidence cutoff to current cutoff; newly recovered distinct disclosures eligible."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Latest listed situation report November 26; targeted search yielded older reports."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza"
+        ],
+        "result": "Both December 3 publications returned substantive indexed text, confirming previously recorded allocation stoppage; no new verified funding restoration. Technical PDF surfaced in search but not reopened."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "FAILED",
+        "result": "Persistent regional access error."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 4 2026 December 3 latest civilian casualties strikes Gaza ceasefire",
+      "Gaza December 4 2026 hospital fuel WHO funding deliveries ambulances",
+      "Gaza December 3 2026 UN spokesperson humanitarian aid crossings water",
+      "Gaza December 3 2026 IOM displacement sites floods shelters assessment",
+      "Gaza December 4 2026 WFP UNRWA UNICEF aid food water access",
+      "Gaza December 4 2026 Rafah crossing medical evacuation patients",
+      "Gaza December 4 2026 Reuters AP ceasefire negotiations hostages detention",
+      "Gaza December 4 2026 Palestine Red Crescent hospital ambulance latest",
+      "Gaza December 4 2026 WAFA civilian injuries military Gaza",
+      "Gaza December 4 2026 Al Jazeera humanitarian latest Gaza",
+      "Gaza December 3 2026 MSF ICRC medical humanitarian Gaza",
+      "Gaza December 4 2026 Anadolu Gaza aid attacks civilian"
+    ],
+    "duplicate_review": "Seven preceding December 3 heartbeats (15–21 hours) retrieved and parsed; their findings and exclusions confirm previously recorded WHO fuel crisis, ambulance generator outage, flood-related drowning and shelter damage, Nasser service interruption, IOM assessment and stabilization force deployment plans. Earlier historical and production ledgers not independently screened.",
+    "exclusions": [
+      "Al Jazeera December 3 fuel story and central ambulance station generator failure already recorded; ABC and Arab News December 3 child drowning and storm damage already recorded; December 1 Reuters and Al Jazeera military reports and December 2 storm reporting predate current window and contain no demonstrated distinct new disclosure. No newly verified crossing, detention, evacuation, fuel restoration or other operational change in visible results."
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "Sparse visible relevant search results; multiple targeted queries returned no visible relevant material. Bounded recall cannot establish absence of events.",
+      "Seven prior heartbeat files independently checked; full historical deduplication not performed.",
+      "WHO technical PDF not reopened; substantive WHO landing-page text recovered from search.",
+      "Completed_at denotes evidence cutoff immediately before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

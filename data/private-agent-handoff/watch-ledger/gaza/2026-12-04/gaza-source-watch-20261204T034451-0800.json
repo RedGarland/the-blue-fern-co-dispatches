@@ -1,0 +1,271 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261204T034451-0800",
+  "scheduled_for": "2026-12-04T03:44:51-08:00",
+  "started_at": "2026-12-04T03:47:52-08:00",
+  "completed_at": "2026-12-04T11:49:46.274Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-04",
+    "start": "2026-12-04T02:50:58.861-08:00",
+    "end": "2026-12-04T11:49:46.274Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-04/gaza-source-watch-20261204T024451-0800.json",
+    "basis": "Prior evidence cutoff through current evidence cutoff; newly recovered distinct disclosures eligible, not necessarily newly occurring events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261204-ocha-al-bassa-output-confirmed",
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+      "title": "Humanitarian Situation Report | 3 December 2026",
+      "publisher": "UN OCHA occupied Palestinian territory",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": "2026-11-23",
+      "event_timestamp": null,
+      "location": "Al Bassa seawater desalination plant, Middle Area",
+      "affected_population_system": "OCHA reports the November 23 electricity connection enabled continuous operation and current water output of 2,200 cubic metres daily, with expected diesel savings of 2,500 litres daily. Potential doubling requires repair kits and spare parts; not yet achieved.",
+      "exact_supporting_passage": "round-the-clock operations",
+      "source_type": "Primary official humanitarian situation report aggregating sector cluster observations",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T02:50:58.861-08:00",
+          "2026-12-04T11:49:46.274Z"
+        ],
+        "method": "OCHA-first search, full situation report directly retrieved; compared with all 27 preceding December 3–4 heartbeats.",
+        "novelty": "Adds verified operational output and connection date to 02:44 heartbeat's attributed power connection; does not establish household access.",
+        "limitations": "Publication date verified, exact publication time unknown. Earlier event/reporting periods explicitly distinguished from discovery window; production and earlier historical ledgers not screened."
+      }
+    },
+    {
+      "finding_id": "gaza-20261204-ocha-jabalya-well-generator-outage",
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+      "title": "Humanitarian Situation Report | 3 December 2026",
+      "publisher": "UN OCHA occupied Palestinian territory",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": "2026-11-23",
+      "event_timestamp": null,
+      "location": "Jabalya water well",
+      "affected_population_system": "WASH Cluster reports generator damage following the November 23 strike forced a water well to stop operating. Date of cessation and population served not specified; no restoration documented.",
+      "exact_supporting_passage": "forced the well to cease operations",
+      "source_type": "Primary official humanitarian situation report aggregating sector cluster observations",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T02:50:58.861-08:00",
+          "2026-12-04T11:49:46.274Z"
+        ],
+        "method": "OCHA-first search, full situation report directly retrieved; compared with all 27 preceding December 3–4 heartbeats.",
+        "novelty": "New operational consequence of an earlier reported strike; not a new strike.",
+        "limitations": "Publication date verified, exact publication time unknown. Earlier event/reporting periods explicitly distinguished from discovery window; production and earlier historical ledgers not screened."
+      }
+    },
+    {
+      "finding_id": "gaza-20261204-ocha-november-humanitarian-truck-decline",
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+      "title": "Humanitarian Situation Report | 3 December 2026",
+      "publisher": "UN OCHA occupied Palestinian territory",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Kerem Shalom/Karem Abu Salem crossing, Gaza",
+      "affected_population_system": "Logistics Cluster reports 1,419 humanitarian trucks offloaded in November versus 2,198 in October, a 35% decline; 290 of 384 manifested trucks offloaded November 24–30. Offloading is not delivery to beneficiaries.",
+      "exact_supporting_passage": "a decline of 35 per cent",
+      "source_type": "Primary official humanitarian situation report aggregating sector cluster observations",
+      "classification": "new",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T02:50:58.861-08:00",
+          "2026-12-04T11:49:46.274Z"
+        ],
+        "method": "OCHA-first search, full situation report directly retrieved; compared with all 27 preceding December 3–4 heartbeats.",
+        "novelty": "New monthly comparative logistics disclosure in screened records; reporting period November 2026.",
+        "limitations": "Publication date verified, exact publication time unknown. Earlier event/reporting periods explicitly distinguished from discovery window; production and earlier historical ledgers not screened."
+      }
+    },
+    {
+      "finding_id": "gaza-20261204-ocha-winter-shelter-assistance-gap",
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+      "title": "Humanitarian Situation Report | 3 December 2026",
+      "publisher": "UN OCHA occupied Palestinian territory",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": "2026-11-25",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Shelter Cluster estimates nearly 295,000 households required winter assistance as of October 1; delivered assistance covered only 10% of estimated $283 million minimum requirements by November 25. Even if anticipated supplies arrive, projected funding gap is $144 million (51%). Financial coverage is not household coverage.",
+      "exact_supporting_passage": "10 per cent",
+      "source_type": "Primary official humanitarian situation report aggregating sector cluster observations",
+      "classification": "new",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T02:50:58.861-08:00",
+          "2026-12-04T11:49:46.274Z"
+        ],
+        "method": "OCHA-first search, full situation report directly retrieved; compared with all 27 preceding December 3–4 heartbeats.",
+        "novelty": "Distinct from earlier flood damage and site management figures.",
+        "limitations": "Publication date verified, exact publication time unknown. Earlier event/reporting periods explicitly distinguished from discovery window; production and earlier historical ledgers not screened."
+      }
+    },
+    {
+      "finding_id": "gaza-20261204-ocha-al-amal-sewage-basin-risk",
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+      "title": "Humanitarian Situation Report | 3 December 2026",
+      "publisher": "UN OCHA occupied Palestinian territory",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Al Amal stormwater infiltration basin, Gaza",
+      "affected_population_system": "WASH Cluster reports roughly 125,000 cubic metres of sewage accumulated to more than 2.5 metres depth; absence of generator prevents adequate pumping, threatening nearby communities during heavy rainfall. No confirmed new overflow or affected population count.",
+      "exact_supporting_passage": "lack of a generator",
+      "source_type": "Primary official humanitarian situation report aggregating sector cluster observations",
+      "classification": "new",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T02:50:58.861-08:00",
+          "2026-12-04T11:49:46.274Z"
+        ],
+        "method": "OCHA-first search, full situation report directly retrieved; compared with all 27 preceding December 3–4 heartbeats.",
+        "novelty": "Distinct from prior Sheikh Radwan and Al-Bassa wastewater station reports.",
+        "limitations": "Publication date verified, exact publication time unknown. Earlier event/reporting periods explicitly distinguished from discovery window; production and earlier historical ledgers not screened."
+      }
+    },
+    {
+      "finding_id": "gaza-20261204-ocha-health-facility-water-quality",
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+      "title": "Humanitarian Situation Report | 3 December 2026",
+      "publisher": "UN OCHA occupied Palestinian territory",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza health facilities",
+      "affected_population_system": "October 2026 WHO/Health/WASH cluster water monitoring: only 12.6% of tested health-facility water samples met agreed standards; 27.3% showed faecal coliform contamination. Sample size for health facilities not specified in OCHA text; not a new contamination event this hour.",
+      "exact_supporting_passage": "12.6 per cent",
+      "source_type": "Primary official humanitarian situation report aggregating sector cluster observations",
+      "classification": "new",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T02:50:58.861-08:00",
+          "2026-12-04T11:49:46.274Z"
+        ],
+        "method": "OCHA-first search, full situation report directly retrieved; compared with all 27 preceding December 3–4 heartbeats.",
+        "novelty": "Newly recovered October monitoring disclosure; original bulletin not independently retrieved.",
+        "limitations": "Publication date verified, exact publication time unknown. Earlier event/reporting periods explicitly distinguished from discovery window; production and earlier historical ledgers not screened."
+      }
+    },
+    {
+      "finding_id": "gaza-20261204-ocha-bread-production-coverage",
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+      "title": "Humanitarian Situation Report | 3 December 2026",
+      "publisher": "UN OCHA occupied Palestinian territory",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": "2026-12-01",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "As of December 1, humanitarian partners supported approximately 300 metric tons of bread production daily, equivalent to 36% of estimated daily needs. As of November 29 around 412,000 people received in-kind assistance, rotationally rather than monthly. No inference that remaining needs were wholly unmet or that all bread was distributed.",
+      "exact_supporting_passage": "36 per cent",
+      "source_type": "Primary official humanitarian situation report aggregating sector cluster observations",
+      "classification": "new",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T02:50:58.861-08:00",
+          "2026-12-04T11:49:46.274Z"
+        ],
+        "method": "OCHA-first search, full situation report directly retrieved; compared with all 27 preceding December 3–4 heartbeats.",
+        "novelty": "Distinct from convoy dispatch records; newly recovered service coverage indicator.",
+        "limitations": "Publication date verified, exact publication time unknown. Earlier event/reporting periods explicitly distinguished from discovery window; production and earlier historical ledgers not screened."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+          "https://www.ochaopt.org/",
+          "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-2-december-2026"
+        ],
+        "result": "New December 4 situation report full text accessible. Snapshot page now retrieved but underlying impact graphic not analyzed."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza"
+        ],
+        "result": "Both pages directly retrieved; existing fuel crisis already logged, no restoration verified. Technical PDF indexed but not reopened or visually analyzed."
+      },
+      {
+        "source": "WHO EMRO",
+        "status": "FAILED",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Persistent direct retrieval failure."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 4 2026 civilian casualties strikes WAFA Anadolu Reuters",
+      "Gaza December 4 2026 hospital fuel medical evacuation ambulance WHO PRCS",
+      "Gaza December 4 2026 aid crossings food water WFP UNICEF UNRWA",
+      "Gaza December 4 2026 displacement shelter flooding IOM UN",
+      "Gaza December 4 2026 ceasefire negotiations detainees hostages Reuters AP",
+      "Gaza December 4 2026 COGAT desalination wastewater infrastructure aid",
+      "Gaza December 4 2026 MSF ICRC hospital medical fuel funding",
+      "Gaza December 4 2026 humanitarian aid logistics crossing UN OCHA",
+      "Gaza December 4 2026 Sheikh Radwan drainage repair water sewage",
+      "Gaza December 4 2026 Rafah crossing patients medical evacuation",
+      "Gaza December 4 2026 civilian impact latest Al Jazeera WAFA",
+      "Gaza December 4 2026 humanitarian shelter food water reliefweb"
+    ],
+    "duplicate_review": "All 24 December 3 and three earlier December 4 heartbeat files independently fetched and parsed in bounded batches; initial oversized batch rejected, recovered by smaller batches. No production or older historical screening.",
+    "exclusions": [
+      "WAFA December 4 UN appeal recycles previously logged drowning and flooding.",
+      "OCHA fuel reserve warning overlaps more recent WHO technical disclosure already logged; no restoration confirmed.",
+      "Older reported casualties, Oxfam general contamination assessment and other retrospective items not independently assessed for novelty; no new attack claimed."
+    ],
+    "limitations": [
+      "Search results sparse outside official OCHA report.",
+      "Original sector bulletins not separately verified.",
+      "Exact publication time unknown; novelty is relative to screened watch ledger, not guaranteed new to production.",
+      "Completed_at is evidence cutoff before persistence."
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "material_new_degradation": false
+      }
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

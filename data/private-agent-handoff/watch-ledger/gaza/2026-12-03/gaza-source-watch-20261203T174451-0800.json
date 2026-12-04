@@ -1,0 +1,85 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261203T174451-0800",
+  "scheduled_for": "2026-12-03T17:44:51-08:00",
+  "started_at": "2026-12-03T17:46:34-08:00",
+  "completed_at": "2026-12-03T17:48:40-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-03",
+    "start": "2026-12-03T16:50:58-08:00",
+    "end": "2026-12-03T17:48:40-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-03/gaza-source-watch-20261203T164451-0800.json",
+    "basis": "Prior evidence cutoff to current cutoff; newly recovered distinct disclosures eligible."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "ACCESSIBLE",
+        "result": "Most recent listed situation report November 26; targeted search no newer dated situation report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "FAILED",
+        "result": "Persistent access error on regional homepage and situation reports."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "status": "ACCESSIBLE",
+        "result": "Both December 3 documents and technical PDF accessible again; full text retrieved and engine-oil page visually inspected. No newly verified operational change beyond already recorded fuel and maintenance crisis.",
+        "urls": [
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza",
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/docs/librariesprovider16/meeting-reports/opt-health-cluster-fuel-engineoil-031226.pdf?download=true"
+        ]
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 3 2026 latest casualties strikes WAFA December 4",
+      "Gaza December 3 2026 health ministry hospitals fuel engine oil aid",
+      "Gaza December 3 2026 UN humanitarian briefing displacement flooding",
+      "Gaza December 3 2026 food water aid crossing WFP UNICEF",
+      "Gaza December 3 2026 Rafah medical evacuation Red Crescent",
+      "Gaza December 3 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza December 3 2026 killed injured Khan Younis Gaza city Palestinian news",
+      "Gaza December 3 2026 site:un.org humanitarian Gaza briefing",
+      "Gaza December 3 2026 site:msf.org OR site:icrc.org OR site:unrwa.org",
+      "غزة 3 ديسمبر 2026 قصف إصابات مستشفيات وقود",
+      "غزة 4 ديسمبر 2026 معبر رفح شهداء مساعدات",
+      "Gaza December 3 2026 aid trucks crossings COGAT Gaza shelter water infrastructure latest"
+    ],
+    "duplicate_review": "All 41 preceding December 2–3 heartbeats fetched and screened in bounded batches after initial oversized retrieval failed. Earlier historical and production ledgers not independently screened.",
+    "exclusions": [
+      "WAFA shooting, drowning, Nasser flooding, building collapse, emergency response shortfall, displacement damage estimates, WHO fuel stock and maintenance assessment already recorded.",
+      "WHO report describes November 25 Al-Rantisi generator failure and eye hospital service interruption; earlier incident in previously retrieved report, not a new event or newly published update this hour.",
+      "No verified restoration of healthcare fuel funding or newly completed evacuations, new crossing change or detention/ceasefire development in returned results.",
+      "Older and irrelevant search results excluded; some targeted queries yielded no visible relevant results."
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "material_new_degradation": false
+      }
+    ],
+    "limitations": [
+      "WHO regional site remains inaccessible. Other official WHO materials recovered.",
+      "Search result indexing dates sometimes conflict with explicit publication dates; use explicit dates. Bounded search cannot establish absence of events.",
+      "Completed_at denotes evidence cutoff immediately before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

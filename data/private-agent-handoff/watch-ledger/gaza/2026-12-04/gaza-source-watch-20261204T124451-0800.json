@@ -1,0 +1,94 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261204T124451-0800",
+  "scheduled_for": "2026-12-04T12:44:51-08:00",
+  "started_at": "2026-12-04T12:42:05-08:00",
+  "completed_at": "2026-12-04T12:43:20-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-04",
+    "start": "2026-12-04T11:46:37-08:00",
+    "end": "2026-12-04T12:43:20-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-04/gaza-source-watch-20261204T114451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current evidence cutoff; distinct newly recovered disclosures eligible. Execution started before nominal scheduled time."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://www.ochaopt.org/",
+          "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
+        ],
+        "result": "Latest report published December 4; indexed substantive report text recovered. No later report identified."
+      },
+      {
+        "source": "WHO",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza"
+        ],
+        "result": "December 3 publication records accessible in search; no verified fuel funding restoration."
+      },
+      {
+        "source": "WHO EMRO",
+        "status": "FAILED",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct access failed; persistent limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 4 2026 killed injured today WAFA Reuters AP civilian",
+      "Gaza December 4 2026 aid crossings fuel hospitals ambulance PRCS",
+      "Gaza December 4 2026 displacement flooding shelter UNICEF IOM",
+      "Gaza December 4 2026 water food WFP UNRWA aid access",
+      "Gaza December 4 2026 medical evacuation hospital functioning WHO MSF",
+      "Gaza December 4 2026 ceasefire negotiations hostages detention Reuters",
+      "site:iom.int Gaza displacement sites site management December 4 2026",
+      "site:un.org Gaza December 4 2026 flooding aid displacement IOM",
+      "site:english.wafa.ps Gaza December 4 2026 killed injured evening",
+      "site:aljazeera.com Gaza December 4 2026 latest live hospitals",
+      "Gaza December 4 2026 ICRC detention crossing humanitarian fuel restoration",
+      "site:emro.who.int Gaza December 4 2026 health"
+    ],
+    "duplicate_review": "All twelve preceding December 4 heartbeats and twelve December 3 afternoon/evening heartbeats independently parsed. Attempted all 24 December 3 records in one batch but exceeded connector limit; narrower batch resolved identified duplicate candidates. Earlier December 3 and production/historical ledgers not independently screened.",
+    "exclusions": [
+      {
+        "url": "https://en.yenisafak.com/world/iom-nearly-60-of-gaza-displacement-sites-lack-site-management-support-3726300",
+        "reason": "Anadolu syndication of IOM assessment already captured December 3 18:44 heartbeat; not a new development.",
+        "duplicate_finding_id": "gaza-20261203-iom-displacement-site-management-gap"
+      },
+      {
+        "url": "https://www.miragenews.com/un-urges-removal-of-aid-barriers-in-gaza-amid-1788762/",
+        "reason": "Republished UN flooding and December 2 relief response; response already represented by December 3 12:44 heartbeat. No distinct operational change established.",
+        "duplicate_finding_id": "gaza-20261203-un-winter-response-distributions-drainage"
+      },
+      {
+        "url": "https://www.cbsnews.com/news/israel-gaza-trump-peace-stalls-palestinians-tent-camps-floods/",
+        "reason": "Updated before observation window; broader already-recorded flood conditions and stalled peace plan, no distinct new change established."
+      },
+      "Stale or irrelevant results and previously recorded OCHA/WHO disclosures excluded; no verified new fuel restoration, hospital closure, crossing or ceasefire change."
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible.",
+      "Second batch of six targeted searches returned no visible search results; stale results in first batch. Absence of qualifying findings is not proof of absence of developments.",
+      "WHO technical PDF and OCHA impact graphic not analyzed; indexed snippets not treated as independent full-document verification.",
+      "Earlier December 3 records and production/historical ledgers not screened.",
+      "completed_at records observed evidence cutoff before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

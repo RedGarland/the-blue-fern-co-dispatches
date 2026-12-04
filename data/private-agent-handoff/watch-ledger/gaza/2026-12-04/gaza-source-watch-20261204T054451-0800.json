@@ -1,0 +1,98 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261204T054451-0800",
+  "scheduled_for": "2026-12-04T05:44:51-08:00",
+  "started_at": "2026-12-04T05:43:45-08:00",
+  "completed_at": "2026-12-04T13:45:18.868Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-04",
+    "start": "2026-12-04T04:49:18-08:00",
+    "end": "2026-12-04T13:45:18.868Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-04/gaza-source-watch-20261204T044451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff; distinct newly recovered disclosures eligible."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "ACCESSIBLE",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+        "result": "Full December 4 situation report retrieved, reviewed Gaza sections; no distinct new time-sensitive development identified beyond prior findings; retrospective figures not promoted without demonstrated novelty."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza"
+        ],
+        "result": "Both pages directly retrieved; no restoration of fuel funding verified. Technical PDF indexed but not analyzed."
+      },
+      {
+        "source": "WHO EMRO",
+        "status": "FAILED",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Persistent direct access failure."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 4 2026 latest killed injured aid Khan Younis WAFA",
+      "Gaza December 4 2026 hospital fuel ambulance dialysis evacuation WHO PRCS",
+      "Gaza December 4 2026 humanitarian aid crossing food water UN WFP UNICEF",
+      "Gaza December 4 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza December 4 2026 displacement flood shelter sewage infrastructure",
+      "Gaza December 4 2026 Al Jazeera Guardian Anadolu latest attacks civilian",
+      "site:emro.who.int Gaza December 2026 fuel",
+      "Gaza December 4 2026 COGAT aid fuel vaccine desalination",
+      "Gaza December 4 2026 MSF ICRC hospital medical evacuation",
+      "Gaza December 4 2026 UNRWA aid access shelter",
+      "Gaza December 4 2026 Palestinian health ministry daily update",
+      "Gaza December 4 2026 latest humanitarian developments UN News"
+    ],
+    "duplicate_review": "Ten preceding heartbeat files independently parsed: five December 4 and five December 3 (19:44–23:44). Full 29-file batch exceeded tool call limit; earlier records and production ledger not independently screened. Recent records contain references to earlier duplicates.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177558",
+        "reason": "December 3 casualty report predates current window; no demonstrated distinct new disclosure."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177564",
+        "reason": "Recycled UN briefing, drowning and storm damage already logged."
+      },
+      {
+        "url": "https://www.timesofisrael.com/floods-hit-gaza-for-fourth-winter-straight-as-solutions-stall-along-with-reconstruction/",
+        "reason": "Previously logged alternative drainage repair package pending delivery; no verified delivery or restored functionality."
+      },
+      {
+        "url": "https://www.unicef.org/press-releases/food-security-and-child-nutrition-crises-persist-gaza-despite-fragile-gains-due",
+        "reason": "July 2026 publication, outside window."
+      },
+      "OCHA December 4 report previously screened; known fuel, shelter, aid, water, bread and meningitis disclosures not repeated. No new crossing, evacuation, or detention change verified."
+    ],
+    "limitations": [
+      "Sparse indexed results; many queries returned no relevant fresh sources.",
+      "Full ledger batch exceeded tool-call ceiling; ten recent files independently screened. Earlier watch and production ledgers not independently screened.",
+      "WHO EMRO remains inaccessible; technical PDF and impact snapshot graphic not analyzed.",
+      "Completed_at denotes evidence cutoff before persistence."
+    ],
+    "access_failures": [
+      {
+        "source": "WHO EMRO",
+        "material_new_degradation": false
+      }
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": false,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

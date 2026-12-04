@@ -1,0 +1,108 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261204T144451-0800",
+  "scheduled_for": "2026-12-04T14:44:51-08:00",
+  "started_at": "2026-12-04T14:46:58-08:00",
+  "completed_at": "2026-12-04T14:48:31-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-04",
+    "start": "2026-12-04T13:50:59.023-08:00",
+    "end": "2026-12-04T14:48:31-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-04/gaza-source-watch-20261204T134451-0800.json",
+    "basis": "Prior recorded evidence cutoff converted to Pacific time; newly recovered distinct operational disclosures eligible, not claims of new events during observation hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261202-moh-emergency-plan-surgery-oxygen-capacity-cuts",
+      "canonical_source_url": "https://healthcluster.who.int/docs/librariesprovider16/meeting-reports/opt-health-cluster-fuel-engineoil-031226.pdf?download=true",
+      "title": "Gaza: Without power, lifesaving care cannot continue",
+      "publisher": "WHO-led occupied Palestinian territory Health Cluster",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": "2026-12-02",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "The December 3 Health Cluster infographic documents the Ministry of Health maximum emergency plan initiated December 2: operating theatres at 50% with scheduled surgery cancelled, oxygen production at 50%, theatre ventilation and sterilisers switched off, one imaging device per facility and shortened laboratory hours. This describes emergency service restrictions, not measured compliance at every hospital, nor a new closure on December 4. Restoration not verified.",
+      "exact_supporting_passage": "Operating theatres at 50%; scheduled surgery cancelled",
+      "source_type": "Primary official humanitarian technical infographic, PDF page visually labeled 3 of 3 (second physical page)",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T13:50:59.023-08:00",
+          "2026-12-04T14:48:31-08:00"
+        ],
+        "method": "Opened original WHO technical PDF and visually inspected all three pages after OCHA and WHO first checks. Compared all 38 preceding December 3–4 ledger records.",
+        "novelty": "December 3 15:44 ledger recorded fuel stocks, conditional exhaustion projections, exposed capacity and oil shortages, but did not record the specific emergency-plan service cuts. Other prior records cover ambulance/oxygen shutdown and transport suspension, not the quantified operating-theatre and oxygen-production restrictions. Newly extracted detail from an earlier report, not a newly occurring event.",
+        "limitations": "No independent confirmation of implementation at individual facilities, current capacity or restoration. Earlier historical and production ledgers not screened."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "ACCESSIBLE",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+        "result": "Latest report dated December 3, published December 4; direct text and updates index reviewed."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza",
+          "https://healthcluster.who.int/docs/librariesprovider16/meeting-reports/opt-health-cluster-fuel-engineoil-031226.pdf?download=true"
+        ],
+        "result": "Both publications opened; all three PDF pages visually inspected. No verified fuel restoration."
+      },
+      {
+        "source": "WHO EMRO",
+        "status": "FAILED",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct access remains unavailable."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 4 2026 latest civilian casualties WAFA Reuters AP",
+      "Gaza December 4 2026 hospital fuel ambulance medical evacuation MSF PRCS",
+      "Gaza December 4 2026 aid crossing food water WFP UNRWA",
+      "Gaza December 4 2026 displaced flooding shelter IOM UNICEF",
+      "Gaza December 4 2026 ceasefire negotiation hostages detention",
+      "site:english.wafa.ps Gaza December 4 2026 latest",
+      "site:un.org Gaza \"4 December 2026\" humanitarian",
+      "site:reliefweb.int Gaza December 4 2026",
+      "site:aljazeera.com Gaza December 4 2026",
+      "site:emro.who.int Gaza December 2026 fuel",
+      "Gaza December 4 2026 infrastructure water repairs crossings COGAT",
+      "Gaza December 4 2026 evening military civilian injuries hospital"
+    ],
+    "duplicate_review": "All 14 preceding December 4 and 24 December 3 heartbeats successfully parsed in batches after an oversized batch failed. Earlier historical and production ledgers not screened.",
+    "exclusions": [
+      "WAFA girl shooting: indexed earlier injury version of already logged report; not evidence of reversal or new casualty.",
+      "WAFA Nuseirat collapse, charcoal-fume death and meningitis reports previously logged.",
+      "Al Jazeera ISF deployment explainer and December 3 flooding/drowning recycled; previous findings cover those developments.",
+      "WHO PDF fuel stocks and oil shortage figures already logged December 3; November 25 Al-Rantisi generator failure older event, not counted as new. Conditional exhaustion forecasts not treated as confirmed closures.",
+      "No newly verified crossing change, ceasefire change or fuel funding restoration."
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; targeted searches sparse.",
+      "Earlier historical and production ledgers not screened.",
+      "OCHA impact snapshot graphic not analyzed.",
+      "completed_at is evidence cutoff before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

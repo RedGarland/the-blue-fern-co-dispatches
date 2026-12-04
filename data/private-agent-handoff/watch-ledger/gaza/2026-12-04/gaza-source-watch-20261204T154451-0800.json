@@ -1,0 +1,104 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261204T154451-0800",
+  "scheduled_for": "2026-12-04T15:44:51-08:00",
+  "started_at": "2026-12-04T15:49:40-08:00",
+  "completed_at": "2026-12-04T23:51:14.012Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-04",
+    "start": "2026-12-04T14:48:31-08:00",
+    "end": "2026-12-04T23:51:14.012Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-04/gaza-source-watch-20261204T144451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current evidence cutoff; distinct newly recovered disclosures eligible, not necessarily newly occurring events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261204-al-joud-quail-production-network",
+      "canonical_source_url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip",
+      "title": "In Gaza, quail farming becomes a lifeline for families trying to survive",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-04",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip, including Nuseirat",
+      "affected_population_system": "Local food production and agricultural livelihoods: Al-Joud Foundation production manager Jihad Abo Sel reports 14 quail production sites, each holding at least 250 bird pairs. Locations with mature hens report 500–800 eggs daily; geographic aggregate unclear. Foundation also reports distributing eggs to displaced residents, students and hospital patients. Projected increases are not realized production; distribution quantities and beneficiaries served are unknown.",
+      "exact_supporting_passage": "there were currently 14 production points, each with at least 250 pairs of birds.",
+      "source_type": "Established news reporting with named implementing organization representative and field interviews",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T14:48:31-08:00",
+          "2026-12-04T23:51:14.012Z"
+        ],
+        "method": "Targeted Al Jazeera search; full article opened and operational figures checked. Screened all 15 prior December 4 and 24 December 3 heartbeat records.",
+        "novelty": "Distinct quantified local food-production network and targeted egg distribution, not previously identified in the screened records; distinct from FAO vegetable/livestock assistance and reopened community kitchens.",
+        "limitations": "Exact establishment and publication times unknown. No direct foundation release or independent confirmation; not evidence of increased population-wide food access or an event occurring during this hour."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "ACCESSIBLE",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+        "result": "Latest report dated December 3, published December 4; current report and updates index retrieved."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "status": "ACCESSIBLE",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "result": "Official December 3 release retrieved; technical PDF search result identified, not independently visually reexamined this run. No verified fuel restoration."
+      },
+      {
+        "source": "WHO EMRO",
+        "status": "FAILED",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct access remains unavailable."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 4 2026 latest killed injured civilian attack WAFA Reuters AP",
+      "Gaza December 4 2026 fuel hospitals ambulances medical evacuation health update",
+      "Gaza December 4 2026 aid crossings food kitchens water UN spokesperson",
+      "Gaza December 4 2026 displacement flooding shelter IOM UNICEF",
+      "Gaza December 4 2026 ceasefire negotiations hostage detainees crossing",
+      "Gaza December 4 2026 humanitarian MSF ICRC UNRWA WFP",
+      "site:english.wafa.ps Gaza December 4 2026 latest evening",
+      "site:un.org Gaza 4 December 2026 humanitarian briefing",
+      "site:reliefweb.int Gaza December 4 2026 update",
+      "site:aljazeera.com Gaza December 4 2026 latest",
+      "Gaza December 4 2026 evening military civilian injuries hospital infrastructure",
+      "Gaza December 4 2026 PRCS ambulance fuel medical evacuation COGAT"
+    ],
+    "duplicate_review": "39 preceding December 3–4 heartbeats parsed; December 3 reads batched after oversized request exceeded connector limit. Earlier historical and production ledgers not screened.",
+    "exclusions": [
+      "WAFA Nuseirat collapse, Al-Mawasi injuries and charcoal death already recorded.",
+      "Muslim Network TV report credits Anadolu and covers same Deir al-Balah child death and Al-Mawasi injuries; not counted again; original wire report not retrieved.",
+      "UN December 4 kitchen reopening and flood assessment already recorded.",
+      "Al Jazeera December 4 disaster-zone designation and ISF deployment reporting previously recorded; unsupported allegations excluded.",
+      "No verified new crossing or ceasefire change, facility closure or fuel restoration."
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; targeted search coverage sparse.",
+      "Earlier historical and production ledgers not screened.",
+      "WHO technical PDF and OCHA impact snapshot not independently analyzed in this run.",
+      "completed_at is evidence cutoff before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

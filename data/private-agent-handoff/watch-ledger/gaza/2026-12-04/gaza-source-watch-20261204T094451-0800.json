@@ -1,0 +1,160 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261204T094451-0800",
+  "scheduled_for": "2026-12-04T09:44:51-08:00",
+  "started_at": "2026-12-04T09:44:07-08:00",
+  "completed_at": "2026-12-04T09:45:19-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-04",
+    "start": "2026-12-04T08:49:26-08:00",
+    "end": "2026-12-04T09:45:19-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-04/gaza-source-watch-20261204T084451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current cutoff; distinct newly recovered disclosures eligible, not necessarily new events within window."
+  },
+  "findings": [
+    {
+      "publisher": "WAFA (Palestinian official news agency)",
+      "source_date": "2026-12-04",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": "2026-12-04",
+      "event_timestamp": null,
+      "source_type": "Established official news agency",
+      "confidence": "medium",
+      "finding_id": "gaza-20261204-wafa-deir-al-balah-school-girl-reported-death",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177571",
+      "title": "UPDATE: Girl killed by Israeli army fire in Deir al-Balah in central Gaza",
+      "location": "Near al-Mazra'a School, east of Deir al-Balah, Gaza Strip",
+      "affected_population_system": "WAFA initially reported a female minor injured by Israeli gunfire and subsequently updated the same article to report that she died of her wounds. One incident, not separate injury and death counts. Independent confirmation unavailable.",
+      "exact_supporting_passage": "She succumbed to her wounds hours later.",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T08:49:26-08:00",
+          "2026-12-04T09:45:19-08:00"
+        ],
+        "method": "Targeted WAFA search followed by direct retrieval of article and related source links; checked all nine prior December 4 heartbeat findings.",
+        "limitations": "Exact source timezone and update time not verified. Earlier historical and production ledgers not screened; December 3 bulk read exceeded tool-call limit.",
+        "novelty": "Distinct from previous Al-Mawasi injuries and charcoal-related death; article updated after initial indexed injury report. Exact time of update unknown."
+      }
+    },
+    {
+      "publisher": "WAFA (Palestinian official news agency)",
+      "source_date": "2026-12-04",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": "2026-12-04",
+      "event_timestamp": null,
+      "source_type": "Established official news agency",
+      "confidence": "medium",
+      "finding_id": "gaza-20261204-wafa-nuseirat-damaged-home-collapse",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177574",
+      "title": "Home damaged in prior Israeli bombing collapses in Gaza's Nuseirat camp",
+      "location": "Nuseirat refugee camp, central Gaza",
+      "affected_population_system": "Rescue teams reported that a previously bomb-damaged family home collapsed amid severe weather; no injuries reported. Civil Defense sources estimate around 2,000 damaged homes remain at risk of collapse; not a confirmed count of newly damaged homes.",
+      "exact_supporting_passage": "No injuries were reported.",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T08:49:26-08:00",
+          "2026-12-04T09:45:19-08:00"
+        ],
+        "method": "Targeted WAFA search followed by direct retrieval of article and related source links; checked all nine prior December 4 heartbeat findings.",
+        "limitations": "Exact source timezone and update time not verified. Earlier historical and production ledgers not screened; December 3 bulk read exceeded tool-call limit.",
+        "novelty": "Specific new collapse distinct from prior broad flood and shelter reports; may predate previous evidence cutoff."
+      }
+    },
+    {
+      "publisher": "WAFA, reporting WHO representative Reinhilde Van De Weerdt at Geneva UN press briefing",
+      "source_date": "2026-12-04",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": "2026-12-04",
+      "event_timestamp": null,
+      "source_type": "Established official news agency",
+      "confidence": "medium",
+      "finding_id": "gaza-20261204-wafa-who-meningitis-570-three-deaths",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177576",
+      "title": "WHO: Over 570 suspected meningitis cases and 3 deaths recorded in Gaza",
+      "location": "Gaza Strip",
+      "affected_population_system": "WHO representative reportedly said more than 570 suspected meningitis cases and three deaths have been reported since mid-October; more than 70% of suspected cases are infants under one year. This is not additive to prior hospitalization or weekly surveillance counts, and does not establish confirmed infections or new deaths this hour.",
+      "exact_supporting_passage": "Since mid-October, over 570 suspected cases of meningitis have been reported, and three people have died",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T08:49:26-08:00",
+          "2026-12-04T09:45:19-08:00"
+        ],
+        "method": "Targeted WAFA search followed by direct retrieval of article and related source links; checked all nine prior December 4 heartbeat findings.",
+        "limitations": "Exact source timezone and update time not verified. Earlier historical and production ledgers not screened; December 3 bulk read exceeded tool-call limit.",
+        "novelty": "Newly recovered attributed cumulative estimate and mortality disclosure relative to prior 04:44 surveillance finding; WHO original briefing transcript not independently retrieved."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://www.ochaopt.org/",
+          "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+          "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-2-december-2026"
+        ],
+        "result": "Initial direct situation report failed; homepage link and snapshot page subsequently accessible; snapshot graphic not analyzed. Prior findings not repeated."
+      },
+      {
+        "source": "WHO",
+        "status": "ACCESSIBLE",
+        "urls": [
+          "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+          "https://healthcluster.who.int/countries-and-regions/occupied-palestinian-territory",
+          "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+          "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza"
+        ],
+        "result": "WHO landing pages and both Dec 3 fuel publications retrieved. No verified restoration of funding. Linked older ReliefWeb bulletin inaccessible; technical PDF not opened."
+      },
+      {
+        "source": "WHO EMRO",
+        "status": "FAILED",
+        "url": "https://www.emro.who.int/opt/"
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 4 2026 latest casualties displacement aid access",
+      "Gaza December 4 2026 hospital ambulance fuel medical evacuation WHO health cluster",
+      "Gaza December 4 2026 water sanitation food aid crossings UN WFP UNICEF",
+      "Gaza December 4 2026 ceasefire negotiations detention hostages Reuters AP",
+      "Gaza December 4 2026 civilian injuries WAFA Al Jazeera",
+      "Gaza December 4 2026 UN humanitarian update UNRWA OCHA",
+      "Gaza December 4 2026 latest humanitarian PRCS MSF ICRC hospital fuel",
+      "Gaza December 4 2026 aid access site:un.org OR site:news.un.org OR site:unrwa.org",
+      "Gaza December 4 2026 site:english.wafa.ps killed injured",
+      "Gaza December 4 2026 latest crossings humanitarian supplies COGAT",
+      "Gaza December 4 2026 latest flooding sewage infrastructure displacement",
+      "Gaza December 4 2026 latest military civilian impact ceasefire Anadolu Guardian BBC"
+    ],
+    "duplicate_review": "All nine preceding December 4 heartbeat records parsed; December 3 directory listed but bulk fetch exceeded tool-call limit, so not independently screened this run. Earlier historical and production ledgers not screened.",
+    "exclusions": [
+      "Previously logged Al-Mawasi injuries, charcoal death, winter emergency designation, OCHA sector disclosures and fuel shortfall; recycled flood and drainage-delay reporting; Tulkarm detainee death outside Gaza scope."
+    ],
+    "limitations": [
+      "WHO EMRO and linked older ReliefWeb bulletin inaccessible; UN News blocked by robots.txt. Sparse targeted search results.",
+      "WHO original briefing transcript not retrieved; WAFA findings attributed and independently uncorroborated.",
+      "No verified new funding restoration, completed drainage repairs, crossing changes or negotiation changes.",
+      "completed_at is evidence cutoff immediately before persistence."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

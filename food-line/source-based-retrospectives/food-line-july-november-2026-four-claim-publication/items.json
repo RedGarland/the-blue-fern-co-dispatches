@@ -1,0 +1,54 @@
+[
+  {
+    "event": "2026-07-22",
+    "event_or_effective_date_or_range": "2026-07-22",
+    "location": "Pitman, New Jersey",
+    "pressure_type": "",
+    "public_chronology": "July report observation",
+    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-july-november-2026-four-claim-publication/",
+    "public_wording_constraints": "Do not count corroborating outlets as separate events; do not infer a wider service interruption.",
+    "publisher": "FOX 29",
+    "source_publication_date": "2026-07-22",
+    "source_url": "https://www.fox29.com/news/social-media-plea-restocks-angels-community-outreach-food-bank-pitman.amp",
+    "state_or_territory": ""
+  },
+  {
+    "event": "2026-09-18",
+    "event_or_effective_date_or_range": "2026-09-18",
+    "location": "Orlando, Florida",
+    "pressure_type": "",
+    "public_chronology": "August-to-September transition",
+    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-july-november-2026-four-claim-publication/",
+    "public_wording_constraints": "Packed/prepared meals are not meals already distributed; Sept. 11 Orlando is excluded and unapproved.",
+    "publisher": "WESH",
+    "source_publication_date": "2026-09-18/2026-09-19",
+    "source_url": "https://www.wesh.com/article/second-harvest-volunteers-pack-111k-meals-in-24-hours/73802728",
+    "state_or_territory": ""
+  },
+  {
+    "event": "2026-09-24",
+    "event_or_effective_date_or_range": "2026-09-24",
+    "location": "Dayton, Ohio",
+    "pressure_type": "",
+    "public_chronology": "August-to-September transition",
+    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-july-november-2026-four-claim-publication/",
+    "public_wording_constraints": "Approximately 2,000 people gathered is not a households-served or meals-distributed count.",
+    "publisher": "WHIO",
+    "source_publication_date": "2026-09-24",
+    "source_url": "https://www.whio.com/news/local/foodbank-inc-partners-with-caresource-massive-food-giveaway/XCO2X6NGRRCBNA4UNYY3VOHCEM/",
+    "state_or_territory": ""
+  },
+  {
+    "event": "2026-11-05",
+    "event_or_effective_date_or_range": "2026-11-05",
+    "location": "Racine and Kenosha, Wisconsin",
+    "pressure_type": "",
+    "public_chronology": "November report observation",
+    "public_edition_date_or_placement": "/food-line/source-based-retrospectives/food-line-july-november-2026-four-claim-publication/",
+    "public_wording_constraints": "Do not infer an exact delivery day, household count, or meal count.",
+    "publisher": "Hunger Task Force",
+    "source_publication_date": "2026-11-05",
+    "source_url": "https://www.hungertaskforce.org/2026/11/05/racine-kenosha-community-action-agency-grant-to-purchase-healthy-food/",
+    "state_or_territory": ""
+  }
+]

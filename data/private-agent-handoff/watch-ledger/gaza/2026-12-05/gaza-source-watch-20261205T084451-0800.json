@@ -1,0 +1,53 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T084451-0800",
+  "scheduled_for": "2026-12-05T08:44:51-08:00",
+  "started_at": "2026-12-05T08:45:47-08:00",
+  "completed_at": "2026-12-05T16:47:44.572Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-05T15:45:28.921Z",
+    "end": "2026-12-05T16:47:44.572Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T074451-0800.json",
+    "basis": "Prior heartbeat cutoff to current evidence cutoff; older reports retained only when newly recovered material evidence is distinct."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261205-wafa-deir-al-balah-five-injured",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177588",
+      "title": "Five Palestinians, including children, injured by Israeli gunfire in central Gaza",
+      "publisher": "WAFA (citing local sources)",
+      "source_date": "2026-12-05",
+      "publication_date": "2026-12-05",
+      "publication_timestamp": null,
+      "event_date": "2026-12-05",
+      "event_timestamp": null,
+      "location": "Deir al-Balah, central Gaza Strip",
+      "affected_population_system": "Five Palestinians reportedly wounded by Israeli gunfire, including children; number of children and civilian status of adults unspecified. No independent confirmation or verified overlap with daily casualty aggregate.",
+      "exact_supporting_passage": "Local sources reported that Israeli forces opened fire at Palestinians in the eastern part of the city, wounding five people, including children.",
+      "source_type": "Official Palestinian news agency citing local sources",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-05T15:45:28.921Z",
+          "2026-12-05T16:47:44.572Z"
+        ],
+        "method": "Targeted WAFA search and direct full-article retrieval.",
+        "novelty": "Incident absent from 32 screened December 4–5 heartbeats; distinct dated report from December 4 schoolgirl casualty and December 5 daily aggregate, but individual overlap unknown.",
+        "limitations": "Article displays December 5 16:31, likely Palestine local time (06:31 Pacific), predating previous cutoff. Newly discovered report, not evidence the incident occurred in the current hour. Publication timezone and exact event time unverified; original local sources not identified."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA December 4 report on December 3 and WHO Health Cluster December 3 fuel briefing returned; neither established new verified fuel restoration or facility closure. WHO EMRO regional situation page inaccessible, consistent with prior run. https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026 ; https://healthcluster.who.int/docs/librariesprovider16/meeting-reports/opt-health-cluster-fuel-engineoil-031226.pdf?download=true .",
+    "Exactly 12 additional targeted searches: WAFA/Anadolu casualties; hospital fuel/ambulances/evacuation; flooding/newborn hypothermia; aid crossings/food/water; ceasefire/hostages/detention; UNICEF/UNRWA/WFP/ICRC/MSF; WAFA site casualties; Anadolu site reporting; WHO EMRO; PRCS transport; COGAT infrastructure; civilian impact/negotiations. Direct article opens and WHO regional page check were not additional searches.",
+    "All 24 December 4 and eight preceding December 5 heartbeats retrieved and parsed for duplicate screening. December 5 WAFA daily aggregate, Al Jazeera flooding and meningitis duplicate prior findings. December 4 Safa report on staff transport and ambulance limitations repeats prior documented transport shutdown; no independently established new reduction relative to earlier interruption. https://safa.ps/post/425550/ ; December 4–5 AP storm reporting and CBS coverage largely repeat established impacts. No additional verified operational change identified.",
+    "Persistent WHO EMRO access gap and sparse fresh results warrant DEGRADED. Earlier historical and production ledgers not independently screened; WHO technical PDF and OCHA impact graphic not reanalyzed. Search results do not establish absence of other events. No production, publication, approvals or scheduling changes."
+  ]
+}

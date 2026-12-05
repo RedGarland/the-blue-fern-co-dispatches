@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T114451-0800",
+  "scheduled_for": "2026-12-05T11:44:51-08:00",
+  "started_at": "2026-12-05T11:46:08-08:00",
+  "completed_at": "2026-12-05T19:47:15.692Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-05T18:43:06.408Z",
+    "end": "2026-12-05T19:47:15.692Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T104451-0800.json",
+    "basis": "Prior heartbeat evidence cutoff through current evidence cutoff; earlier reports eligible only if distinct and newly recovered."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA homepage still lists December 3 situation report published December 4; Gaza sections reviewed. WHO global emergency page accessible but EMRO country and situation reports pages inaccessible, consistent with prior runs. https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026 ; https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt ; https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+    "Exactly 12 additional targeted search queries covering casualties/displacement/strikes, hospital fuel and medical evacuation, aid/crossings/food/water, flooding/infrastructure, ceasefire/hostages/detention, established news, WAFA, Anadolu, ReliefWeb, MSF/ICRC/PRCS, and UNRWA/UNICEF/WFP. Search results were sparse, often stale or irrelevant. Reuters December 2 storm reporting and Anadolu November 28 clinic strike report predate window; no distinct fresh traceable development surfaced. No verified fuel restoration, new facility capacity change or crossing change identified.",
+    "All 11 preceding December 5 heartbeats fetched and parsed, including the 10:44 record. Prior day's coverage relied on previous documented ledger screening rather than independently rereading December 4 files. Previously reported flooding, casualty updates, rubble clearance concerns and other documented developments not repeated.",
+    "Persistent WHO EMRO access gap warrants DEGRADED; no additional material coverage loss established. OCHA impact graphic and WHO technical PDF not reanalyzed; historical and production ledgers not independently screened. No findings is not evidence that no developments occurred. No production, publication, approval or schedule changes."
+  ]
+}

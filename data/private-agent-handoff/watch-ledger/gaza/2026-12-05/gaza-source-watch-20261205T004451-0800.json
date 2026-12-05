@@ -1,0 +1,54 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T004451-0800",
+  "scheduled_for": "2026-12-05T00:44:51-08:00",
+  "started_at": "2026-12-05T00:42:46-08:00",
+  "completed_at": "2026-12-05T00:43:58-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-04T23:43:37-08:00",
+    "end": "2026-12-05T00:43:58-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-04/gaza-source-watch-20261204T234451-0800.json",
+    "basis": "Prior evidence cutoff through current cutoff; source dates in source-local calendar when specified; older material only when materially distinct."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261205-gmo-overnight-flooding-12-displacement-camps",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/heavy-rains-flood-12-displacement-camps-housing-over-4-000-palestinians-in-gaza/4148574",
+      "title": "Heavy rains flood 12 displacement camps housing over 4,000 Palestinians in Gaza",
+      "publisher": "Anadolu (reporting Gaza Government Media Office statement)",
+      "source_date": "2026-12-05",
+      "publication_date": "2026-12-05",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; individual camps unnamed",
+      "affected_population_system": "Gaza Government Media Office reported flooding at 12 displacement camps sheltering more than 4,000 displaced Palestinians, predominantly women, children and older people. Sawa indexed reporting attributed to the same statement describes overnight flooding and over 1,000 families. Counts describe residents of affected camps, not necessarily newly displaced people or an additive count relative to earlier flooding. No independently verified injuries, relocations or exact event timing.",
+      "exact_supporting_passage": "has flooded 12 tent camps sheltering more than 4,000 displaced Palestinians",
+      "source_type": "Established news agency reporting named official local statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T23:43:37-08:00",
+          "2026-12-05T00:43:58-08:00"
+        ],
+        "method": "Targeted civilian-impact search and follow-up search recovered December 5 Anadolu report; full article directly retrieved. Secondary Sawa indexed report attributes the same figures to the same office, not independent corroboration.",
+        "additional_source_url": "https://palsawa.com/en/palestinian-news/2026/12/05/storm-floods-12-displacement-camps-in-gaza-imperiling-4-000",
+        "novelty": "New dated quantified overnight flooding report; distinct from earlier general flooding, shelter gaps and emergency designation in 32 screened December 3–4 heartbeats. Camp overlap unknown.",
+        "limitations": "Original office statement not independently retrieved. Sawa direct retrieval failed; Anadolu full article available. Publication hour and event date/time not verified; cannot establish precise hourly occurrence. Earlier historical and production ledgers not screened."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via two targeted searches; OCHA December 4 situation report and WHO Health Cluster December 3 release recovered. No fresh WHO EMRO result. Known WHO technical PDF surfaced but not reanalyzed; OCHA impact graphic not analyzed.",
+    "Exactly 12 additional targeted searches in two batches across civilian impact, health/fuel/ambulances/evacuation, crossings/aid, food/water, displacement/infrastructure, ceasefire/detention/hostages, camp flooding verification, WAFA, WHO EMRO, PRCS/MSF, UN spokesperson and ministry/fuel/restoration. Discovery sparse; no verified fuel restoration or other operational changes.",
+    "All 24 December 4 and eight December 3 (16:44–23:44) heartbeats retrieved and findings screened. Initial coverage_notes type mismatch in one December 4 record corrected by separately retrieving and parsing its findings. Earlier historical and production ledgers not screened.",
+    "DEGRADED for sparse discovery, WHO regional coverage gap, Sawa direct access failure and bounded historical deduplication; Anadolu retrieved successfully. Evidence cutoff recorded before persistence; runtime started shortly before nominal scheduled timestamp. No production, publication, approvals or schedule changes."
+  ]
+}

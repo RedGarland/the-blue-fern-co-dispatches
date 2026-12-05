@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T154451-0800",
+  "scheduled_for": "2026-12-05T15:44:51-08:00",
+  "started_at": "2026-12-05T15:45:05-08:00",
+  "completed_at": "2026-12-05T23:46:16.797Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-05T22:47:18.306Z",
+    "end": "2026-12-05T23:46:16.797Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T144451-0800.json",
+    "basis": "Prior evidence cutoff through current cutoff; earlier events eligible only when newly discovered and materially distinct."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via targeted official-domain searches. OCHA latest listed report is dated December 3, published December 4 (https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026); WHO Health Cluster fuel funding warning dated December 3 retrieved (https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue). WHO EMRO direct news index inaccessible (https://www.emro.who.int/opt/news/index.html).",
+    "Exactly 12 additional targeted searches: six initial queries on casualties, health operations, displacement/water, aid/food/crossings, ceasefire/detention, infrastructure/military civilian impact; six follow-up queries on dated casualty reports, PRCS/MSF/ICRC and medical evacuation, UN humanitarian access and shelter, crossing/COGAT/WFP, negotiations/detention, and civil defence/storm/hospital effects. Many results were stale or repeats; no current-hour materially distinct qualifying development verified.",
+    "All 15 preceding December 5 heartbeat files retrieved and findings screened. Earlier December 4 review relies on previous documented screening. Historical and production ledgers not independently screened. Repeated WAFA reports of 24-hour casualty aggregate, Deir al-Balah injuries, and flooded displacement camps excluded (https://english.wafa.ps/Pages/Details/177586 ; https://english.wafa.ps/Pages/Details/177588 ; https://english.wafa.ps/Pages/Details/177584). Earlier Petra and Daqran follow-ups already recorded. December 3 Al Jazeera storm and hospital report and WHO funding crisis are not current developments; no verified new operational changes, crossing changes, or restoration of healthcare fuel funding surfaced.",
+    "Persistent WHO EMRO access gap and sparse fresh search coverage warrant DEGRADED, not FAILED; useful OCHA/WHO Health Cluster and dated WAFA coverage remains. No additional material degradation established relative to previous run. WHO technical PDF and OCHA impact graphic not independently reanalyzed. No production, publication, approval, schedule or task changes. Completion timestamp denotes evidence cutoff before persistence."
+  ]
+}

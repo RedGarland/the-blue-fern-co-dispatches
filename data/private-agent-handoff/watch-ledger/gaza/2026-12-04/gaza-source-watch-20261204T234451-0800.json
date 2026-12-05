@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261204T234451-0800",
+  "scheduled_for": "2026-12-04T23:44:51-08:00",
+  "started_at": "2026-12-04T23:42:27-08:00",
+  "completed_at": "2026-12-04T23:43:37-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-04",
+    "start": "2026-12-04T22:50:09.141-08:00",
+    "end": "2026-12-04T23:43:37-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-04/gaza-source-watch-20261204T224451-0800.json",
+    "basis": "Prior evidence cutoff through current cutoff; older reports eligible only for material previously missed developments."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first, two queries. Substantive indexed OCHA December 4 report and WHO Health Cluster December 3 release recovered: https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026 and https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue . Relevant major findings already logged. WHO technical PDF surfaced but was not independently reanalyzed; OCHA impact graphic not analyzed.",
+    "Exactly 12 additional targeted queries across two batches: civilian casualties; hospital/fuel/evacuation; aid/crossings/food/water/displacement; ceasefire/hostages/detention; flood/infrastructure; UN spokesperson; WAFA; WHO EMRO; ministry/fuel restoration; PRCS/medical transport; crossing/negotiations; UNICEF/ICRC/MSF. Fresh discovery sparse, with older irrelevant results and previously recorded developments. WHO EMRO yielded no fresh visible result.",
+    "All 23 preceding December 4 heartbeats and eight December 3 heartbeats (16:44–23:44) retrieved and parsed. Repeated OCHA logistics, shelter, water, bread and health indicators; WHO fuel emergency; December 3 flooding and December 4 CBS flooding coverage excluded as previously documented or not materially distinct. No verified new closure, fuel restoration, crossing or ceasefire change, detention/hostage change, or civilian-impact event in this bounded scan. Earlier historical and production ledgers not screened.",
+    "DEGRADED reflects continuing sparse results, regional WHO discovery gap, and bounded historical deduplication; no newly established material deterioration compared with the previous run. No qualifying new development established, not evidence of absence. Runtime began before nominal scheduled timestamp; recorded actual provided start and observed evidence cutoff. completed_at denotes evidence cutoff before persistence. No production, publication, approval or schedule changes."
+  ]
+}

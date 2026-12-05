@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T054451-0800",
+  "scheduled_for": "2026-12-05T05:44:51-08:00",
+  "started_at": "2026-12-05T05:42:07-08:00",
+  "completed_at": "2026-12-05T13:43:32.877Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-05T12:42:05.315Z",
+    "end": "2026-12-05T13:43:32.877Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T044451-0800.json",
+    "basis": "Prior evidence cutoff through current evidence cutoff; earlier material considered only if materially distinct. Completion timestamp is evidence cutoff immediately before persistence."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA updates index confirms December 4 situation report remains latest listed; WHO Health Cluster December 3 fuel notice directly retrieved. No verified fuel funding restoration or new confirmed facility closure. WHO EMRO regional situation reports page inaccessible, consistent with previous runs; WHO global coverage remains usable. Sources: https://www.ochaopt.org/updates ; https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026 ; https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue .",
+    "Exactly 12 additional targeted searches: casualties/WAFA; health facilities/fuel/ambulance/evacuation; displacement/flooding/UNICEF/UNRWA; food/water/aid/crossings/WFP/ICRC; ceasefire/detention/hostages/Reuters/AP; military operations/civilian infrastructure/Al Jazeera/Anadolu; WHO EMRO; ReliefWeb; MSF; Palestinian Red Crescent; UN; infant hypothermia. Fresh results sparse; no qualifying distinct development surfaced in returned material. Technical WHO PDF and OCHA impact graphic not reanalyzed.",
+    "All 24 December 4 and five preceding December 5 heartbeats retrieved and parsed for duplicate screening; initial connector batch limit resolved with separate calls. Earlier historical and production ledgers not screened. WAFA December 5 three deaths/seven injuries duplicate prior heartbeat; Anadolu and Al Jazeera flooding figures duplicate earlier reports; WHO meningitis cumulative figures duplicate December 4 entries. CBS December 4 report recaps earlier shelter, infrastructure approval and peacekeeping statements, with no verified distinct current operational change; MSF December 1 report is older and does not verify a distinct new hypothermia event.",
+    "DEGRADED for persistent regional WHO access gap and sparse search coverage, not newly established material loss of coverage. Supplementary watch only; production remains authoritative. No approval, publication, production or scheduling changes."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T024451-0800",
+  "scheduled_for": "2026-12-05T02:44:51-08:00",
+  "started_at": "2026-12-05T02:43:10-08:00",
+  "completed_at": "2026-12-05T10:45:11.520Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-05T01:41:26-08:00",
+    "end": "2026-12-05T10:45:11.520Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T014451-0800.json",
+    "basis": "Prior evidence cutoff to current cutoff; earlier material only if materially distinct."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261205-gmo-third-storm-wave-updated-displacement-damage",
+      "canonical_source_url": "https://www.aljazeera.net/news/2026/12/5/%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%AA%D8%BA%D8%B1%D9%82-12-%D9%85%D8%AE%D9%8A%D9%85%D8%A7-%D8%AA%D8%A4%D9%88%D9%8A-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-4-%D8%A2%D9%84%D8%A7%D9%81",
+      "title": "الأمطار تغرق 12 مخيما تؤوي أكثر من 4 آلاف نازح في غزة",
+      "publisher": "Al Jazeera Arabic (Al Jazeera and Anadolu; reporting Gaza Government Media Office statement)",
+      "source_date": "2026-12-05",
+      "publication_date": "2026-12-05",
+      "publication_timestamp": null,
+      "event_date": "2026-12-05",
+      "event_timestamp": null,
+      "location": "Gaza Strip; 53 displacement sites and camps, individual locations unspecified",
+      "affected_population_system": "Updated official local damage assessment as of 09:00 Saturday: the third storm wave starting Friday evening reportedly flooded or damaged 11,130 additional tents and affected 3,816 displaced households across 53 sites/camps. Across three waves since November, the office reported 103,630 tents flooded or damaged, over 36,816 households and more than 220,000 displaced people affected. Figures are reported assessments, not independently verified, not counts of newly displaced people, and potentially overlap earlier 12-camp/4,000-person reporting; do not sum them. No unique household or tent deduplication independently established.",
+      "exact_supporting_passage": "غرق وتضرر 11 ألفا و130 خيمة إضافية وتضرر 3816 أسرة نازحة في 53 موقعا ومخيما",
+      "source_type": "Established news outlet reporting a named local official statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-05T01:41:26-08:00",
+          "2026-12-05T10:45:11.520Z"
+        ],
+        "method": "Arabic-language targeted search returned article; full text opened. Page displays last updated 13:16 Mecca time on December 5 (02:16 Pacific), within watch window; initial publication hour unknown.",
+        "novelty": "Materially more extensive quantified third-wave damage assessment than the prior December 5 00:44 heartbeat describing 12 camps and more than 4,000 residents. Not necessarily a separate storm or nonoverlapping population.",
+        "limitations": "Original Government Media Office statement not independently retrieved. Full article attributes figures to the office; independent corroboration and overlap not established. Event spans December 4 evening through December 5 morning local time."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO explicitly searched first. OCHA December 4 situation report indexed with substantive text (https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026); WHO December 3 Health Cluster release directly retrieved (https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue). No verified fuel restoration. WHO EMRO direct retrieval failed; no fresh regional search result. WHO technical PDF surfaced but not reanalyzed; OCHA impact graphic not reanalyzed.",
+    "Exactly 12 additional targeted searches across civilian harm, medical/fuel/ambulance/evacuation, displacement/flooding, aid/crossings/food/water, negotiations/detention/hostages, infrastructure, Arabic reporting, WAFA, Anadolu, MSF/PRCS/ICRC, UN and WHO EMRO. Sparse results; direct Al Jazeera English and Arabic retrieval succeeded.",
+    "All 24 December 4 and both preceding December 5 heartbeats parsed; December 3 partial screening (at least eight late records plus earlier records retrieved before connector call limit). December 3 full coverage not verified; older historical and production ledgers not screened. Prior 12-camp flooding, meningitis statistics, oxygen production shutdown and scheduled surgery cancellations excluded as duplicates. Democracy Now December 4 report mentions a named newborn hypothermia death without verified event date or underlying attribution; withheld for insufficient novelty/date evidence. Al Jazeera Arabic civil defense response figures not separately promoted because overlap with prior emergency response reporting not resolved.",
+    "DEGRADED reflects persistent regional WHO access gap, sparse search results and bounded earlier ledger screening; useful coverage remained. No production, publication, approval or scheduling changes. Completion denotes evidence cutoff before heartbeat persistence."
+  ]
+}

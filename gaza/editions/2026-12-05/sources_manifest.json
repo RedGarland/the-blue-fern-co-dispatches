@@ -1,0 +1,60 @@
+[
+  {
+    "source_record_id": "gaza-2026-12-05-anadolu-4148574",
+    "source_id": "gaza-2026-12-05-anadolu-4148574",
+    "title": "Heavy rains flood 12 displacement camps housing over 4,000 Palestinians in Gaza",
+    "url": "https://www.aa.com.tr/en/middle-east/heavy-rains-flood-12-displacement-camps-housing-over-4-000-palestinians-in-gaza/4148574",
+    "canonical_url": "https://www.aa.com.tr/en/middle-east/heavy-rains-flood-12-displacement-camps-housing-over-4-000-palestinians-in-gaza/4148574",
+    "canonical_url_attempted": false,
+    "canonicalization_status": "not_wrapper",
+    "wrapper_url": null,
+    "publisher": "Anadolu",
+    "published_at": "2026-12-05",
+    "event_date": null,
+    "event_date_precision": "unknown",
+    "event_date_basis": null,
+    "location": null,
+    "modified_at": null,
+    "retrieved_at": "2026-12-05",
+    "retrieved_local_date": "2026-12-04",
+    "post_edition_date_source": false,
+    "summary_or_snippet": "Gaza's Government Media Office said overnight rain flooded 12 displacement camps in Gaza sheltering more than 1,000 families and over 4,000 people, Anadolu reported on December 5. The media office appealed for urgent delivery of shelter supplies and humanitarian aid.",
+    "source_type": "manual",
+    "region_scope": "Gaza",
+    "category_hint": "humanitarian",
+    "reliability_tier": "reported-public-source",
+    "provider_id": "manual-supplement",
+    "attribution_mode": "reported_public_source",
+    "claim_status": "reported_public_source",
+    "traceability_note": "Traceable to the listed public URL, title, publisher, and published_at retained in this manual source record.",
+    "dispatch_slug": "gaza",
+    "edition_date": "2026-12-05",
+    "used_in_story_ids": [
+      "gaza-story-2026-12-05-001"
+    ],
+    "claim_ids": [],
+    "story_selection_excluded_reason": null,
+    "candidate_score": 52,
+    "candidate_score_breakdown": {
+      "humanitarian_impact": 12,
+      "aid_access": 0,
+      "ceasefire_diplomacy": 0,
+      "civilian_harm": 0,
+      "displacement": 8,
+      "health_infrastructure": 0,
+      "accountability_legal": 0,
+      "source_reliability": 14,
+      "date_confidence": 18
+    },
+    "ranking_reasons": [
+      "humanitarian_impact",
+      "displacement",
+      "source_reliability",
+      "date_confidence"
+    ],
+    "relevance_band": "core",
+    "dedupe_key": "gaza|anadolu|heavy rains flood 12 displacement camps housing over 4 000 palestinians in gaza|humanitarian|2026-12-05",
+    "title_fingerprint": "heavy rains flood 12 displacement camps housing over 4 000 palestinians in gaza",
+    "claim_fingerprint": "gaza|anadolu|heavy rains flood 12 displacement camps housing over 4 000 palestinians in gaza|humanitarian|2026-12-05"
+  }
+]

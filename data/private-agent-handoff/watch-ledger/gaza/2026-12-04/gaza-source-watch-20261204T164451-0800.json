@@ -1,0 +1,103 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261204T164451-0800",
+  "scheduled_for": "2026-12-04T16:44:51-08:00",
+  "started_at": "2026-12-04T16:42:57-08:00",
+  "completed_at": "2026-12-04T16:44:15-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-04",
+    "start": "2026-12-04T15:51:14.012-08:00",
+    "end": "2026-12-04T16:44:15-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-04/gaza-source-watch-20261204T154451-0800.json",
+    "basis": "Prior evidence cutoff through current evidence cutoff; newly recovered disclosures, not necessarily events occurring in window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261204-moh-winter-heating-power-demand-emergency-plan",
+      "canonical_source_url": "https://palsawa.com/en/palestinian-news/2026/12/04/amid-bitter-storm-gaza-health-ministry-warns-of-imminent-threat-to-patients-and-premature-infants",
+      "title": "Amid bitter storm, Gaza Health Ministry warns of imminent threat to patients and premature infants",
+      "publisher": "Sawa news agency, reporting Gaza Ministry of Health statement",
+      "source_date": "2026-12-04",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": "2026-12-04",
+      "event_timestamp": null,
+      "location": "Gaza Strip hospitals and field wards",
+      "affected_population_system": "Ministry reports severe winter weather is increasing power demand for heating and thermal regulation in field wards, neonatal incubators, intensive care, emergency rooms and operating theatres, making generator rationing under the existing emergency fuel plan harder to sustain. This is a newly recovered attributed operational constraint, not evidence of further closures, hypothermia deaths, measured load increase or fuel restoration.",
+      "exact_supporting_passage": "driving up the demand for electrical power across health facilities—particularly in field wards",
+      "source_type": "News agency reporting named official health ministry statement; indexed article text only",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-04T15:51:14.012-08:00",
+          "2026-12-04T16:44:15-08:00"
+        ],
+        "method": "Second targeted search batch surfaced dated Sawa article with detailed indexed text; direct retrieval failed. Compared with all 40 preceding December 3–4 ledger records.",
+        "novelty": "Prior records document fuel cessation, specific service restrictions, transport and ambulance disruption and storm damage to health points, but not the December 4 ministry disclosure that heating-related power demand complicates the conservation plan.",
+        "limitations": "Original ministry statement unavailable; full article direct access failed; indexed publication time 02:11 PM lacks verified timezone. Earlier event may predate window; no independent corroboration or quantified load change."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "purpose": "Supplementary recall only; production authoritative.",
+    "official_first_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "ACCESSIBLE",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+        "result": "Current situation report published December 4 retrieved in index; prior findings excluded."
+      },
+      {
+        "source": "WHO Health Cluster",
+        "status": "ACCESSIBLE",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "result": "December 3 release retrieved; technical PDF identified but not independently analyzed this run. No verified fuel restoration."
+      },
+      {
+        "source": "WHO EMRO",
+        "status": "FAILED",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct access failed."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_queries": [
+      "Gaza December 4 2026 latest casualties strike displaced WAFA Reuters",
+      "Gaza December 4 2026 hospital fuel ambulance medical evacuation latest",
+      "Gaza December 4 2026 water sanitation aid crossing UNRWA UNICEF",
+      "Gaza December 4 2026 food WFP FAO humanitarian aid flooding",
+      "Gaza December 4 2026 ceasefire negotiations detainees hostages crossing",
+      "Gaza December 4 2026 civil defense infrastructure collapse flooding",
+      "site:emro.who.int Gaza December 2026 fuel",
+      "site:un.org Gaza December 4 2026 briefing humanitarian",
+      "Gaza December 4 2026 injured killed Gaza WAFA Anadolu Al Jazeera",
+      "Gaza December 4 2026 hospital fuel aid access latest Palestine December 4",
+      "Gaza December 4 2026 humanitarian MSF ICRC UNICEF UNRWA latest",
+      "Gaza December 4 2026 ceasefire crossing detainees military civilian impact latest"
+    ],
+    "duplicate_review": "All 16 December 4 and 24 December 3 records independently parsed, with December 3 batching and one retry after connector limit.",
+    "exclusions": [
+      "WAFA Al-Mawasi injuries, charcoal-related death and Nuseirat collapse previously logged.",
+      "WHO meningitis figures and OCHA situation report headline findings previously logged.",
+      "Al Jazeera disaster-zone designation and December 1 MSF winter warning not counted again.",
+      "No verified new crossings, ceasefire changes, closures or fuel restoration."
+    ],
+    "limitations": [
+      "Search results sparse, especially initial eight targeted queries; results do not establish absence of developments.",
+      "WHO EMRO inaccessible; Sawa direct retrieval failed, ministry statement not independently recovered.",
+      "Earlier historical and production ledgers not screened; OCHA snapshot and WHO PDF not independently analyzed in this run.",
+      "Completed_at records evidence cutoff before persistence; run began slightly before nominal scheduled time."
+    ],
+    "material_failure_or_new_degradation": false,
+    "notification_recommended": true,
+    "production_unchanged": true,
+    "publication_unchanged": true,
+    "schedule_unchanged": true
+  }
+}

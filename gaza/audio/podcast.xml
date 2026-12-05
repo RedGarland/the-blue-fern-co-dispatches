@@ -18,7 +18,15 @@
   </itunes:owner>
   <itunes:image href="https://dispatches.thebluefernco.com/gaza/audio/podcast-artwork.png" />
   <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://dispatches.thebluefernco.com/gaza/audio/podcast.xml" rel="self" type="application/rss+xml" />
-  <lastBuildDate>Tue, 01 Dec 2026 14:56:50 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 17:21:47 +0000</lastBuildDate>
+  <item>
+    <title>Gaza Briefing for December 5, 2026</title>
+    <link>https://dispatches.thebluefernco.com/gaza/audio/2026-12-05-transcript.html</link>
+    <guid>https://dispatches.thebluefernco.com/gaza/audio/2026-12-05-transcript.html</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Heavy rains flood 12 displacement camps housing over 4,000 Palestinians in Gaza. Gaza's Government Media Office said overnight rain flooded 12 displacement camps in Gaza sheltering more than 1,000 families and over 4,000 people, Anadolu reported on December 5. Transcript and source links are available from The Blue Fern Co.</description>
+    <enclosure url="https://dispatches.thebluefernco.com/gaza/audio/2026-12-05.mp3" length="629760" type="audio/mpeg" />
+  </item>
   <item>
     <title>Gaza Briefing for December 1, 2026</title>
     <link>https://dispatches.thebluefernco.com/gaza/audio/2026-12-01-transcript.html</link>

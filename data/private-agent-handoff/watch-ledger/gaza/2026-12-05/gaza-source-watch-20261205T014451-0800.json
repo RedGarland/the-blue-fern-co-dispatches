@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T014451-0800",
+  "scheduled_for": "2026-12-05T01:44:51-08:00",
+  "started_at": "2026-12-05T01:39:59-08:00",
+  "completed_at": "2026-12-05T01:41:26-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-05T00:43:58-08:00",
+    "end": "2026-12-05T01:41:26-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T004451-0800.json",
+    "basis": "Prior evidence cutoff through current evidence cutoff; older material considered only if materially distinct."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA December 4 situation report (https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026) directly read and WHO December 3 Health Cluster release (https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue) recovered; no newly verified change to fuel allocation or capacity. Known technical PDF and OCHA impact graphic not independently reanalyzed.",
+    "Exactly 12 additional targeted searches across civilian harm/displacement, health/fuel/ambulances/evacuation, aid/food/water/crossings, negotiations/detention/hostages, WAFA/Anadolu/Sawa, Arabic reporting, MSF/PRCS/ICRC, UN/UNICEF/WFP and fuel restoration. Search results sparse, mostly older reporting; WHO EMRO direct access unavailable, UN News robots blocked, Al Jazeera direct article retrieval unavailable.",
+    "All 24 December 4, eight December 3 (16:44–23:44), and the preceding December 5 heartbeat retrieved and findings screened (33 total). December 5 indexed Al Jazeera report of 12 flooded camps and meningitis duplicates existing findings; no distinct claim established. Earlier flooding, fuel restrictions, water infrastructure, food assistance and disease surveillance reporting excluded as previously recorded or not demonstrably novel. Older historical and production ledgers not screened.",
+    "DEGRADED due to continuing source-access and sparse discovery limitations; useful primary OCHA and WHO Health Cluster coverage remained. No newly established material degradation relative to previous run. No new qualifying developments identified; absence of findings is not proof of absence of events. No production, publication, approval or schedule changes. Completion timestamp denotes evidence cutoff before heartbeat persistence; runtime started shortly before nominal scheduled timestamp."
+  ]
+}

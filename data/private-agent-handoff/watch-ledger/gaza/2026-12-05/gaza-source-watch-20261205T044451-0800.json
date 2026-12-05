@@ -1,0 +1,80 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T044451-0800",
+  "scheduled_for": "2026-12-05T04:44:51-08:00",
+  "started_at": "2026-12-05T04:40:16-08:00",
+  "completed_at": "2026-12-05T12:42:05.315Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-05T03:50:50.615-08:00",
+    "end": "2026-12-05T12:42:05.315Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T034451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff. Publication dates separate from event dates; materially distinct newly discovered older evidence retained with timing caveats."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261205-wafa-medical-sources-24h-casualty-update",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177586",
+      "title": "Gaza death toll surges to 74,812 since onset of Israeli aggression",
+      "publisher": "WAFA (attributed to medical sources)",
+      "source_date": "2026-12-05",
+      "publication_date": "2026-12-05",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip, hospitals unspecified",
+      "affected_population_system": "Medical sources report three people killed and seven injured received by hospitals in the preceding 24 hours. Civilian/combatant status, individual incidents, causes, and dates of injury or death not specified. This is a reporting-period aggregate, not necessarily ten new incidents or ten distinct persons beyond previously reported cases; do not add to incident counts.",
+      "exact_supporting_passage": "hospitals across the Gaza Strip received three people killed and seven injured over the past 24 hours.",
+      "source_type": "Official Palestinian news agency reporting medical sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-05T03:50:50.615-08:00",
+          "2026-12-05T12:42:05.315Z"
+        ],
+        "method": "Direct WAFA article on already known flooding report provided a related link to the December 5 casualty update; full article retrieved. Page displays 13:51 on December 5, consistent with approximately 03:51 Pacific if Palestine local time, but timezone not explicitly stated.",
+        "novelty": "December 5 daily medical-source aggregate not found in 28 preceding December 4–5 heartbeats. Exact individual overlap unknown.",
+        "limitations": "Underlying medical report not independently retrieved; civilian status and occurrence times not established."
+      }
+    },
+    {
+      "finding_id": "gaza-20261204-euromed-rubble-sorting-missing-person-recovery-risk",
+      "canonical_source_url": "https://www.euromedmonitor.org/en/article/7138/Gaza%E2%80%99s-rubble-cleared-as-Israel%E2%80%99s-scrap-exports-to-Europe-surge-amid-suspected-looting-of-Palestinian-property",
+      "title": "Gaza’s rubble cleared as Israel’s scrap exports to Europe surge amid suspected looting of Palestinian property",
+      "publisher": "Euro-Med Human Rights Monitor",
+      "source_date": "2026-12-04",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Israeli-controlled areas of Gaza Strip; report cites Beit Hanoun, Shuja’iyya, Rafah and eastern Khan Yunis",
+      "affected_population_system": "New field information reported by rights monitor describes separation of metals from debris during rubble clearance; preliminary estimate of at least 10 million tonnes removed, crushed or relocated is cumulative, not a new one-day volume. Monitor warns of potential damage to unrecovered human remains and identification evidence; actual number affected and dates of sorting unknown. No verified link to EU scrap imports or confirmed looting; those allegations excluded as facts.",
+      "exact_supporting_passage": "Euro-Med Monitor’s field team gathered new information showing that Israeli trucks and machinery removing rubble from destroyed buildings are also sorting it.",
+      "source_type": "Primary human rights monitor field report, also covered by established news outlet",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-05T03:50:50.615-08:00",
+          "2026-12-05T12:42:05.315Z"
+        ],
+        "method": "Direct Al Jazeera Gaza tag page led to its December 5 article and linked primary December 4 report; both retrieved in full.",
+        "additional_source_url": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza",
+        "novelty": "Specific new field information on debris sorting and missing-person recovery risk not present in 28 preceding December 4–5 heartbeats. Earlier rubble clearance was documented in August; this is newly recovered follow-up evidence, not proof of an operation beginning during the hourly window.",
+        "limitations": "Publication hour and field observation dates unknown; preliminary estimates not independently verified. Al Jazeera reporting derives from same monitor, not independent corroboration."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first; OCHA December 4 situation report and WHO December 3 Health Cluster notice recovered; WHO notice directly retrieved. No verified restoration of fuel funding or additional facility closure. WHO EMRO direct page inaccessible; technical PDF and OCHA impact graphic not reanalyzed.",
+    "Exactly 12 additional targeted searches across casualties, hospitals/fuel/transport/evacuation, aid/food/water/crossings, displacement/infrastructure, detention/hostages/ceasefire, WAFA, Anadolu, Al Jazeera Arabic, MSF, PRCS/ICRC, WHO EMRO and Arabic health/casualties. Search returns sparse. WAFA homepage direct access failed but individual article and its related links succeeded. Direct Anadolu Middle East and Al Jazeera Gaza index pages and candidate links retrieved.",
+    "All 24 December 4 and four preceding December 5 heartbeats retrieved and screened; no matching casualty update or rubble sorting report. Earlier December 3 and production/historical ledgers not screened. Flooding and meningitis reports duplicate prior findings. Qatar-US call described aid and civilian protection discussions but no actual ceasefire or aid policy change, excluded. Rights monitor's unverified export/looting link not treated as established; recorded narrower field evidence and recovery risk only.",
+    "DEGRADED for persistent WHO regional access gap, sparse discovery and bounded deduplication; useful coverage retained. Completion timestamp represents evidence cutoff immediately before persistence. No publication, approval, production or scheduling changes."
+  ]
+}

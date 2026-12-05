@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T034451-0800",
+  "scheduled_for": "2026-12-05T03:44:51-08:00",
+  "started_at": "2026-12-05T03:49:11-08:00",
+  "completed_at": "2026-12-05T11:50:50.615Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-05T02:45:11.520-08:00",
+    "end": "2026-12-05T11:50:50.615Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T024451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff; publication and event dates assessed separately; older material only if materially distinct."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO explicitly searched first. Directly retrieved OCHA December 4 situation report (https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026) and WHO Health Cluster December 3 notice (https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue). Existing fuel warning and OCHA findings already documented; no verified fuel restoration. WHO EMRO direct access failed. Technical PDF and impact graphic not independently reanalyzed.",
+    "Exactly 12 additional targeted searches: civilian casualties/WAFA/Anadolu; hospital fuel and evacuation; displacement and infrastructure; aid/crossings/food/water; ceasefire/hostages/detention; PRCS/MSF; WAFA-specific; Anadolu-specific; Arabic health/casualty query; Al Jazeera Arabic; WHO EMRO; UN humanitarian aid/fuel restoration. Fresh results sparse; older and irrelevant results excluded. Direct WAFA homepage and candidate article retrievals succeeded.",
+    "All 24 December 4 and three preceding December 5 heartbeats retrieved and parsed; connector per-call limit interrupted initial batch but remaining records retrieved separately. December 3 and older historical and production ledgers not screened in this run.",
+    "WAFA December 5 account of 12 flooded camps (https://english.wafa.ps/Pages/Details/177584) duplicates prior December 5 findings; its estimate of over 1,000 families is not a distinct incident and reported access difficulties do not establish a materially distinct operational change. December 3 ambulance station generator outage (https://english.wafa.ps/Pages/Details/177555) is older, not a new operational update; no restoration confirmed. December 4 detention death report concerns a Tulkarm resident, with no established specific Gaza nexus (https://english.wafa.ps/Pages/Details/177569).",
+    "No qualifying new development established, not evidence of absence. Persistent WHO EMRO access gap, sparse discovery and bounded historical screening warrant DEGRADED; no newly established material coverage loss compared with previous run. No production, publication, approvals or schedule changes. Completion timestamp represents evidence cutoff immediately before persistence."
+  ]
+}

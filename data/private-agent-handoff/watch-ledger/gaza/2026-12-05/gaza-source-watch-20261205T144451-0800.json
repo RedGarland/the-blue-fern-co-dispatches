@@ -1,0 +1,81 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T144451-0800",
+  "scheduled_for": "2026-12-05T14:44:51-08:00",
+  "started_at": "2026-12-05T14:45:45-08:00",
+  "completed_at": "2026-12-05T22:47:18.306Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-05T13:50:28-08:00",
+    "end": "2026-12-05T22:47:18.306Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T134451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current evidence cutoff; earlier dated events eligible when newly discovered and materially distinct."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261205-petra-deir-al-balah-six-injured-followup",
+      "canonical_source_url": "https://org.petra.gov.jo/Include/InnerPage.jsp?ID=93693&lang=en&name=en_news",
+      "title": "Six Palestinians injured by Israeli gunfire in Gaza",
+      "publisher": "Jordan News Agency (Petra)",
+      "source_date": "2026-12-05",
+      "publication_date": "2026-12-05",
+      "publication_timestamp": null,
+      "event_date": "2026-12-05",
+      "event_timestamp": null,
+      "location": "Eastern Deir al-Balah, central Gaza Strip; Al-Aqsa Martyrs Hospital",
+      "affected_population_system": "Petra cites local sources reporting six wounded, including three children, one seriously injured; the wounded were taken to Al-Aqsa Martyrs Hospital. Earlier WAFA report counted five. Treat as a conflicting or updated count for the same apparent incident, not six additional injuries; independent verification unavailable.",
+      "exact_supporting_passage": "injuring six people, including three children, one of whom sustained serious injuries.",
+      "source_type": "Official Jordanian news agency citing local sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-05T13:50:28-08:00",
+          "2026-12-05T22:47:18.306Z"
+        ],
+        "method": "Targeted date-filtered casualty search returned two Petra copies; legacy official Petra article retrieved in full. PIC also reports six in eastern Deir al-Balah, but source independence unknown.",
+        "additional_source_url": "https://english.palinfo.com/news/2026/12/05/374951/",
+        "novelty": "Specific child count, serious injury and hospital destination absent from 14 preceding December 5 heartbeats; earlier WAFA report recorded at 08:44.",
+        "limitations": "Petra page displays 20:19:59 on December 5 without explicit timezone. Likely predates current window; newly discovered follow-up, not a new incident. No individual records or independent corroboration."
+      }
+    },
+    {
+      "finding_id": "gaza-20261205-daqran-reported-eightfold-patient-demand",
+      "canonical_source_url": "https://english.palinfo.com/news/2026/12/05/374942/",
+      "title": "Gaza patients rise eightfold as hospitals face shutdown",
+      "publisher": "Palestinian Information Center (quoting Gaza Ministry of Health spokesperson Khalil al-Daqran)",
+      "source_date": "2026-12-05",
+      "publication_date": "2026-12-05",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip, hospitals unspecified",
+      "affected_population_system": "Named ministry spokesperson reportedly said hospital presentations rose eightfold compared with before the recent storm, while facilities were reducing services and fuel reserves depleted. Absolute counts, denominator, reference interval and hospital-level measurements unspecified; no newly confirmed closures. Treat as an attributed demand estimate rather than independently validated statistic.",
+      "exact_supporting_passage": "the number of medical cases arriving at hospitals in the Strip has risen eightfold compared to the period preceding the low-pressure system",
+      "source_type": "Local news outlet reporting a named official press statement; primary statement not independently retrieved",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-05T13:50:28-08:00",
+          "2026-12-05T22:47:18.306Z"
+        ],
+        "method": "Direct related article link from PIC casualty report surfaced dated report; full article retrieved. WHO December 3 fuel warning independently establishes earlier supply crisis, not the eightfold estimate.",
+        "additional_source_url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "novelty": "Specific quantified hospital demand claim not present in preceding December 5 heartbeat findings or reviewed notes; earlier fuel crisis and meningitis figures are duplicates.",
+        "limitations": "Single attributed report from advocacy-oriented local outlet. No primary press statement, independent count or verified timing of measured surge. Do not infer exact period or absolute numbers."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct retrieval. OCHA latest report remains dated December 3, published December 4; WHO global page accessible; WHO Health Cluster December 3 fuel notice retrieved. WHO EMRO reports page remains inaccessible. https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026 ; https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt ; https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue .",
+    "Exactly 12 additional targeted searches in two six-query batches covering WAFA/casualties; health fuel/ambulance/evacuation; aid/food/water/crossings; displacement/flooding/infrastructure; ceasefire/detention/hostages; PRCS/MSF/ICRC; date-filtered facility shutdown; access/COGAT; military civilian harm; negotiations/detention; UN/ReliefWeb humanitarian sources; flooding/hypothermia/meningitis. Direct article retrievals and links were not additional searches. Results sparse and mostly older/repeated.",
+    "All 14 preceding December 5 heartbeats retrieved and findings screened; December 4 review relies on previously documented checks. Earlier historical and production ledgers not independently screened. WAFA casualty aggregate, five wounded in Deir al-Balah, flooding and meningitis repeated. No verified restoration of healthcare fuel funding. Gaza News Live staff transport halt repeats previously documented interruption and direct page inaccessible. PIC's Beit Lahia injury lacked identified underlying source; withheld. PIC civil defense report of storm damage and response figures (https://english.palinfo.com/news/2026/12/05/374960/) withheld pending verification of scope, overlap and inconsistent shelter metrics. No fresh confirmed facility shutdowns.",
+    "Persistent WHO EMRO access gap, sparse search coverage and some inaccessible direct articles warrant DEGRADED. Petra alternate official article was successfully retrieved. WHO technical PDF and OCHA impact graphic not reanalyzed. Newly discovered reports are not proof of occurrence in the current hour. Completion denotes evidence cutoff before persistence. No production, publication, approvals or schedule changes."
+  ]
+}

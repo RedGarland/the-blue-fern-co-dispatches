@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T094451-0800",
+  "scheduled_for": "2026-12-05T09:44:51-08:00",
+  "started_at": "2026-12-05T09:46:33-08:00",
+  "completed_at": "2026-12-05T09:47:44-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-05T16:47:44.572Z",
+    "end": "2026-12-05T17:47:44Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T084451-0800.json",
+    "basis": "Prior heartbeat evidence cutoff to current evidence cutoff; older reports considered only when newly recovered distinct material evidence could be established."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via official landing pages and targeted searches. OCHA latest report dated December 3, published December 4, reviewed directly; WHO global emergency page accessible; no fresh WHO official update found. WHO EMRO regional situation-report page inaccessible, consistent with prior run. https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026 ; https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt ; https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html .",
+    "Exactly 12 additional targeted searches: casualties/WAFA/Reuters/AP; hospitals/fuel/ambulance/evacuation; aid/crossings/food/water; flooding/displacement/infrastructure; ceasefire/negotiations/hostages/detainees; WHO EMRO; WAFA site; Anadolu site; UN/UNICEF/UNRWA; ICRC/MSF/PRCS; newborn hypothermia; COGAT/crossings/operations. Direct page retrievals are not additional searches.",
+    "All 33 preceding December 4–5 heartbeats retrieved and parsed; 24 December 4 and nine December 5. WAFA five wounded and daily aggregate duplicate existing findings (https://english.wafa.ps/Pages/Details/177588 ; https://english.wafa.ps/Pages/Details/177586). Al Jazeera/AP December 5 flooding and meningitis repeat earlier findings (https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease). CBS December 4 winter aid/ceasefire pilot reporting predates window and repeats established aid impacts; no distinct current-hour operational change confirmed (https://www.cbsnews.com/news/israel-gaza-trump-peace-stalls-palestinians-tent-camps-floods/). No verified healthcare fuel restoration or additional facility closure found.",
+    "December 3 disability/rehabilitation assessment and other older reports not promoted without establishing novelty against earlier ledgers. Earlier historical and production ledgers not independently screened; WHO technical PDF and OCHA impact graphic not reanalyzed. Search results sparse; absence of qualifying findings is not proof of absence of events. Persistent WHO EMRO gap warrants DEGRADED; no newly established material coverage degradation. No production, publication, approval or schedule changes."
+  ]
+}

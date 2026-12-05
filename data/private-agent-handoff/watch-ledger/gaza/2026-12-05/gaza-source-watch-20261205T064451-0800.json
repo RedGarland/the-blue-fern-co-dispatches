@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T064451-0800",
+  "scheduled_for": "2026-12-05T06:44:51-08:00",
+  "started_at": "2026-12-05T06:49:05-08:00",
+  "completed_at": "2026-12-05T14:50:46.038Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-05T13:43:32.877Z",
+    "end": "2026-12-05T14:50:46.038Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T054451-0800.json",
+    "basis": "Prior heartbeat evidence cutoff to current evidence cutoff immediately before persistence; older reports considered only for materially distinct newly discovered evidence."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA's latest listed update remains the December 4 publication of the December 3 report; WHO Health Cluster December 3 fuel notice directly retrieved. No verified restoration of fuel funding or newly confirmed facility closure. WHO EMRO regional situation reports page inaccessible, consistent with earlier runs. https://www.ochaopt.org/updates ; https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026 ; https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue .",
+    "Exactly 12 additional targeted searches covering WAFA casualties, healthcare fuel/ambulances/evacuation, shelter and displacement, food/water/crossings, ceasefire/detention/hostages, military operations and infrastructure, WHO EMRO, ReliefWeb, MSF, Palestinian Red Crescent, UN humanitarian access, and oxygen/hypothermia. Search recall sparse, no distinct qualifying development verified. WHO technical PDF and OCHA impact graphic not independently reanalyzed.",
+    "All 24 December 4 and six preceding December 5 heartbeats retrieved and parsed for duplicate screening. Earlier historical and production ledgers not screened. WAFA December 5 casualty update and 12-camp flooding already recorded. Democracy Now December 4 oxygen-production stoppage and surgery restrictions duplicate earlier healthcare evidence; named newborn hypothermia report still lacks verified event date or underlying attribution and was previously withheld. Kuwait Times December 5 charity story describes September 21–October 30 projects and undated cumulative winter assistance, not a verified distinct current operational change. MSF December 1 and November 28 reports are older. Sources: https://english.wafa.ps/Pages/Details/177586 ; https://english.wafa.ps/Pages/Details/177584 ; https://www.democracynow.org/2026/12/4/headlines/gaza_hospitals_run_out_of_oxygen_as_fuel_shortage_worsens_healthcare_crisis ; https://kuwaittimes.com/article/54975/kuwait/kuwaiti-charities-fund-treatment-for-egypt-fire-victims-and-winter-aid-in-gaza/ .",
+    "DEGRADED due to persistent WHO regional access gap and sparse coverage, with no newly established material degradation. Supplementary watch only; no approval, publication, production or scheduling changes."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T134451-0800",
+  "scheduled_for": "2026-12-05T13:44:51-08:00",
+  "started_at": "2026-12-05T13:49:26-08:00",
+  "completed_at": "2026-12-05T13:50:28-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-05T20:45:19Z",
+    "end": "2026-12-05T13:50:28-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T124451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff; earlier events eligible only when demonstrably newly discovered."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first through direct pages and two official-source searches. Latest OCHA report dated December 3 and published December 4; WHO Health Cluster fuel notice December 3; WHO global emergency page accessible, WHO EMRO regional reports page inaccessible. https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026 ; https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue ; https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt ; https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html .",
+    "Exactly 12 additional targeted searches: WAFA casualties; hospital fuel/dialysis/ambulance/evacuation; aid/crossings/food/water; displacement/flooding/infrastructure; ceasefire/detention/hostages; PRCS/MSF; latest gunfire casualties; fuel restoration/service stoppage; humanitarian access/COGAT; negotiations/Rafah; newborn hypothermia/rescue; UN/ReliefWeb/ICRC/UNICEF/MSF. Fresh results sparse and largely repetitions of earlier reporting.",
+    "All 13 preceding December 5 heartbeats retrieved and findings screened. December 4 review relies on earlier documented checks. WAFA daily casualty aggregate and December 5 flooding reports duplicate earlier findings; Al Jazeera/AP meningitis reporting was previously reviewed. December 4 UN report on birth amid floods describes existing documented shelter crisis and predates window; no distinct new system-level development established. https://english.wafa.ps/Pages/Details/177586 ; https://english.wafa.ps/Pages/Details/177584 ; https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease ; https://www.un.org/en/born-amid-floods-gaza-un-calls-removal-aid-barriers . No verified restoration of healthcare fuel funding or new operational changes identified.",
+    "Persistent WHO EMRO access gap and sparse fresh results warrant DEGRADED, with no additional material loss of coverage established. Historical and production ledgers, WHO technical PDF and OCHA impact graphic not independently reanalyzed. No findings is not evidence of absence. Completion denotes evidence cutoff before persistence. No production, publication, approvals or schedule changes."
+  ]
+}

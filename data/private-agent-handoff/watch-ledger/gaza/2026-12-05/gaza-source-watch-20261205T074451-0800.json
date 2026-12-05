@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T074451-0800",
+  "scheduled_for": "2026-12-05T07:44:51-08:00",
+  "started_at": "2026-12-05T07:43:51-08:00",
+  "completed_at": "2026-12-05T15:45:28.921Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-05T14:50:46.038Z",
+    "end": "2026-12-05T15:45:28.921Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T064451-0800.json",
+    "basis": "Prior heartbeat evidence cutoff to current cutoff before persistence; older reports assessed only for materially new evidence."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA updates index still lists December 4 publication of December 3 situation report; WHO Health Cluster December 3 fuel notice directly retrieved. No new verified funding restoration or facility closure. WHO EMRO search yielded no fresh coverage and direct regional situation reports URL failed, consistent with prior runs. https://www.ochaopt.org/updates ; https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026 ; https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue ; https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html .",
+    "Exactly 12 additional targeted searches: Gaza December 5 2026 latest casualties hospitals fuel ambulance evacuation; displaced flooding shelter civil defence; aid crossing food water UN WFP UNICEF; ceasefire negotiations hostages detention crossings Reuters AP; WAFA killed injured Gaza today; health ministry hospital fuel oxygen surgery latest; site:emro.who.int Gaza December 2026 fuel health; PRCS MSF ICRC medical access; infrastructure water sewage power damage; aid access UNRWA humanitarian trucks; civilian impact Al Jazeera Anadolu BBC Guardian; Rafah medical evacuation patients border. No distinct qualifying development verified.",
+    "All 24 December 4 and seven preceding December 5 heartbeats retrieved and parsed for duplicate screening. An inconsistent coverage_notes shape was handled by re-reading first 12 December 4 records without assuming array format. WAFA casualty update and 12-camp flood report duplicate prior findings; Al Jazeera December 5 flooding and meningitis coverage repeats earlier evidence; December 4 CBS storm coverage describes earlier conditions; Christian Science Monitor December 3 article updated December 4 predates observation window and was explicitly excluded in December 4 11:44 ledger; no new evacuation operation established. https://english.wafa.ps/Pages/Details/177586 ; https://english.wafa.ps/Pages/Details/177584 ; https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease ; https://www.cbsnews.com/news/israel-gaza-trump-peace-stalls-palestinians-tent-camps-floods/ ; https://www.csmonitor.com/World/Middle-East/2026/1203/Much-of-Gaza-s-healthcare-system-is-destroyed.-Thousands-seek-help-abroad .",
+    "Persistent regional WHO access gap and sparse fresh search recall warrant DEGRADED, but no newly established material degradation. Earlier historical and production ledgers not screened; WHO technical PDF and OCHA impact graphic not independently reanalyzed. No proof of absence of events. Supplementary watch only; no publication, approval, production or scheduling changes."
+  ]
+}

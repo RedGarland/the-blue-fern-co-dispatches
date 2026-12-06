@@ -1,0 +1,108 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T104451-0800",
+  "scheduled_for": "2026-12-06T10:44:51-08:00",
+  "started_at": "2026-12-06T10:46:32-08:00",
+  "completed_at": "2026-12-06T18:48:44.182Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T17:44:33.663Z",
+    "end": "2026-12-06T18:48:44.182Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-06/gaza-source-watch-20261206T094451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff; newly discovered material evidence eligible even if published earlier."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": null,
+      "event_date": "2026-12-06",
+      "event_timestamp": null,
+      "classification": "follow-up",
+      "finding_id": "gaza-20261206-winter-emergency-committee-disaster-zones",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/gaza-winter-emergency-committee-declares-displacement-camps-disaster-zones-/4149583",
+      "title": "Gaza winter emergency committee declares displacement camps ‘disaster zones’",
+      "publisher": "Anadolu Agency",
+      "location": "Gaza Strip displacement camps and residential areas",
+      "affected_population_system": "Displaced families; damaged stormwater drainage and pumping systems. Committee spokesman Hassan al-Najjar announced the disaster-zone designation and requested crossing access for sufficient fuel and heavy machinery, plus drainage networks. No verified crossing change, new relocation count, or new damage total.",
+      "exact_supporting_passage": "Gaza’s Winter Emergency Committee said Sunday that heavy rains had turned camps for displaced Palestinians into “disaster zones,”",
+      "source_type": "Established wire reporting on named official press conference",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T17:44:33.663Z",
+          "2026-12-06T18:48:44.182Z"
+        ],
+        "novelty_scope": "All 34 preceding December 5–6 heartbeat findings directly screened; historical and production ledgers not independently screened. Discovery time is not event time.",
+        "method": "Direct Anadolu article and direct Arabic Al Jazeera corroboration; both dated December 6. Al Jazeera displays an update at 18:08 Mecca time (15:08 UTC), before prior cutoff; this is newly discovered, not an event within the hour.",
+        "corroborating_url": "https://www.aljazeera.net/news/2026/12/6/عاجل-لجنة-طوارئ-الشتاء-بغزة-نعلن",
+        "novelty": "New official designation distinct from previously recorded storm totals, evacuation orders and shelter readiness; no duplicate counts."
+      }
+    },
+    {
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": null,
+      "event_date": "2026-12-06",
+      "event_timestamp": null,
+      "classification": "follow-up",
+      "finding_id": "gaza-20261206-erc-327th-convoy-fuel-breakdown",
+      "canonical_source_url": "https://sis.gov.eg/en/media-center/news/erc-sends-over-2-265-tons-of-humanitarian-aid-to-gaza-in-327th-zad-al-ezza-convoy/",
+      "title": "ERC sends over 2,265 tons of humanitarian aid to Gaza in 327th “Zad Al-Ezza” convoy",
+      "publisher": "Egypt State Information Service",
+      "location": "Egypt-to-Gaza humanitarian aid corridor",
+      "affected_population_system": "Official indexed statement specifies more than 571 tons of fuel intended for hospitals, bakeries and other vital facilities, 1,213 tons of food baskets/flour and over 481 tons of relief and medical supplies/medicines. This is the same previously reported convoy, not an additional shipment. Entry, receipt, facility allocation and service restoration unverified.",
+      "exact_supporting_passage": "more than 571 tons of fuel needed to operate bakeries, hospitals and vital facilities across the Strip.",
+      "source_type": "Official Egyptian government indexed statement, corroborated by indexed established news outlet article",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T17:44:33.663Z",
+          "2026-12-06T18:48:44.182Z"
+        ],
+        "novelty_scope": "All 34 preceding December 5–6 heartbeat findings directly screened; historical and production ledgers not independently screened. Discovery time is not event time.",
+        "method": "Egypt SIS indexed statement dated December 6, displayed 04:22 PM (timezone unspecified); Ahram indexed full extract corroborates breakdown. Direct retrieval of both articles failed.",
+        "corroborating_url": "https://english.ahram.org.eg/NewsContentP/58/585222/War-on-Gaza/Egypt-sends-%2C-tons-of-aid-to-Gaza-as-renewed-rains.aspx",
+        "novelty": "Material new fuel tonnage and official confirmation, not a new convoy; prior 09:44 record lacked breakdown."
+      }
+    },
+    {
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": null,
+      "event_date": "2026-12-06",
+      "event_timestamp": null,
+      "classification": "follow-up",
+      "finding_id": "gaza-20261206-ap-apartment-strike-casualty-composition",
+      "canonical_source_url": "https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25",
+      "title": "Israeli strike kills Hamas’ military chief and 3 others in Gaza",
+      "publisher": "Associated Press",
+      "location": "Gaza City residential apartment building",
+      "affected_population_system": "Previously recorded residential strike with reported child casualties. AP now reports Israel says Hamas military chief was killed, and Hamas says three other commanders were killed in the same strike. This materially clarifies reported casualty composition; do not describe all six reported deaths as civilian or count any as additional. AP cites Shifa Hospital for six deaths and eight injuries; Ministry previously reported six deaths and twelve injuries. Exact civilian/combatant breakdown not independently established.",
+      "exact_supporting_passage": "Three senior commanders were also killed in the same strike, Hamas said.",
+      "source_type": "Established wire reporting citing both parties and hospital officials",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T17:44:33.663Z",
+          "2026-12-06T18:48:44.182Z"
+        ],
+        "novelty_scope": "All 34 preceding December 5–6 heartbeat findings directly screened; historical and production ledgers not independently screened. Discovery time is not event time.",
+        "method": "Direct AP article body retrieved, lines 1825–1829; no exact article update timestamp shown.",
+        "novelty": "Earlier AP finding reported military target but death unconfirmed; subsequent heartbeats recorded revised total and two children but not this attributed identification of four military personnel. No additional casualty event."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first with two source-specific searches and direct pages. Latest OCHA situation report dated December 3, published December 4; WHO Health Cluster country page accessible, December 3 fuel warning already known. WHO EMRO emergency reports remains inaccessible. No technical PDF or impact graphic independently reanalyzed.",
+    "Exactly 12 additional targeted search queries issued in four batches (4+4+2+2), including health/fuel/ambulance/evacuation, casualties, flood displacement/infrastructure, aid/crossings/food/water, UN sources, negotiations/detention/hostages, and Arabic reporting. Direct follow-through did not issue additional searches.",
+    "All 34 preceding December 5–6 heartbeat findings directly screened. Cumulative storm figures of 220,000 affected and 103,630 tents already recorded December 5 02:44; excluded as duplicates. Earlier 7-injury article, evacuation orders, shelter shipments and rehabilitation supplies also excluded. Historical and production ledgers not independently screened.",
+    "No verified new hospital fuel receipt or service restoration, medical evacuation, crossing change, or distinct new civilian casualty incident. Older diplomatic statements and 2025 results excluded. No new quantified damage claimed from government feed image-only post. AP article recovery allowed casualty-composition clarification, not another incident.",
+    "DEGRADED due to continuing WHO EMRO access gap and failed direct article retrieval for Egypt SIS and Ahram; useful coverage retained through other official and established sources. Publication timestamps generally unknown; newly discovered evidence is not necessarily newly published in the hour. Completion denotes evidence cutoff before persistence. Production, publication, approvals and schedule unchanged."
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T044451-0800",
+  "scheduled_for": "2026-12-06T04:44:51-08:00",
+  "started_at": "2026-12-06T04:48:08-08:00",
+  "completed_at": "2026-12-06T12:49:46.727Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T11:50:24.763Z",
+    "end": "2026-12-06T12:49:46.727Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-06/gaza-source-watch-20261206T034451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current evidence cutoff; newly discovered material follow-up evidence eligible, even when initial publication preceded the window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261206-al-awda-facilities-fuel-shutdown-warning",
+      "canonical_source_url": "https://palsawa.com/en/palestinian-news/2026/12/06/gaza-s-al-awda-association-warns-fuel-shortages-threaten-medical-services",
+      "title": "Gaza's Al-Awda Association warns fuel shortages threaten medical services",
+      "publisher": "Sawa news agency",
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": null,
+      "event_date": "2026-12-06",
+      "event_timestamp": null,
+      "location": "Gaza Strip; Al-Awda Health and Community Association network",
+      "affected_population_system": "New facility-specific warning: maternity hospital, pediatric/nutrition/emergency field hospital, neonatal intensive care, surgery, medical warehouse, ambulance/emergency services and 12 primary healthcare/protection centers at risk of shutdown from diesel depletion. Thousands of patients and residents potentially affected. Actual shutdown not established.",
+      "exact_supporting_passage": "The association stated that the list of facilities and services threatened with closure includes:",
+      "source_type": "Local news agency reporting a named healthcare operator's press statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T11:50:24.763Z",
+          "2026-12-06T12:49:46.727Z"
+        ],
+        "method": "Targeted fuel/health search and full article retrieval; AI summary ignored.",
+        "novelty": "Named provider network and specific threatened facilities/services not in five directly screened preceding heartbeats; adds specificity to previously documented fuel crisis.",
+        "limitations": "Original operator statement not directly retrieved; publication displayed 13:49 without explicit timezone; no confirmed closure or fuel delivery, and remaining stocks unknown."
+      }
+    },
+    {
+      "finding_id": "gaza-20261206-al-quds-tower-ministry-injuries-qna-child-deaths",
+      "canonical_source_url": "https://t.me/MOHMediaGaza/7797",
+      "title": "Gaza Ministry of Health daily statistical report, 6 December 2026",
+      "publisher": "Palestinian Ministry of Health – Gaza",
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": null,
+      "event_date": "2026-12-06",
+      "event_timestamp": null,
+      "location": "Al-Quds Tower, Al-Daraj/Al-Sahaba, Gaza City (linked by QNA and preceding reporting)",
+      "affected_population_system": "Ministry's note reports six deaths and 12 injuries from the dawn incident, separately from the daily aggregate; QNA cites Civil Defence reporting two children among the six deaths and ten injuries. Same previously documented apartment strike; no additive fatalities or injuries. Injury counts vary across sources.",
+      "exact_supporting_passage": "بلغت حصيلة ضحايا المجزرة التي وقعت فجر اليوم، ووصلت إلى المستشفيات، 6 شهداء و12 مصابًا.",
+      "source_type": "Official ministry media-office channel; corroborating QNA wire report citing Civil Defence",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T11:50:24.763Z",
+          "2026-12-06T12:49:46.727Z"
+        ],
+        "method": "Arabic targeted search, direct official public channel retrieval, individual post permalink resolution, and direct QNA syndicated article review.",
+        "novelty": "Ministry injury count of 12 and Civil Defence attribution of two child deaths, not in five preceding heartbeats. AP now directly substantiates Hamas official confirmation of military chief death in same strike, which was withheld in previous run; other casualty identities remain unconfirmed.",
+        "related_prior_finding_id": "gaza-20261206-al-quds-tower-revised-toll-displaced-families",
+        "corroborating_source": "https://al-sharq.com/article/06/12/2026/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%B9%D8%AF%D8%AF-%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%86-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%84%D8%B4%D9%82%D8%A9-%D8%B3%D9%83%D9%86%D9%8A%D8%A9-%D8%A8%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%BA%D8%B2%D8%A9-%D8%A5%D9%84%D9%89-6-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84%D8%A7%D9%86",
+        "corroborating_passage": "مما رفع عدد الشهداء إلى 6 شهداء، بينهم طفلان",
+        "additional_source": "https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25",
+        "limitations": "Official channel text directly retrieved via public feed; individual permalink resolves but standalone preview does not render full text. QNA syndicated article displayed 12:30 without timezone; exact publication time unknown. Ministry daily totals not yet incorporating strike deaths; do not sum reports or infer civilian status of all deceased."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first using two targeted searches. OCHA updates index lists December 3 report published December 4 as latest; WHO Health Cluster December 3 fuel statement retrieved. Regional WHO EMRO report index inaccessible: https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html .",
+    "Exactly 12 additional targeted searches (six fast, six slow) covering casualty, health/ambulance/fuel/evacuation, crossings/aid, shelter/displacement, food/water, infrastructure, ceasefire/negotiations/hostages/detention, Arabic and humanitarian sources. Direct page retrieval and follow-through excluded from search count.",
+    "Five immediately preceding heartbeats directly retrieved and screened (Dec 5 23:44 and Dec 6 00:44 through 03:44); older duplicate checks rely on preceding documented reviews. Historical/production ledgers not independently screened.",
+    "AP updated full article now supports previously withheld Hamas official confirmation and projected stabilization force/police training statements. The latter are based on a Friday interview and remain prospective, not actual deployment or verified new agreement; not separate finding. Automated crossing aggregator lacked corroboration and was excluded.",
+    "No verified fuel restoration, additional actual closures, medical evacuation or crossing changes or new aid access improvements surfaced. WHO technical PDF and OCHA graphic not independently analyzed; persistent EMRO access failure and sparse fresh coverage warrant DEGRADED. Completion timestamp denotes evidence cutoff before persistence. No approval, publication, production or scheduling changes."
+  ]
+}

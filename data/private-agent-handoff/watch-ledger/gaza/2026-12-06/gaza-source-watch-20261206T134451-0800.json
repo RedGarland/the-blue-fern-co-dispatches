@@ -1,0 +1,57 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T134451-0800",
+  "scheduled_for": "2026-12-06T13:44:51-08:00",
+  "started_at": "2026-12-06T13:44:54-08:00",
+  "completed_at": "2026-12-06T21:46:50.547Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T20:45:45.359Z",
+    "end": "2026-12-06T21:46:50.547Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-06/gaza-source-watch-20261206T124451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current evidence cutoff; newly discovered material follow-up evidence eligible even if publication preceded the window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261206-nasser-director-dec7-fuel-deadline-flooded-emergency-care",
+      "canonical_source_url": "https://www.theguardian.com/global-development/2026/dec/06/gaza-israel-missile-airstrike-nasser-hospital-doctors",
+      "title": "‘No one feels safe’: doctors at one of Gaza’s last hospitals speak out after deadly attack",
+      "publisher": "The Guardian",
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": "2026-12-06T01:00:00-05:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Nasser Hospital, Khan Younis, Gaza Strip",
+      "affected_population_system": "Hospital director Ahmed al-Fara says generator fuel is sufficient only through December 7 and identifies intensive, cardiac, pediatric critical and neonatal care as vulnerable. This forecast is not a confirmed shutdown and may predate Qatar's emergency fuel grant. Guardian interviews describe already impaired urgent care following the November strike and flooding; Anadolu footage and script dated December 2 document evacuation of patients from flooded hospital sections and removal of equipment, including from the field-tent internal medicine emergency department. Current facility-specific fuel allocation, service capacity and restoration remain unverified.",
+      "exact_supporting_passage": "Al Fara says the hospital also only has enough fuel supplies to run its generators until 7 December",
+      "source_type": "Established newspaper reporting direct interviews with named hospital director and surgeon; corroborating Anadolu wire footage/script for flooding",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T20:45:45.359Z",
+          "2026-12-06T21:46:50.547Z"
+        ],
+        "method": "Targeted search surfaced a secondary report dated December 6; followed its citations to directly retrieved Guardian interview and Anadolu footage/script on Reuters Connect. Secondary report not used as independent confirmation.",
+        "novelty": "Specific Nasser director forecast through December 7 and documented compounding impact of flooded emergency care absent from all 37 directly screened December 5–6 preceding heartbeat findings. General fuel shortage and prior Qatar grant already recorded. Not a new strike, new flood event today, or proven new outage.",
+        "corroborating_url": "https://www.reutersconnect.com/item/rainwater-sewage-flood-parts-of-gazas-nasser-hospital-in-khan-younis/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIwMjQzMjQyMDUw",
+        "corroborating_event_date": "2026-12-02",
+        "limitations": "Guardian published 01:00 EST, before prior cutoff; exact interview date unknown. Director forecast may have been superseded by new fuel deliveries; neither actual exhaustion nor receipt is verified. November strike and December 2 flooding are contextual, not new incidents. Reuters Connect hosts Anadolu material without independent verification. Historical and production ledgers not independently screened."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO explicitly checked first via two targeted source-specific searches and direct official pages. OCHA update index https://www.ochaopt.org/updates lists December 3 situation report published December 4 as latest. WHO Health Cluster country page and December 3 fuel warning surfaced; WHO EMRO https://www.emro.who.int/opt/ inaccessible, a persistent gap. WHO technical PDF and OCHA impact graphic not independently reanalyzed.",
+    "12 additional targeted queries issued (six fast and six slow), covering casualties, military civilian impact, aid/food/water/crossings, health/ambulance/transport/fuel/evacuation, flooding/displacement/infrastructure, negotiations/detention/hostages, Arabic and humanitarian sources. Direct retrieval and cited link follow-through not extra searches. Fresh discovery sparse; many irrelevant/stale results.",
+    "All 37 preceding December 5–6 heartbeat files directly read and findings screened (24 December 5, 13 December 6); historical and production ledgers not screened. Initial oversized batch exceeded tool call limit; recovered by smaller batches.",
+    "Direct WAFA homepage, official Gaza Ministry of Health and Government Media Office feeds checked; no later substantiated operational development beyond previously recorded fuel grant, casualties, shelter evacuation and disaster zone declaration. Egyptian convoy indexed details duplicate earlier findings; direct government and Ahram retrieval still failed.",
+    "Prior unverified Rafah medical evacuation and Kerem Shalom aid/fuel resumption leads retried; both direct article retrievals failed and searches did not yield adequate primary confirmation. No confirmed new crossing change or completed evacuation. Israeli government formation report contains no verified Gaza policy/negotiation change; excluded. General political statements, opinion and unsupported claims excluded.",
+    "Persistent WHO EMRO gap and unresolved candidate retrievals warrant DEGRADED, with useful coverage maintained and no additional material coverage loss established. Completion timestamp denotes evidence cutoff immediately before persistence. No production, publication, approval or scheduling changes."
+  ]
+}

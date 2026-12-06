@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T204451-0800",
+  "scheduled_for": "2026-12-05T20:44:51-08:00",
+  "started_at": "2026-12-05T20:40:21-08:00",
+  "completed_at": "2026-12-06T04:42:09.144Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-05T19:47:19.045-08:00",
+    "end": "2026-12-06T04:42:09.144Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T194451-0800.json",
+    "basis": "Prior recorded evidence cutoff to current evidence cutoff; distinct newly discovered earlier evidence may qualify as follow-up."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first through two source-specific searches. OCHA latest report remains dated December 3 and published December 4; full report retrieved at https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026 . WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt and December 3 Health Cluster statement https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue retrieved; regional EMRO reports index remains inaccessible. No verified restoration of health facility fuel allocations.",
+    "Exactly 12 additional targeted searches, two batches of six: casualties, hospital fuel/ambulance/evacuation, aid/crossings/food/water, flooding/displacement/infrastructure, ceasefire/detention/hostages, humanitarian agencies; Arabic casualty and health/access queries, WAFA date query, December 6 hospital/aid/casualty query, fuel restoration and water/crossings, and established reporting on civilian harm. Direct article retrieval and link traversal were not additional searches. Many results were old or repeated.",
+    "All 20 preceding December 5 heartbeats fetched and findings screened; December 4 and December 3 screening relies on preceding heartbeat's documented reviews. WAFA 12-camp flooding and earlier hospital/ambulance fuel disruption are repeats. No new confirmed facility shutdown, crossing change or additional civilian casualty incident identified in returned sources. Historical and production ledgers not independently screened.",
+    "Jerusalem Post article dated December 6, 03:48 local display time, https://www.jpost.com/middle-east/article-917218 reports COGAT's response to WHO and offer to coordinate transfer of meningitis diagnostic samples to Israel. No actual new sample transfer, equipment delivery, restored facility capacity or changed access verified; offer and disputed access assertions retained as coverage context rather than promoted as a finding. WHO funding shortfall and meningitis concerns already documented. Related December 5 Mladenov report https://www.jpost.com/middle-east/article-917191 explicitly describes previously announced humanitarian approvals and prospective deployment; no distinct implemented change verified.",
+    "Persistent WHO EMRO retrieval failure and sparse fresh search results warrant DEGRADED, with no additional material degradation established. WHO technical PDF and OCHA impact graphic not independently reanalyzed. Completion denotes evidence cutoff before persistence. No production, publication, approvals or scheduling changes."
+  ]
+}

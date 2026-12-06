@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T184451-0800",
+  "scheduled_for": "2026-12-05T18:44:51-08:00",
+  "started_at": "2026-12-05T18:46:11-08:00",
+  "completed_at": "2026-12-06T02:47:28.715Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-06T01:50:15.684Z",
+    "end": "2026-12-06T02:47:28.715Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T174451-0800.json",
+    "basis": "Previous evidence cutoff through current evidence cutoff; newly discovered distinct earlier evidence eligible as follow-up."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via two source-specific searches and direct retrieval. OCHA homepage and situation report dated December 3, published December 4, accessible: https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026 . WHO Health Cluster December 3 fuel release accessible in search results: https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue . WHO global emergency page accessible; regional EMRO page https://www.emro.who.int/opt/ inaccessible, continuing known degradation. No verified new funding restoration or facility closure surfaced.",
+    "Exactly 12 additional targeted searches in two batches of six: casualty/WAFA; hospital fuel/ambulance/evacuation; displacement/flooding; food/water/aid/crossings; ceasefire/hostages/detention; infrastructure; WAFA site; Arabic health/casualties; Al Jazeera site; Anadolu site; UN/ReliefWeb/MSF/ICRC; fuel restoration and crossings. Direct retrieval of candidate articles followed. Fresh results sparse, much material stale or repetitive.",
+    "All 18 preceding December 5 heartbeat files directly retrieved and their findings screened; December 4 review relied on previous heartbeat documenting direct review of all 24 files. Historical and production ledgers not independently screened. December 5 daily casualty totals and 48-hour correction, Deir al-Balah injuries, flood counts, camp relocation and December 4 staff-bus stoppage/ambulance limitations already documented; excluded as duplicates.",
+    "AP syndicated storm reporting at https://www.dailysabah.com/world/mid-east/gaza-floods-leave-displaced-palestinians-exposed-to-cold-disease/amp adds individual accounts but no verified distinct operational development; SANA report https://sana.sy/en/middle-east/2364907/ and indexed Sawa report describe municipal appeals for aid and shelter, not a verified new delivery, crossing change or capacity change. Sawa direct retrieval failed but SANA accessible. Aggregator-only claims about ICRC and UNRWA withheld because original source and novelty not established within bounded search.",
+    "Persistent regional WHO access failure and sparse freshness warrant DEGRADED, not FAILED; no additional material coverage loss established. WHO technical PDF and OCHA graphic not independently reanalyzed; completion timestamp is evidence cutoff before persistence. No production, publishing, approval or schedule changes."
+  ]
+}

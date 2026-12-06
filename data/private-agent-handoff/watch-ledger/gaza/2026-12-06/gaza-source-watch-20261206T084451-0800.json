@@ -1,0 +1,54 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T084451-0800",
+  "scheduled_for": "2026-12-06T08:44:51-08:00",
+  "started_at": "2026-12-06T08:46:15-08:00",
+  "completed_at": "2026-12-06T16:47:56.342Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T07:42:13-08:00",
+    "end": "2026-12-06T16:47:56.342Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-06/gaza-source-watch-20261206T074451-0800.json",
+    "basis": "Prior recorded evidence cutoff to current evidence cutoff; newly discovered substantive evidence may predate the window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261206-japan-unops-assistive-devices-november-arrival",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177613",
+      "title": "Japan donates assistive devices for the injured and persons with disabilities in Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Injured people and people with disabilities; WAFA reports more than 2,100 mobility and self-care devices and supplies arrived in November 2026 under a Japan-funded UNOPS/ATscale project, including 425 wheelchairs; about one quarter of items intended for children. Second shipment of splinting and orthotic devices planned. Distribution and rehabilitation service restoration unverified.",
+      "exact_supporting_passage": "More than 2,100 essential assistive devices and supplies have arrived in the Gaza Strip.",
+      "source_type": "Official Palestinian news agency reporting a named UN humanitarian implementing partnership and quoting UNOPS Jerusalem office director",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T07:42:13-08:00",
+          "2026-12-06T16:47:56.342Z"
+        ],
+        "method": "Direct WAFA homepage review and link to full dated article; UNOPS news index opened but underlying release not located.",
+        "novelty": "Newly discovered specific shipment quantity, composition and arrival confirmation absent from all 32 directly screened preceding December 5–6 heartbeats. Earlier disability/rehabilitation assessment mentioned but not equivalent. Not a claim of delivery during this hour or today.",
+        "limitations": "Shipment occurred in November 2026, exact day unknown. WAFA displays December 6 17:41 without explicit timezone (approximately 07:41 Pacific if Palestinian local time); may marginally precede prior cutoff. Primary UNOPS release not retrieved; historical and production ledgers not screened, so earlier reporting cannot be ruled out. No verified household distribution, facility-level allocation or second shipment arrival."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via two source-specific searches. OCHA updates index https://www.ochaopt.org/updates still lists December 3 report published December 4 as latest. WHO Health Cluster pages and December 3 fuel warning accessible; regional WHO EMRO https://www.emro.who.int/opt/ remains inaccessible.",
+    "Exactly 12 additional targeted searches, six fast and six slow, covering civilian harm, healthcare fuel/ambulance/evacuation, flooding/displacement/infrastructure, aid/crossings/food/water, detention/hostages/negotiations, Arabic sources and established reporting. Direct page opens and link following were not extra searches. Official Health Ministry and Government Media Office feeds directly reviewed.",
+    "All 32 preceding December 5–6 heartbeat files (24 on December 5 and eight on December 6) directly fetched and screened; historical and production ledgers not independently screened. Earlier December 3 disability assessment mentioned in previous notes, but no matching specific shipment record found.",
+    "Qatar fuel grant, Al-Hurriya evacuation instruction, apartment strike, Al-Mawasi injury and cumulative storm counts previously recorded. No verified physical hospital fuel distribution, restored services, completed relocation, crossing change or separate new casualty incident surfaced. Repeated cumulative statistics not promoted as new operational changes.",
+    "Persistent WHO EMRO gap and sparse fresh discovery warrant DEGRADED; UNOPS underlying release not located through its direct news index, so new finding retained at medium confidence. WHO technical PDF and OCHA impact graphic not independently reanalyzed. Completion time is evidence cutoff before persistence. No production, approval, publication or schedule change."
+  ]
+}

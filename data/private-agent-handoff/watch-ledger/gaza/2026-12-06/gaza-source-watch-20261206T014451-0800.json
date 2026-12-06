@@ -1,0 +1,83 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T014451-0800",
+  "scheduled_for": "2026-12-06T01:44:51-08:00",
+  "started_at": "2026-12-06T01:42:47-08:00",
+  "completed_at": "2026-12-06T01:43:41-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T00:42:13-08:00",
+    "end": "2026-12-06T01:43:41-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-06/gaza-source-watch-20261206T004451-0800.json",
+    "basis": "Prior recorded evidence cutoff to current evidence cutoff; distinct newly discovered evidence and revised reports eligible, regardless of earlier initial publication."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261206-al-quds-tower-revised-toll-displaced-families",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177592",
+      "title": "Six Palestinians killed, around 10 injured in Israeli airstrike on Gaza City apartment",
+      "publisher": "WAFA",
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": "2026-12-06T08:07:00+02:00",
+      "event_date": "2026-12-06",
+      "event_timestamp": null,
+      "location": "Al-Sahaba neighborhood, Gaza City; al-Quds Tower",
+      "affected_population_system": "WAFA now attributes six deaths and approximately ten injuries to Al-Shifa Hospital sources, with women and children among the injured. WAFA correspondents report two apartments destroyed, neighboring homes damaged and families displaced into streets during rain. AP's directly retrieved revised article also reports six deaths but eight injuries. Same previously recorded incident; no additive casualty count. Identities and civilian/combatant status of the deceased remain unconfirmed.",
+      "exact_supporting_passage": "Families living there were displaced and left homeless, forced to take shelter in streets and roads amid heavy rainfall.",
+      "source_type": "Official Palestinian news agency citing hospital sources and its correspondents; corroborating established wire report",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T00:42:13-08:00",
+          "2026-12-06T01:43:41-08:00"
+        ],
+        "method": "Targeted WAFA/AP searches and direct retrieval of updated articles",
+        "novelty": "Direct WAFA article now reports six fatalities, approximately ten injuries, identified building and displaced households; direct AP article now reports six fatalities/eight injuries rather than prior direct AP three/nine.",
+        "related_prior_finding_id": "gaza-20261206-ap-residential-strike-conflicting-hospital-toll",
+        "related_prior_source": "https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25",
+        "corroborating_passage": "Shifa Hospital officials said six people were killed and eight wounded.",
+        "limitations": "WAFA search cache still reports three; separate WAFA related article repeats four/nine. Direct updated articles take precedence but injury count remains disputed and precise revision time unknown. WAFA displayed time is initial publication, not verified update time; UTC offset assumes Palestinian local time. Israel claims its target was killed, but identity of deceased not independently confirmed."
+      }
+    },
+    {
+      "finding_id": "gaza-20261206-wafa-al-mawasi-woman-critical-injury",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177595",
+      "title": "Palestinian woman critically injured by Israeli gunfire in southern Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": "2026-12-06T10:03:00+02:00",
+      "event_date": "2026-12-06",
+      "event_timestamp": null,
+      "location": "Al-Mawasi, Khan Younis, southern Gaza Strip",
+      "affected_population_system": "One woman reportedly critically wounded; Nasser Medical Complex is the attributed source.",
+      "exact_supporting_passage": "A Palestinian woman was critically injured on Sunday after being shot by Israeli occupation forces in al-Mawasi area of Khan Younis",
+      "source_type": "Official Palestinian news agency citing hospital",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T00:42:13-08:00",
+          "2026-12-06T01:43:41-08:00"
+        ],
+        "method": "Related article link from directly retrieved WAFA residential-strike report",
+        "novelty": "Distinct location and date from prior Al-Daraj/Beit Lahia and Deir al-Balah injuries; not present in three directly screened preceding heartbeats.",
+        "limitations": "Displayed publication 00:03 Pacific assuming Palestinian local time, before prior cutoff; newly discovered this run, not claimed newly occurred within the hour. No independent confirmation or exact incident timestamp. Do not add to aggregate ministry totals."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via two targeted searches. Latest returned OCHA report dated December 3 published December 4; WHO global emergency and Health Cluster pages surfaced alongside December 3 fuel alert. Direct WHO EMRO emergency situation reports page inaccessible: https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html .",
+    "Exactly 12 additional targeted searches, six fast and six slow, spanning casualties, fuel/hospital/ambulance/medical evacuation, aid/crossings, food/water/sanitation, displacement, negotiations/hostages/detention and Arabic-language coverage. Direct retrieval and related-link follow-through were not additional searches. Many results stale or duplicative.",
+    "Three preceding heartbeats directly retrieved and screened (December 5 22:44, 23:44 and December 6 00:44); earlier December 3–5 screening relies on documented prior reviews. Historical/production ledgers not independently screened.",
+    "No verified restoration of healthcare fuel funding, additional facility closures, crossing changes or new aid access improvements surfaced. Previously documented flooding and seven-injured gunfire report excluded. HRW treaty advocacy article did not establish a new Gaza incident and was excluded. WHO technical PDF and OCHA impact graphic not independently analyzed.",
+    "Persistent regional WHO access failure and sparse fresh coverage warrant DEGRADED. Completion timestamp denotes evidence cutoff prior to persistence; invocation preceded nominal slot. No production, approval, publication or scheduling changes."
+  ]
+}

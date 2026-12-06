@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T194451-0800",
+  "scheduled_for": "2026-12-05T19:44:51-08:00",
+  "started_at": "2026-12-05T19:45:29-08:00",
+  "completed_at": "2026-12-06T03:47:19.045Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-06T02:47:28.715Z",
+    "end": "2026-12-06T03:47:19.045Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T184451-0800.json",
+    "basis": "Previous evidence cutoff through current evidence cutoff; newly discovered distinct earlier evidence eligible as follow-up."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first with two source-specific searches. OCHA latest report dated December 3 and published December 4 accessible at https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026 ; WHO global emergency page and December 3 Health Cluster fuel statement accessible at https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt and https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue . WHO EMRO emergency situation reports page remained inaccessible; continuing known degradation.",
+    "Exactly 12 additional targeted web searches in two batches of six: casualties/WAFA/Reuters/AP, hospital/ambulance/fuel/evacuation, aid and crossings, flooding/displacement/water, ceasefire/hostages/detention, humanitarian agencies, late casualties, Arabic casualties and health, WAFA, WHO Health Cluster, infrastructure/food/water/aid, and Anadolu/Al Jazeera/Palestine strikes. Fresh results sparse, many irrelevant or older. Direct retrieval used for candidate validation.",
+    "All 19 previous December 5 and all 24 December 4 scheduled heartbeat files fetched directly and findings screened; first eight December 3 heartbeat files also fetched for targeted duplicate screening. The directory listing yielded no entries, but deterministic hourly paths retrieved successfully. Historical and production ledgers not independently screened.",
+    "WAFA December 5 casualty figures and the 24-versus-48-hour correction already recorded. Al Jazeera December 5 storm and meningitis report at https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease repeats known developments. Arabic report at https://www.ghadnews.net/2026/12/03/%D9%86%D9%81%D8%A7%D8%AF-%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF-%D8%BA%D8%B2%D8%A9-%D9%8A%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%A3%D9%83%D8%B3%D8%AC%D9%8A%D9%86/ confirms previously recorded central ambulance station oxygen shutdown (December 3 05:44 heartbeat) and surgery/oxygen rationing (December 4 14:44 heartbeat). No verified additional facility closure, fuel restoration, crossing change, or other qualifying new development surfaced.",
+    "Persistent WHO regional access failure and sparse freshness warrant DEGRADED; no additional material coverage loss established. Technical PDF and impact graphic not independently reanalyzed. Completion timestamp represents evidence cutoff before persistence. No production, approval, publication or scheduling changes."
+  ]
+}

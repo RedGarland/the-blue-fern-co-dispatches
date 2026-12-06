@@ -1,0 +1,28 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T024451-0800",
+  "scheduled_for": "2026-12-06T02:44:51-08:00",
+  "started_at": "2026-12-06T02:40:05-08:00",
+  "completed_at": "2026-12-06T02:40:53-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T01:43:41-08:00",
+    "end": "2026-12-06T02:40:53-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-06/gaza-source-watch-20261206T014451-0800.json",
+    "basis": "Prior recorded evidence cutoff to current cutoff; newly discovered material follow-up evidence eligible."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by two source-specific searches. Direct OCHA updates index confirms December 3 situation report published December 4 is latest listed: https://www.ochaopt.org/updates . WHO Health Cluster December 3 fuel warning resurfaced; direct regional WHO EMRO emergency situation reports page still inaccessible: https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html . No new official health update surfaced.",
+    "Exactly 12 additional targeted searches (six fast, six slow), spanning casualties, fuel/health/ambulance/evacuation, humanitarian aid/crossings, water/food/shelter, ceasefire/negotiations/detention/hostages, Arabic and established reporting. Direct retrieval was follow-through. Many results were stale or duplicative.",
+    "Three immediately preceding heartbeats (December 5 23:44, December 6 00:44 and 01:44) directly fetched and screened; earlier duplicate screening relies on preceding documented reviews. Historical and production ledgers were not independently screened.",
+    "Direct WAFA reports https://english.wafa.ps/Pages/Details/177592 and https://english.wafa.ps/Pages/Details/177595 match the preceding heartbeat's revised apartment strike toll/displacement and critically injured woman. Anadolu four killed/nine wounded is already recorded; no incremental casualties. WAFA also reports gunfire toward displaced people's tents but no distinct verified injury, damage or displacement resulting from that action; not retained as a qualifying new development. AP previously documented article was inaccessible on direct recheck; no new evidence claimed from it.",
+    "Ministry of Health feed returned December 1–5 fuel and casualty announcements already documented. December 4 updated Christian Science Monitor evacuation feature is outside the current window and no demonstrably new operational change was identified. No verified restoration of healthcare fuel funding, further facility closures, evacuation or crossing changes, or new aid access improvement surfaced.",
+    "Persistent WHO EMRO access failure, sparse fresh coverage, and AP recheck failure warrant DEGRADED. AP failure concerns an already documented incident, with direct WAFA coverage still available; no additional material loss of coverage established. WHO technical PDF and OCHA impact graphic not independently analyzed. Invocation precedes nominal slot; completion timestamp denotes evidence cutoff before persistence. No production, publication, approval or scheduling changes."
+  ]
+}

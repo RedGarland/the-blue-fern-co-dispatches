@@ -1,0 +1,249 @@
+[
+  {
+    "story_id": "gaza-story-2026-12-06-002",
+    "title": "Egyptian Red Crescent dispatches its 327th Gaza aid convoy",
+    "summary": "Egypt said the Egyptian Red Crescent sent a convoy carrying more than 2,265 tonnes of aid, including winter relief supplies. The announcement records dispatch from Egypt, not arrival or distribution in Gaza.",
+    "category": "aid_access",
+    "story_scope": "core_gaza",
+    "score": 65,
+    "scoring_reasons": [
+      "humanitarian_impact",
+      "aid_access",
+      "source_reliability",
+      "date_confidence"
+    ],
+    "candidate_score_breakdown": {
+      "humanitarian_impact": 12,
+      "aid_access": 12,
+      "ceasefire_diplomacy": 0,
+      "civilian_harm": 0,
+      "displacement": 0,
+      "health_infrastructure": 0,
+      "accountability_legal": 0,
+      "source_reliability": 14,
+      "date_confidence": 18
+    },
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-06-erc-327-convoy"
+    ],
+    "source_ids": [
+      "gaza-2026-12-06-erc-327-convoy"
+    ],
+    "source_urls": [
+      "https://sis.gov.eg/en/media-center/news/erc-sends-over-2-265-tons-of-humanitarian-aid-to-gaza-in-327th-zad-al-ezza-convoy/"
+    ],
+    "publisher_names": [
+      "Egypt State Information Service"
+    ],
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-06-erc-327-convoy",
+        "title": "Egyptian Red Crescent dispatches its 327th Gaza aid convoy",
+        "url": "https://sis.gov.eg/en/media-center/news/erc-sends-over-2-265-tons-of-humanitarian-aid-to-gaza-in-327th-zad-al-ezza-convoy/",
+        "publisher": "Egypt State Information Service",
+        "summary_or_snippet": "Egypt said the Egyptian Red Crescent sent a convoy carrying more than 2,265 tonnes of aid, including winter relief supplies. The announcement records dispatch from Egypt, not arrival or distribution in Gaza.",
+        "published_at": "2026-12-06",
+        "modified_at": null,
+        "event_date_precision": "unknown",
+        "event_date_basis": null,
+        "event_date": "",
+        "location": "Gaza",
+        "development_type": "primary_report",
+        "affected_system": "aid_access",
+        "attribution": "Egypt State Information Service",
+        "uncertainty": "reported source",
+        "casualty_counts": {}
+      }
+    ],
+    "generated_at": "2026-12-06T21:53:40.192026+00:00",
+    "relevance_terms_matched": [
+      "gaza"
+    ],
+    "top_story_relevance_score": 65,
+    "substantive_ground": true,
+    "flotilla_only": false,
+    "attribution_mode": "independently_reported",
+    "claim_status": "official_statement",
+    "context_only": false,
+    "core_ground_development": true,
+    "development_type": "primary_report",
+    "affected_system": "aid_access",
+    "location": "Gaza",
+    "event_date": "",
+    "attribution": "Egypt State Information Service",
+    "uncertainty": "reported source",
+    "casualty_counts": {},
+    "include_decision": "include",
+    "public_rendered": true,
+    "prior_story_matched": null,
+    "prior_edition_date": null,
+    "dedupe_classification": "new",
+    "dedupe_reasons": []
+  },
+  {
+    "story_id": "gaza-story-2026-12-06-003",
+    "title": "Nasser Hospital doctor describes fuel shortage and disrupted care",
+    "summary": "Flooding and fuel shortages were disrupting urgent care at Nasser Hospital, according to physician Ahmed al-Fara, who spoke to The Guardian. He estimated that the hospital had enough generator fuel until December 7. That was an estimate, not confirmation of a shutdown.",
+    "category": "health",
+    "story_scope": "core_gaza",
+    "score": 58,
+    "scoring_reasons": [
+      "health_infrastructure",
+      "source_reliability",
+      "date_confidence"
+    ],
+    "candidate_score_breakdown": {
+      "humanitarian_impact": 0,
+      "aid_access": 0,
+      "ceasefire_diplomacy": 0,
+      "civilian_harm": 0,
+      "displacement": 0,
+      "health_infrastructure": 8,
+      "accountability_legal": 0,
+      "source_reliability": 14,
+      "date_confidence": 18
+    },
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-06-nasser-fuel-interview"
+    ],
+    "source_ids": [
+      "gaza-2026-12-06-nasser-fuel-interview"
+    ],
+    "source_urls": [
+      "https://www.theguardian.com/global-development/2026/dec/06/gaza-israel-missile-airstrike-nasser-hospital-doctors"
+    ],
+    "publisher_names": [
+      "The Guardian"
+    ],
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-06-nasser-fuel-interview",
+        "title": "Nasser Hospital doctor describes fuel shortage and disrupted care",
+        "url": "https://www.theguardian.com/global-development/2026/dec/06/gaza-israel-missile-airstrike-nasser-hospital-doctors",
+        "publisher": "The Guardian",
+        "summary_or_snippet": "Flooding and fuel shortages were disrupting urgent care at Nasser Hospital, physician Ahmed al-Fara told The Guardian. He estimated that the hospital had enough generator fuel until December 7. That was an estimate, not confirmation of a shutdown.",
+        "published_at": "2026-12-06T06:00:47Z",
+        "modified_at": null,
+        "event_date_precision": "unknown",
+        "event_date_basis": null,
+        "event_date": "",
+        "location": "Gaza",
+        "development_type": "primary_report",
+        "affected_system": "health",
+        "attribution": "The Guardian",
+        "uncertainty": "reported source",
+        "casualty_counts": {}
+      }
+    ],
+    "generated_at": "2026-12-06T21:53:40.192026+00:00",
+    "relevance_terms_matched": [
+      "gaza"
+    ],
+    "top_story_relevance_score": 58,
+    "substantive_ground": true,
+    "flotilla_only": false,
+    "attribution_mode": "reported_public_source",
+    "claim_status": "reported_public_source",
+    "context_only": false,
+    "core_ground_development": true,
+    "development_type": "primary_report",
+    "affected_system": "health",
+    "location": "Gaza",
+    "event_date": "",
+    "attribution": "The Guardian",
+    "uncertainty": "reported source",
+    "casualty_counts": {},
+    "include_decision": "include",
+    "public_rendered": true,
+    "prior_story_matched": null,
+    "prior_edition_date": null,
+    "dedupe_classification": "new",
+    "dedupe_reasons": []
+  },
+  {
+    "story_id": "gaza-story-2026-12-06-001",
+    "title": "Gaza health ministry announces 150,000-litre Qatari fuel grant",
+    "summary": "The Gaza health ministry announced a Qatari grant of 150,000 litres of fuel for hospitals and health facilities, to be implemented in coordination with the United Nations. The ministry did not identify receiving facilities or confirm deliveries to them.",
+    "category": "health",
+    "story_scope": "core_gaza",
+    "score": 52,
+    "scoring_reasons": [
+      "health_infrastructure",
+      "source_reliability",
+      "date_confidence"
+    ],
+    "candidate_score_breakdown": {
+      "humanitarian_impact": 0,
+      "aid_access": 0,
+      "ceasefire_diplomacy": 0,
+      "civilian_harm": 0,
+      "displacement": 0,
+      "health_infrastructure": 8,
+      "accountability_legal": 0,
+      "source_reliability": 14,
+      "date_confidence": 18
+    },
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-06-moh-qatar-fuel"
+    ],
+    "source_ids": [
+      "gaza-2026-12-06-moh-qatar-fuel"
+    ],
+    "source_urls": [
+      "https://t.me/MOHMediaGaza/7799"
+    ],
+    "publisher_names": [
+      "Gaza Ministry of Health"
+    ],
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-06-moh-qatar-fuel",
+        "title": "Gaza health ministry announces 150,000-litre Qatari fuel grant",
+        "url": "https://t.me/MOHMediaGaza/7799",
+        "publisher": "Gaza Ministry of Health",
+        "summary_or_snippet": "The Gaza health ministry announced a Qatari grant of 150,000 litres of fuel for hospitals and health facilities, to be implemented in coordination with the United Nations. The ministry did not identify receiving facilities or confirm deliveries to them.",
+        "published_at": "2026-12-06",
+        "modified_at": null,
+        "event_date_precision": "unknown",
+        "event_date_basis": null,
+        "event_date": "",
+        "location": "Gaza",
+        "development_type": "primary_report",
+        "affected_system": "health",
+        "attribution": "Gaza Ministry of Health",
+        "uncertainty": "reported source",
+        "casualty_counts": {}
+      }
+    ],
+    "generated_at": "2026-12-06T21:53:40.192026+00:00",
+    "relevance_terms_matched": [
+      "gaza"
+    ],
+    "top_story_relevance_score": 52,
+    "substantive_ground": true,
+    "flotilla_only": false,
+    "attribution_mode": "independently_reported",
+    "claim_status": "official_statement",
+    "context_only": false,
+    "core_ground_development": true,
+    "development_type": "primary_report",
+    "affected_system": "health",
+    "location": "Gaza",
+    "event_date": "",
+    "attribution": "Gaza Ministry of Health",
+    "uncertainty": "reported source",
+    "casualty_counts": {},
+    "include_decision": "include",
+    "public_rendered": true,
+    "prior_story_matched": null,
+    "prior_edition_date": null,
+    "dedupe_classification": "new",
+    "dedupe_reasons": []
+  }
+]

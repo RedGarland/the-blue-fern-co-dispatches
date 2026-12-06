@@ -1,0 +1,54 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T164451-0800",
+  "scheduled_for": "2026-12-05T16:44:51-08:00",
+  "started_at": "2026-12-05T16:45:49-08:00",
+  "completed_at": "2026-12-06T00:47:57.993Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-05T23:46:16.797Z",
+    "end": "2026-12-06T00:47:57.993Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T154451-0800.json",
+    "basis": "Prior evidence cutoff through current evidence cutoff; newly discovered earlier developments eligible if materially distinct."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261205-ahram-egyptian-committee-camp18-relocation",
+      "canonical_source_url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585156",
+      "title": "Gaza municipalities demand int'l action to lift Israel's blockade amid worsening humanitarian catastrophe",
+      "publisher": "Ahram Online (Mohamed Hatem, reporting Egyptian Committee relief activity)",
+      "source_date": "2026-12-05",
+      "publication_date": "2026-12-05",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Low-lying displacement areas and Egyptian Camp 18, central Gaza Strip",
+      "affected_population_system": "Flood-exposed displaced families reportedly being relocated to Egyptian Camp 18. The Egyptian Committee deployed emergency teams and heavy equipment on Thursday December 3 to protect flood-prone sites. Number of families relocated, precise relocation timing and completion unknown; not a count of new displacement.",
+      "exact_supporting_passage": "Families are also being relocated from low-lying areas to Egyptian Camp 18 in central Gaza.",
+      "source_type": "Established news outlet reporting named humanitarian committee activity",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-05T23:46:16.797Z",
+          "2026-12-06T00:47:57.993Z"
+        ],
+        "method": "Targeted humanitarian search surfaced December 5 Ahram report; article retrieved with named relocation destination. Linked December 3 report could not be retrieved.",
+        "additional_source_url": "https://english.ahram.org.eg/NewsContent/58/1262/585067/War-on-Gaza/War-on-Gaza/Video-Egyptian-Committee-moves-Gaza-families-as-wi.aspx",
+        "novelty": "Specific relocation destination and reported ongoing relocation not present in screened December 4–5 findings/coverage notes; earlier general storm damage is already documented.",
+        "limitations": "Earlier event than current hourly window; newly discovered evidence only. No independently retrieved committee statement, relocation count or exact time. December 3 and earlier historical and production ledgers not independently screened."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first directly. OCHA updates listing and latest December 3 situation report published December 4 were retrieved (https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026). WHO global emergency page and December 3 Health Cluster fuel notice retrieved (https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue). WHO EMRO situation-report index remains inaccessible.",
+    "Twelve additional targeted searches submitted in two groups of six: casualties, healthcare/fuel/ambulances/medical evacuation, displacement/water/sanitation, food/aid/crossings, negotiations/detention/hostages, civilian infrastructure impacts; second group repeated dated high-priority queries and Arabic-language search. First group response was dominated by direct-source content, second returned dated results mixed with stale material. Direct article retrieval and related links supplemented searches.",
+    "All 16 preceding December 5 and 24 December 4 heartbeat files retrieved and parsed for duplicate screening; earlier historical and production ledgers not independently screened. December 4 recorded Al-Bassa power restoration and earlier wastewater overflow, so AP December 5 report on restored desalination power and adjacent wastewater overflow withheld rather than count as distinct. Demócrata December 6 local-date article repeats six central Gaza injuries already logged; other casualties in article are West Bank. Canadian Press coverage largely reiterates aid restrictions; no discrete new crossing change verified. Existing flooding figures and hospital fuel crisis excluded; no verified restoration of healthcare fuel funding or new hospital closure.",
+    "Persistent WHO EMRO retrieval failure, inaccessible linked Ahram report and sparse fresh coverage warrant DEGRADED, not FAILED. WHO technical PDF and OCHA impact graphic not reanalyzed. Completion timestamp represents evidence cutoff before persistence. Production, publication, approvals and scheduling unchanged."
+  ]
+}

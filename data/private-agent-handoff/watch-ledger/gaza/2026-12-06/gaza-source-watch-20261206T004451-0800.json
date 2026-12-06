@@ -1,0 +1,55 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T004451-0800",
+  "scheduled_for": "2026-12-06T00:44:51-08:00",
+  "started_at": "2026-12-06T00:41:06-08:00",
+  "completed_at": "2026-12-06T00:42:13-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-05T23:43:31-08:00",
+    "end": "2026-12-06T00:42:13-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T234451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current evidence cutoff; newly discovered distinct follow-up evidence eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261206-ap-residential-strike-conflicting-hospital-toll",
+      "canonical_source_url": "https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25",
+      "title": "Israel says it targeted top Hamas militant in Gaza strike",
+      "publisher": "Associated Press",
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": null,
+      "event_date": "2026-12-06",
+      "event_timestamp": null,
+      "location": "Gaza City",
+      "affected_population_system": "Apartment-building occupants; AP's directly retrieved article attributes three deaths and nine injuries to Shifa Hospital officials, versus four deaths and nine injuries in the previous Anadolu report. AP associates the strike with Israel's announced targeting of a Hamas military leader; identities and civilian/combatant status of the dead are unconfirmed. No additional casualty count should be inferred.",
+      "exact_supporting_passage": "The airstrike hit an apartment building in Gaza City, and Shifa Hospital officials said three people were killed and nine wounded.",
+      "source_type": "Established wire service citing hospital officials and an Israeli government statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-05T23:43:31-08:00",
+          "2026-12-06T00:42:13-08:00"
+        ],
+        "method": "Targeted established-reporting searches followed by direct AP article retrieval",
+        "novelty": "Direct AP article supplies conflicting hospital-sourced fatality count and links the reported military targeting claim to the apartment strike. Previous WAFA/Anadolu reports already cover the likely same incident and nine injuries.",
+        "related_prior_finding_id": "gaza-20261206-anadolu-central-gaza-residential-strike-nine-wounded-followup",
+        "limitations": "AP search summary gave six killed/eight wounded but directly retrieved article gave three/nine; use only direct article figures and flag inconsistency. No precise publication timestamp or independently confirmed event linkage; do not count a new incident or treat alleged target as confirmed killed."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via two targeted searches. OCHA December 3 report published December 4 and WHO Health Cluster December 3 fuel warning resurfaced; direct regional WHO EMRO emergency page retrieval failed. No confirmed restoration of healthcare fuel funding or additional operational closure identified.",
+    "Exactly 12 additional targeted searches (six fast, six slow), covering civilian casualties, health/ambulance/fuel/evacuation, food/water/crossings, displacement, negotiations/hostages/detention, UN/humanitarian agencies and established reporting. Direct retrieval was follow-through. Many results stale or duplicative.",
+    "All 24 preceding December 5 heartbeats directly retrieved and findings screened. Earlier December 3–4 duplicate screening relies on previous documented reviews; historical and production ledgers not independently screened.",
+    "Anadolu storm figures (103,630 tents, >220,000 people, 11,130 tents in third storm, 53 sites) exactly overlap the December 5 02:44 heartbeat; excluded. Anadolu seven-injured gunfire report and four killed/nine injured residential strike previously captured. AP article directly differs from its search summary; only the directly retrieved account retained as conflicting follow-up, not incremental casualties.",
+    "WHO technical PDF and OCHA impact graphic not independently analyzed. Continued EMRO access failure and sparse fresh coverage warrant DEGRADED. No independently verified new aid access, crossing, detention or negotiation change surfaced. Started before nominal slot; completed_at denotes evidence cutoff before persistence. No publication, production, approval or scheduling changes."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T034451-0800",
+  "scheduled_for": "2026-12-06T03:44:51-08:00",
+  "started_at": "2026-12-06T03:49:08-08:00",
+  "completed_at": "2026-12-06T11:50:24.763Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T02:40:53-08:00",
+    "end": "2026-12-06T11:50:24.763Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-06/gaza-source-watch-20261206T024451-0800.json",
+    "basis": "Prior recorded evidence cutoff to current cutoff; distinct newly discovered follow-up evidence eligible."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct retrieval. OCHA homepage and latest December 3 situation report published December 4 verified at https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026 . WHO global emergency page and December 3 Health Cluster fuel statement retrieved at https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue . WHO EMRO regional report index remains inaccessible: https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html .",
+    "Exactly 12 additional targeted searches (six fast and six slow), covering casualties, hospital/ambulance/fuel/medical evacuation, aid/crossings, food/water, displacement/infrastructure, ceasefire/negotiations/detention/hostages and Arabic-language reporting. Direct retrieval and link follow-through were not additional searches. Many results were stale or duplicative.",
+    "Five preceding heartbeats directly retrieved and screened (December 5 22:44 and 23:44; December 6 00:44, 01:44 and 02:44). Earlier duplicate screening relies on preceding documented reviews; historical and production ledgers not independently screened.",
+    "Direct AP article https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25 now accessible and matches prior six killed/eight wounded count; its search summary asserts Hamas confirmation of military chief death and possible future stabilization force deployment, but retrieved article does not substantiate those claims. Withheld as unverified, not a new event or additional casualties. Direct WAFA https://english.wafa.ps/Pages/Details/177592 remains at six deaths, approximately ten injuries and previously documented displacement; stale search summary reporting three excluded.",
+    "Anadolu cumulative storm figures and latest storm damage https://www.aa.com.tr/en/middle-east/gaza-storms-affect-more-than-220-000-displaced-palestinians-damage-103-000-tents-media-office/4149246 match the earlier December 5 02:44 finding as documented in December 6 00:44 heartbeat; camp 18/19 readiness and other injury reports are duplicates. No verified new fuel restoration, additional closures, evacuation changes, crossing or aid access improvements surfaced.",
+    "Persistent WHO EMRO access failure and sparse fresh coverage warrant DEGRADED; no new material degradation identified. AP direct access recovered. WHO technical PDF and OCHA impact graphic not independently analyzed. Completion timestamp denotes evidence cutoff before persistence. No production, publication, approval or schedule changes."
+  ]
+}

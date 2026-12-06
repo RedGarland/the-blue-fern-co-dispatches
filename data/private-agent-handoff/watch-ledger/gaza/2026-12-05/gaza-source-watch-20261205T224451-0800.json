@@ -1,0 +1,106 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T224451-0800",
+  "scheduled_for": "2026-12-05T22:44:51-08:00",
+  "started_at": "2026-12-05T22:48:04-08:00",
+  "completed_at": "2026-12-05T22:49:26-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-06T05:49:56.826Z",
+    "end": "2026-12-05T22:49:26-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T214451-0800.json",
+    "basis": "Prior recorded evidence cutoff to current evidence cutoff; earlier distinct newly discovered evidence eligible as follow-up."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261206-wafa-al-sahaba-apartment-strike",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177592",
+      "title": "Four Palestinians killed, several others injured in Israeli airstrike on Gaza City apartment",
+      "publisher": "WAFA",
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": "2026-12-06T08:07:00+02:00",
+      "event_date": "2026-12-06",
+      "event_timestamp": null,
+      "location": "Al-Sahaba neighborhood, central Gaza City",
+      "affected_population_system": "People in residential apartment; WAFA headline and lead report four deaths and several injuries; body attributes at least three deaths to local sources. Civilian/combatant status and exact injury count unverified.",
+      "exact_supporting_passage": "Four Palestinians were killed and several others injured early Sunday in an Israeli airstrike targeting a residential apartment",
+      "source_type": "Official Palestinian news agency reporting local sources",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T05:49:56.826Z",
+          "2026-12-05T22:49:26-08:00"
+        ],
+        "method": "Date-specific WAFA targeted search and direct article retrieval",
+        "novelty": "Distinct residential strike; displayed publication time converts to December 5 22:07 Pacific assuming Palestinian local time (UTC+2).",
+        "limitations": "Single source; initial search title said three and retrieved lead says four; casualty tally provisional. No identities or civilian status confirmed."
+      }
+    },
+    {
+      "finding_id": "gaza-20261205-anadolu-al-daraj-beit-lahia-injuries",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/israeli-gunfire-wounds-7-palestinians-across-gaza-in-latest-ceasefire-violations/4149251",
+      "title": "Israeli gunfire wounds 7 Palestinians across Gaza in latest ceasefire violations",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": null,
+      "event_date": "2026-12-05",
+      "event_timestamp": null,
+      "location": "Al-Daraj neighborhood, Gaza City; Beit Lahia, northern Gaza",
+      "affected_population_system": "Two people reportedly wounded across the two locations, including an elderly woman. The five Deir al-Balah injuries in the same article overlap earlier reports and are not counted again.",
+      "exact_supporting_passage": "Two other Palestinians, including an elderly woman, were wounded by Israeli gunfire in Gaza City’s Al-Daraj neighborhood and the northern town of Beit Lahia",
+      "source_type": "Established wire service citing medical sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T05:49:56.826Z",
+          "2026-12-05T22:49:26-08:00"
+        ],
+        "method": "Targeted humanitarian search; retrieved full dated article",
+        "novelty": "Medical-source attribution adds two reported injuries outside already documented Deir al-Balah incident; Beit Lahia had previously been withheld pending stronger evidence.",
+        "limitations": "No precise publication or incident time; independent confirmation absent. Do not sum with daily ministry totals."
+      }
+    },
+    {
+      "finding_id": "gaza-20261205-egycom-camp19-flood-relief-readiness",
+      "canonical_source_url": "https://egycom.org/en/article/the-egyptian-committee-opens-camps-18-and-19-to-receive-families-affected-by-flooding-and-displaced-from-low-lying-areas",
+      "title": "The Egyptian Committee Opens Camps 18 and 19 to Receive Families Affected by Flooding and Displaced from Low-Lying Areas",
+      "publisher": "Egyptian Committee for Relief of the People of the Gaza Strip",
+      "source_date": "2026-12-05",
+      "publication_date": "2026-12-05",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Egyptian Camps 18 and 19, Gaza Strip",
+      "affected_population_system": "Flood-exposed displaced families; committee reports both camps equipped with water and electricity and free transport on standby. Camp 19 readiness and primary-source confirmation of both camps are new detail; prior Camp 18 relocation not counted again.",
+      "exact_supporting_passage": "the camps are equipped with the necessary infrastructure and basic services, including electricity, water",
+      "source_type": "Primary humanitarian operator statement",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T05:49:56.826Z",
+          "2026-12-05T22:49:26-08:00"
+        ],
+        "method": "Targeted humanitarian displacement search and direct retrieval of committee statement",
+        "novelty": "Adds Camp 19 and free transport readiness to Ahram Camp 18 finding in 16:44 heartbeat.",
+        "limitations": "Confidence in what the committee announced, not independent verification of service availability. No actual transport count, occupancy, capacity or completion reported."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via two source-specific searches. OCHA report dated December 3 and published December 4 retrieved: https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026 . WHO global emergency page retrieved: https://www.who.int/emergencies/situations/conflict-in-israel-and-oPt . WHO Health Cluster December 3 fuel warning surfaced; regional EMRO report index remains inaccessible. No verified fuel restoration or new health facility closure identified.",
+    "Exactly 12 additional targeted searches in two batches of six, covering health/fuel/ambulance, civilian casualties, displacement, aid/crossings, food/water, medical evacuation, detention/hostages/negotiations, meningitis, infrastructure, WAFA date-specific and UN humanitarian reporting. Direct page opens did not add searches. Many hits stale or duplicates.",
+    "All 22 preceding December 5 hourly heartbeat findings screened via direct file reads; batch retrieval hit a tool call limit after hour 19, recovered by separate reads of hours 20 and 21 (21 had already been read). December 3–4 screening relies on earlier documented reviews. Historical and production ledgers not independently screened.",
+    "Previously documented flood impacts, Deir al-Balah injury counts, fuel crisis, COGAT diagnostic sample transfer offer and municipal appeals not promoted again. New findings include WAFA residential strike, Anadolu distinct-location injuries, primary humanitarian operator Camp 19 readiness. Publication dates local to publisher and observation date Pacific distinguished; exact event timing unknown.",
+    "Persistent regional WHO access failure and sparse results warrant DEGRADED, not FAILED. WHO technical PDF and OCHA impact graphic not independently analyzed. Completion timestamp denotes evidence cutoff before persistence. No changes to production, publication, approvals or schedule."
+  ]
+}

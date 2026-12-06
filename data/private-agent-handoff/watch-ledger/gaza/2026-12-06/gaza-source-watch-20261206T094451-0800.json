@@ -1,0 +1,56 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T094451-0800",
+  "scheduled_for": "2026-12-06T09:44:51-08:00",
+  "started_at": "2026-12-06T09:42:42-08:00",
+  "completed_at": "2026-12-06T17:44:33.663Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T16:47:56.342Z",
+    "end": "2026-12-06T17:44:33.663Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-06/gaza-source-watch-20261206T084451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff; newly discovered material evidence eligible even if published earlier."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261206-egyptian-red-crescent-327th-convoy-dispatched",
+      "canonical_source_url": "https://english.ahram.org.eg/NewsContent/58/1262/585222/War-on-Gaza/War-on-Gaza/Egypt-sends-%2C-tons-of-aid-to-Gaza-as-renewed-rains.aspx",
+      "title": "Egypt sends 2,265 tons of aid to Gaza as renewed rains threaten shelters",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": null,
+      "event_date": "2026-12-06",
+      "event_timestamp": null,
+      "location": "Egypt to Gaza humanitarian aid corridor; crossing not established",
+      "affected_population_system": "Displaced families, food supply and essential facilities. Publisher's indexed report attributes dispatch of convoy 327, carrying over 2,265 tons of aid, to Egyptian Red Crescent. Dispatch only; crossing, receipt in Gaza, distribution and health service restoration unverified.",
+      "exact_supporting_passage": "The Egyptian Red Crescent (ERC) dispatched its 327th aid convoy to Gaza early Sunday, carrying more than 2,265 tons of supplies",
+      "source_type": "Established Egyptian news outlet; indexed article extract plus directly retrieved publisher homepage headline",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T16:47:56.342Z",
+          "2026-12-06T17:44:33.663Z"
+        ],
+        "method": "Targeted searches returned dated Ahram article extract; direct publisher homepage independently confirmed exact title and provided canonical article link. Article direct opens and ERC website retrieval failed.",
+        "novelty": "No matching convoy in 17 directly screened preceding heartbeats (December 5 16:44 through December 6 08:44). Distinct from earlier Qatar shelter and fuel grants.",
+        "indexed_source_url": "https://english.ahram.org.eg/NewsContentP/58/585222/War-on-Gaza/Egypt-sends-%2C-tons-of-aid-to-Gaza-as-renewed-rains.aspx",
+        "publisher_index_url": "https://english.ahram.org.eg/",
+        "limitations": "Full article and ERC statement not directly retrieved; precise publication time unknown. Headline confirms the tonnage, but convoy number and dispatch details rely on indexed article text. No claim aid reached Gaza. Historical and production ledgers not screened."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via two source-specific searches and direct updates/emergency pages. OCHA latest December 3 situation report published December 4; WHO December 3 fuel warning remains relevant but not new. WHO EMRO emergency reports URL remains inaccessible. WHO technical PDF and OCHA impact graphic not independently reanalyzed.",
+    "Requested 12 additional targeted searches (six fast and six slow) in a single batch, covering civilian harm, health/fuel/ambulance/evacuation, flood displacement/infrastructure, food/water/aid/crossings, negotiations/detention/hostages, UN and Arabic sources. Only six distinct result records surfaced; individual query execution not independently confirmed. No further searches issued. Direct follow-through included WAFA, Ministry of Health and Government Media Office feeds, Anadolu and Ahram homepage.",
+    "17 preceding heartbeat files directly screened, spanning December 5 16:44 through December 6 08:44. Initial larger batch exceeded connector call limit; smaller batch succeeded. Earlier duplicate screening relies on prior documented reviews, including previous run's 32-file review. Historical and production ledgers not independently screened.",
+    "Seven-injured Anadolu report, apartment casualties, Qatar fuel grant, shelter evacuation and rehabilitation shipment already recorded. No new verified hospital fuel distribution, restored services, medical evacuation, additional casualty incident or crossing change. Ahram Camp 19 opening headline withheld as full article unavailable and earlier readiness reported. UNRWA funding appeal headline insufficient to establish new operational change.",
+    "DEGRADED due to persistent WHO EMRO access gap, incomplete search batch result visibility and failed direct retrieval of Ahram convoy article and ERC site. The convoy is retained as a traceable attributed dispatch report, not verified arrival, because publisher homepage confirms headline. Completion denotes evidence cutoff before persistence. No production, publication, approval or schedule changes."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T234451-0800",
+  "scheduled_for": "2026-12-05T23:44:51-08:00",
+  "started_at": "2026-12-05T23:42:32-08:00",
+  "completed_at": "2026-12-05T23:43:31-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-05T22:49:26-08:00",
+    "end": "2026-12-05T23:43:31-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T224451-0800.json",
+    "basis": "Prior recorded evidence cutoff to current evidence cutoff; distinct newly discovered follow-up evidence eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261206-anadolu-central-gaza-residential-strike-nine-wounded-followup",
+      "canonical_source_url": "https://www.aa.com.tr/en/world/4-killed-in-israeli-airstrike-on-residential-building-in-gaza/4149290",
+      "title": "4 killed in Israeli airstrike on residential building in Gaza",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": null,
+      "event_date": "2026-12-06",
+      "event_timestamp": null,
+      "location": "Al-Daraj neighborhood, central Gaza City (Anadolu); prior WAFA account identifies Al-Sahaba",
+      "affected_population_system": "Al-Shifa Hospital medical sources report nine wounded, including children, and at least four killed in a residential-building strike. Likely same incident as prior WAFA account; record the quantified injury count and child involvement as a follow-up only, not another attack or additional deaths. Exact overlap and casualty status remain unverified.",
+      "exact_supporting_passage": "The sources at the Al-Shifa Hospital said nine others, including children, were also wounded.",
+      "source_type": "Established wire service citing hospital medical sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-05T22:49:26-08:00",
+          "2026-12-05T23:43:31-08:00"
+        ],
+        "method": "Date-targeted Anadolu search, then related-article link retrieval and full text review",
+        "novelty": "Prior 22:44 heartbeat recorded WAFA four killed and several injured, without exact injury count or child involvement. New medical-source report quantifies the wounded and notes children.",
+        "related_prior_finding_id": "gaza-20261206-wafa-al-sahaba-apartment-strike",
+        "related_prior_source": "https://english.wafa.ps/Pages/Details/177592",
+        "limitations": "Different neighborhood labels and absent precise publication timestamp prevent definitive event linkage or confirmation that publication occurred within the hour; treated conservatively as newly discovered probable follow-up. No independent clinical record verification; do not add these counts to earlier figures."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first with two source-specific searches. OCHA December 3 situation report published December 4 remains latest returned; WHO Health Cluster December 3 fuel warning resurfaced. Regional WHO EMRO emergency page direct retrieval failed: https://www.emro.who.int/opt/priority-areas/occupied-palestinian-territory-emergency.html . No confirmed additional closures or fuel restoration surfaced.",
+    "Exactly 12 additional targeted searches covering casualties, hospital/ambulance/fuel/medical evacuation, displacement/flooding, food/water/crossings, negotiations/hostages/detention, established reporting, WHO EMRO, UN, UNRWA, MSF, WAFA and Anadolu. Direct page opens and related article links were follow-through, not additional searches. Several results stale or duplicative.",
+    "Five preceding December 5 heartbeat files (18:44 through 22:44) directly retrieved and findings screened. Earlier December 5 and December 3–4 duplicate checks rely on the preceding documented reviews, not a fresh full reread. Historical and production ledgers were not independently screened.",
+    "WAFA residential strike and Anadolu Al-Daraj/Beit Lahia injury account from previous heartbeat were excluded as repeats. New Anadolu report adds a specific injury count and child involvement to probable same residential incident. Israeli officials' separate claim of a targeted commander did not establish a link to this residential strike or independently document civilian impact and was withheld. No verified new aid/crossing or shelter changes surfaced.",
+    "WHO technical PDF and OCHA impact graphic not independently analyzed. Continuing WHO EMRO access failure and sparse fresh coverage warrant DEGRADED, not FAILED. Actual invocation preceded nominal scheduled slot; timestamps preserve that fact. Completed_at denotes evidence cutoff before persistence. No changes to production, publication, approvals or scheduling."
+  ]
+}

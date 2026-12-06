@@ -1,0 +1,28 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T124451-0800",
+  "scheduled_for": "2026-12-06T12:44:51-08:00",
+  "started_at": "2026-12-06T12:44:11-08:00",
+  "completed_at": "2026-12-06T20:45:45.359Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T19:45:50.403Z",
+    "end": "2026-12-06T20:45:45.359Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-06/gaza-source-watch-20261206T114451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current evidence cutoff; material newly discovered follow-up evidence may predate the window."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via two source-specific searches and direct OCHA/WHO EMRO pages. OCHA homepage https://www.ochaopt.org/ lists December 3 report published December 4 as latest. WHO Health Cluster December 3 warning and country page surfaced; no new WHO operational update identified. WHO EMRO emergency situation report index remains inaccessible. WHO technical PDF and OCHA impact graphic not independently reanalyzed.",
+    "Exactly 12 additional targeted queries issued (six fast, six slow), covering civilian casualties, health/fuel/ambulance/medical evacuation, shelter/flooding/infrastructure, aid/food/water/crossings, negotiations/hostages/detention, Arabic and humanitarian sources. Direct page retrieval and link follow-through were not extra searches. Fresh coverage sparse; many stale hits.",
+    "18 preceding heartbeats directly retrieved and findings screened: December 5 18:44–23:44 and December 6 00:44–11:44 Pacific. Earlier screening relies on documented prior reviews; historical and production ledgers not independently screened.",
+    "WAFA homepage, official Gaza Ministry of Health and Government Media Office public feeds directly reviewed; government feed access recovered using https://t.me/s/mediagovps. Previously documented apartment strike, seven-injury report, Qatar fuel grant, shelter evacuation, flood damage, rehabilitation shipment and Egyptian convoy breakdown excluded as duplicates. Government cumulative ceasefire statistics not treated as new incident or verified operational change.",
+    "Withheld potential crossing/evacuation follow-up: indexed Al-Masry Al-Youm https://www.almasryalyoum.com/news/details/4430020 attributes Sunday Kerem Shalom aid/fuel resumption following routine Friday/Saturday pause to North Sinai sources; indexed local Rafah Now https://rafahnow.com/post/60882/rafah-kerem-shalom-crossings-open-sunday/ reports resumption and departure of 20 patients plus 26 companions. Both direct article retrievals failed; no primary confirmation, verified completed crossing or actual patient reception. EUBAM Rafah homepage https://www.eubam-rafah.eu/ provides background but no current daily confirmation; Israeli aid dashboard https://gaza-aid-data.gov.il/ yielded only title. Automated aggregator excluded. Not asserted as a new crossing policy or confirmed medical evacuation.",
+    "Persistent WHO EMRO gap, sparse fresh discovery and inaccessible candidate article bodies warrant DEGRADED, but no additional material coverage loss compared with preceding run established. No verified new casualty incident, additional healthcare closure, hospital fuel receipt or restoration, completed relocation, or confirmed medical evacuation/crossing change surfaced. Completion denotes evidence cutoff immediately before persistence. No production, approval, publication or schedule changes."
+  ]
+}

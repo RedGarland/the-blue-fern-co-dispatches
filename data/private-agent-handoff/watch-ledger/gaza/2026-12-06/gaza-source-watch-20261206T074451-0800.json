@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T074451-0800",
+  "scheduled_for": "2026-12-06T07:44:51-08:00",
+  "started_at": "2026-12-06T07:41:06-08:00",
+  "completed_at": "2026-12-06T07:42:13-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T06:45:32-08:00",
+    "end": "2026-12-06T07:42:13-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-06/gaza-source-watch-20261206T064451-0800.json",
+    "basis": "Prior recorded evidence cutoff to current evidence cutoff; newly discovered material follow-up evidence eligible even if published earlier."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by two source-specific searches and direct index retrieval. OCHA https://www.ochaopt.org/updates lists December 3 situation report published December 4 as latest. WHO Health Cluster https://healthcluster.who.int/countries-and-regions/occupied-palestinian-territory accessible; December 3 fuel warning surfaced, not a new report. WHO EMRO https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html remains inaccessible. Technical PDF and OCHA impact graphic not independently reanalyzed.",
+    "Exactly 12 additional targeted searches (fast), covering casualties, fuel/delivery, flood evacuation, crossings/aid/food/water, detention/hostages/negotiations, infrastructure, medical evacuation/ambulance, established reporting, Arabic sources, WAFA, ReliefWeb and UN. Direct follow-through included WAFA homepage and official public Health Ministry and Government Media Office feeds. Many returned old or duplicate items; fresh coverage sparse.",
+    "Seven preceding December 6 heartbeat files (00:44–06:44) and six December 5 files (18:44–23:44) directly retrieved and screened. Earlier duplicate screening relies on documented reviews. Historical and production ledgers not independently screened.",
+    "Qatar fuel grant, apartment strike and casualty revisions, Al-Mawasi injury, flooding, Al-Hurriya evacuation instruction, Qatar shelter shipments, meningitis and earlier health/transport disruptions already documented. Education Ministry statement reproduced in official government feed identifies ages six and seventeen for two children killed in the previously documented Gaza City incident; retained as contextual detail, not a separate event or additional deaths. No verified physical fuel distribution, restored services, completed shelter relocation, new crossing change or additional civilian casualty incident in returned sources.",
+    "AP article https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25 direct retrieval failed intermittently again; WAFA and official ministry updates remained accessible and the incident was previously documented. No additional material loss of coverage established. Persistent WHO EMRO failure and sparse discovery warrant DEGRADED. No production, publication, approval or schedule changes."
+  ]
+}

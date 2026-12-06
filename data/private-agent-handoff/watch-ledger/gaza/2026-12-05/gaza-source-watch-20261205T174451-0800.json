@@ -1,0 +1,56 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261205T174451-0800",
+  "scheduled_for": "2026-12-05T17:44:51-08:00",
+  "started_at": "2026-12-05T17:47:28-08:00",
+  "completed_at": "2026-12-06T01:50:15.684Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-05",
+    "start": "2026-12-06T00:47:57.993Z",
+    "end": "2026-12-06T01:50:15.684Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-05/gaza-source-watch-20261205T164451-0800.json",
+    "basis": "Prior evidence cutoff through current evidence cutoff; distinct newly discovered follow-up corrections eligible even if published earlier."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261205-moh-casualty-48h-reporting-period-correction",
+      "canonical_source_url": "https://t.me/MOHMediaGaza/7796",
+      "title": "Gaza Ministry of Health statistical report — 5 December 2026 (descriptive English title)",
+      "publisher": "Gaza Ministry of Health media office",
+      "source_date": "2026-12-05",
+      "publication_date": "2026-12-05",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip, hospitals unspecified",
+      "affected_population_system": "The ministry's dated report describes three deaths and seven injuries received at hospitals over 48 hours, not 24 hours as reported by WAFA and recorded in the 04:44 heartbeat. It specifies two newly reported deaths and one person who died of earlier wounds. These are the same aggregate counts, not additional casualties; civilian/combatant status and incident dates are not established.",
+      "exact_supporting_passage": "▪️التقرير الاحصائي لإجمالي ما وصل إلى مستشفيات قطاع غزة خلال الـ 48 ساعة الماضية:\n3 شهداء (2 شهيد جديد +1شهيد متاثر بجراحه )\n7 اصابات.",
+      "source_type": "Primary statement on ministry's self-identified official media channel; corroborated as to wording by a dated news report",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T00:47:57.993Z",
+          "2026-12-06T01:50:15.684Z"
+        ],
+        "method": "Targeted Arabic search retrieved the ministry channel and Safa report. Full channel text retrieved, direct post identifier resolved from the message timestamp link, and Safa and earlier WAFA articles reopened. Safa reproduces 48-hour interval and two newly recorded deaths plus one death from earlier injuries.",
+        "additional_source_url": "https://safa.ps/post/425614/",
+        "prior_source_url": "https://english.wafa.ps/Pages/Details/177586",
+        "prior_finding_id": "gaza-20261205-wafa-medical-sources-24h-casualty-update",
+        "novelty": "Material correction to prior reporting period and new breakdown, not a new casualty event. Earlier report and prior finding left unchanged.",
+        "limitations": "Primary channel self-identifies as ministry media office; no independent validation of underlying casualty records. Standalone Telegram page provides embed only; full text available at https://telegram.me/s/MOHMediaGaza. Confidence refers to what the source reports and the correction, not independent casualty verification. Report predates current hourly window; publication hour and event dates unknown."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first directly: https://www.ochaopt.org/ and https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt ; latest OCHA situation report dated December 3 and published December 4 retrieved at https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026 . WHO EMRO situation-report index inaccessible; WHO Health Cluster December 3 fuel notice accessible at https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue . No new funding restoration or confirmed facility closure established.",
+    "Exactly 12 additional targeted web searches in two groups of six: dated casualty reports; hospital/fuel/ambulance/evacuation; aid access/crossings/food/water; displacement/flooding; ceasefire/negotiations/hostages/detention; civilian infrastructure impacts; December 6 casualty/aid/hospital; WHO/UN fuel; UN humanitarian access; Arabic December 6 casualties/hospitals/crossings; Arabic December 5 health/fuel/transport; latest ceasefire/crossings/detention. Direct retrieval followed relevant leads. Many results were stale or recycled.",
+    "All 17 preceding December 5 and 24 December 4 heartbeat files retrieved and parsed for duplicate screening. The initial 24-file batch exceeded the per-script tool-call limit, recovered by two smaller batches. Earlier historical and production ledgers not independently screened. December 4 staff bus stoppage and ambulance constraints are duplicates according to preceding December 5 coverage notes; primary statement now retrieved but not promoted as a new finding. Previously recorded storm flooding, meningitis and daily casualty totals excluded. AP interview about prospective international stabilization force withheld as earlier deployment proposal already recorded and no actual deployment verified.",
+    "Persistent WHO EMRO retrieval failure and sparse search freshness warrant DEGRADED, not FAILED; no additional material degradation established. WHO technical PDF and OCHA impact graphic not reanalyzed. Completion timestamp is evidence cutoff before persistence. Production, publication, approvals and scheduling unchanged."
+  ]
+}

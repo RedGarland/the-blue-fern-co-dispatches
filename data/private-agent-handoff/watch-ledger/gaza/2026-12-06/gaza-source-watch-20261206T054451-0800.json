@@ -1,0 +1,56 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T054451-0800",
+  "scheduled_for": "2026-12-06T05:44:51-08:00",
+  "started_at": "2026-12-06T05:49:39-08:00",
+  "completed_at": "2026-12-06T13:50:52.460Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T12:49:46.727Z",
+    "end": "2026-12-06T13:50:52.460Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-06/gaza-source-watch-20261206T044451-0800.json",
+    "basis": "Previous evidence cutoff to current evidence cutoff; material newly discovered follow-up evidence eligible."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261206-qatar-150000-liter-health-fuel-grant",
+      "canonical_source_url": "https://t.me/MOHMediaGaza/7799",
+      "title": "Gaza Ministry of Health thanks Qatar and the Qatari reconstruction committee for an emergency 150,000-litre fuel grant",
+      "publisher": "Palestinian Ministry of Health – Gaza",
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": null,
+      "event_date": "2026-12-06",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Hospitals and health facilities facing fuel depletion; ministry announces Qatar's 150,000-litre emergency fuel grant, being implemented in coordination with the UN. A material funding/supply intervention, not verified receipt at individual facilities or resumed services.",
+      "exact_supporting_passage": "من خلال تقديم منحة وقود بقيمة 150 ألف لتر، للمساهمة في ضمان استمرار تشغيل المستشفيات والمرافق الصحية.",
+      "source_type": "Official health ministry public press statement; local news agency corroborates statement",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T12:49:46.727Z",
+          "2026-12-06T13:50:52.460Z"
+        ],
+        "method": "Targeted health/fuel search surfaced Sawa article; direct article and official ministry public feed retrieved, individual post permalink resolved.",
+        "novelty": "First documented specific emergency fuel grant in five immediately preceding heartbeats; materially updates the fuel shortage and Al-Awda shutdown warning.",
+        "related_prior_finding_id": "gaza-20261206-al-awda-facilities-fuel-shutdown-warning",
+        "corroborating_source": "https://palsawa.com/en/palestinian-news/2026/12/06/gaza-health-ministry-thanks-qatar-for-150-000-liter-hospital-fuel-grant",
+        "limitations": "High confidence in official announcement only. The official feed provides text and date; standalone permalink preview lacks full text. Displayed times lack explicit timezone; exact publication time unknown. Physical delivery, allocation to specific hospitals, restoration of ambulance/oxygen/surgical services and sustained WHO funding remain unverified. Source article is AI-translated from Arabic; original ministry Arabic statement takes precedence."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via two source-specific searches. Direct OCHA updates index confirms December 3 situation report published December 4 remains latest; WHO global and Health Cluster resources and December 3 fuel warning surfaced. Regional WHO EMRO situation report index still inaccessible: https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html .",
+    "Exactly 12 additional targeted searches (six fast and six slow) covering casualties, health/ambulance/fuel/evacuation, aid/crossings, food/water, displacement/infrastructure, detention/hostages/negotiations and Arabic sources. Direct page retrieval and permalink follow-through not counted as searches. Many results stale or duplicative.",
+    "Five immediately preceding December 6 heartbeats (00:44 through 04:44) directly fetched and screened. Earlier duplicate screening relies on documented preceding reviews. Historical and production ledgers not independently screened.",
+    "Prior casualty figures, storm damage and Al-Awda shutdown warning excluded as duplicates. No verified separate new casualty incident, actual additional facility closure, restoration of services, evacuation/crossing change or additional aid access change identified beyond the fuel grant.",
+    "Persistent WHO EMRO access failure and sparse fresh coverage warrant DEGRADED; no new material loss of coverage established. WHO technical PDF and OCHA impact graphic not independently reanalyzed. Completion timestamp denotes evidence cutoff before persistence. No approval, production, publication or schedule change."
+  ]
+}

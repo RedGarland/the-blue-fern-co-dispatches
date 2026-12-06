@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T114451-0800",
+  "scheduled_for": "2026-12-06T11:44:51-08:00",
+  "started_at": "2026-12-06T11:44:44-08:00",
+  "completed_at": "2026-12-06T19:45:50.403Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T18:48:44.182Z",
+    "end": "2026-12-06T19:45:50.403Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-06/gaza-source-watch-20261206T104451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff; newly discovered substantive evidence may predate the window."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via two source-specific queries. OCHA updates https://www.ochaopt.org/updates continues to list December 3 report published December 4 as latest. WHO global emergency page and Health Cluster December 3 warning directly accessible; regional WHO EMRO https://www.emro.who.int/opt/ remains inaccessible. No newer verified health operational change identified.",
+    "Exactly 12 additional targeted search queries issued in three batches of four, covering civilian casualties, hospitals/fuel/ambulances/evacuation, flooding/displacement/infrastructure, food/water/aid/crossings, negotiations/detainees/hostages, Arabic sources and humanitarian agencies. Direct page opens and link following were not additional queries. Fresh indexed results sparse; many results outside date range.",
+    "Seven preceding heartbeat files (04:44 through 10:44 Pacific December 6) directly retrieved and screened; earlier duplicate screening relies on prior documented 34-file review. Production and historical ledgers not independently screened.",
+    "WAFA homepage and official Ministry of Health feed directly reviewed. Previously recorded apartment strike, casualty composition, Al-Mawasi injury, Qatar fuel grant, Al-Hurriya evacuation instruction, storm totals/disaster-zone declaration, Japan rehabilitation shipment, Egyptian convoy and fuel breakdown excluded as duplicates. Jordan king's December 6 meeting with UN Secretary-General (https://english.wafa.ps/Pages/Details/177618) was an appeal for aid and de-escalation without an announced operational change or new agreement; excluded. No verified new casualty incident, hospital fuel receipt, restoration or additional closure, medical evacuation, crossing change or completed relocation surfaced.",
+    "DEGRADED due to persistent WHO EMRO access gap and sparse fresh discovery. Attempted supplementary government media feed URL https://t.me/s/MediaofficeGaza failed; channel identity not independently verified, but official ministry and Anadolu coverage remained available. No additional material loss of coverage established. WHO technical PDF and OCHA impact graphic not independently reanalyzed. Completion denotes evidence cutoff immediately before persistence. No production, publication, approval or schedule change."
+  ]
+}

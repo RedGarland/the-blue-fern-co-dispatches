@@ -1,0 +1,81 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T064451-0800",
+  "scheduled_for": "2026-12-06T06:44:51-08:00",
+  "started_at": "2026-12-06T06:44:26-08:00",
+  "completed_at": "2026-12-06T06:45:32-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T13:50:52.460Z",
+    "end": "2026-12-06T06:45:32-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-06/gaza-source-watch-20261206T054451-0800.json",
+    "basis": "Previous recorded evidence cutoff to current evidence cutoff; material newly discovered evidence eligible even if originally published earlier."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261206-public-works-al-hurriya-immediate-flood-evacuation",
+      "canonical_source_url": "https://t.me/mediagovps/5876",
+      "title": "Urgent Ministry of Public Works and Housing announcement: immediate evacuation of flood-prone shelters to Al-Hurriya",
+      "publisher": "Gaza Ministry of Public Works and Housing, via Government Media Office",
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": null,
+      "event_date": "2026-12-06",
+      "event_timestamp": null,
+      "location": "Low-lying shelter sites across Gaza Strip; Al-Hurriya Central Shelter Complex",
+      "affected_population_system": "Displaced families in flood-prone low-lying sites, especially children, women and older people. Ministry urges immediate evacuation to an elevated, prepared central shelter, reports field teams ready to transport families with Egyptian Committee and humanitarian partners; toll-free coordination number 109. Actual transfers and occupancy not confirmed.",
+      "exact_supporting_passage": "وتدعو الوزارة الأسر المتضررة إلى التوجه فوراً نحو \"مجمع إيواء الحرية المركزي\"، الذي جرى تجهيزه على أرض مرتفعة وممهّدة",
+      "source_type": "Official ministry announcement reproduced in official public Government Media Office channel; corroborated by local news agency",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T13:50:52.460Z",
+          "2026-12-06T06:45:32-08:00"
+        ],
+        "method": "Targeted flood/displacement searches, full Sawa article and direct government channel retrieval; individual post permalink resolved.",
+        "novelty": "Newly documented December 6 immediate evacuation instruction, specific central shelter destination and coordinated transport readiness. Distinct from previously recorded Egyptian Camps 18/19 readiness and prior flood impacts; not proof of completed relocation.",
+        "corroborating_source": "https://palsawa.com/en/palestinian-news/2026/12/06/flood-risk-gaza-ministry-urges-displaced-to-immediately-evacuate-to-safe-shelter",
+        "limitations": "Official channel displays 13:15 without explicit timezone; article displays 15:19 without timezone. May predate previous evidence cutoff; newly discovered, not asserted published within the hour. Official text retrieved from channel feed, not standalone preview. No household counts or completed movements verified."
+      }
+    },
+    {
+      "finding_id": "gaza-20261206-qatar-charity-first-winter-shelter-truck-batch-rafah",
+      "canonical_source_url": "https://www.alaraby.com/news/%D8%AA%D9%84%D8%A8%D9%8A%D8%A9-%D9%84%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%B7%D9%81%D9%84%D8%A9-%D8%A3%D8%B1%D9%88%D9%89-%D9%82%D8%B7%D8%B1-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%A8%D8%A5%D8%AF%D8%AE%D8%A7%D9%84-%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%82%D8%A8%D8%A9-%D9%84%D8%A5%D9%8A%D9%88%D8%A7%D8%A1-%D9%86%D8%A7%D8%B2%D8%AD%D9%8A-%D8%BA%D8%B2%D8%A9",
+      "title": "Qatar begins sending dome tents to shelter displaced people in Gaza",
+      "publisher": "Alaraby Television",
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": null,
+      "event_date": "2026-12-06",
+      "event_timestamp": null,
+      "location": "Rafah crossing, Egypt–Gaza aid corridor; Gaza Strip",
+      "affected_population_system": "Displaced families requiring winter shelter. Qatar Charity humanitarian operations director Aisha Al-Kuwari reports first shipment reached Rafah after arriving in Al-Arish, comprising five trucks (three with tents and two with shelter kits including blankets and mats). Some loads were unloaded ahead of onward movement into Gaza. More than 25,000 tents planned in batches, not delivered count.",
+      "exact_supporting_passage": "وقالت الكواري إنّ الدفعة ضمّت خمس شاحنات، حملت ثلاث منها خيامًا، فيما نقلت الشاحنتان الأخريان حزم إيواء تشمل بطانيات وحصرًا.",
+      "source_type": "Established regional broadcaster interviewing named humanitarian organization official at Rafah crossing",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T13:50:52.460Z",
+          "2026-12-06T06:45:32-08:00"
+        ],
+        "method": "Targeted Arabic flood/displacement search; direct full article retrieved; named official interviewed at crossing.",
+        "novelty": "Specific first shelter shipment composition and observed crossing processing, separate from Qatar hospital fuel grant and prior camp readiness. No equivalent finding in ten directly screened preceding heartbeats.",
+        "limitations": "Precise publication and shipment timestamps unknown. Not proof of arrival at Gaza warehouses, distribution to households, or general crossing reopening. The 25,000+ tents are planned, not delivered. No independent logistics confirmation."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first through two source-specific searches. OCHA home/updates index lists December 3 situation report published December 4 as latest; WHO global emergency page and December 3 Health Cluster fuel warning surfaced. WHO EMRO regional emergency reports page direct retrieval remains inaccessible: https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html .",
+    "Exactly 12 additional targeted searches, six fast and six slow, covering casualties, health/fuel/ambulance/evacuation, crossings/aid, food/water, flooding/displacement/infrastructure, negotiations/detention/hostages, Arabic queries and established/humanitarian sources. Direct page opens and link traversal were follow-through, not additional searches. Many search returns stale or duplicative.",
+    "Six December 6 heartbeats (00:44–05:44) and four December 5 heartbeats (20:44–23:44) directly fetched and screened. Earlier duplicate screening relies on documented preceding reviews; historical and production ledgers not independently screened. Initial GitHub fetch parameter error corrected and reads succeeded.",
+    "Previously documented residential strike and casualty revisions, Al-Mawasi injury, Al-Awda fuel warning and Qatar 150,000-litre grant excluded as duplicates. No verified actual restoration of fuel-supported services, additional facility closure, medical evacuation or other crossing change. Withheld December 5 eightfold hospital-arrival assertion from republished report absent corroboration and possible prior coverage; disaster-zone declarations and broad cumulative statistics not promoted as distinct implemented changes.",
+    "Persistent WHO EMRO retrieval failure and sparse recent source coverage warrant DEGRADED; no additional material loss of coverage identified. WHO technical PDF and OCHA impact graphic not independently reanalyzed. Evidence cutoff denotes completion before persistence. No production, publication, approval or schedule changes."
+  ]
+}

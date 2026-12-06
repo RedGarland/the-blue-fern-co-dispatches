@@ -1,0 +1,54 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T144451-0800",
+  "scheduled_for": "2026-12-06T14:44:51-08:00",
+  "started_at": "2026-12-06T14:43:12-08:00",
+  "completed_at": "2026-12-06T22:44:45.232Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T21:46:50.547Z",
+    "end": "2026-12-06T22:44:45.232Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-06/gaza-source-watch-20261206T134451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current evidence cutoff; newly substantiated follow-up evidence can predate window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261206-rafah-20-patients-26-companions-safa",
+      "canonical_source_url": "https://safa.ps/post/425692/46-%D9%85%D8%B1%D9%8A%D8%B6-%D8%A7-%D9%88%D9%85%D8%B1%D8%A7%D9%81%D9%82-%D8%A7-%D9%8A%D8%BA%D8%A7%D8%AF%D8%B1%D9%88%D9%86-%D8%BA%D8%B2%D8%A9-%D8%B9%D8%A8%D8%B1-%D9%85%D8%B9%D8%A8%D8%B1-%D8%B1%D9%81%D8%AD",
+      "title": "46 مريضًا ومرافقًا يغادرون غزة عبر معبر رفح",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": "2026-12-06T10:48:00+02:00",
+      "event_date": "2026-12-06",
+      "event_timestamp": null,
+      "location": "Rafah land crossing, southern Gaza Strip",
+      "affected_population_system": "Safa's correspondent reports departure of 20 patients and 26 companions through Rafah for treatment outside Gaza. Reported completed departure, not verified arrival at receiving facilities or a general crossing policy change.",
+      "exact_supporting_passage": "وأفاد مراسل وكالة \"صفا\"، بمغادرة 46 مسافرًا، بينهم 20 مريضًا و26 مرافقًا عبر معبر رفح، لتلقي العلاج خارج القطاع.",
+      "source_type": "Local news agency, directly retrieved dated report attributed to its own correspondent",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T21:46:50.547Z",
+          "2026-12-06T22:44:45.232Z"
+        ],
+        "method": "Targeted medical evacuation searches yielded a new accessible Safa report; full article independently opened and exact Arabic passage checked. Same figures as previously withheld indexed Rafah Now lead.",
+        "novelty": "Previously withheld lead in 12:44 and 13:44 runs now supported by directly accessible named news agency correspondent reporting; no prior accepted finding across 14 directly screened December 6 heartbeats. Publication predates observation window; this is newly substantiated evidence, not a new event within the hour.",
+        "limitations": "WHO, EUBAM, border authority and receiving facility confirmation unavailable; prior Rafah Now and Al-Masry Al-Youm article bodies remain inaccessible. No proof of onward admission, aid/fuel crossing resumption, or wider policy change."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct official page retrieval. OCHA homepage lists December 3 situation report published December 4 as latest; WHO global emergency and Health Cluster pages accessible. WHO EMRO emergency reports index inaccessible, persistent gap.",
+    "12 additional targeted search queries issued in two batches of six, covering casualties, displacement/flooding/infrastructure, aid/food/water/crossings, health/fuel/medical evacuations/ambulances, ceasefire/hostages/detention, Arabic and humanitarian sources. Many results stale or duplicates; individual query yield not independently verified. Direct source opens are not additional searches.",
+    "14 preceding December 6 heartbeat files (00:44–13:44) directly retrieved and findings screened; prior 13:44 run documented screening all 37 preceding December 5–6 records. Historical and production ledgers not independently screened.",
+    "Direct Gaza Ministry of Health and Government Media Office public feeds, WAFA homepage and EUBAM homepage reviewed. Previously documented fuel grant, Nasser warning, apartment strike, flood declaration, shelter assistance and convoy excluded as duplicates. Arabi21 report synthesizes earlier health reports and the previously withheld eightfold hospital arrivals claim; not promoted as new verified development.",
+    "DEGRADED due to persistent WHO EMRO access gap, sparse fresh search results and inaccessible crossing articles. Safa correspondent report is retained at medium confidence because directly accessible and attributed, without implying official verification. No new verified hospital fuel receipt, restoration, aid crossing resumption or distinct civilian casualty incident identified. Completion denotes evidence cutoff before persistence. Production, approvals, publication and schedule unchanged."
+  ]
+}

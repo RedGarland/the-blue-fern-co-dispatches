@@ -1,0 +1,57 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T154451-0800",
+  "scheduled_for": "2026-12-06T15:44:51-08:00",
+  "started_at": "2026-12-06T15:48:14-08:00",
+  "completed_at": "2026-12-06T23:50:05.280Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T14:44:45.232-08:00",
+    "end": "2026-12-06T23:50:05.280Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-06/gaza-source-watch-20261206T144451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current evidence cutoff; newly discovered material evidence may predate window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261206-sheikh-radwan-pond-temporary-generator-drainage-restored",
+      "canonical_source_url": "https://cmwu.ps/en/news/cmwu-restores-operations-at-sheikh-radwan-pond-following-the-urgent-provision-of-a-generator",
+      "title": "CMWU Restores Operations at Sheikh Radwan Pond Following the Urgent Provision of a Generator",
+      "publisher": "Coastal Municipalities Water Utility (CMWU)",
+      "source_date": "2026-12-05",
+      "publication_date": "2026-12-05",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Sheikh Radwan Pond, Gaza City, Gaza Strip",
+      "affected_population_system": "Stormwater drainage infrastructure and residents of nearby flood-prone neighborhoods, including displaced families. Temporary generator provided with UNICEF and Gaza Municipality after main generator failure; utility reports drainage restored pending permanent repair.",
+      "exact_supporting_passage": "This intervention helped restore the pond's operations and ensure the continuation of water drainage activities, reducing the risk of rising water levels",
+      "source_type": "Primary municipal water utility statement (indexed extract), supported by directly retrieved established news report",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T14:44:45.232-08:00",
+          "2026-12-06T23:50:05.280Z"
+        ],
+        "method": "Arab News report dated December 6 identified restoration; targeted search found matching English and Arabic utility statements dated December 5. Direct utility article retrieval failed; Arab News full article retrieved.",
+        "corroborating_source_url": "https://www.arabnews.com/middle-east/gaza-braces-for-another-rainstorm-as-flooded-camps-become-disaster-zones-3015468",
+        "corroborating_publication_date": "2026-12-06",
+        "corroborating_passage": "The utility said it restored drainage at the basin and reduced the risk of overflow into nearby homes.",
+        "novelty": "Distinct operational restoration not present in findings of 39 preceding December 5–6 heartbeats. Newly discovered evidence, not necessarily an event during the current hourly window.",
+        "limitations": "Utility page dated December 5 but Arab News attributes installation to Sunday December 6; exact installation date unresolved. Direct utility page inaccessible; both language indexed extracts agree. Temporary restoration only; continued operation and permanent repair not verified."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first, then their official indexes opened. OCHA latest situation report remains December 3, published December 4; WHO global page and Health Cluster December 3 statement available via search. WHO EMRO emergency reports index remains inaccessible.",
+    "Exactly 12 additional targeted queries issued in two batches of six covering casualty incidents, healthcare/fuel, floods/displacement, water/infrastructure, humanitarian aid, crossings/evacuations, negotiations and detention. Results often stale or duplicates; individual query yield not independently verified.",
+    "All 39 preceding December 5–6 heartbeat findings screened directly (24 December 5 and 15 December 6); one oversized retrieval script reached call limit after 15 December 5 records; remaining nine recovered in a separate call. Historical and production ledgers not independently screened.",
+    "WAFA woman critical injury already accepted December 6 01:44; flood disaster declaration and storm figures previously documented. AP flood report syndicated/recycled; no further confirmed new casualty incident, hospital fuel delivery, crossing policy change, or negotiations development found in bounded results.",
+    "DEGRADED due to persistent WHO EMRO access gap and direct CMWU page retrieval failure, despite matching indexed official text and directly retrieved Arab News coverage. Installation date disagreement explicitly retained. Completion timestamp denotes evidence cutoff before persistence. Production, publication, approval and schedule unchanged."
+  ]
+}

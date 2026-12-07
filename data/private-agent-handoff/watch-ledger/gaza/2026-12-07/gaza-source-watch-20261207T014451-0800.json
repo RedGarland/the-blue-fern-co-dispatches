@@ -1,0 +1,55 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T014451-0800",
+  "scheduled_for": "2026-12-07T01:44:51-08:00",
+  "started_at": "2026-12-07T01:47:28-08:00",
+  "completed_at": "2026-12-07T09:49:49.079Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T00:41:43-08:00",
+    "end": "2026-12-07T09:49:49.079Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-07/gaza-source-watch-20261207T004451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current cutoff; distinct newly discovered material civilian exposure eligible even if publication precedes this interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261206-khan-yunis-flooded-displacement-tents-reported-gunfire",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177624",
+      "title": "Two killed, including a young girl, and others wounded following Israeli strike on north of Gaza",
+      "publisher": "Palestinian News and Information Agency (WAFA)",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "publication_timestamp": "2026-12-07T08:46:00+02:00",
+      "event_date": "2026-12-06",
+      "event_timestamp": null,
+      "location": "West of Khan Yunis, Gaza Strip",
+      "affected_population_system": "Displaced people sheltering in already rainwater-submerged tents reportedly exposed to Israeli gunfire overnight. No injuries, additional displacement or new physical damage from this separate incident confirmed; do not conflate with Sheikh Radwan fatalities.",
+      "exact_supporting_passage": "opened fire last night toward tents housing displaced persons—which were already submerged in rainwater—west of the city of Khan Yunis.",
+      "source_type": "Official Palestinian news agency report, directly retrieved; secondary Anadolu indexed report corroborates general gunfire toward tents, not flood status.",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T00:41:43-08:00",
+          "2026-12-07T09:49:49.079Z"
+        ],
+        "method": "Targeted current casualty search and full WAFA article retrieval; separate paragraph on civilian shelter exposure compared against 49 prior watch records.",
+        "novelty": "Source previously used for Sheikh Radwan child victim identification, but separate western Khan Yunis incident absent from all directly screened December 5–7 findings. Older source, newly captured distinct incident; not a claim of publication or occurrence in the observation hour.",
+        "corroborating_url": "https://anadoluajansi.com.tr/en/middle-east/israeli-airstrike-kills-2-palestinians-in-latest-gaza-ceasefire-violation/4150097",
+        "limitations": "Anadolu indexed text reports fire toward tents and homes, but full article retrieval failed; no independent full-text confirmation, named camp, or casualty count. Event date inferred from 'last night' in December 7 local dateline; overnight could extend into December 7. Publication timezone inferred from locality."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via targeted searches. OCHA latest situation report dated December 3, published December 4. WHO Health Cluster December 3 warning resurfaced; no verified later restoration. WHO EMRO situation reports endpoint inaccessible.",
+    "Exactly 12 additional targeted search queries (two batches of six) across casualties, health/fuel/transport, evacuation, shelter/flooding, food/water, crossings/aid, infrastructure, detention/hostages and negotiations; direct article opens not additional searches.",
+    "All 49 preceding December 5–7 heartbeat files directly retrieved and screened (24 December 5, 24 December 6, one December 7). Initial excessive batch rejected by connector call limit; smaller batches recovered coverage. Historical/production ledgers not screened.",
+    "Al-Awda warning, Qatar fuel grant, 103,000-tent storm aggregate and Sheikh Radwan strike were previously captured or overlap. Anadolu indexed article reports child victim age 17 vs WAFA 16; exact age unresolved, both indicate a minor; no new death count. AP December 4 interview describes prospective stabilization deployment rather than verified new implementation; excluded as older forward-looking report.",
+    "No verified new hospital fuel receipt, restored medical services, evacuation, crossing or detention/hostage change surfaced. WHO EMRO and Anadolu full article access failures warrant DEGRADED. Al-Awda secondary report also inaccessible. Completion timestamp represents evidence cutoff immediately before persistence. No production, publication, approval or scheduling changes."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T234451-0800",
+  "scheduled_for": "2026-12-06T23:44:51-08:00",
+  "started_at": "2026-12-06T23:43:39-08:00",
+  "completed_at": "2026-12-07T07:45:29.554Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T22:42:49-08:00",
+    "end": "2026-12-07T07:45:29.554Z",
+    "mode": "Bounded supplementary recall; discovery rather than event-time window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261207-sheikh-radwan-strike-wafa-child-victim-identification",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177624",
+      "title": "Two killed, including a young girl, and others wounded following Israeli strike on north of Gaza",
+      "publisher": "Palestinian News and Information Agency (WAFA)",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "publication_timestamp": "2026-12-07T08:46:00+02:00",
+      "event_date": "2026-12-07",
+      "event_timestamp": null,
+      "location": "Sheikh Radwan neighborhood, northern Gaza City, Gaza Strip",
+      "affected_population_system": "WAFA correspondents citing medical sources identified two people killed in the previously recorded residential strike, including 16-year-old Hala Hussein Khalaf and 37-year-old Mohammed Ziad Abu Saada. Several others were injured. Child victim identification is newly documented; total fatality count unchanged and no independent confirmation of identities or civilian/combatant status of the adult.",
+      "exact_supporting_passage": "resulting in the deaths of 16-year-old Hala Hussein Khalaf and 37-year-old Mohammed Ziad Abu Saada, while several others sustained injuries of varying severity.",
+      "source_type": "Official Palestinian news agency reporting attributed to medical sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T22:42:49-08:00",
+          "2026-12-07T07:45:29.554Z"
+        ],
+        "method": "Direct WAFA homepage followed by full article retrieval. Displayed 08:46 Gaza-area local time corresponds to 22:46 Pacific on December 6, assuming publisher local timezone.",
+        "novelty": "All 23 preceding December 6 heartbeat findings screened. The 16:44 heartbeat recorded the same incident without identities or confirmed civilian impact, and 21:44 noted Anadolu corroboration without revised count. Child identification is a material follow-up, not an additional fatality or separate strike.",
+        "corroborating_url": "https://mobil.aa.com.tr/en/middle-east/israeli-airstrike-on-gaza-city-home-kills-2-palestinians-injures-several-others/4149968",
+        "limitations": "Anadolu corroborates incident and casualty count but not identities. Exact time of incident and independent confirmation of child's identity unavailable. Publication timezone inferred from publisher location."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via official page opens. OCHA latest listed situation report dated December 3, published December 4; WHO global emergency page accessible, WHO EMRO situation reports endpoint inaccessible.",
+    "Exactly 12 additional targeted searches (six fast, six slow) covering civilian casualties, hospital fuel/ambulances/evacuation, aid/crossings, food/water, floods/displacement/infrastructure, detention/hostages/ceasefire, Arabic and humanitarian sources. Many results stale; individual query yield not independently verified. Direct page opens and link following supplemented searches.",
+    "All 23 preceding December 6 heartbeat records read and screened. Oversized first retrieval reached connector call limit after 20 results; remaining three retrieved separately. December 5 and production/historical ledgers not independently screened.",
+    "WAFA, Safa, Gaza Ministry of Health and Government Media Office feeds directly reviewed. Previously recorded aid convoy, Qatar fuel grant, flood totals and Sheikh Radwan strike count not repeated. Radio Zaman reported civil defense fleet limitations, but full page retrieval failed and older-coverage duplication unresolved; withheld. WAFA also reports gunfire toward flooded tents west of Khan Yunis without documented new injuries or damage; not counted separately. No verified new hospital fuel receipt, service restoration, crossing policy or negotiation change surfaced.",
+    "Persistent WHO EMRO access gap and sparse discovery warrant DEGRADED; useful coverage remains. No new material coverage loss beyond inaccessible local source. Nominal scheduled timestamp retained; actual supplied start precedes nominal schedule. Completion is evidence cutoff before persistence. Production, publication, approvals and scheduling unchanged."
+  ]
+}

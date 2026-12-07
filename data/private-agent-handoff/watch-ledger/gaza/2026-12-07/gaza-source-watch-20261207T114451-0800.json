@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T114451-0800",
+  "scheduled_for": "2026-12-07T11:44:51-08:00",
+  "started_at": "2026-12-07T11:45:58-08:00",
+  "completed_at": "2026-12-07T19:47:25.225Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T10:51:42.702-08:00",
+    "end": "2026-12-07T19:47:25.225Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-07/gaza-source-watch-20261207T104451-0800.json",
+    "basis": "Previous heartbeat completion converted from UTC through current evidence cutoff; older newly discovered material considered only if distinct and traceable."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO explicitly searched first. OCHA homepage latest situation report dated December 3, published December 4. WHO global emergency page accessible; WHO EMRO OPT endpoint still inaccessible. Existing degradation, not a new material loss of coverage.",
+    "Exactly 12 additional targeted searches, covering casualties, military civilian impact, displacement, aid/crossings, food/water, health capacity/fuel/medical transport, ceasefire and detention; direct Safa, English and Arabic WAFA source navigation and article retrieval followed. UNICEF, ICRC and WFP targeted searches returned no qualifying new dated development.",
+    "All 11 preceding December 7 heartbeat files directly fetched and parsed for duplicate screening. Earlier summaries consulted. December 5–6 and historical/production ledgers not independently screened in this execution.",
+    "Excluded previously recorded Sheikh Radwan strike, hospital intake, Al-Daraj collapse, repeated flooding and existing medical fuel shortage reports. Safa cemetery erosion article https://safa.ps/post/425811/ was previously considered and excluded owing to unresolved novelty; WAFA Al-Mawasi flooding feature https://english.wafa.ps/Pages/Details/177652 repeats established storm impacts and predates the prior cutoff. No new qualifying development established.",
+    "No verified new hospital generator fuel receipt, medical evacuation, crossing change or ceasefire agreement surfaced. No production, publication, approval or scheduling changes."
+  ]
+}

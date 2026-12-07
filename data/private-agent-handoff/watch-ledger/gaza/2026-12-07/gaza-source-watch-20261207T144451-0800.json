@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T144451-0800",
+  "scheduled_for": "2026-12-07T14:44:51-08:00",
+  "started_at": "2026-12-07T14:42:06-08:00",
+  "completed_at": "2026-12-07T22:43:12.518Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T13:42:31.351-08:00",
+    "end": "2026-12-07T22:43:12.518Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-07/gaza-source-watch-20261207T134451-0800.json",
+    "basis": "Prior heartbeat completion through current evidence cutoff; newly discovered earlier material eligible only if novelty established."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first: https://www.ochaopt.org/ latest situation report dated December 3, published December 4; https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt and https://healthcluster.who.int/countries-and-regions/occupied-palestinian-territory accessible, no fresh December 7 update surfaced; https://www.emro.who.int/opt/ inaccessible, continuing known degradation.",
+    "12 additional targeted searches completed across casualty/military operations, healthcare/evacuation, aid/food/water/crossings, displacement/infrastructure, detainees/hostages and negotiations, including Arabic and WAFA queries. Some returned stale or unrelated results.",
+    "All 14 preceding December 7 heartbeat files individually fetched and findings screened. December 5–6, historical and production ledgers not independently screened this run.",
+    "Excluded repeated Al-Daraj collapse, Sheikh Radwan strike, storm and disease reports, and Jabalia drainage access restriction. The National kitchen reopening figures were explicitly considered and excluded for uncertain novelty by the preceding heartbeat; no new corroboration surfaced. WHO Health Cluster December 3 fuel warning search hit is older and not proof of actual December 7 service interruption. No new verified fuel delivery, medical evacuation, service restoration, crossing or ceasefire change surfaced.",
+    "No additional material loss of coverage compared with prior run. No production, publication, approval or schedule changes."
+  ]
+}

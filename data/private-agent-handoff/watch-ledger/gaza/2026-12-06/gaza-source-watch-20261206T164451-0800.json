@@ -1,0 +1,54 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T164451-0800",
+  "scheduled_for": "2026-12-06T16:44:51-08:00",
+  "started_at": "2026-12-06T16:41:29-08:00",
+  "completed_at": "2026-12-07T00:42:47.543Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T15:50:05.280-08:00",
+    "end": "2026-12-07T00:42:47.543Z",
+    "mode": "bounded supplementary recall; discovery rather than event-time window"
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261207-sheikh-radwan-residential-strike-reuters",
+      "canonical_source_url": "https://www.aol.com/articles/israeli-military-says-chief-hamas-083251000.html",
+      "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+      "publisher": "Reuters (syndicated by AOL)",
+      "source_date": "2026-12-07",
+      "publication_date": null,
+      "publication_timestamp": null,
+      "source_update_timestamp": "2026-12-06T23:16:00Z",
+      "event_date": "2026-12-07",
+      "event_timestamp": null,
+      "location": "Sheikh Radwan neighborhood, northern Gaza City, Gaza Strip",
+      "affected_population_system": "Residential apartment struck in a separate incident; Al-Shifa Hospital medics told Reuters at least two people were killed and several wounded. Civilian or combatant status, identities and damage extent not established. Distinct from the December 6 Al-Sahaba apartment strike and unrelated to the Sheikh Radwan drainage restoration.",
+      "exact_supporting_passage": "killed at least two people and wounded several others, medics at Al-Shifa Hospital told Reuters.",
+      "source_type": "Established wire report, directly retrieved syndicated article, attributed to hospital medics",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T15:50:05.280-08:00",
+          "2026-12-07T00:42:47.543Z"
+        ],
+        "method": "Targeted current reporting search surfaced Reuters syndication; direct article body retrieved and separate incident confirmed in text.",
+        "novelty": "Absent from all 16 preceding December 6 heartbeats directly screened. Prior December 5–6 review documented by previous run. Article update label predates prior evidence cutoff, so this is newly discovered reporting rather than established within-hour publication. Event dated early Monday December 7 Gaza local time, while observation date is December 6 Pacific.",
+        "limitations": "Reuters syndication displays December 6 23:16 UTC update, with December 7 wire dateline and early Monday event. Original Reuters permalink and publication timestamp not independently verified. No independent official confirmation or verified civilian identity; residential location and reported casualties retained without classifying deaths as civilian."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO explicitly checked first by direct official page retrieval. OCHA latest report remains December 3, published December 4; WHO global emergency page accessible, December 3 Health Cluster fuel warning surfaced. WHO EMRO regional situation reports remain inaccessible.",
+    "Exactly 12 additional targeted search queries issued in two batches of six covering casualty incidents, health/fuel/ambulances/medical evacuation, aid/crossings, food/water/shelter/infrastructure, negotiations/hostages/detention, Arabic and humanitarian sources. Search output sparse and often stale; individual query yield not independently verified. Direct source opens not counted as search queries.",
+    "All 16 preceding December 6 heartbeats directly retrieved and screened. Prior run documented screening 39 preceding December 5–6 heartbeats. Historical and production ledgers not independently screened.",
+    "WAFA homepage, Gaza Ministry of Health and Government Media Office public official feeds, and EUBAM site directly reviewed. Previously reported December 6 Al-Sahaba strike, child identities, fuel grant, evacuation, storm figures, and shelter/aid shipments excluded as duplicates. No new verified hospital fuel receipt, medical service restoration, crossing policy or negotiation change found.",
+    "DEGRADED due to persistent WHO EMRO access gap and sparse fresh discovery. Reuters article directly available via syndication only; no corroborating primary statement for separate strike. Completion timestamp is evidence cutoff before persistence. Production, publication, approvals and schedule unchanged."
+  ]
+}

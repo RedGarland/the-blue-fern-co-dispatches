@@ -1,0 +1,83 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T104451-0800",
+  "scheduled_for": "2026-12-07T10:44:51-08:00",
+  "started_at": "2026-12-07T10:49:50-08:00",
+  "completed_at": "2026-12-07T18:51:42.702Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T09:49:00.079-08:00",
+    "end": "2026-12-07T18:51:42.702Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-07/gaza-source-watch-20261207T094451-0800.json",
+    "basis": "Previous heartbeat completion converted from UTC to Pacific through current evidence cutoff."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261207-al-daraj-wall-collapse-medical-source-rescue-followup",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177653",
+      "title": "Woman killed, others injured as wall collapses onto displaced families’ tents east of Gaza City",
+      "publisher": "WAFA",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "publication_timestamp": null,
+      "event_date": "2026-12-07",
+      "event_timestamp": null,
+      "location": "Al-Daraj neighborhood, near Jabalia bus station and Al-Shawa Square, Gaza City",
+      "affected_population_system": "Previously recorded displaced-family tent collapse. WAFA attributes location to Al-Shifa Medical Complex medical sources and reports local rescue teams extracted injured people from rubble and provided first aid. No new casualty count or separate incident.",
+      "exact_supporting_passage": "rescue teams in Gaza Governorate worked to pull the injured from beneath the rubble and provide them with necessary first aid.",
+      "source_type": "Official Palestinian news agency quoting medical and local sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T09:49:00.079-08:00",
+          "2026-12-07T18:51:42.702Z"
+        ],
+        "method": "Direct English WAFA homepage and full article retrieval following bounded targeted searches.",
+        "novelty_scope": "Ten preceding December 7 heartbeat files directly fetched and screened; earlier execution summaries consulted. December 5–6, historical and production ledgers not independently screened this run.",
+        "novelty": "New rescue-response details and medical-source attribution for incident previously recorded in Safa report, not additional casualties. WAFA clock 20:16 on December 7 (timezone not explicitly stated; if local Gaza time, 10:16 Pacific within window).",
+        "corroborating_url": "https://safa.ps/post/425837/",
+        "limitations": "Separate outlet reporting corroborates event, but independence of underlying sources unverified. Number extracted, injury severity and hospital admission not established."
+      }
+    },
+    {
+      "finding_id": "gaza-20261207-unicef-engine-oil-medical-lighting-warning",
+      "canonical_source_url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
+      "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
+      "publisher": "The Guardian",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "publication_timestamp": "2026-12-07T13:07:00-05:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; medical facilities unnamed",
+      "affected_population_system": "UNICEF spokesperson Toby Fricker described engine-oil shortages threatening medical power generation, with clinicians reportedly working using phone lights. Newly documented specific clinical consequence of power shortages; no named facility, outage duration, number of facilities or service suspension verified. Source wording combines warning and description; do not infer a new outage.",
+      "exact_supporting_passage": "working by the light of their phones",
+      "source_type": "Established international reporting directly quoting named UNICEF spokesperson",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T09:49:00.079-08:00",
+          "2026-12-07T18:51:42.702Z"
+        ],
+        "method": "Targeted storm search and full Guardian article retrieval; published 10:07 Pacific, modified 10:27 Pacific.",
+        "novelty_scope": "Ten preceding December 7 heartbeat files directly fetched and screened; earlier execution summaries consulted. December 5–6, historical and production ledgers not independently screened this run.",
+        "novelty": "Specific clinical lighting consequence from named UNICEF spokesperson not present in screened December 7 records; underlying fuel/engine-oil crisis previously recorded.",
+        "limitations": "No separate UNICEF statement or facility-level corroboration; exact event timing and whether description refers to ongoing or anticipated outages unclear."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA homepage latest situation report dated December 3, published December 4; no newer OCHA report surfaced. WHO global emergency page accessible, EMRO Palestine news endpoint inaccessible; continued degradation.",
+    "Exactly 12 additional targeted searches, followed by direct source navigation/full article retrieval. Covered casualties, medical capacity/fuel/transport, displacement, aid, food/water, crossings, negotiations, detention and military civilian impact.",
+    "Ten December 7 prior heartbeat files directly screened. Earlier dates and production ledgers not independently screened. No claim of production novelty.",
+    "Excluded duplicate Sheikh Radwan strike, aggregate storm damage and earlier humanitarian aid figures. Arab News December 6 temporary Sheikh Radwan drainage restoration is already referenced in earlier ledger; not new. Older Oxfam/MSF reports and cemetery damage report with unresolved novelty excluded. Guardian reports adult Sheikh Radwan casualty was a Hamas military official, attributed to emergency services and a source close to the movement; not independently confirmed; do not classify adult casualty as civilian without verification.",
+    "No verified new hospital diesel delivery, medical evacuation, crossing-policy change or ceasefire agreement. No production, publishing, approval or schedule changes."
+  ]
+}

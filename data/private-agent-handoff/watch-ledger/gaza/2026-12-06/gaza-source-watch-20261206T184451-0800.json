@@ -1,0 +1,105 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T184451-0800",
+  "scheduled_for": "2026-12-06T18:44:51-08:00",
+  "started_at": "2026-12-06T18:42:09-08:00",
+  "completed_at": "2026-12-06T18:43:44-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T17:51:17.107-08:00",
+    "end": "2026-12-06T18:43:44-08:00",
+    "mode": "bounded supplementary recall; discovery rather than event-time window"
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261203-health-cluster-emergency-plan-capacity-cuts",
+      "canonical_source_url": "https://healthcluster.who.int/docs/librariesprovider16/meeting-reports/opt-health-cluster-fuel-engineoil-031226.pdf?download=true",
+      "title": "Gaza: Without power, lifesaving care cannot continue",
+      "publisher": "oPt Health Cluster (WHO-hosted)",
+      "source_date": "2026-12-03",
+      "publication_date": null,
+      "publication_timestamp": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "source_type": "Primary humanitarian coordination briefing, PDF retrieved and all three pages visually verified",
+      "confidence": "high",
+      "event_date": "2026-12-02",
+      "affected_population_system": "Patients requiring surgery, oxygen, imaging and laboratory services. Health Cluster reports maximum emergency plan from 2 December: operating theatres and oxygen production at 50%, scheduled surgeries cancelled, theatre ventilation and sterilisers switched off, one imaging device per facility, shorter lab hours. As of 3 December 25 of 40 WHO-fuel-supported facilities had under three days of fuel; nine had under one day. Projection of main MoH hospitals exhausting fuel by 8 December assumes no new deliveries. Qatar grant subsequently announced; present service levels and actual exhaustion not verified.",
+      "exact_supporting_passage": "Operating theatres at 50%; scheduled surgery cancelled",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T17:51:17.107-08:00",
+          "2026-12-06T18:43:44-08:00"
+        ],
+        "method": "WHO-specific search surfaced the previously indexed briefing; full PDF retrieved and all three pages visually checked, especially printed page 3 (PDF page index 1).",
+        "novelty": "Specific implemented emergency-plan restrictions and quantified facility-level stock snapshot not present in the findings of all 42 preceding December 5–6 heartbeats screened. Earlier fuel warnings and grant excluded as duplicates. Document dated December 3, not a new event this hour.",
+        "limitations": "Historical/production ledgers not screened; publication timestamp unknown. Conditions predate December 6 grant. Report does not verify continuation or restoration today."
+      }
+    },
+    {
+      "finding_id": "gaza-20261203-health-cluster-engine-oil-generator-maintenance-gap",
+      "canonical_source_url": "https://healthcluster.who.int/docs/librariesprovider16/meeting-reports/opt-health-cluster-fuel-engineoil-031226.pdf?download=true",
+      "title": "Gaza: Without power, lifesaving care cannot continue",
+      "publisher": "oPt Health Cluster (WHO-hosted)",
+      "source_date": "2026-12-03",
+      "publication_date": null,
+      "publication_timestamp": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "source_type": "Primary humanitarian coordination briefing, PDF retrieved and all three pages visually verified",
+      "confidence": "high",
+      "event_date": null,
+      "affected_population_system": "Generators, ambulances and health-worker transport across Gaza. Health Cluster reports depleted MoH engine-oil stocks, 20 of 47 assessed ministry generators overdue for oil changes, and a critical monthly oil requirement of 6,536 litres. Original priority request covered 55 facilities and 331 vehicles, subject to reconciliation. Distinct maintenance constraint remains even if fuel is supplied. The briefing also records a November 25 Al-Rantisi main-generator failure with neonatal and intensive care on emergency power and Eye Hospital operating theatres halted; cause not attributed and restoration unverified; included as dated context, not a newly occurring interruption.",
+      "exact_supporting_passage": "Eye Hospital operating theatres ceased operations after the failure",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T17:51:17.107-08:00",
+          "2026-12-06T18:43:44-08:00"
+        ],
+        "method": "Full WHO-hosted Health Cluster PDF examined, printed page 2 (PDF page index 2), screenshot corroborated extracted text.",
+        "novelty": "Quantified independent engine-oil and maintenance bottleneck absent from all 42 preceding December 5–6 heartbeat findings; briefing dated December 3 and older service interruption explicitly contextualized.",
+        "limitations": "Assessment date for oil inventory not separately specified; no verification of current stocks, subsequent deliveries or repair status. Historical/production ledgers not screened."
+      }
+    },
+    {
+      "finding_id": "gaza-20261206-khan-yunis-municipality-500-flood-prone-sites",
+      "canonical_source_url": "https://english.palinfo.com/news/2026/12/06/375002/",
+      "title": "Heavy rains inundate Khan Yunis displacement camps amid destroyed infrastructure",
+      "publisher": "Palestinian Information Center",
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Khan Yunis, including northern and southern al-Mawasi, Gaza Strip",
+      "affected_population_system": "Municipality spokesperson Saeb Laqqan reports over 500 flood-prone sites identified, only 20% of roads in the area paved, and inadequate equipment to answer many distress calls despite emergency embankments, drainage rerouting and collection ponds. Number of sites is a hazard inventory, not a count of flooded camps or newly displaced households.",
+      "exact_supporting_passage": "the municipality has identified more than 500 flood-prone sites",
+      "source_type": "Local news report with named municipal spokesperson attribution",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T17:51:17.107-08:00",
+          "2026-12-06T18:43:44-08:00"
+        ],
+        "method": "Targeted flooding search and direct full article retrieval.",
+        "novelty": "Municipal hazard inventory and local road-access constraints not present in findings of 42 preceding December 5–6 heartbeats. Excludes previously recorded Gaza-wide storm totals.",
+        "limitations": "No independently retrieved municipal statement, precise assessment date or verified new evacuation count. Source date December 6; time unknown. Historical/production ledgers not screened."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO EMRO explicitly checked first via direct pages and two source-specific searches. OCHA latest situation report remains dated December 3 and published December 4. WHO EMRO regional page inaccessible; WHO Health Cluster country page and primary briefing accessible. All three briefing PDF pages visually verified.",
+    "Exactly 12 additional targeted searches requested in two batches of six; topics included casualties, health and fuel, medical evacuation, crossings, aid and food/water, displacement/infrastructure, detention and negotiations, Arabic/local reporting and humanitarian agencies. Search results sparse and often stale; individual execution not independently auditable. Direct opens and screenshot review are not search queries.",
+    "All 42 preceding December 5–6 heartbeat findings directly screened: 24 December 5 and 18 December 6. No historical or production-ledger screening. Qatar fuel grant, prior residential strikes and previously reported storm totals excluded as duplicates. No further verified facility fuel receipt, crossing change, medical evacuation or negotiation change surfaced.",
+    "Primary Health Cluster evidence predates grant announced December 6; current service status is unknown. Municipal report has named attribution but no independent primary corroboration. Findings are newly captured evidence, not necessarily new events or publications during the window.",
+    "Persistent WHO EMRO failure and sparse fresh results warrant DEGRADED. Prior run completed 17:51:17 local; this run began before nominal scheduled timestamp as supplied by runtime. Completion timestamp denotes evidence cutoff before persistence. Production, publishing, approvals and schedule unchanged."
+  ]
+}

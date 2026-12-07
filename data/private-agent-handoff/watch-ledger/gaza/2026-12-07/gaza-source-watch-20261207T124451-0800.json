@@ -1,0 +1,83 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T124451-0800",
+  "scheduled_for": "2026-12-07T12:44:51-08:00",
+  "started_at": "2026-12-07T12:41:19-08:00",
+  "completed_at": "2026-12-07T20:43:51.121Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T11:47:25.225-08:00",
+    "end": "2026-12-07T20:43:51.121Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-07/gaza-source-watch-20261207T114451-0800.json",
+    "basis": "Previous heartbeat completion converted to Pacific time through current evidence cutoff before persistence. Run began shortly before nominal slot per runtime clock; newly discovered material follow-ups eligible, not necessarily within-hour publication."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/gaza-officials-warn-of-disease-spread-further-deaths-as-storms-flood-displacement-camps/4150995",
+      "title": "Gaza officials warn of disease spread, further deaths as storms flood displacement camps",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "publication_timestamp": null,
+      "event_date": "2026-12-07",
+      "event_timestamp": null,
+      "location": "Gaza Strip; individual displacement camps and crossings not specified",
+      "source_type": "News agency reporting attributed to Gaza Government Media Office director general Ismail al-Thawabta",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "finding_id": "gaza-20261207-storm-disease-spread-reported",
+      "affected_population_system": "Displaced people in flooded camps; Gaza health system reportedly coping with more patients amid viral and bacterial illness spread, as reported by the Gaza Government Media Office. No case count, pathogen, confirmed outbreak or facility-specific change established.",
+      "exact_supporting_passage": "viral and bacterial illnesses are spreading",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T11:47:25.225-08:00",
+          "2026-12-07T20:43:51.121Z"
+        ],
+        "method": "Bounded targeted search followed by full Anadolu article retrieval; compared against all 36 preceding December 6–7 heartbeat files.",
+        "novelty_scope": "All 36 preceding December 6–7 heartbeat files fetched and parsed; December 5, historical and production ledgers not independently screened.",
+        "limitations": "Publication hour unknown; no independently retrieved primary statement, no claim that the development began during the observation window.",
+        "novelty": "Specific attributed report of illnesses already spreading and increasing patient burden, rather than earlier warnings about future health risks and sewage exposure."
+      }
+    },
+    {
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/gaza-officials-warn-of-disease-spread-further-deaths-as-storms-flood-displacement-camps/4150995",
+      "title": "Gaza officials warn of disease spread, further deaths as storms flood displacement camps",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "publication_timestamp": null,
+      "event_date": "2026-12-07",
+      "event_timestamp": null,
+      "location": "Gaza Strip; individual displacement camps and crossings not specified",
+      "source_type": "News agency reporting attributed to Gaza Government Media Office director general Ismail al-Thawabta",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "finding_id": "gaza-20261207-winter-supply-trucks-waiting-crossings",
+      "affected_population_system": "Displaced families needing winter shelter supplies; Gaza Government Media Office director says hundreds of trucks carrying tents, blankets and other winter supplies remain waiting at crossings. No verified count, crossing identities, cause of delay or entry/delivery confirmation.",
+      "exact_supporting_passage": "Hundreds of trucks carrying tents, blankets and other winter supplies were still waiting at the crossings.",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T11:47:25.225-08:00",
+          "2026-12-07T20:43:51.121Z"
+        ],
+        "method": "Bounded targeted search followed by full Anadolu article retrieval; compared against all 36 preceding December 6–7 heartbeat files.",
+        "novelty_scope": "All 36 preceding December 6–7 heartbeat files fetched and parsed; December 5, historical and production ledgers not independently screened.",
+        "limitations": "Publication hour unknown; no independently retrieved primary statement, no claim that the development began during the observation window.",
+        "novelty": "Specific attributed description of winter-supply trucks waiting at crossings, distinct from previously recorded convoy dispatches and general restrictions."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA latest situation report dated December 3, published December 4. WHO global emergency page accessible; WHO EMRO OPT endpoint remains inaccessible.",
+    "Exactly 12 additional targeted search queries covering casualties, displacement, aid/crossings, food/water, healthcare/transport/fuel, ceasefire and detention. Followed with direct source navigation and article retrieval from Safa, WAFA, Anadolu, Al Jazeera and UNRWA; direct UN press and journal endpoints inaccessible.",
+    "All 36 preceding December 6–7 heartbeats screened. Initial 24-file retrieval exceeded per-call tool limits; succeeded in smaller batches. December 5, historical and production ledgers not independently screened.",
+    "Quality-control exclusion: WAFA Arabic article https://www.wafa.ps/news/2026/12/7/الأمم-المتحدة-تمدد-ولاية-الأونروا-حتى-2029 reports a December 7, 2026 UNRWA mandate extension through June 30, 2029. However UNRWA's official mandate page https://www.unrwa.org/mandate, published February 24, 2026, explicitly states the extension through the same date was voted on December 5, 2025. No current primary UN resolution retrieved; do not treat WAFA report as a verified new mandate extension. Direct UN resolution link inaccessible.",
+    "Excluded duplicate reported storm damage, 649 sites with no intervention and related 1,569/192 site figures, December 6 Rafah medical evacuation, previously recorded strike and hospital intake, child death in Jordan, and repeated fuel warnings. No new verified medical evacuation, hospital fuel delivery, healthcare service restoration, or ceasefire agreement surfaced.",
+    "No production, publication, approval or scheduling changes."
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T154451-0800",
+  "scheduled_for": "2026-12-07T15:44:51-08:00",
+  "started_at": "2026-12-07T15:42:10-08:00",
+  "completed_at": "2026-12-07T23:44:01.508Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T14:43:12.518-08:00",
+    "end": "2026-12-07T23:44:01.508Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-07/gaza-source-watch-20261207T144451-0800.json",
+    "basis": "Prior heartbeat completion through current evidence cutoff; newly discovered dated reports eligible when substantive novelty established."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261207-msf-drinking-water-availability-and-trucking-dependence",
+      "canonical_source_url": "https://www.doctorswithoutborders.org/latest/gazas-water-system-collapsing-under-israeli-restrictions-and-destruction",
+      "title": "Gaza's water system is collapsing under ongoing assault by the Israeli government",
+      "publisher": "Médecins Sans Frontières / Doctors Without Borders USA",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "MSF reports approximately 4.6 liters of drinking water per person per day, below the WASH Cluster emergency minimum of 6 liters, and about 75% of the population (over 1.5 million people) dependent on trucked drinking water. The article attributes moderate-to-severe water insecurity in 85% of households to the WASH Cluster. These are reported current conditions, not evidence of a discrete new outage or a measured change since the preceding hour.",
+      "exact_supporting_passage": "People are surviving on only 1.2 gallons [4.6 liters] of drinking water per person per day",
+      "source_type": "Primary operational humanitarian organization report citing WASH Cluster and MSF observations",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T14:43:12.518-08:00",
+          "2026-12-07T23:44:01.508Z"
+        ],
+        "method": "Targeted humanitarian healthcare search returned MSF's developing-story page marked updated one hour ago; opened page and followed December 7 article link; retrieved full text.",
+        "novelty": "Specific current drinking-water availability and trucking-dependence metrics newly captured relative to preceding December 6–7 watch records reviewed. General water shortages and drainage damage previously known.",
+        "novelty_scope": "24 December 6 and 15 December 7 preceding heartbeat files retrieved; December 7 bulk output was partially truncated, supplemented by prior run summaries. December 5, historical and production ledgers not independently screened.",
+        "limitations": "Exact publication time, metric reference period and sampling methodology not stated; independent current WASH dataset not retrieved. MSF's report of November water-trucking withdrawals is older and not treated as a new December 7 operational change."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA updates page latest report December 3 published December 4: https://www.ochaopt.org/updates. WHO global emergency page and Health Cluster country page accessible; December 3 fuel warning remains older baseline: https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue. WHO EMRO https://www.emro.who.int/opt/ remains inaccessible.",
+    "Exactly 12 additional targeted searches across casualty/military impact, healthcare/medical evacuation, aid/food/water/crossings, displacement/infrastructure, detainees/hostages and ceasefire/negotiations; English and Arabic queries. Full article opens and linked source retrieval used for verification. Search results included stale and unrelated material; excluded.",
+    "Prior 14 December 7 files retrieved in parallel, plus immediately preceding 14:44 file and 24 December 6 files in two batches. An overlarge retrieval attempt hit a call limit and was retried in smaller batches; first December 7 bulk output partially truncated, supplemented by prior summaries. December 5 and historical/production ledgers not independently screened.",
+    "Repeated Reuters storm totals, WAFA hospital casualty intake, Al-Daraj collapse and Anadolu disease reporting excluded as duplicates. Ahram full article now accessible; Egyptian camp relocation detail withheld because possible overlap with older camp-opening and evacuation reports could not be ruled out. QNA direct page inaccessible; duplicate storm totals not retained. No verified new hospital fuel delivery, service restoration, medical evacuation, crossing policy or ceasefire agreement identified.",
+    "No changes to production, publication, approvals or scheduling. Evidence cutoff recorded immediately before persistence."
+  ]
+}

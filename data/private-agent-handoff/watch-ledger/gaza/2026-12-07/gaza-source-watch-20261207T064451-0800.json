@@ -1,0 +1,136 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T064451-0800",
+  "scheduled_for": "2026-12-07T06:44:51-08:00",
+  "started_at": "2026-12-07T06:44:23-08:00",
+  "completed_at": "2026-12-07T14:46:35.409Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T05:48:16.996-08:00",
+    "end": "2026-12-07T14:46:35.409Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-07/gaza-source-watch-20261207T054451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current cutoff; newly retrieved material evidence eligible even when publication precedes cutoff."
+  },
+  "findings": [
+    {
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261207-hamad-rehabilitation-outpatient-suspension-announcement",
+      "canonical_source_url": "https://safa.ps/post/425817/",
+      "title": "مستشفى حمد بغزة يعلّق خدماته الخارجية غدًا الثلاثاء بسبب تعطل المولد الرئيسي",
+      "publication_timestamp": "2026-12-07T15:43:00+02:00",
+      "location": "Sheikh Hamad Hospital for Rehabilitation and Prosthetics, Gaza Strip",
+      "affected_population_system": "Hospital management announced outpatient services will be suspended Tuesday December 8 because the main generator failed and repair parts are unavailable. Ongoing malfunction affects medical equipment and patient reception, especially injured people and people with disabilities. Actual December 8 suspension or restart not yet verified.",
+      "exact_supporting_passage": "أعلنت إدارة مستشفى سمو الشيخ حمد للتأهيل والأطراف الصناعية عن تعليق الخدمات الخارجية غداً الثلاثاء، بسبب تعطل المولد الكهربائي الرئيسي وعدم توفر قطع الغيار اللازمة لإصلاحه.",
+      "source_type": "Local news agency directly quoting hospital management announcement",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T05:48:16.996-08:00",
+          "2026-12-07T14:46:35.409Z"
+        ],
+        "method": "Direct Safa homepage, followed by full article retrieval.",
+        "novelty": "Distinct named facility and dated service suspension announcement; earlier health-cluster records covered other facilities and general fuel/maintenance constraints.",
+        "limitations": "Publication precedes prior evidence cutoff by about five minutes but newly captured. No independently retrieved hospital statement or corroboration. Outpatient suspension planned for December 8, not confirmed completed; no claim of whole hospital closure.",
+        "novelty_scope": "All 30 preceding December 6–7 heartbeat files retrieved and screened; December 5 direct screening attempt hit tool-call limit; historical/production ledgers not screened."
+      }
+    },
+    {
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261207-three-stormwater-ponds-critical-overflow-warning",
+      "canonical_source_url": "https://safa.ps/post/425818/",
+      "title": "\"طوارئ الشتاء\" تُحذر من فيضان 3 برك مائية تهدد حياة آلاف النازحين بغزة",
+      "publication_timestamp": "2026-12-07T15:47:00+02:00",
+      "location": "Abu Rashid and Al-Saftawi stormwater ponds, northern Gaza; Sheikh Radwan pond, Gaza City",
+      "affected_population_system": "Winter emergency committee spokesman Hassan al-Najjar warns three stormwater retention ponds have reached dangerous water levels, threatening thousands of displaced people and residents nearby. Distinct updated risk after earlier Sheikh Radwan temporary drainage restoration; actual overflow or new pump failure not confirmed.",
+      "exact_supporting_passage": "وأطلق النجار نداءً عاجلًا للتدخل وإنقاذ قطاع غزة من خطر فيضان بركة أبو راشد وبركة حي الصفطاوي شمالي القطاع، وبركة الشيخ رضوان في مدينة غزة، عقب ارتفاع منسوب المياه فيها إلى مستويات خطيرة.",
+      "source_type": "Local news agency quoting named winter emergency committee spokesperson's press statement",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T05:48:16.996-08:00",
+          "2026-12-07T14:46:35.409Z"
+        ],
+        "method": "Direct Safa homepage and full article retrieval.",
+        "novelty": "Specific three-pond warning and renewed Sheikh Radwan risk not present in screened December 6–7 findings.",
+        "limitations": "Publication marginally precedes previous cutoff; newly captured. No independent water-level measurement or confirmed overflow.",
+        "novelty_scope": "All 30 preceding December 6–7 heartbeat files retrieved and screened; December 5 direct screening attempt hit tool-call limit; historical/production ledgers not screened."
+      }
+    },
+    {
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261207-al-shati-al-baraawi-partial-building-collapse",
+      "canonical_source_url": "https://safa.ps/post/425821/",
+      "title": "الدفاع المدني يتعامل مع انهيار أجزاء من عمارة في مخيم الشاطئ غرب غزة",
+      "publication_timestamp": "2026-12-07T16:17:00+02:00",
+      "location": "Al-Baraawi building opposite Al-Sousi Mosque, Al-Shati camp, western Gaza City",
+      "affected_population_system": "Civil Defense crews responded to partial collapse of named building on Monday. Occupancy, injuries, displacement and cause not established; no attribution to a specific military strike.",
+      "exact_supporting_passage": "هرعت طواقم الدفاع المدني، مساء الاثنين، إلى عمارة البراعاوي المقابلة لمسجد السوسي في مخيم الشاطئ غرب مدينة غزة، إثر انهيار أجزاء منها.",
+      "source_type": "Local news agency reporting a brief Gaza Civil Defense update",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T05:48:16.996-08:00",
+          "2026-12-07T14:46:35.409Z"
+        ],
+        "method": "Direct Safa homepage and full article retrieval.",
+        "novelty": "Named separate infrastructure collapse not found in screened records; publication within discovery window.",
+        "limitations": "No independent corroboration, casualty or occupancy information; no causal inference.",
+        "novelty_scope": "All 30 preceding December 6–7 heartbeat files retrieved and screened; December 5 direct screening attempt hit tool-call limit; historical/production ledgers not screened."
+      }
+    },
+    {
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261207-winter-emergency-649-sites-no-field-intervention",
+      "canonical_source_url": "https://safa.ps/post/425803/",
+      "title": "649 موقعًا بغزة بلا منفذ للنجاة.. مخيمات غارقة ومصير الآلاف فيها مجهول",
+      "publication_timestamp": "2026-12-07T13:47:00+02:00",
+      "location": "Gaza Strip, coastal displacement sites and sites near Yellow Line; greatest reported household impacts in Rafah and Middle governorates",
+      "affected_population_system": "Winter emergency committee spokesman Hassan al-Najjar says 649 sites have received no field intervention; affected site count rose from 901 to 1,569, with more than 37,000 families (about 144,000 people), more than 31,000 damaged tents and about 192 sites at very critical damage level. These are reported assessment figures with potentially different scope from other cumulative storm reports; do not sum or infer newly displaced people.",
+      "exact_supporting_passage": "إن نحو 649 موقعًا لا تزال دون أي تدخل ميداني حتى الآن.",
+      "source_type": "Local news agency interview with named winter emergency committee spokesperson",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T05:48:16.996-08:00",
+          "2026-12-07T14:46:35.409Z"
+        ],
+        "method": "Direct Safa homepage and full article retrieval.",
+        "novelty": "New quantified field-response access gap not present in 30 screened records; distinct from cumulative disaster-area designation.",
+        "limitations": "Earlier December 7 publication newly discovered. No independently verified site inventory or comparison timeframe; do not combine with prior storm estimates.",
+        "novelty_scope": "All 30 preceding December 6–7 heartbeat files retrieved and screened; December 5 direct screening attempt hit tool-call limit; historical/production ledgers not screened."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first; OCHA latest situation report December 3 published December 4. WHO global emergency page accessible; WHO EMRO regional page inaccessible (persistent).",
+    "Exactly 12 additional targeted searches submitted covering all requested miss classes. Search batch returned sparse results; supplemental direct WAFA, Safa, Sawa, UN News and humanitarianaction.info page retrieval and article link follow-throughs, not additional search queries. UN News and humanitarianaction.info unavailable; Ahram article full search result returned but direct retrieval failed.",
+    "All 30 preceding December 6–7 heartbeats directly fetched and screened. Attempt to screen December 5 files exceeded tool-call limit; historical and production ledgers not independently screened.",
+    "Repeated Sheikh Radwan strike, hospital intake, ERC 328th convoy, and storm death counts excluded as duplicates. Ahram relocation and appeal claims not retained due to uncertain novelty or missing primary confirmation; prioritized named facility suspension and specific new risk/access updates from Safa.",
+    "No verified hospital fuel delivery, medical evacuation, crossing policy, hostage or ceasefire change surfaced. New findings rely on attributed local statements without independent corroboration. No production, approval, publication or schedule changes. Completion timestamp is evidence cutoff immediately before persistence."
+  ]
+}

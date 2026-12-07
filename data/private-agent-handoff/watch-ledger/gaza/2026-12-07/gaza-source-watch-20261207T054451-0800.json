@@ -1,0 +1,55 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T054451-0800",
+  "scheduled_for": "2026-12-07T05:44:51-08:00",
+  "started_at": "2026-12-07T05:46:26-08:00",
+  "completed_at": "2026-12-07T13:48:16.996Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T04:51:42.362-08:00",
+    "end": "2026-12-07T13:48:16.996Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-07/gaza-source-watch-20261207T044451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff. Newly discovered material evidence may have been published earlier; no claim of occurrence within this hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261207-wafa-24h-hospital-casualty-intake",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177640",
+      "title": "6 killed and 16 wounded in the Gaza Strip over the past 24 hours",
+      "publisher": "WAFA",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip, hospitals not individually specified",
+      "affected_population_system": "Medical sources reported six people killed and 16 injured received at Gaza hospitals over the preceding 24 hours. This is a newly captured aggregate hospital intake update, not a separate incident, and may overlap previously recorded strikes. Civilian/combatant status, individual incident dates and whether all deaths were newly sustained were not specified.",
+      "exact_supporting_passage": "6 people killed and 16 wounded had arrived at hospitals in the Strip over the past 24 hours.",
+      "source_type": "Palestinian official news agency citing medical sources; full article retrieved",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T04:51:42.362-08:00",
+          "2026-12-07T13:48:16.996Z"
+        ],
+        "method": "Targeted WAFA search and full article retrieval; compared with findings in all 29 preceding December 6–7 heartbeat files.",
+        "novelty_scope": "No matching aggregate intake update found among 29 screened records; December 5, historical and production ledgers not independently screened.",
+        "publication_clock_as_displayed": "07/December/2026 01:37 PM; timezone not explicitly stated by source",
+        "limitations": "Medical sources unnamed; no independent primary ministry confirmation retrieved. Publication clock likely predates this discovery window; no claim it was published within the hour. Do not add totals to earlier incident-level counts or classify all as civilians."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first through direct pages. OCHA latest situation report remains December 3, posted December 4. WHO global emergency page accessible; WHO EMRO emergency reports page inaccessible (persistent degradation).",
+    "Exactly 12 additional targeted searches, in two batches of six, covering healthcare fuel, ambulance and medical evacuation, casualties and military operations, displacement and flooding, aid/crossings, food/water, negotiations, detention/hostages, Arabic local coverage and humanitarian organizations. Full article opens and two related-article link follow-throughs were not additional searches.",
+    "All 29 preceding December 6–7 heartbeat files fetched and screened for matching finding IDs/source URLs; December 5, historical and production records not independently screened. Prior 04:44 heartbeat had screened 52 records across December 5–7.",
+    "Previously recorded Reuters flooding figures and Sheikh Radwan strike details excluded as duplicates. WAFA Al-Mawasi flooding feature described recurring flooding and witness-reported sewage exposure; no independently established distinct new system change, so not retained. Detainee commission warning did not identify a Gaza-specific detainee cohort or new detention event and was excluded.",
+    "No independently verified new hospital fuel receipt, service restoration, medical evacuation, crossing policy or ceasefire/hostage change surfaced in bounded search. Search freshness and recall not comprehensive. Completion timestamp is evidence cutoff immediately before persistence. No production, approval, publishing or schedule changes."
+  ]
+}

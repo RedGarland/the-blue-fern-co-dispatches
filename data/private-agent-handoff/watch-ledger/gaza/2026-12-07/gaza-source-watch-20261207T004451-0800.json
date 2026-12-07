@@ -1,0 +1,55 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T004451-0800",
+  "scheduled_for": "2026-12-07T00:44:51-08:00",
+  "started_at": "2026-12-07T00:40:26-08:00",
+  "completed_at": "2026-12-07T00:41:43-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-06T23:45:29.554-08:00",
+    "end": "2026-12-07T00:41:43-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-06/gaza-source-watch-20261206T234451-0800.json",
+    "basis": "Previous recorded evidence cutoff through current observed cutoff; newly discovered material follow-up eligible, not necessarily new event."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261205-civil-defense-3537-distress-calls-585-missions",
+      "canonical_source_url": "https://alshorouk.ps/en/post?id=14849&slug=gaza-civil-defence-3537-distress-calls-amid-weather-depression",
+      "title": "Gaza civil defence: 3,537 distress calls amid weather depression",
+      "publisher": "Al Shorouk",
+      "source_date": "2026-12-05",
+      "publication_date": null,
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip, across governorates",
+      "affected_population_system": "Flood-affected displaced residents and civil defense emergency rescue capacity. A December 5 statement by spokesman Mahmoud Basal reports 3,537 distress calls and 585 field missions since the storm began, constrained by shortages of vehicles, equipment, fuel and spare parts. Missions and individual calls are different units; do not infer exact unanswered-call total.",
+      "exact_supporting_passage": "have received 3,537 distress calls from across the Strip's governorates since the depression began to take effect",
+      "source_type": "Palestinian news outlet directly attributing figures to named civil defense spokesperson's dated press statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T23:45:29.554-08:00",
+          "2026-12-07T00:41:43-08:00"
+        ],
+        "method": "Targeted search followed by full article retrieval; compared with Safa December 3 and December 7 reports and screened December 5–6 watch records.",
+        "novelty": "Newly captured precise civil defense response figures, distinct from prior recorded shelter damage and municipal response limitations. Prior run withheld an inaccessible report about civil defense fleet limitations. December 3 Safa report describes a different reporting cut and government-wide response figures; do not sum.",
+        "corroborating_url": "https://safa.ps/post/425764/",
+        "limitations": "Statement dated December 5; publication date uncertain because page uses relative time and search metadata differs. Safa December 7 corroborates general rescue limitations but not exact figures. No independent confirmation of exact figures, current fleet capacity or current rescue throughput. Not a new December 7 event."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via direct opens. OCHA newest listed situation report dated December 3, published December 4. WHO global emergency page accessible; WHO EMRO regional situation reports endpoint inaccessible. December 3 Health Cluster warning resurfaced; no verified subsequent service restoration.",
+    "Exactly 12 additional targeted searches (six fast and six slow), covering casualties, displacement, health/fuel/transport, evacuation, crossing and aid access, food/water, infrastructure, detention/hostages and negotiations in English and Arabic; direct retrieval and linked article follow-through not additional search queries. Many results stale or duplicates. Maan domain blocked.",
+    "All 48 December 5–6 hourly heartbeat files directly retrieved and findings screened. Initial oversized batch rejected by connector call limit; smaller batches recovered coverage. Historical and production ledgers not screened.",
+    "WAFA child identification, Safa flood-camp report, WHO fuel warning and earlier aid reports were already captured or overlap; no new incident inferred. December 5 00:44 record also reports 12 camps / 4,000 people, so December 6 22:44 finding may overlap and must not be treated as incremental without verification. No newly verified hospital fuel receipt, service restoration, medical evacuation, crossing or ceasefire change.",
+    "Persistent regional WHO access gap and sparse fresh results warrant DEGRADED. Completion timestamp is observed evidence cutoff before persistence; supplied start precedes nominal slot. No production, publication, approval or scheduling changes."
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T134451-0800",
+  "scheduled_for": "2026-12-07T13:44:51-08:00",
+  "started_at": "2026-12-07T13:40:57-08:00",
+  "completed_at": "2026-12-07T21:42:31.351Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T12:43:51.121-08:00",
+    "end": "2026-12-07T21:42:31.351Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-07/gaza-source-watch-20261207T124451-0800.json",
+    "basis": "Previous heartbeat completion through current evidence cutoff; recall includes newly discovered material details published before cutoff, not necessarily new within-hour events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261207-jabalia-al-nazla-pump-repair-access-obstruction",
+      "canonical_source_url": "https://www.thenationalnews.com/news/mena/2026/12/07/gaza-displacement-camps-declared-disaster-zones-after-repeated-flooding/",
+      "title": "Gaza displacement camps declared disaster zones after repeated flooding",
+      "publisher": "The National",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Jabalia Al Nazla, northern Gaza Strip",
+      "affected_population_system": "Flood-prone refugee camp residents and municipal drainage infrastructure. Mayor Mazen Al Najjar reports Israeli military restrictions preventing repair of damaged pumps and drainage of the basin; an urgent request to bring in a mobile pump reportedly remained unanswered. UNICEF, ICRC and the Coastal Municipalities Water Utility reportedly inspected the basin. No independent confirmation of denial, timing, current water level or actual pump deployment.",
+      "exact_supporting_passage": "the Israeli military was preventing municipal crews from repairing pumps damaged during bombardment and from draining the basin",
+      "source_type": "Established news reporting attributed to named municipal official",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T12:43:51.121-08:00",
+          "2026-12-07T21:42:31.351Z"
+        ],
+        "method": "Targeted search retrieved full The National report; screened preceding December 6–7 watch heartbeats for same claims.",
+        "novelty_scope": "37 preceding heartbeat files (24 December 6, 13 December 7). December 5, historical and production ledgers not independently screened.",
+        "novelty": "Site-specific repair/drainage access barrier and unresolved mobile-pump request, distinct from general machinery shortage and Sheikh Radwan temporary generator restoration.",
+        "limitations": "Article dated December 7, updated 5:14 PM with unspecified timezone; original publication hour and event date unknown. No claim this began during the observation window."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA homepage latest situation report dated December 3, published December 4; WHO global emergency page accessible without a December 2026 match; WHO EMRO OPT endpoint inaccessible.",
+    "12 additional targeted search queries completed across requested miss classes. Some searches returned older or unrelated results rather than fresh reporting.",
+    "All 37 preceding December 6–7 heartbeats fetched and findings screened; a December 6 directory response was truncated and an initial multi-file batch exceeded the tool-call limit, recovered with individual files in a separate batch. December 5, historical and production ledgers not independently screened.",
+    "Excluded previously captured storm totals, civil defense 3,537 calls/585 missions, Sheikh Radwan strike, Al-Daraj wall collapse, general disease spread and aid-truck delays. Kitchen reopening and other OCHA-attributed figures not promoted because newness was not established. No new verified hospital fuel delivery, medical evacuation, healthcare service restoration or ceasefire change surfaced.",
+    "No production, publication, approval or schedule changes."
+  ]
+}

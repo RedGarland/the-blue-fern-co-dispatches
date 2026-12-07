@@ -1,0 +1,53 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T204451-0800",
+  "scheduled_for": "2026-12-06T20:44:51-08:00",
+  "started_at": "2026-12-06T20:47:00-08:00",
+  "completed_at": "2026-12-06T20:48:22-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T19:45:32.111-08:00",
+    "end": "2026-12-06T20:48:22-08:00",
+    "mode": "bounded supplementary recall; discovery rather than event-time window"
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261206-two-cooking-gas-trucks-entry-3969-beneficiaries",
+      "canonical_source_url": "https://palsawa.com/en/palestinian-news/2026/12/06/two-gas-trucks-enter-gaza-to-supply-nearly-4-000-residents",
+      "title": "Two gas trucks enter Gaza to supply nearly 4,000 residents",
+      "publisher": "Sawa news agency",
+      "source_date": "2026-12-06",
+      "publication_date": "2026-12-06",
+      "publication_timestamp": null,
+      "event_date": "2026-12-06",
+      "event_timestamp": null,
+      "location": "Gaza Strip; crossing not named in report",
+      "affected_population_system": "Household cooking fuel access: two truckloads entered out of five sent toward the crossing; General Petroleum Authority says intended allocation is approximately 3,969 registered beneficiaries across all Gaza governorates, under the December 2 roster for 10 kg refills. Actual distribution not verified.",
+      "exact_supporting_passage": "Two truckloads of cooking gas arrived in the Gaza Strip on Sunday out of five trucks that had headed to the crossing in the morning",
+      "source_type": "Local news reporting attributed to General Petroleum Authority press release; publisher's English translation",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T19:45:32.111-08:00",
+          "2026-12-06T20:48:22-08:00"
+        ],
+        "method": "Related-story link in retrieved Sawa report about Al-Awda fuel warning, discovered through bounded searches; full article directly retrieved.",
+        "novelty": "No equivalent finding in 44 preceding December 5–6 watch heartbeat findings. This is newly discovered December 6 entry, not necessarily an event during the observation hour.",
+        "limitations": "Original authority statement and independent corroboration not retrieved. English page warns of AI translation errors. Publication clock displayed 18:56 without verified timezone. Actual distribution and status of remaining three trucks unknown. Distinct from hospital diesel grant."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first through two targeted source queries. OCHA latest situation report published December 4, reviewed directly; WHO Health Cluster December 3 notice available, regional WHO EMRO situation reports URL inaccessible.",
+    "Exactly 12 additional targeted searches submitted (six fast, six slow): casualties, hospital fuel, crossings/evacuations, humanitarian food/water/shelter, negotiations/detention, PRCS, exact-date strike, exact-date fuel, Arabic incident/crossing query, infrastructure, aid access, and detainees/ceasefire. Direct article/feed retrieval and following related-story links were not additional searches.",
+    "All 44 preceding December 5–6 heartbeats screened for finding IDs and titles (24 December 5, 20 December 6); last heartbeat retrieved in full. December 5 retrieval hit batch call limit after 18, remaining six retrieved successfully. Prior production and earlier historical ledgers not screened.",
+    "Al-Awda warning, Qatar fuel grant, December 5 shooting injuries, and Sheikh Radwan strike already recorded; excluded as repeats. Sawa provided additional corroboration of the Sheikh Radwan strike but no materially changed casualty count. CMWU December 5 general ongoing drainage response excluded as no distinct measurable change established. No verified new hospital restoration or further medical evacuation found.",
+    "WHO EMRO unavailability persists, with useful primary and local reporting coverage; DEGRADED. Completed_at is evidence cutoff before persistence. Production, publication, approvals and schedule unchanged."
+  ]
+}

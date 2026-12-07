@@ -1,0 +1,55 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T024451-0800",
+  "scheduled_for": "2026-12-07T02:44:51-08:00",
+  "started_at": "2026-12-07T02:46:38-08:00",
+  "completed_at": "2026-12-07T10:48:17.557Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T01:49:49.079-08:00",
+    "end": "2026-12-07T10:48:17.557Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-07/gaza-source-watch-20261207T014451-0800.json",
+    "basis": "Prior heartbeat evidence cutoff through current evidence cutoff; previously inaccessible full-text evidence may qualify as material follow-up, not necessarily new publication."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261207-sheikh-radwan-residential-strike-building-damage-and-injury-clarification",
+      "canonical_source_url": "https://mobil.aa.com.tr/en/middle-east/israeli-airstrike-kills-2-palestinians-in-latest-gaza-ceasefire-violation/4150097",
+      "title": "Israeli airstrike kills 2 Palestinians in latest Gaza ceasefire violation",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "publication_timestamp": null,
+      "event_date": "2026-12-07",
+      "event_timestamp": null,
+      "location": "Al-Balawi building, Sheikh Radwan neighborhood, northern Gaza City, Gaza Strip",
+      "affected_population_system": "Residential building and occupants. Local sources report extensive building damage; an Al-Shifa Hospital source reports three injured in the previously recorded strike. No additional incident, deaths or additive injuries; no independent engineering assessment, displacement count or confirmed civilian status for adult casualty.",
+      "exact_supporting_passage": "The strike caused extensive damage to the building and spread panic among residents, the sources added.",
+      "source_type": "Established news agency, directly retrieved full text, citing local sources and a hospital source",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T01:49:49.079-08:00",
+          "2026-12-07T10:48:17.557Z"
+        ],
+        "method": "Targeted search followed by successful direct retrieval of Anadolu mobile article. Compared against all 26 prior December 6–7 heartbeat files, including prior Reuters and WAFA records.",
+        "novelty": "Previous heartbeat noted inaccessible Anadolu full text. Earlier records describe several injuries and unknown damage extent; this full-text recovery supplies a specific injury count and documented extensive damage. Publication hour unverified; not a claim that the strike or article is new within this hour.",
+        "corroborating_url": "https://english.wafa.ps/Pages/Details/177624",
+        "limitations": "WAFA corroborates strike and injuries, not exact injury count or extent of damage. Age discrepancy 16 versus 17 remains unresolved. No casualty totals should be added."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first through direct opens. OCHA latest listed situation report dated December 3, posted December 4; WHO global page accessible, EMRO situation report endpoint inaccessible. WHO Health Cluster December 3 fuel warning recurred; no new verified service restoration.",
+    "Exactly 12 additional targeted searches, six broad and six source-specific/Arabic queries, across casualties, healthcare, transport/fuel, aid, food/water, crossings, displacement/flooding, ceasefire and detention/hostages; direct opens not additional searches.",
+    "All 26 prior December 6–7 heartbeat files retrieved and screened in smaller batches after initial excessive connector call count failed. December 5, older and production ledgers not independently screened in this run.",
+    "Disaster-zone designation, 103,000-tent storm aggregate, Qatar grant and prior casualty incidents excluded as already captured or overlapping. One ABNA disaster-zone article inaccessible and displayed publication time after this evidence cutoff if local Gaza time; excluded. No verified new hospital fuel receipt, service restoration, medical evacuation, crossing or detention/hostage change.",
+    "Anadolu mobile full-text retrieval succeeded, improving prior access. WHO EMRO remains inaccessible; DEGRADED. Completion timestamp is evidence cutoff immediately before persistence. No production, publication, approval or scheduling changes."
+  ]
+}

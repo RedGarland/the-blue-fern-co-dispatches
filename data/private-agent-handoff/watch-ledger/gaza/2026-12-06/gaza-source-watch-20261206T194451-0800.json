@@ -1,0 +1,80 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T194451-0800",
+  "scheduled_for": "2026-12-06T19:44:51-08:00",
+  "started_at": "2026-12-06T19:43:18-08:00",
+  "completed_at": "2026-12-06T19:45:32.111-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-06T18:43:44-08:00",
+    "end": "2026-12-06T19:45:32.111-08:00",
+    "mode": "bounded supplementary recall; discovery rather than event-time window"
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261203-central-ambulance-station-oxygen-production-stopped",
+      "canonical_source_url": "https://t.me/MOHMediaGaza/7788",
+      "title": "Urgent press release: central ambulance station generator and oxygen production stopped (descriptive title)",
+      "publisher": "Palestinian Ministry of Health – Gaza",
+      "source_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "publication_timestamp": null,
+      "event_date": "2026-12-03",
+      "event_timestamp": null,
+      "location": "Central ambulance station, Gaza Strip; precise locality not verified",
+      "affected_population_system": "Patients dependent on oxygen cylinders; central oxygen production and cylinder filling ceased after the station's generator ran out of diesel. Ministry also warned of risk to refrigerated medicines and vaccines; spoilage not confirmed.",
+      "exact_supporting_passage": "والتي توقفت عن إنتاج الأكسجين وتعبئة الأسطوانات الخاصة بالمرضى.",
+      "source_type": "Primary official ministry media-office press release; corroborating Anadolu report syndicated by Middle East Monitor",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T18:43:44-08:00",
+          "2026-12-06T19:45:32.111-08:00"
+        ],
+        "method": "Targeted health search returned syndicated Anadolu report; retrieved full article and official ministry public feed https://t.me/s/MOHMediaGaza, then resolved Arabic post permalink.",
+        "corroborating_source_url": "https://www.middleeastmonitor.com/20261203-oxygen-production-halts-at-central-ambulance-station-due-to-fuel-shortage-gaza-health-ministry-says/",
+        "novelty": "Specific facility-level cessation not recorded in findings of 43 preceding December 5–6 watch heartbeats; distinct from general 50% oxygen-production reduction recorded previously. This is an older event newly recalled, not a new outage today.",
+        "limitations": "Current operating status following Qatar grant unknown. Exact event time not verified; production and earlier historical ledgers not screened."
+      }
+    },
+    {
+      "finding_id": "gaza-20261204-health-worker-buses-suspended-medical-transport-minimum",
+      "canonical_source_url": "https://t.me/MOHMediaGaza/7793",
+      "title": "Press release: health-worker transport suspended and ambulances operating at minimum capacity (descriptive title)",
+      "publisher": "Palestinian Ministry of Health – Gaza",
+      "source_date": "2026-12-04",
+      "publication_date": "2026-12-04",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Hospital and primary-care patients, medical and nursing personnel, ambulance and medical transport services. Ministry reported health-worker buses stopped for lack of diesel, staff unable to reach facilities, and patient transport and facility staffing at minimum levels.",
+      "exact_supporting_passage": "نتيجة توقف عمل حافلات نقل الكوادر الصحية بسبب عدم توريد كميات السولار",
+      "source_type": "Primary official ministry media-office press release",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-06T18:43:44-08:00",
+          "2026-12-06T19:45:32.111-08:00"
+        ],
+        "method": "Direct inspection of ministry public feed https://t.me/s/MOHMediaGaza during confirmation of oxygen station outage; Arabic post permalink resolved.",
+        "novelty": "Actual suspension of staff buses and minimal ambulance operations not present in findings of 43 preceding December 5–6 heartbeats; distinct from earlier warning about vehicle maintenance and fuel constraints. Statement dated December 4, not an event newly occurring this hour.",
+        "limitations": "Exact onset, number of vehicles or affected staff and present restoration status unknown; no independent corroboration of this specific statement retrieved. Predates December 6 Qatar fuel grant; production and earlier historical ledgers not screened."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via direct pages and two source-specific searches. OCHA latest report dated December 3, published December 4; WHO EMRO regional page inaccessible, but WHO Health Cluster country page and indexed previously reviewed briefing accessible.",
+    "Twelve additional targeted search queries submitted: hospital/ambulance/medical evacuation, casualties, crossing/fuel, food/water and shelter, PRCS/MOH, ceasefire/detention, local casualty reports, infrastructure, ICRC/MSF, humanitarian news, exact-date query, and Arabic crossing/fuel query. Sparse and stale results; individual backend execution not independently auditable. Direct article and official feed retrieval are not additional targeted search queries.",
+    "All 43 preceding December 5–6 heartbeats directly screened (24 on December 5 and 19 on December 6). Oversized initial retrieval of December 5 failed and was recovered in two smaller batches. No production or earlier historical ledger screening.",
+    "Previously documented strikes, emergency plan and fuel grant excluded. Two specific implemented healthcare disruptions newly recalled from December 3–4 official statements; no new event within the hour independently established. No verified new crossing, evacuation, negotiation, or aid delivery change surfaced.",
+    "Persistent WHO EMRO unavailability and limited recent search yield warrant DEGRADED, despite useful primary-source coverage. Current status of the two disruptions unknown. Completion timestamp denotes evidence cutoff before persistence. Production, publishing, approvals and schedule unchanged."
+  ]
+}

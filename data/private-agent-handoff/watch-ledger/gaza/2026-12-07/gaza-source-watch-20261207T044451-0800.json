@@ -1,0 +1,111 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T044451-0800",
+  "scheduled_for": "2026-12-07T04:44:51-08:00",
+  "started_at": "2026-12-07T04:48:54-08:00",
+  "completed_at": "2026-12-07T12:51:42.362Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T03:50:57-08:00",
+    "end": "2026-12-07T12:51:42.362Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-07/gaza-source-watch-20261207T034451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current evidence cutoff; distinct material newly discovered evidence eligible; publication and event time distinguished."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261207-erc-328th-convoy-dispatched",
+      "canonical_source_url": "https://english.ahram.org.eg/NewsContentP/58/585282/War-on-Gaza/Gaza-winter-storm-kills-,-affects-,-families-as-Eg.aspx",
+      "title": "Gaza winter storm kills 4, affects 36,000 families as Egypt relocates displaced Palestinians",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "publication_timestamp": null,
+      "event_date": "2026-12-07",
+      "event_timestamp": null,
+      "location": "Egypt toward Gaza Strip; crossing not specified for this convoy",
+      "affected_population_system": "Egyptian Red Crescent dispatched its 328th aid convoy Monday, reportedly carrying more than 1,808 tents, 14,800 blankets, 27,720 winter clothing items, plus food, medical supplies and fuel. Receipt, distribution and hospital allocation unverified.",
+      "exact_supporting_passage": "dispatched its 328th Zad El-Ezza convoy early Monday",
+      "source_type": "Established Egyptian news outlet, directly retrieved full article",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T03:50:57-08:00",
+          "2026-12-07T12:51:42.362Z"
+        ],
+        "novelty_scope": "All 52 preceding December 5–7 hourly watch heartbeat findings screened; historical and production ledgers not independently screened.",
+        "method": "Targeted aid/flood searches followed by direct full Ahram article retrieval.",
+        "novelty": "Distinct 328th convoy, not prior 327th convoy already recorded December 6.",
+        "limitations": "No directly retrieved primary ERC statement; Egypt SIS news index inaccessible. Exact publication time and physical entry into Gaza not verified."
+      }
+    },
+    {
+      "finding_id": "gaza-20261207-civil-defense-four-storm-deaths",
+      "canonical_source_url": "https://english.ahram.org.eg/NewsContentP/58/585282/War-on-Gaza/Gaza-winter-storm-kills-,-affects-,-families-as-Eg.aspx",
+      "title": "Gaza winter storm kills 4, affects 36,000 families as Egypt relocates displaced Palestinians",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; individual locations not specified for all deaths",
+      "affected_population_system": "Civil Defence reports cumulative storm-related deaths of four; Egyptian Relief Committee spokesman separately reports same total, according to Ahram. Earlier reporting cited three, including two children and a woman. Identity, circumstances and date of fourth death unknown; no additive casualty count.",
+      "exact_supporting_passage": "A winter storm has killed four people",
+      "source_type": "Established news outlet citing named Civil Defence and relief committee spokespeople",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T03:50:57-08:00",
+          "2026-12-07T12:51:42.362Z"
+        ],
+        "novelty_scope": "All 52 preceding December 5–7 hourly watch heartbeat findings screened; historical and production ledgers not independently screened.",
+        "method": "Direct full Ahram article compared with December 6 Ahram report citing three deaths.",
+        "novelty": "Newly documented four-death cumulative storm toll; prior ledger covered displacement and rescue limitations, not this toll.",
+        "corroborating_url": "https://english.ahram.org.eg/NewsContent/58/1262/585190/War-on-Gaza/War-on-Gaza/Egypt-opens-Camp--as-storms-leave-thousands-of-Gaz.aspx",
+        "limitations": "Earlier URL supports three-death baseline only; no independent primary statements or exact death dates retrieved. Do not add four to previous tolls."
+      }
+    },
+    {
+      "finding_id": "gaza-20261207-reuters-over-1000-displacement-sites-disaster-areas",
+      "canonical_source_url": "https://www.reuters.com/business/environment/rain-turns-1000-gaza-displacement-camps-into-disaster-areas-2026-12-07/",
+      "title": "Rain turns 1,000 Gaza displacement camps into disaster areas",
+      "publisher": "Reuters",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip displacement sites",
+      "affected_population_system": "Local authorities reported over 1,000 displacement sites designated disaster areas; Palestinian Ministry of Local Government called for humanitarian corridors for heavy machinery, pumps, fuel and shelter materials. Prior designation and cumulative 220,000 affected/103,630 tents already recorded; only newly reported scale of designation retained. No additive site count or new displacement count.",
+      "exact_supporting_passage": "declaring over 1,000 displacement sites disaster areas.",
+      "source_type": "Established international wire reporting attributed to local authorities",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T03:50:57-08:00",
+          "2026-12-07T12:51:42.362Z"
+        ],
+        "novelty_scope": "All 52 preceding December 5–7 hourly watch heartbeat findings screened; historical and production ledgers not independently screened.",
+        "method": "Direct Reuters article and same-wire syndication checked; compared to December 6 10:44 disaster designation and December 5 02:44 storm assessment.",
+        "novelty": "Previously recorded designation lacked quantified number of sites. This supplies scale, not a new designation or additional storm impact.",
+        "corroborating_url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/07/rain-turns-1-000-gaza-displacement-camps-into-disaster-areas",
+        "limitations": "Syndication not independent corroboration; precise designation date, unique site inventory and primary count not verified. Reuters describes cumulative tent figure as past week whereas prior Anadolu attributes it to storms since November 7; do not adopt new timeframe or aggregate."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via direct pages. OCHA latest situation report remains December 3 (posted December 4); WHO global page accessible but WHO EMRO emergency reports inaccessible. Previously captured December 3 Health Cluster briefing not reanalyzed.",
+    "Exactly 12 additional targeted searches in two batches of six; covered civilian harm, military operations, displacement, emergency response, food/water, aid/crossings, health/fuel/transport/medical evacuation, detention/hostages and negotiations, official humanitarian reporting, and Arabic/local reporting. Direct opens for follow-through are not additional search queries.",
+    "All 52 previous December 5–7 hourly heartbeat files retrieved and screened; first oversized retrieval hit tool-call limit after 20, recovered with separate bounded batches. Historical and production ledgers not independently screened.",
+    "Excluded recycled casualty reports, previous disaster designation without new information, known cumulative storm figures and Qatar grant/327th convoy. No verified new hospital fuel arrival, service restoration, medical evacuation or crossing policy change. No unsupported social claims retained.",
+    "DEGRADED due to WHO EMRO and Egypt SIS index access failures; useful coverage retained. Exact publication clocks for accepted reports unknown, so discovery not claimed as event within hour. Completion timestamp marks evidence cutoff immediately before durable persistence. Production, approvals, publication and schedule unchanged."
+  ]
+}

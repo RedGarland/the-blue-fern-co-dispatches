@@ -1,0 +1,53 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261206T174451-0800",
+  "scheduled_for": "2026-12-06T17:44:51-08:00",
+  "started_at": "2026-12-06T17:49:08-08:00",
+  "completed_at": "2026-12-07T01:51:17.107Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-06",
+    "start": "2026-12-07T00:42:47.543Z",
+    "end": "2026-12-07T01:51:17.107Z",
+    "mode": "bounded supplementary recall; discovery rather than event-time window"
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261205-cmwu-eight-new-drainage-tankers",
+      "canonical_source_url": "https://safa.ps/post/425634/%D8%A8%D9%84%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84-%D9%84%D9%80-%D8%B5%D9%81%D8%A7-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D8%AA%D9%81%D9%88%D9%82-%D8%A5%D9%85%D9%83%D8%A7%D9%86%D9%8A%D8%A7%D8%AA%D9%86%D8%A7-%D9%88%D9%86%D8%AD%D8%A7%D9%88%D9%84-%D9%85%D9%86%D8%B9-%D8%A7%D9%84%D9%83%D9%88%D8%A7%D8%B1%D8%AB-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+      "title": "بلديات الساحل لـ\"صفا\": المخاطر تفوق إمكانياتنا ونحاول منع الكوارث في غزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-05",
+      "publication_date": "2026-12-05",
+      "publication_timestamp": "2026-12-05T16:13:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; flood-exposed areas in Khan Younis, Jabalia and Gaza City",
+      "affected_population_system": "Coastal Municipalities Water Utility director general Monther Shoblak reported eight new tankers entered Gaza roughly two days before the interview, following about four months of delay, increasing field response capacity for pumping accumulated rainwater and sewage. He said the addition remains insufficient for needs. Exact deployment locations and operational fleet size not independently verified.",
+      "exact_supporting_passage": "إدخال ثمانية صهاريج جديدة قبل يومين، بعد تأخر دام نحو أربعة أشهر، أسهم في تعزيز عمليات التدخل الميداني",
+      "source_type": "Local news agency, directly retrieved interview with named water utility director general",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T00:42:47.543Z",
+          "2026-12-07T01:51:17.107Z"
+        ],
+        "method": "Direct Safa homepage review and linked full interview after bounded search batches; source explicitly dates tanker entry relative to interview.",
+        "novelty": "Specific equipment entry and increased drainage-response capacity absent from findings in all 41 preceding December 5–6 hourly heartbeats directly screened; distinct from temporary Sheikh Radwan generator restoration and general storm damage. Older dated report newly discovered in this run, not an event or publication in the last hour.",
+        "limitations": "Approximate entry date December 3 inferred from December 5 interview, not exact; official utility announcement or crossing manifest not retrieved. No verified assignment of the eight tankers, durable operating capacity or production-ledger novelty."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT homepage and WHO EMRO regional page explicitly checked first, with two source-specific searches. OCHA latest report remains December 3 published December 4. WHO EMRO regional page inaccessible; WHO global emergency page accessible, December 3 Health Cluster fuel warning surfaced in indexed excerpt, not newly analyzed as a PDF.",
+    "Exactly 12 additional targeted search queries requested in two batches of six covering casualties, health/fuel/ambulances/evacuation, aid/crossings, displacement/food/water/infrastructure, detention/hostages/negotiations, Arabic reporting and humanitarian agencies. Results sparse, often stale, and per-query execution not independently verified. Direct page opens and link navigation not counted as additional searches.",
+    "All 41 preceding December 5–6 heartbeats directly retrieved and screened (24 December 5 and 17 December 6); a tool-call limit interrupted one retrieval batch, recovered remaining six in a separate call. Historical and production ledgers not independently screened.",
+    "WAFA and Safa homepages, Gaza MoH and Government Media Office official public feeds reviewed. Safa independently reports the already documented Sheikh Radwan apartment incident (https://safa.ps/post/425748/), without new casualty count; not a separate finding. December 2 drowning account, already reported storm aggregates, Qatar fuel grant and Egyptian convoy details excluded as stale or duplicates. No new verified facility fuel receipt, medical service restoration, aid crossing resumption or negotiation change found.",
+    "Persistent WHO EMRO access gap and sparse fresh search results warrant DEGRADED. One Government Media Office URL failed but correct public feed was retrieved. The one positive finding concerns older newly discovered reporting with named attribution; primary confirmation unavailable. Completion timestamp denotes evidence cutoff before persistence. Production, publication, approvals and schedule unchanged."
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T084451-0800",
+  "scheduled_for": "2026-12-07T08:44:51-08:00",
+  "started_at": "2026-12-07T08:44:29-08:00",
+  "completed_at": "2026-12-07T16:46:26.175Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T07:50:53-08:00",
+    "end": "2026-12-07T16:46:26.175Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-07/gaza-source-watch-20261207T074451-0800.json",
+    "basis": "Previous recorded evidence cutoff through current cutoff immediately before persistence."
+  },
+  "findings": [
+    {
+      "publisher": "WAFA",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261207-absan-child-died-during-treatment-jordan",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/7/استشهاد-طفل-من-عبسان-الكبيرة-متأثرا-بإصابته",
+      "title": "استشهاد طفل من عبسان الكبيرة متأثرا بإصابته في قصف إسرائيلي",
+      "location": "Abasan al-Kabira, east of Khan Yunis, Gaza Strip; death reported during treatment in Jordan",
+      "affected_population_system": "WAFA reports child Hamza Sami Tabash died while receiving treatment in Jordan from injuries sustained in an Israeli strike. Exact age, date and place of original strike and date/time of death unspecified. No inference of additional aggregate deaths or new evacuation.",
+      "exact_supporting_passage": "استشهد الطفل حمزة سامي طبش، من بلدة عبسان الكبيرة شرقي خان يونس، جنوبي قطاع غزة، متأثرا بإصابته في قصف إسرائيلي، خلال تلقيه العلاج في الأردن.",
+      "source_type": "Official Palestinian news agency, directly retrieved report",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T07:50:53-08:00",
+          "2026-12-07T16:46:26.175Z"
+        ],
+        "novelty_scope": "All 32 preceding December 6–7 heartbeats screened; December 5, historical and production ledgers not independently screened.",
+        "method": "Direct Arabic WAFA homepage and full article retrieval; publication earlier than prior cutoff, newly captured in this observation window.",
+        "publication_clock_as_displayed": "07/12/2026 11:15 AM; timezone not explicitly stated",
+        "novelty": "Named child death during treatment abroad, not the Sheikh Radwan child casualty previously recorded.",
+        "limitations": "No independently retrieved hospital or Jordanian authority confirmation; original injury and death times unknown."
+      }
+    },
+    {
+      "publisher": "WAFA",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261207-prcs-storm-damage-field-hospitals-tent-clinics",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/7/المنخفضات-الجوية-تفاقم-معاناة-النازحين-في-غزة-وتحذيرات-من-مخاطر-صحية-وبيئية",
+      "title": "المنخفضات الجوية تفاقم معاناة النازحين في غزة وتحذيرات من مخاطر صحية وبيئية",
+      "location": "Gaza Strip; facilities not named",
+      "affected_population_system": "PRCS Gaza health programs director Bashar Murad reports rainwater infiltration damaged field hospitals and tent-based clinics; sewage infiltrated lower floors of hospitals previously damaged. Exact number, affected services and named sites not provided. Disease spread is a warning, not confirmed outbreak.",
+      "exact_supporting_passage": "وألحقت أضرارا بعدد من المستشفيات الميدانية والعيادات المقامة داخل الخيام، نتيجة تسرب مياه الأمطار وتجمعها داخل بعض المرافق.",
+      "source_type": "Official Palestinian news agency directly quoting named PRCS health programs director",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T07:50:53-08:00",
+          "2026-12-07T16:46:26.175Z"
+        ],
+        "novelty_scope": "All 32 preceding December 6–7 heartbeats screened; December 5, historical and production ledgers not independently screened.",
+        "method": "Direct Arabic WAFA homepage and full article retrieval; publication earlier than prior cutoff, newly captured in this observation window.",
+        "publication_clock_as_displayed": "07/12/2026 11:23 AM; timezone not explicitly stated",
+        "novelty": "Broader reported storm damage to field hospitals and tent clinics and hospital sewage intrusion, beyond earlier Nasser-specific flooding. Overlap with Nasser possible; no additive facility count.",
+        "limitations": "No separate primary PRCS statement or facility-specific verification; no confirmed service suspension, outbreak or restoration."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO global and regional emergency pages checked first. OCHA latest situation report December 3 published December 4; WHO global accessible, EMRO inaccessible as in previous runs.",
+    "Exactly 12 additional targeted queries (six fast, six slow) covered casualties, displacement, aid, food/water, healthcare, fuel, transport, crossings, detention and ceasefire. Direct source pages and links checked without further search queries. Stale and unsupported social items excluded.",
+    "All eight December 7 and 24 December 6 prior heartbeat files fetched and screened. Initial oversized batch exceeded tool call limit; split batches succeeded. December 5, historical and production ledgers not independently screened.",
+    "Arabic WAFA direct retrieval succeeded after indexed API URL failed. Ahram full article inaccessible; relocation claim not promoted. December 6 Rafah 20 patients and 26 companions already recorded; Health Cluster December 3 fuel report and storm assessment already recorded. Withheld prisoner transfer report with insufficient direct Gaza linkage.",
+    "No confirmed new hospital diesel receipt, service restoration, new crossing policy or ceasefire/hostage development surfaced. No production, publication, approval or schedule changes."
+  ]
+}

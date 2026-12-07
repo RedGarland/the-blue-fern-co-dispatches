@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T034451-0800",
+  "scheduled_for": "2026-12-07T03:44:51-08:00",
+  "started_at": "2026-12-07T03:49:51-08:00",
+  "completed_at": "2026-12-07T03:50:57-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T02:48:17.557-08:00",
+    "end": "2026-12-07T03:50:57-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-07/gaza-source-watch-20261207T024451-0800.json",
+    "basis": "Prior evidence cutoff through current cutoff; material newly discovered older developments eligible."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first (direct opens and source-specific searches). OCHA latest report dated December 3 and published December 4; WHO Health Cluster December 3 alert remains latest relevant result. WHO EMRO endpoint inaccessible, persistent gap; WHO global and Health Cluster indexed material available.",
+    "Exactly 12 additional targeted searches across casualty and civilian impact, displacement and flooding, aid and crossings, food/water, health/fuel/ambulance/evacuation, infrastructure, detention/hostages and negotiations, including Arabic and source-specific queries. Search batch returned sparse relevant results. No verified subsequent hospital fuel receipt or service restoration, medical evacuation, crossing or negotiation/detention change surfaced.",
+    "All 27 preceding December 6–7 heartbeats retrieved and screened after initial oversized call batch failed; smaller batches succeeded. December 5, older and production ledgers not independently screened.",
+    "Anadolu December 7 Sheikh Radwan report and WAFA December 7 report duplicate prior strike, injury, building damage and tent exposure findings. Anadolu December 6 storm aggregate already captured according to prior heartbeat notes; do not sum overlapping figures. WAFA December 7 severe weather warning is a forecast, not newly documented realized harm; excluded. No new qualifying event or material follow-up established.",
+    "DEGRADED due to continuing regional WHO access gap and sparse coverage; no additional material degradation identified. Completion timestamp is evidence cutoff immediately before persistence. No production, publication, approval or scheduling changes."
+  ]
+}

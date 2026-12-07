@@ -1,0 +1,82 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T094451-0800",
+  "scheduled_for": "2026-12-07T09:44:51-08:00",
+  "started_at": "2026-12-07T09:47:23-08:00",
+  "completed_at": "2026-12-07T17:49:00.079Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T08:46:26.175-08:00",
+    "end": "2026-12-07T17:49:00.079Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-07/gaza-source-watch-20261207T084451-0800.json",
+    "basis": "Prior recorded cutoff converted to Pacific time through current evidence cutoff before persistence."
+  },
+  "findings": [
+    {
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "event_timestamp": null,
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20261207-al-daraj-wall-collapse-displacement-tent",
+      "canonical_source_url": "https://safa.ps/post/425837/",
+      "title": "بفعل المنخفض الجوي.. شهيدة ومصابون بانهيار جدار على خيمة نازحين في غزة",
+      "publication_timestamp": "2026-12-07T18:50:00+02:00",
+      "location": "Near Jabalia transport stop, Al-Daraj neighborhood, central Gaza City",
+      "affected_population_system": "A woman reportedly killed and several other people injured when a wall fell onto a tent housing displaced people during the storm. Exact injury count and identities unknown; do not add to cumulative storm toll without reconciliation.",
+      "exact_supporting_passage": "استشهدت مواطنة وأصيب عدد من المواطنين، اليوم الاثنين، جراء انهيار جدار على خيمة تؤوي نازحين قرب موقف جباليا في حي الدرج وسط مدينة غزة.",
+      "source_type": "Local news agency correspondent report",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T08:46:26.175-08:00",
+          "2026-12-07T17:49:00.079Z"
+        ],
+        "method": "Direct Safa homepage and linked full article retrieval, following OCHA OPT and WHO searches.",
+        "novelty_scope": "All nine preceding December 7 heartbeat files directly screened; prior execution summaries consulted; December 5–6, historical and production ledgers not independently screened this execution.",
+        "novelty": "Named separate collapse in Al-Daraj, distinct from previously recorded Al-Shati partial collapse. Published 08:50 Pacific within window.",
+        "limitations": "Single source; no independent casualty confirmation, exact incident time or cumulative toll reconciliation."
+      }
+    },
+    {
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "event_timestamp": null,
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20261207-seven-released-detainees-nasser-icrc",
+      "canonical_source_url": "https://safa.ps/post/425840/",
+      "title": "بالأسماء.. الاحتلال يُفرج عن 7 أسرى من قطاع غزة",
+      "publication_timestamp": "2026-12-07T19:17:00+02:00",
+      "location": "Nasser Medical Complex, Khan Yunis, southern Gaza Strip",
+      "affected_population_system": "Seven released Palestinian detainees reportedly arrived at Nasser Medical Complex after release from Israeli prisons, via ICRC according to the Ministry of Prisoners and Ex-Prisoners Affairs. No health status, detention legal status, crossing or broader release agreement verified.",
+      "exact_supporting_passage": "وأفادت وزارة شؤون الأسرى والمحررين بوصول الأسرى عبر اللجنة الدولية للصليب الأحمر",
+      "source_type": "Local news agency citing Ministry of Prisoners and Ex-Prisoners Affairs",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-07T08:46:26.175-08:00",
+          "2026-12-07T17:49:00.079Z"
+        ],
+        "method": "Direct Safa homepage and linked full article retrieval, following OCHA OPT and WHO searches.",
+        "novelty_scope": "All nine preceding December 7 heartbeat files directly screened; prior execution summaries consulted; December 5–6, historical and production ledgers not independently screened this execution.",
+        "novelty": "Distinct dated group of seven released detainees, absent from preceding December 7 findings. Published 09:17 Pacific within window.",
+        "limitations": "No independently retrieved ICRC or Israeli authority confirmation; arrival at hospital does not establish treatment or injuries."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first; OCHA updates latest situation report dated December 3 and published December 4. WHO global emergency page accessible; EMRO situation-report endpoint inaccessible, continuing prior degradation. Health Cluster December 3 fuel report is previously recorded, not fresh evidence.",
+    "Exactly 12 additional targeted queries (8 fast, 4 slow); coverage included casualties, displacement, WASH, aid/food, crossings, healthcare and transport/fuel, detention and ceasefire. Direct source navigation and article retrieval followed without extra search queries.",
+    "Nine December 7 prior heartbeat files screened. December 5–6, historical and production ledgers not independently screened. Prior run summaries used to exclude earlier reports.",
+    "Al Jazeera December 7 report of November 23 first therapeutic cerebral catheterization at Al-Shifa withheld as older event with unresolved novelty against historical coverage; report explicitly does not establish routine availability. December 4 school damage report excluded as older; Reuters flooding, WAFA hospital intake and Egyptian convoy reports duplicate earlier findings.",
+    "No verified new hospital diesel delivery, service restoration, medical evacuation, crossing policy or ceasefire change. No production, approval, publication or scheduling changes."
+  ]
+}

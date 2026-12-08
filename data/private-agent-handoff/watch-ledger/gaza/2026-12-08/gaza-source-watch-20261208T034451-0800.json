@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T034451-0800",
+  "scheduled_for": "2026-12-08T03:44:51-08:00",
+  "started_at": "2026-12-08T03:48:56-08:00",
+  "completed_at": "2026-12-08T11:50:19.321Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T10:47:28.027Z",
+    "end": "2026-12-08T11:50:19.321Z",
+    "basis": "Previous persisted evidence cutoff to current evidence cutoff; near-cutoff recall considered only if materially new."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first using direct endpoints and two targeted queries. OCHA homepage latest report published December 4 covering December 3; global WHO emergency page and Health Cluster accessible. WHO EMRO OPT endpoint inaccessible, consistent with prior runs; no new confirmed facility operation changes.",
+    "Twelve additional targeted searches in two batches of six covering casualties, displacement, shelter, aid access, food/water, fuel, healthcare, medical evacuation, crossings, detention/hostages and negotiations; supplemented by direct Safa and WAFA homepage checks and Safa linked reports. Search results sparse, often historical or previously covered; no new qualifying dated development in the observation window.",
+    "All 27 preceding December 7–8 heartbeats retrieved and screened by finding ID/title/URL; immediately preceding 02:44 heartbeat read in full. December 6 and earlier, historical and production ledgers not independently screened.",
+    "Excluded previous storm assessments, December 7 National reporting and earlier MSF and WHO fuel warnings; projected fuel exhaustion is not confirmation of actual service loss. Safa journalist condolence repeated prior patient death; WAFA recent entries principally concerned West Bank, forecasts or older items. No new verified fuel deliveries, hospital suspension/restoration, medical evacuations, crossing or ceasefire changes. No new material degradation beyond continuing WHO regional access gap.",
+    "Evidence cutoff immediately before persistence. No approvals, publication, production or schedule changes."
+  ]
+}

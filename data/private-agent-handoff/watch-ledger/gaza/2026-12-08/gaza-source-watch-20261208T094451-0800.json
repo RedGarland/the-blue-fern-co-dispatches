@@ -1,0 +1,80 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T094451-0800",
+  "scheduled_for": "2026-12-08T09:44:51-08:00",
+  "started_at": "2026-12-08T09:40:07-08:00",
+  "completed_at": "2026-12-08T09:41:11-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T08:49:51-08:00",
+    "end": "2026-12-08T09:41:11-08:00",
+    "basis": "Previous persisted evidence cutoff to current evidence cutoff; explicitly labeled near-cutoff recall. Runtime began before nominal schedule slot."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "event_timestamp": null,
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_type": "Local news agency reporting attributed official statement",
+      "confidence": "medium",
+      "finding_id": "gaza-20261208-al-qarara-municipality-stormwater-removal",
+      "canonical_source_url": "https://safa.ps/post/425944/",
+      "title": "بلدية القرارة: تصريف نحو 400 كوب من مياه الأمطار من المناطق المهددة بالفيضانات",
+      "publication_timestamp": "2026-12-08T19:00:00+02:00",
+      "location": "Al-Qarara, northeast of Khan Younis, southern Gaza Strip",
+      "affected_population_system": "Municipality reports pumping and removing approximately 400 cubic meters of rainwater in over 40 loads on Tuesday, in cooperation with the Coastal Municipalities Water Utility and private sector, from flood-prone roads and ponds near residential areas and camps. Localized intervention, not a verified full restoration of drainage.",
+      "exact_supporting_passage": "كمية المياه التي جرى نزحها اليوم تجاوزت 40 نقلة، بإجمالي يُقدّر بنحو 400 كوب.",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "method": "Direct Safa homepage and linked report, dated 19:00 Jerusalem (09:00 Pacific).",
+        "observed_between": [
+          "2026-12-08T08:49:51-08:00",
+          "2026-12-08T09:41:11-08:00"
+        ],
+        "novelty_scope": "33 preceding December 7–8 heartbeats screened; no equivalent recorded.",
+        "limitations": "Municipal statement as reported by Safa; independent corroboration and number of protected residents unavailable."
+      }
+    },
+    {
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "event_timestamp": null,
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_type": "Local news agency reporting attributed official statement",
+      "confidence": "medium",
+      "finding_id": "gaza-20261208-cooking-gas-four-truckloads-entry",
+      "canonical_source_url": "https://safa.ps/post/425942/",
+      "title": "هيئة البترول: دخول 4 شاحنات غاز لغزة",
+      "publication_timestamp": "2026-12-08T18:29:00+02:00",
+      "location": "Gaza Strip, all governorates for planned distribution",
+      "affected_population_system": "Gaza General Petroleum and Gas Authority reports entry of four cooking-gas trucks on Tuesday, with planned 10 kg allocations for 7,381 beneficiaries on December 2 distribution list. Distinct from Monday's recorded four truckloads and 7,676 planned beneficiaries. Not generator diesel or confirmation of actual household distribution.",
+      "exact_supporting_passage": "أكدت الهيئة العامة للبترول والغاز بغزة، مساء يوم الثلاثاء، دخول 4 شاحنات غاز طهي لتوزيعها على المواطنين بالقطاع.",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "method": "Direct Safa homepage and linked report, dated 18:29 Jerusalem (08:29 Pacific).",
+        "observed_between": [
+          "2026-12-08T08:49:51-08:00",
+          "2026-12-08T09:41:11-08:00"
+        ],
+        "novelty_scope": "33 prior December 7–8 heartbeats screened; Monday entry is separate by date and allocation count.",
+        "novelty": "Near-cutoff recall: publication 20 minutes 51 seconds before prior cutoff; newly discovered Tuesday entry.",
+        "limitations": "Official statement reported by Safa, no independent confirmation, crossing or distribution completion unknown."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by targeted search and direct pages. OCHA latest situation report published December 4; WHO global and December 3 Health Cluster release accessible; regional EMRO situation reports endpoint inaccessible, continuing prior degradation.",
+    "12 additional targeted searches in two batches of six across requested miss classes; Safa and WAFA direct homepages and links supplemented sparse indexed results. No further targeted searches.",
+    "All 33 preceding December 7–8 heartbeat records fetched and screened for candidate duplication in three batches; December 6 and earlier and production ledgers not independently screened.",
+    "MSF December 7 water assessment already captured December 7 15:44 heartbeat; December 8 regional republication excluded. Prior insulin report, hospital fuel warnings, storm aggregates and medical relief operational disruption excluded. No new verified hospital diesel delivery, confirmed facility closure or restoration, medical evacuation, crossing policy, detention/hostage or ceasefire change. Forecast fuel exhaustion not treated as observed shutdown.",
+    "Both findings attributed to official statements via Safa; not independently corroborated. No approval, publication, production or schedule changes. Evidence completion timestamp precedes persistence."
+  ]
+}

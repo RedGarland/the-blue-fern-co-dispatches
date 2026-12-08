@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T194451-0800",
+  "scheduled_for": "2026-12-07T19:44:51-08:00",
+  "started_at": "2026-12-07T19:49:00-08:00",
+  "completed_at": "2026-12-08T03:50:29.315Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T18:44:07.003-08:00",
+    "end": "2026-12-07T19:50:29.315-08:00",
+    "basis": "Prior heartbeat completion to current evidence review completion; publication date may be December 8 in source-local timezone."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT homepage https://www.ochaopt.org/ and WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt opened first; both accessible. Latest OCHA report dated December 3, published December 4. WHO EMRO country endpoint https://www.emro.who.int/opt/index.html inaccessible; persistent regional coverage limitation, no new material degradation identified.",
+    "Exactly 12 additional targeted queries (six fast and six slow) covering civilian casualties, displacement, infrastructure, food/water, aid/crossings, healthcare capacity, fuel, ambulance/transport/evacuation, detention/hostages, ceasefire and civilian impacts. Direct WAFA and Safa homepages, Reuters and AFP articles checked. Search results sparse and frequently stale.",
+    "All 19 preceding December 7 hourly heartbeat files fetched and findings screened. Previous 18:44 heartbeat reports screening all 42 earlier December 6–7 records; December 6 records not independently fetched this execution. December 5 and earlier, historical and production ledgers not independently screened.",
+    "Excluded repeated WAFA December 7 casualty intake and Sheikh Radwan incident, Reuters flooding/disaster-site figures, MSF water insecurity, Safa Hamad Hospital December 8 planned outpatient suspension, WHO Health Cluster December 3 fuel warning, and previously screened UN medical protection resolution and UNRWA mandate reports. AFP Arab News republication https://www.arabnews.pk/middle-east/israeli-strike-in-gaza-kills-hamas-official-and-teen-girl-palestinians-say-3009288 repeats known Sheikh Radwan fatalities and Hamas affiliation; military source said it was reviewing the girl's death, not a newly verified incident or change in civilian impact.",
+    "No new qualifying development or independently verified operational change in healthcare fuel, services, medical evacuation, crossings or ceasefire identified within bounded discovery. Absence of findings is not proof of absence of developments.",
+    "Production, publication, approvals and schedule unchanged."
+  ]
+}

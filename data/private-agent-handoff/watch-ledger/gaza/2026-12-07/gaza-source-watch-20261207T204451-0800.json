@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T204451-0800",
+  "scheduled_for": "2026-12-07T20:44:51-08:00",
+  "started_at": "2026-12-07T20:45:27-08:00",
+  "completed_at": "2026-12-08T04:46:41.660Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T19:50:29.315-08:00",
+    "end": "2026-12-07T20:46:41.660-08:00",
+    "basis": "Previous heartbeat completion through this evidence review cutoff; source-local dates may be December 8."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT https://www.ochaopt.org/ and WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt opened first and accessible; OCHA latest report December 3 published December 4. WHO regional endpoint https://www.emro.who.int/opt/index.html inaccessible, persistent limitation rather than new material degradation.",
+    "Exactly 12 additional targeted queries (six fast, six slow) covered civilian casualties, displacement, aid/crossings, food/water, healthcare fuel/ambulances/evacuation, infrastructure, detainees/hostages and ceasefire. Direct English and Arabic WAFA and Safa homepage retrieval supplemented queries. Results sparse and frequently stale.",
+    "All 20 preceding December 7 hourly heartbeat files successfully retrieved and screened for findings; December 6 and earlier, historical and production ledgers not independently screened. Prior heartbeat completed 2026-12-08T03:50:29.315Z.",
+    "Excluded duplicate Sheikh Radwan strike, WAFA casualty intake and Al-Daraj wall collapse, Reuters storm totals, MSF water insecurity, Hamad Hospital planned December 8 suspension, Al-Awda earlier warning republished December 7, The National kitchen figures (novelty previously unresolved), WHO December 3 fuel warning and general UN medical protection resolution. MENA Today ceasefire story appears recycled from 2025 based on its timeline; AI-assisted Gaza News Live crossings summary excluded for insufficient provenance and no verified new policy change.",
+    "No new verified hospital fuel receipt, service restoration, medical evacuation, crossing policy or ceasefire change surfaced. Absence of findings is not proof of absence. Completion timestamp is evidence cutoff immediately before persistence. Production, publication, approvals and schedule unchanged."
+  ]
+}

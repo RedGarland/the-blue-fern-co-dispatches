@@ -1,0 +1,81 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T074451-0800",
+  "scheduled_for": "2026-12-08T07:44:51-08:00",
+  "started_at": "2026-12-08T07:47:37-08:00",
+  "completed_at": "2026-12-08T15:49:35.223Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T14:45:50.914Z",
+    "end": "2026-12-08T15:49:35.223Z",
+    "basis": "Previous persisted evidence cutoff through current evidence cutoff; same-day recall with unknown publication clock time separately labeled."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261208-erc-329th-aid-convoy-dispatched",
+      "canonical_source_url": "https://english.ahram.org.eg/News/585352.aspx",
+      "title": "Egypt sends over 2,657 tonnes of aid to Gaza as winter storms kill nine",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": null,
+      "event_date": "2026-12-08",
+      "event_timestamp": null,
+      "location": "Egypt–Gaza aid corridor",
+      "affected_population_system": "Egyptian Red Crescent dispatched convoy 329 early Tuesday, over 2,657 tonnes including shelter supplies, food and fuel intended for bakeries, hospitals and other essential facilities. Dispatch does not establish crossing, receipt, hospital allocation or service restoration.",
+      "exact_supporting_passage": "The Egyptian Red Crescent (ERC) dispatched more than 2,657 tonnes of aid to Gaza early Tuesday",
+      "source_type": "Established Egyptian news outlet reporting named humanitarian organization",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T14:45:50.914Z",
+          "2026-12-08T15:49:35.223Z"
+        ],
+        "method": "Targeted medical evacuation search returned dated Ahram article; full article body checked.",
+        "novelty_scope": "All 31 preceding December 7–8 heartbeat records retrieved in smaller batches and findings screened; December 6 and earlier and production ledgers not independently screened.",
+        "novelty": "Newly recovered December 8 convoy 329, distinct from convoy 328 recorded December 7. Publication clock time unavailable; not asserted to have occurred within past hour. Same-day supplementary recall.",
+        "limitations": "Original ERC release and independent corroboration not retrieved; fuel amount, crossing and receipt not verified. Repeated storm counts excluded."
+      }
+    },
+    {
+      "finding_id": "gaza-20261208-central-khan-yunis-gunfire-nasser-hospital-intake",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/08/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A8%D9%82%D8%B5%D9%81-%D9%88%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A",
+      "title": "إصابات بقصف وإطلاق نار إسرائيلي في قطاع غزة",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": "2026-12-08T17:01:00+02:00",
+      "event_date": "2026-12-08",
+      "event_timestamp": null,
+      "location": "Central Khan Younis; Nasser Medical Complex, southern Gaza Strip",
+      "affected_population_system": "Nasser Medical Complex reportedly announced receipt of a person wounded by Israeli gunfire in central Khan Younis. Distinct reported location and named hospital intake, not an additional count to daily aggregate.",
+      "exact_supporting_passage": "أعلن مجمع ناصر الطبي وصول جريح أصيب برصاص قوات الاحتلال خارج مناطق سيطرتها وسط مدينة خان يونس.",
+      "source_type": "Local news agency citing named hospital; original Arabic article body reviewed",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T14:45:50.914Z",
+          "2026-12-08T15:49:35.223Z"
+        ],
+        "method": "Direct Sawa homepage and full article, compared to previous Safa report 425924.",
+        "novelty_scope": "All 31 preceding December 7–8 heartbeat records retrieved in smaller batches and findings screened; December 6 and earlier and production ledgers not independently screened.",
+        "novelty": "Publication 07:01 Pacific assuming local publisher timezone, within observation window; prior Safa article did not report this particular hospital intake.",
+        "limitations": "Original hospital statement, identity, civilian status, event time, independent corroboration and overlap with aggregate casualty statistics unverified. Repeated Eye Hospital and Deir al-Balah incidents excluded."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA latest report listed December 4; WHO global and December 3 Health Cluster release accessible; WHO EMRO OPT endpoint inaccessible, as in prior runs.",
+    "12 additional targeted searches submitted in two batches of six. Sparse/stale results supplemented by direct Safa, WAFA, Sawa, Anadolu and UNRWA navigation and Ahram article retrieval.",
+    "Initial oversized GitHub read exceeded tool-call maximum; successful separate batches recovered and screened all 31 prior December 7–8 records. Earlier records and production ledgers not screened.",
+    "Excluded repeated winter mortality and displacement estimates, known Hamad outpatient suspension announcement, previous Eye Hospital and Deir al-Balah incidents, older Qatar fuel grant announcement dated December 6 outside bounded recall, unsupported Al-Nasr fatality ticker, and cumulative older aid statistics. No new confirmed facility closure/restoration, actual hospital fuel delivery, crossing policy, detention/hostage or ceasefire change verified.",
+    "No publication, approval, production or schedule changes. Evidence cutoff precedes heartbeat persistence."
+  ]
+}

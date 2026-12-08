@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T104451-0800",
+  "scheduled_for": "2026-12-08T10:44:51-08:00",
+  "started_at": "2026-12-08T10:47:23-08:00",
+  "completed_at": "2026-12-08T10:49:07-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T09:41:11-08:00",
+    "end": "2026-12-08T10:49:07-08:00",
+    "basis": "Previous persisted evidence cutoff to current observed clock; same-day recall candidates screened for novelty and overlap."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT homepage and WHO EMRO checked first, with targeted WHO search; OCHA latest listed situation report published December 4; WHO global/Health Cluster accessible, latest Gaza fuel technical update December 3. EMRO regional page inaccessible, continuing prior degradation. No newly dated primary operational update verified.",
+    "12 additional targeted searches across requested miss classes, in two batches of six; direct Safa, WAFA Arabic/English and linked pages also checked. Results sparse, largely stale or duplicate.",
+    "All 34 prior December 7–8 heartbeat files fetched in smaller batches after initial bulk call exceeded tool call limit; screened findings for duplicates using full affected-system summaries for December 8 and IDs/titles for December 7. December 6 and earlier and production ledgers not independently screened.",
+    "Excluded already recorded Eye Hospital vicinity casualty update, medical relief fuel/oil disruption, monthly cold-weather mortality, aid shipment decline, medical evacuation estimate, storm impact and cooking gas. Safa updated casualty article gives four injuries near Tayaran intersection, but update timestamp and relation to previously captured injuries are uncertain; WAFA vehicle-strike video caption reports Al-Shifa intake, published at 19:04 local (09:04 Pacific), 37 minutes before previous cutoff; potential overlap, no verified new separate incident. https://safa.ps/post/425924/ ; https://www.wafa.ps/video/2026/12/8/%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%85%D8%B1%D9%83%D8%A8%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-13161",
+    "New December 8 AIDA report landing page retrieved (https://aidajerusalem.org/download/conditional-survival-aid-as-an-instrument-of-control-and-killing-in-gaza-december-2026/); linked secondary analysis describes retrospective three-year evidence, not an observed current access change; report publication time unknown, full report not examined. UNRWA mandate extension was reported December 7 and is outside this window; December 8 reactions/reports not treated as new operational changes. No new verified hospital diesel delivery, confirmed closure/restoration, medical evacuation, crossing policy, detention/hostage or ceasefire development. Fuel exhaustion projections not treated as confirmed.",
+    "No approval, publication, production or schedule changes. Evidence completion timestamp precedes persistence."
+  ]
+}

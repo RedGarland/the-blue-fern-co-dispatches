@@ -1,0 +1,108 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T024451-0800",
+  "scheduled_for": "2026-12-08T02:44:51-08:00",
+  "started_at": "2026-12-08T02:45:58-08:00",
+  "completed_at": "2026-12-08T10:47:28.027Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T09:46:01.280Z",
+    "end": "2026-12-08T10:47:28.027Z",
+    "basis": "Previous persisted evidence cutoff to current evidence cutoff; nearby earlier publication explicitly labeled recall."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261208-moh-13-monthly-cold-weather-deaths",
+      "canonical_source_url": "https://safa.ps/post/425901/",
+      "title": "الصحة: 13 حالة وفاة بغزة خلال شهر جراء البرد وتداعيات المنخفض الجوي",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": "2026-12-08T11:44:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Gaza Ministry of Health reported 13 deaths over one month associated with direct or indirect cold/storm effects: ten from cold or health complications (one child from direct cold, nine from pneumonia/acute respiratory disease), including seven older adults; also a drowned child, a woman who suffocated using charcoal indoors and a woman killed by wall collapse. These are cumulative figures, not 13 additional deaths.",
+      "exact_supporting_passage": "تسجيل 13 حالة وفاة خلال شهر واحد، جراء التداعيات المباشرة وغير المباشرة للمنخفضات الجوية والبرد القارس",
+      "source_type": "Local news agency directly reporting Ministry of Health statement received by Safa",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T09:46:01.280Z",
+          "2026-12-08T10:47:28.027Z"
+        ],
+        "method": "Direct Safa homepage and full dated Arabic article after bounded targeted searches",
+        "novelty_scope": "26 prior heartbeats (December 7 00–23 and December 8 00–01) screened for titles/IDs/URLs; earlier dates and production ledgers not screened",
+        "novelty": "Distinct health ministry breakdown and monthly total; publication at 01:44 Pacific is approximately two minutes before prior cutoff, a bounded recall recovery. Prior 01:44 heartbeat reported government media office nine storm-related deaths.",
+        "limitations": "No independent confirmation; reporting periods and definitions may differ. Do not add to or subtract from earlier counts; exact individual dates unknown."
+      }
+    },
+    {
+      "finding_id": "gaza-20261208-central-governorate-crop-disease-agricultural-input-restrictions",
+      "canonical_source_url": "https://safa.ps/post/425902/",
+      "title": "الزراعة: أمراض التربة والفيروسات تضرب محاصيل غزة جراء منع الاحتلال إدخال المستلزمات الزراعية",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": "2026-12-08T11:47:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Central governorate, Gaza Strip",
+      "affected_population_system": "Agriculture Ministry reported field inspection of open fields and greenhouses finding weak growth, declining production and damage to tomatoes, potatoes, cabbage and eggplant; officials attribute soil disease and pest spread to restrictions on fertilizers, pesticides and soil disinfectants. Food production and farmers affected.",
+      "exact_supporting_passage": "أن طواقمها الفنية رصدت ضعفًا عامًا في نمو النباتات وتراجعًا ملحوظًا في الإنتاج",
+      "source_type": "Local news agency reporting agriculture ministry and central governorate agricultural directorate statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T09:46:01.280Z",
+          "2026-12-08T10:47:28.027Z"
+        ],
+        "method": "Direct Safa homepage and full dated Arabic article after bounded targeted searches",
+        "novelty_scope": "26 prior heartbeats (December 7 00–23 and December 8 00–01) screened for titles/IDs/URLs; earlier dates and production ledgers not screened",
+        "novelty": "New field-inspection report on crop damage and local food production; published 01:47 Pacific after prior cutoff.",
+        "limitations": "No quantified yield loss, exact inspection date or independent corroboration; attribution to restrictions is the ministry's."
+      }
+    },
+    {
+      "finding_id": "gaza-20261208-ammar-qudeih-death-after-medical-transfer-egypt",
+      "canonical_source_url": "https://safa.ps/post/425903/",
+      "title": "الصحفي عمار قديح في ذمة الله",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": "2026-12-08T12:04:00+02:00",
+      "event_date": "2026-12-08",
+      "event_timestamp": null,
+      "location": "Khan Younis, Gaza Strip; Al-Arish, Egypt",
+      "affected_population_system": "Journalist Ammar Qudeih died in an Al-Arish hospital after transfer from Gaza following weeks in Nasser Medical Complex intensive care and repeated appeals for specialized care unavailable locally. Family and journalists appealed for evacuation, including a November 2 protest. Report describes an accident-related cervical fracture and chronic illness, not a military-inflicted injury.",
+      "exact_supporting_passage": "حاجته إلى رعاية طبية متخصصة وإمكانات علاجية لم تكن متوفرة بمشافي القطاع",
+      "source_type": "Local news agency reporting patient case and earlier public appeals",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T09:46:01.280Z",
+          "2026-12-08T10:47:28.027Z"
+        ],
+        "method": "Direct Safa homepage and full dated Arabic article after bounded targeted searches",
+        "novelty_scope": "26 prior heartbeats (December 7 00–23 and December 8 00–01) screened for titles/IDs/URLs; earlier dates and production ledgers not screened",
+        "novelty": "New reported patient death after medical transfer, illustrates specialized treatment access gap; published 02:04 Pacific.",
+        "limitations": "Transfer date, cause of death, timing of authorization and causal effect of delay not independently established; not evidence of a change in crossing policy or of military casualty."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via two targeted queries and direct endpoints. OCHA homepage latest December 4 report covering December 3; WHO global emergency page and health cluster page accessible; WHO EMRO situation report endpoint inaccessible (continuing degradation). No current facility status confirmed by WHO.",
+    "12 additional targeted searches in two batches of six, covering all requested miss classes, plus direct Safa and WAFA homepage/article checks. Search results sparse and often returned older years; dated source articles verified.",
+    "26 preceding December 7–8 heartbeats screened for IDs, titles and URLs; prior 01:44 findings read in full. One batch reached tool-call limit after 20 successful retrievals; remaining five fetched separately. December 6 and earlier, historical and production ledgers not independently screened.",
+    "Excluded recycled Reuters flooding reports and fatal wall collapse, prior storm figures, forecast-only warnings, AI-assisted crossing report lacking provenance, projected WHO fuel depletion without confirmed operational change, and detainee ruling without verified Gaza nexus. No new verified facility fuel delivery, actual service suspension/restoration or crossing/ceasefire policy change.",
+    "Evidence cutoff immediately before persistence. No approvals, publication, production or schedule changes."
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T044451-0800",
+  "scheduled_for": "2026-12-08T04:44:51-08:00",
+  "started_at": "2026-12-08T04:41:01-08:00",
+  "completed_at": "2026-12-08T12:43:58.022Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T11:50:19.321Z",
+    "end": "2026-12-08T12:43:58.022Z",
+    "basis": "Previous persisted evidence cutoff through current evidence cutoff; bounded near-cutoff recall labeled in each finding; execution began before nominal slot."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261208-prcs-25-patients-35-companions-rafah-evacuation",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/08/%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D8%A5%D8%AC%D9%84%D8%A7%D8%A1-25-%D9%85%D8%B1%D9%8A%D8%B6%D8%A7-%D9%85%D9%86",
+      "title": "الهلال الأحمر: إجلاء 25 مريضًا من غزة للعلاج بالخارج عبر معبر رفح",
+      "publisher": "Sawa News Agency",
+      "publication_timestamp": "2026-12-08T12:58:00+02:00",
+      "event_date": "2026-12-08",
+      "location": "Al-Mawasi field hospital; Rafah crossing, Gaza Strip",
+      "affected_population_system": "PRCS ambulance crews reportedly participated in evacuation of 25 patients and 35 companions for treatment abroad on Tuesday morning in coordination with WHO. Patients prepared and stabilized at PRCS Al-Mawasi field hospital.",
+      "exact_supporting_passage": "في عملية إجلاء 25 مريضًا و35 مرافقًا لتلقي العلاج خارج قطاع غزة عبر معبر رفح، وذلك بالتنسيق المشترك مع منظمة الصحة العالمية.",
+      "source_type": "Local news agency reporting named humanitarian organization; original Arabic body verified, not AI summary or translation",
+      "classification": "new",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T11:50:19.321Z",
+          "2026-12-08T12:43:58.022Z"
+        ],
+        "method": "Targeted medical evacuation search; English article followed to original Arabic article via publisher homepage; PRCS website news index checked.",
+        "novelty_scope": "All 28 preceding December 7–8 heartbeat files parsed and findings screened by ID, title, URL and affected system. December 6 and earlier and production ledgers not independently screened.",
+        "novelty": "Distinct actual evacuation operation newly recovered; published 02:58 Pacific assuming publisher local time, about 52 minutes before previous cutoff. Not a newly opened crossing or change in policy.",
+        "limitations": "No matching current direct PRCS or WHO statement retrieved; onward destinations, arrival, diagnoses and exact departure time unknown. Publication timezone inferred from local publisher."
+      }
+    },
+    {
+      "finding_id": "gaza-20261208-social-development-56705-households-storm-field-assessment",
+      "canonical_source_url": "https://safa.ps/post/425916/%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-56-%D8%A3%D9%84%D9%81-%D8%A3%D8%B3%D8%B1%D8%A9-%D8%AA%D8%B6%D8%B1%D8%B1%D8%AA-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+      "title": "أكثر من 56 ألف أسرة تضررت جراء المنخفض الجوي في قطاع غزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "publication_timestamp": "2026-12-08T13:40:00+02:00",
+      "event_date": null,
+      "location": "All Gaza governorates; 750 of 1,033 surveyed affected sites in Khan Younis",
+      "affected_population_system": "Social Development Ministry field survey of storm beginning December 2 reports 56,705 affected households across all governorates (headline total), with 1,033 affected centers/sites. Report identifies needs for tents, tarpaulins, blankets and mattresses inside and outside sites. The report gives inconsistent outside-site totals of 10,822 and 10,826; use rounded over 56,000 families rather than treating the precise total as reconciled.",
+      "exact_supporting_passage": "تسجيل 1,033 مركزًا وموقعًا طالتها أضرار المنخفض، شملت 45,883 أسرة متضررة داخل المراكز والمواقع، إضافة إلى 10,822 أسرة متضررة خارجها (بمجموع 56,705 أسر).",
+      "source_type": "Local news agency reporting Social Development Ministry field survey statement",
+      "classification": "follow-up",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T11:50:19.321Z",
+          "2026-12-08T12:43:58.022Z"
+        ],
+        "method": "Direct Safa homepage and dated Arabic article.",
+        "novelty_scope": "All 28 preceding December 7–8 heartbeat files parsed and findings screened by ID, title, URL and affected system. December 6 and earlier and production ledgers not independently screened.",
+        "novelty": "Distinct agency field assessment with geographic distribution and shelter supply needs; published 03:40 Pacific about ten minutes before prior cutoff; not additive to prior government media office estimate.",
+        "limitations": "No independent verification; inconsistent subtotals, scope and definitions differ from previous cumulative estimates. Event spans December 2 onward."
+      }
+    },
+    {
+      "finding_id": "gaza-20261208-wafa-24h-hospital-casualty-intake",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177677",
+      "title": "Death toll in the Gaza Strip rises to 74,820, with 176,457 injured since the start of Israel's aggression",
+      "publisher": "WAFA",
+      "publication_timestamp": "2026-12-08T13:37:00+02:00",
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Medical sources report hospitals received two fatalities and nine injured individuals in preceding 24 hours; civilian status and whether deaths newly sustained or recovered not specified. Aggregate update, not a separate incident.",
+      "exact_supporting_passage": "Medical sources reported that hospitals in the Gaza Strip received two fatalities and nine injured individuals over the past 24 hours.",
+      "source_type": "Official Palestinian news agency reporting medical sources",
+      "classification": "follow-up",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T11:50:19.321Z",
+          "2026-12-08T12:43:58.022Z"
+        ],
+        "method": "Direct WAFA homepage and dated full article; parallel Sawa Arabic headline consistent.",
+        "novelty_scope": "All 28 preceding December 7–8 heartbeat files parsed and findings screened by ID, title, URL and affected system. December 6 and earlier and production ledgers not independently screened.",
+        "novelty": "December 8 daily intake distinct from December 7 six fatalities/16 wounded update; publication 03:37 Pacific about 13 minutes before prior cutoff.",
+        "limitations": "No independently verified casualty breakdown, event timing or linkage to individual strikes; do not add to previously recorded incidents. Publication timezone inferred."
+      }
+    },
+    {
+      "finding_id": "gaza-20261208-cabinet-november-aid-shipment-decline",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177685",
+      "title": "Cabinet calls for urgent action to deliver aid and shelter materials to Gaza, addresses shortfall in aid supplies",
+      "publisher": "WAFA",
+      "publication_timestamp": "2026-12-08T14:12:00+02:00",
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Palestinian Cabinet, following a Social Development/Relief minister briefing, reports aid shipment entries in November declined by more than 35% compared with October. Also reports disruption of water pumps at Sheikh Radwan Pond, with overflow risk; no actual overflow verified.",
+      "exact_supporting_passage": "a decline of more than 35 per cent in the entry of aid shipments last month compared with the preceding month",
+      "source_type": "Official Palestinian news agency reporting Government Communication Center Cabinet statement",
+      "classification": "follow-up",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T11:50:19.321Z",
+          "2026-12-08T12:43:58.022Z"
+        ],
+        "method": "Direct WAFA homepage and dated full article.",
+        "novelty_scope": "All 28 preceding December 7–8 heartbeat files parsed and findings screened by ID, title, URL and affected system. December 6 and earlier and production ledgers not independently screened.",
+        "novelty": "New quantitative month-on-month aid access assessment, published 04:12 Pacific within current observation window; pond warning overlaps prior reporting, not separately counted.",
+        "limitations": "Underlying aid shipment counts, definitions and crossing breakdown unavailable; no independent corroboration, no inference of complete crossing closure. Publication timezone inferred."
+      }
+    },
+    {
+      "finding_id": "gaza-20261208-journalists-syndicate-medical-evacuation-need-qudeih-followup",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/08/%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D8%A7%D9%84%D8%B5%D8%AD%D9%81%D9%8A-%D8%B9%D9%85%D8%A7%D8%B1-%D9%82%D8%AF%D9%8A%D8%AD-%D8%A8%D9%85%D8%B5%D8%B1-%D8%A8%D8%B9%D8%AF",
+      "title": "استشهاد الصحفي عمار قديح بمصر بعد عام من منعه الإسرائيلي من العلاج",
+      "publisher": "Sawa News Agency",
+      "publication_timestamp": "2026-12-08T14:25:00+02:00",
+      "event_date": null,
+      "location": "Gaza Strip; Egypt",
+      "affected_population_system": "Palestinian Journalists Syndicate statement says more than 20 Gaza journalists urgently need treatment abroad; states Qudeih transferred to Egypt days before his previously recorded death and alleges more than one year of restrictions on his medical travel. This is a new attributed access assessment, not a second death.",
+      "exact_supporting_passage": "وحذّرت النقابة من مصير مماثل يهدد حياة أكثر من 20 صحفيًا داخل قطاع غزة بحاجة ماسة إلى السفر لتلقي العلاج",
+      "source_type": "Local news agency reporting named professional association statement; original Arabic body",
+      "classification": "follow-up",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T11:50:19.321Z",
+          "2026-12-08T12:43:58.022Z"
+        ],
+        "method": "Direct Sawa Arabic homepage and dated article, cross-checked against prior 02:44 heartbeat.",
+        "novelty_scope": "All 28 preceding December 7–8 heartbeat files parsed and findings screened by ID, title, URL and affected system. December 6 and earlier and production ledgers not independently screened.",
+        "novelty": "New specific at-risk population estimate and attributed transfer timing, publication 04:25 Pacific inside window; earlier death already captured.",
+        "limitations": "Exact transfer and refusal dates, patient lists, causal effect of restrictions and independent corroboration unavailable. Publication timezone inferred."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first: OCHA homepage latest report published Dec 4, global WHO and Health Cluster results accessible; WHO EMRO OPT endpoint inaccessible as in preceding runs. December 3 fuel warning remains a projection, no confirmed new facility closure/restoration or diesel delivery retrieved.",
+    "12 additional targeted searches submitted in two groups of six, covering casualties, displacement, food/water, healthcare, fuel, medical evacuation, aid, crossings, detention/hostages and ceasefire; direct Safa, WAFA, Sawa Arabic and PRCS site navigation supplemented sparse results. Three near-cutoff recall recoveries and two within-window source updates retained.",
+    "28 prior December 7–8 heartbeat records retrieved and screened, with a tool-call limit after first 18 December 7 reads overcome by a separate six-record batch; December 6 and earlier, historical and production ledgers not screened.",
+    "Excluded recycled Sheikh Radwan strike and Khan Younis firing, prior storm counts, repeated UN shelter restriction report, insulin report without verifiable new statement date versus November primary data, prison scabies report without verified Gaza-specific link, unsourced breaking tickers, and older UNRWA mandate news outside near-cutoff recall. No new verified ceasefire/hostage/detention or crossing policy change. Original Sawa Arabic article read rather than relying on its AI-translated English edition.",
+    "Evidence cutoff before persistence; no changes to approval, publishing, production or scheduling."
+  ]
+}

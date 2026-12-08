@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T154451-0800",
+  "scheduled_for": "2026-12-08T15:44:51-08:00",
+  "started_at": "2026-12-08T15:46:28-08:00",
+  "completed_at": "2026-12-08T15:47:32-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T14:42:50-08:00",
+    "end": "2026-12-08T15:47:32-08:00",
+    "basis": "Previous persisted evidence cutoff through current evidence cutoff; bounded same-day recall for distinct evidence."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA publication index accessed (latest listed situation report published December 4, dated December 3); WHO global emergency and Health Cluster search results accessible, WHO EMRO regional situation-report page inaccessible, continuing previously documented degradation. No new facility-specific fuel status verified.",
+    "12 additional targeted searches completed: hospital fuel/ambulances/evacuation; casualties; UN humanitarian briefing; crossings/aid/fuel; ceasefire/detention; UN agency food/water/displacement; English flood/collapse follow-up; Arabic hospital fuel/crossing, storm casualty, aid/water/food; UN briefing domain; established reporting domains. Many results were stale or duplicate; no claim of exhaustive coverage.",
+    "All 39 preceding December 7–8 hourly heartbeat JSON files fetched on ops/watch-ledger and findings screened, including prior evidence cutoff. Earlier historical and production ledgers not independently screened.",
+    "Excluded December 7 Al-Daraj wall collapse (already captured; inconsistent injury counts), Hamad outpatient suspension announcement (already captured; actual December 8 suspension/restoration unverified), storm impact and site counts (recycled or superseded), December 8 Rafah movements, hospital casualty aggregate and UN Abu Rashid lagoon/latrine figures (already captured). December 3 WHO fuel warning is a conditional projection, not proof of actual December 8 exhaustion.",
+    "No new confirmed hospital diesel deliveries, facility closures/restorations, medical evacuations, crossing policy, detention/hostage or ceasefire negotiation changes verified. No new material degradation beyond previously recorded WHO EMRO access limitation.",
+    "Evidence cutoff is immediately before persistence; scheduled slot follows established ledger identifier. No production, approvals, publication or scheduling changes."
+  ]
+}

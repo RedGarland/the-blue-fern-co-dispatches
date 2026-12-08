@@ -1,0 +1,55 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T134451-0800",
+  "scheduled_for": "2026-12-08T13:44:51-08:00",
+  "started_at": "2026-12-08T13:43:33-08:00",
+  "completed_at": "2026-12-08T13:45:07.034-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T12:50:32-08:00",
+    "end": "2026-12-08T13:45:07.034-08:00",
+    "basis": "Previous persisted evidence cutoff through current cutoff; bounded same-day recall of distinct evidence."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261208-moh-building-collapse-injury-gaza-city",
+      "canonical_source_url": "https://t.me/MOHMediaGaza/7805",
+      "title": "Palestinian Ministry of Health - Gaza Strip: Daily Statistical Report, December 8, 2026",
+      "publisher": "Palestinian Ministry of Health – Gaza",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza City, Gaza Strip",
+      "affected_population_system": "Ministry reports one person injured in a building collapse in Gaza City. Address, cause, identity, severity and whether this overlaps the Dec 7 Al-Shati partial building collapse or other earlier incident are unknown; not a verified separate collapse or additional casualty to the daily aggregate.",
+      "exact_supporting_passage": "A citizen was injured as a result of the collapse of a building in Gaza City.",
+      "source_type": "Primary official ministry bulletin on its public Telegram channel; English text visible on channel feed",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T13:43:33-08:00",
+          "2026-12-08T13:45:07.034-08:00"
+        ],
+        "method": "Targeted Arabic casualty search; official Ministry feed reviewed and direct post permalink retrieved.",
+        "supporting_feed_url": "https://t.me/s/MOHMediaGaza",
+        "novelty_scope": "37 preceding Dec 7–8 heartbeat files fetched and findings screened; daily casualty aggregate already recorded at 04:44; building-collapse injury detail absent from those records.",
+        "novelty": "Same-day recall recovery of a specific infrastructure-related injury; not established as occurring after the preceding hourly cutoff.",
+        "limitations": "No independent corroboration; direct permalink displays embed rather than full text, which was accessible on the official channel feed. Cannot establish distinct incident or additive count."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA publication index latest report Dec 4 (report dated Dec 3); WHO global emergency page accessible, regional EMRO reports page inaccessible, continuing known degradation. No new primary WHO/OCHA operational update found.",
+    "12 additional targeted searches executed across health/fuel/ambulance/evacuation, aid, water/food, infrastructure, displacement, casualties, crossings, detention/hostages and ceasefire, including Arabic searches. Search results largely stale or duplicate.",
+    "37 preceding Dec 7–8 heartbeat files fetched and findings screened; earlier historical and production ledgers not independently screened.",
+    "Excluded already recorded evacuation, casualty aggregate, Eye Hospital strike, insulin shortage, drainage equipment, storm totals and UN flood response. Dec 6 ministry statement on Qatar fuel grant was outside same-day recall scope and does not establish actual facility delivery; Dec 3 projected hospital fuel exhaustion remains unconfirmed. Broad UN Security Council healthcare-protection resolution not a verified Gaza-specific operational change. No new confirmed hospital diesel deliveries, service closures or restorations, crossings, detention/hostage or ceasefire changes verified.",
+    "Completion timestamp denotes evidence cutoff immediately before persistence. No production, approval, publication or scheduling changes."
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T054451-0800",
+  "scheduled_for": "2026-12-08T05:44:51-08:00",
+  "started_at": "2026-12-08T05:40:30-08:00",
+  "completed_at": "2026-12-08T13:43:06.867Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T12:43:58.022Z",
+    "end": "2026-12-08T13:43:06.867Z",
+    "basis": "Previous persisted evidence cutoff to current evidence cutoff; near-cutoff recall explicitly labeled. Execution began before nominal slot."
+  },
+  "findings": [
+    {
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261208-eye-hospital-vicinity-strike-deir-al-balah-injuries",
+      "canonical_source_url": "https://safa.ps/post/425924/%D8%A3%D8%AD%D8%AF%D9%87%D9%85-%D8%AD%D8%B1%D8%AC%D8%A9-%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%88%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D9%88%D9%82%D8%B5%D9%81-%D9%85%D8%AF%D9%81%D8%B9%D9%8A-%D8%A8%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9",
+      "title": "أحدهم حرجة.. مصابون بقصف إسرائيلي وإطلاق نار وقصف مدفعي بالقطاع",
+      "publication_timestamp": "2026-12-08T14:55:00+02:00",
+      "event_date": "2026-12-08",
+      "location": "Vicinity of Eye Hospital, western Gaza City; eastern Deir al-Balah",
+      "affected_population_system": "Safa correspondent reports multiple residents injured, one critically, in an Israeli strike near the Eye Hospital; another resident reportedly injured by Israeli fire east of Deir al-Balah. Hospital damage or service disruption not established.",
+      "exact_supporting_passage": "بإصابة عدد من المواطنين، أحدهما بحالة حرجة، جراء قصف إسرائيلي استهدف مجموعة من المواطنين في محيط مستشفى العيون غربي مدينة غزة.",
+      "source_type": "Local news agency correspondent report",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T12:43:58.022Z",
+          "2026-12-08T13:43:06.867Z"
+        ],
+        "method": "Direct Safa news index navigation after bounded targeted searches; original Arabic article and explicit Jerusalem publication time reviewed.",
+        "novelty_scope": "29 prior December 7–8 heartbeats parsed and findings compared by incident/system and reported figures; December 6 and earlier and production ledgers not screened.",
+        "novelty": "Within-window publication 04:55 Pacific; distinct locations and reported injuries not captured in prior records.",
+        "limitations": "No independent corroboration, exact total, identities or civilian status independently established; overlap with daily hospital aggregate unknown; no evidence of direct hospital strike."
+      }
+    },
+    {
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261208-msf-18500-medical-evacuation-4000-children-assessment",
+      "canonical_source_url": "https://safa.ps/post/425923/%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1-%D8%A8%D9%84%D8%A7-%D8%AD%D8%AF%D9%88%D8%AF-18-%D8%A3%D9%84%D9%81-%D8%A7-%D9%88500-%D8%B4%D8%AE%D8%B5-%D8%A8%D8%BA%D8%B2%D8%A9-%D8%A8%D8%AD%D8%A7%D8%AC%D8%A9-%D8%A5%D9%84%D9%89-%D8%A5%D8%AC%D9%84%D8%A7%D8%A1-%D8%B7%D8%A8%D9%8A",
+      "title": "أطباء بلا حدود: 18 ألفًا و500 شخص بغزة بحاجة إلى إجلاء طبي",
+      "publication_timestamp": "2026-12-08T14:46:00+02:00",
+      "event_date": "2026-12-08",
+      "location": "Gaza Strip",
+      "affected_population_system": "MSF secretary general Laura Leiser (name as transliterated in source) reportedly told Anadolu that about 18,500 people, including 4,000 children, require medical evacuation. This is a current attributed needs assessment, not an evacuation or a verified increase.",
+      "exact_supporting_passage": "إن نحو 18 ألفًا و500 شخص، بينهم 4 آلاف طفل، في قطاع غزة بحاجة إلى إجلاء طبي لتلقي العلاج الضروري",
+      "source_type": "Local news agency relaying named humanitarian official interview with Anadolu",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T12:43:58.022Z",
+          "2026-12-08T13:43:06.867Z"
+        ],
+        "method": "Direct Safa news index navigation after bounded targeted searches; original Arabic article and explicit Jerusalem publication time reviewed.",
+        "novelty_scope": "29 prior December 7–8 heartbeats parsed and findings compared by incident/system and reported figures; December 6 and earlier and production ledgers not screened.",
+        "novelty": "Within-window publication at 04:46 Pacific, newly recovered attributed patient-needs estimate distinct from earlier actual PRCS evacuation and journalists' needs.",
+        "limitations": "Original Anadolu interview not retrieved; MSF country page accessible but no matching release found. Underlying estimate date and methodology unknown; no inference of change from previous estimates."
+      }
+    },
+    {
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261208-medical-relief-fuel-oil-disrupted-clinic-access",
+      "canonical_source_url": "https://safa.ps/post/425919/%D8%A3%D8%A8%D9%88-%D8%B9%D9%81%D8%B4-%D9%84%D9%80-%D8%B5%D9%81%D8%A7-%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6%D8%A7%D8%AA-%D8%AA%D8%B3%D8%AA%D9%86%D8%B2%D9%81-%D8%A5%D9%85%D9%83%D8%A7%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%BA%D8%A7%D8%AB%D8%A9-%D8%A8%D8%BA%D8%B2%D8%A9-%D9%88%D9%86-%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D9%83%D9%88%D8%A7%D8%B1%D8%AB-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+      "title": "أبو عفش لـ\"صفا\": المنخفضات تستنزف إمكانيات الإغاثة بغزة ونُحذر من كوارث جديدة",
+      "publication_timestamp": "2026-12-08T14:16:00+02:00",
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Gaza Medical Relief Society director Mohammed Abu Afash says a number of organizations have stopped operating due to shortages of diesel and oils, hindering access to mobile and fixed clinics. Newly documented operational consequence, distinct from projected hospital fuel exhaustion.",
+      "exact_supporting_passage": "أن عددًا من المؤسسات تعطلت عن العمل بسبب نقص السولار والزيوت، ما يعيق وصول العيادات المتنقلة والثابتة إلى المواطنين وتقديم الخدمات الصحية اللازمة لهم.",
+      "source_type": "Local news agency direct interview with named medical relief director",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T12:43:58.022Z",
+          "2026-12-08T13:43:06.867Z"
+        ],
+        "method": "Direct Safa news index navigation after bounded targeted searches; original Arabic article and explicit Jerusalem publication time reviewed.",
+        "novelty_scope": "29 prior December 7–8 heartbeats parsed and findings compared by incident/system and reported figures; December 6 and earlier and production ledgers not screened.",
+        "novelty": "Near-cutoff recall, published 04:16 Pacific approximately 28 minutes before previous cutoff; specific operational disruption not present in 29 preceding heartbeats.",
+        "limitations": "No facility/organization names, number, onset date, duration, independent corroboration or evidence of particular hospital closure; repeated storm deaths not retained."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA homepage latest report published December 4; WHO global emergency page and December 3 Health Cluster release accessible. WHO EMRO OPT reports endpoint inaccessible as in previous runs. No new verified hospital diesel delivery, named hospital closure/restoration, or new medical evacuation beyond preceding record.",
+    "12 additional targeted search queries (six fast, six slow) submitted; sparse/stale indexed results supplemented by direct Safa, WAFA, Sawa, Anadolu and MSF page navigation. Two in-window source reports and one near-cutoff recall retained. No extra targeted search queries.",
+    "All 29 preceding December 7–8 heartbeat records retrieved and screened in separate batches; initial overly large retrieval exceeded tool-call limit and was replaced with successful smaller batches. Earlier historical and production ledgers not independently screened.",
+    "Excluded duplicate 25-patient Rafah evacuation, storm mortality and shelter assessments, prior strike reporting, generic warnings, older reports and unsupported results. OCHA December 4 already reported the 35% November aid decline, so not counted again; previous heartbeat left unchanged. No new verified crossing policy, detention/hostage, or negotiation change. No claim of current main hospital fuel exhaustion based on prior projection.",
+    "Evidence cutoff precedes persistence; no production, publication, approval or schedule changes."
+  ]
+}

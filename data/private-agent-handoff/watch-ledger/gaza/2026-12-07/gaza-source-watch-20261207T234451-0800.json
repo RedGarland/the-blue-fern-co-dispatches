@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T234451-0800",
+  "scheduled_for": "2026-12-07T23:44:51-08:00",
+  "started_at": "2026-12-07T23:46:29-08:00",
+  "completed_at": "2026-12-07T23:47:56-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T22:42:14.980-08:00",
+    "end": "2026-12-07T23:47:56-08:00",
+    "basis": "Previous persisted heartbeat evidence cutoff through current evidence cutoff; source-local dates can be December 8. Search index recency is approximate; novelty screened separately."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA updates https://www.ochaopt.org/updates accessible; latest situation report dated December 3, published December 4. WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; no new dated Gaza operational update found. WHO EMRO https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html inaccessible, continuing prior limitation.",
+    "Exactly 12 additional targeted queries submitted covering casualties and military civilian impacts, displacement, aid/crossings, food/water, infrastructure and flooding, healthcare capacity/fuel/ambulance/evacuation, detention/hostages and ceasefire/negotiations. Results sparse and frequently stale; UN News blocked by robots.txt. Direct WAFA https://english.wafa.ps/ and Safa https://safa.ps/ homepages supplemented coverage. No per-query completeness guarantee.",
+    "All 23 earlier December 7 hourly heartbeats retrieved from ops/watch-ledger and screened for duplicate findings and relevant exclusion notes. December 6 and earlier, historical and production ledgers not independently screened this run.",
+    "Excluded AFP/Arab News https://www.arabnews.pk/middle-east/israeli-strike-in-gaza-kills-hamas-official-and-teen-girl-palestinians-say-3009288 as previously screened Sheikh Radwan strike (19:44 heartbeat), Sawa https://palsawa.com/en/palestinian-news/2026/12/07/gaza-s-hamad-hospital-halts-outpatient-care-after-main-generator-fails as previously recorded Hamad outpatient suspension announcement (06:44 heartbeat), and WAFA UN medical protection resolution and UNRWA mandate renewal as previously screened without established new Gaza operational change. WAFA/Safa headlines did not establish a distinct new Gaza event; weather warnings not evidence of new realized impacts.",
+    "No new verified hospital fuel deliveries, actual service suspension/restoration, medical evacuation, crossing change or ceasefire development. No material new loss of overall coverage established relative to previous degraded runs, despite inaccessible WHO EMRO and UN News. Absence of findings is not evidence of absence. No production, approval, publication or schedule changes. Completion timestamp represents evidence cutoff prior to persistence."
+  ]
+}

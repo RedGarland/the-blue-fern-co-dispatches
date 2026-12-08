@@ -1,0 +1,54 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T064451-0800",
+  "scheduled_for": "2026-12-08T06:44:51-08:00",
+  "started_at": "2026-12-08T06:44:11-08:00",
+  "completed_at": "2026-12-08T14:45:50.914Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T13:43:06.867Z",
+    "end": "2026-12-08T14:45:50.914Z",
+    "basis": "Previous persisted evidence cutoff through current evidence cutoff; source local time interpreted separately."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261208-board-of-peace-sheikh-radwan-drainage-equipment-entry",
+      "canonical_source_url": "https://palsawa.com/international/2026/12/08/%D9%85%D8%B9%D8%AF%D8%A7%D8%AA-%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%A8%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B1%D8%B6%D9%88%D8%A7%D9%86",
+      "title": "مجلس السلام يُدخل معدات لبركة الشيخ رضوان ويرهن إعمار غزة بنزع السلاح",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": "2026-12-08T15:49:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Sheikh Radwan rainwater retention pond, Gaza City; northern Gaza Strip",
+      "affected_population_system": "Board of Peace reportedly announced entry into Gaza of equipment and vital materials for urgent repairs to Sheikh Radwan stormwater reservoir and improvements to northern Gaza wastewater services. New attributed equipment-entry report, not proof of delivery to the pond, pump repair or restored service. No independently verified change in ceasefire terms.",
+      "exact_supporting_passage": "أعلن «مجلس السلام» إدخال معدات ومواد حيوية إلى قطاع غزة بمشاركته المباشرة، بهدف تنفيذ إصلاحات عاجلة لخزان مياه الأمطار في حي الشيخ رضوان",
+      "source_type": "Local news agency reporting an attributed official Board of Peace statement; original Arabic article body inspected separately from labeled AI summary",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T13:43:06.867Z",
+          "2026-12-08T14:45:50.914Z"
+        ],
+        "method": "Direct Sawa homepage and full dated Arabic article after bounded targeted searches.",
+        "novelty_scope": "All 30 preceding December 7–8 heartbeats retrieved and parsed; findings compared by system and event. December 6 and earlier and production ledgers not screened.",
+        "novelty": "Published 05:49 Pacific assuming local publication timezone, after previous evidence cutoff. Distinct from previously reported pump disruption, pond overflow risk and requests for equipment.",
+        "limitations": "Underlying Board of Peace statement not independently retrieved; no independent confirmation, equipment quantities, entry date, crossing, site delivery, repair completion or operational restoration established. Political conditions reported are not evidence of a new negotiated agreement."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first; OCHA latest situation report listed December 4; WHO global emergency page accessible, WHO EMRO OPT situation-report endpoint inaccessible, as in previous runs.",
+    "12 additional targeted searches submitted (six fast and six slow); results sparse or older. Supplemented by direct Safa, WAFA, Sawa, UNRWA and PRCS navigation. No more targeted searches.",
+    "All 30 previous December 7–8 heartbeat records fetched and parsed, with findings screened for duplicate incidents and systems. December 6 and earlier and production ledgers not screened.",
+    "Excluded previously reported storm effects, medical transport suspension, planned Hamad outpatient suspension, Rafah evacuation and daily casualty intake. Older UNRWA mandate reporting outside current bounded window not retained. No new verified named hospital closure/restoration, fuel deliveries, medical evacuation, crossing policy or detention/hostage change. Projected hospital fuel exhaustion not treated as confirmed.",
+    "No production, publication, approvals or scheduling changes. Evidence cutoff/completed_at precedes heartbeat persistence."
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T114451-0800",
+  "scheduled_for": "2026-12-08T11:44:51-08:00",
+  "started_at": "2026-12-08T11:48:38-08:00",
+  "completed_at": "2026-12-08T11:49:59-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T10:49:07-08:00",
+    "end": "2026-12-08T11:49:59-08:00",
+    "basis": "Prior persisted evidence cutoff to current observed clock; bounded same-day recall allowed when newly recovered operational evidence is distinct."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261208-rafah-60-returning-passengers-followup",
+      "canonical_source_url": "https://safa.ps/post/425953/",
+      "title": "هيئة المعابر: مغادرة 60 مسافراً وعودة 60 آخرين عبر معبر رفح",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "publication_timestamp": "2026-12-08T20:53:00+02:00",
+      "event_date": "2026-12-08",
+      "location": "Rafah crossing, Gaza Strip–Egypt",
+      "affected_population_system": "Gaza crossings authority reports 60 travelers returned and 60 departed, the latter comprising the previously recorded 25 patients and 35 companions. Return movement is newly documented; do not count departures again. No crossing policy change established.",
+      "exact_supporting_passage": "فيما بلغ عدد العائدين 60 مسافراً.",
+      "source_type": "Local news agency quoting named crossing authority; original Arabic article",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T11:48:38-08:00",
+          "2026-12-08T11:49:59-08:00"
+        ],
+        "method": "Direct Safa homepage and article following bounded crossing searches.",
+        "novelty_scope": "All 35 preceding Dec 7–8 hourly heartbeats fetched and parsed; Dec 8 affected-system descriptions and Dec 7 IDs/titles screened. Earlier and production ledgers not independently screened.",
+        "novelty": "Published 10:53 Pacific, approximately four minutes after previous cutoff; new return flow, not a second evacuation.",
+        "limitations": "No independent confirmation or passenger categories for returnees; actual crossing times unknown."
+      }
+    },
+    {
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261208-winter-emergency-committee-shelter-distribution-followup",
+      "canonical_source_url": "https://safa.ps/post/425947/",
+      "title": "\"طوارئ الشتاء\": تدخلاتنا شملت 1,033 مركزاً وموقعاً في مختلف محافظات غزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "publication_timestamp": "2026-12-08T19:56:00+02:00",
+      "event_date": null,
+      "location": "Gaza Strip, all governorates; Khan Younis largest share",
+      "affected_population_system": "Winter Emergency Committee fourth technical report describes Dec 2–8 response: 55,977 affected households reportedly benefited from Social Development Ministry interventions, 45,160 inside shelters and 10,817 outside. Reported distribution 95,106 tarpaulins, 26,304 tents, 135,129 blankets and 123,379 mattresses. Khan Younis accounted for 60% of interventions. Distinct response outputs rather than new displacement totals; earlier assessment of affected families and sites already recorded.",
+      "exact_supporting_passage": "وقال التقرير إنه جرى خلال ذلك توزيع 95,106 شادرًا، و26,304 خيمة، و135,129 بطانية، و123,379 فرشة.",
+      "source_type": "Local news agency reporting named emergency committee technical report; original Arabic article",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T11:48:38-08:00",
+          "2026-12-08T11:49:59-08:00"
+        ],
+        "method": "Direct Safa homepage and linked technical report coverage.",
+        "novelty_scope": "All 35 preceding Dec 7–8 hourly heartbeats fetched and parsed; Dec 8 affected-system descriptions and Dec 7 IDs/titles screened. Earlier and production ledgers not independently screened.",
+        "novelty": "Published 09:56 Pacific, 53 minutes before cutoff; same-day recall of previously unrecorded distribution totals. Reporting interval Dec 2–8, not single-day deliveries.",
+        "limitations": "Original committee report not independently retrieved; totals are cumulative and not independently verified, and may overlap other agency aid statistics."
+      }
+    },
+    {
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261208-uae-floating-hospital-17-patient-reception",
+      "canonical_source_url": "https://www.gulftoday.ae/news/2026/12/08/uae-floating-hospital-receives-17-gaza-patients",
+      "title": "UAE Floating Hospital receives 17 Gaza patients",
+      "publisher": "Gulf Today (WAM)",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "UAE Floating Hospital, Al Arish Port, Egypt; patients from Gaza",
+      "affected_population_system": "WAM reports that the UAE floating hospital received a new batch of 17 Gaza patients for specialized care; medical staff reportedly examined patients and made individual treatment plans. Destination-level reception and treatment access, not an additional 17 evacuations; overlap with the 25-patient Rafah operation unknown.",
+      "exact_supporting_passage": "welcoming a new batch of 17 patients to receive specialised medical care under Operation Chivalrous Knight 3.",
+      "source_type": "State news agency report republished by established newspaper; article body verified",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T11:48:38-08:00",
+          "2026-12-08T11:49:59-08:00"
+        ],
+        "method": "Targeted medical evacuation search and full Gulf Today article.",
+        "novelty_scope": "All 35 preceding Dec 7–8 hourly heartbeats fetched and parsed; Dec 8 affected-system descriptions and Dec 7 IDs/titles screened. Earlier and production ledgers not independently screened.",
+        "novelty": "Same-day recall; article updated 15:04 without timezone, exact reception date and time not stated; distinct destination-level operational evidence not found in preceding heartbeat summaries.",
+        "limitations": "Direct WAM original and patient cohort linkage not independently verified. No inference of additional crossings or new bed capacity."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO explicitly checked first. OCHA situation reports index latest publication Dec 4 (report Dec 3); WHO global emergency page and Health Cluster accessible; WHO EMRO regional situation report page inaccessible, continuing prior degradation. Dec 3 WHO fuel warning does not confirm current exhaustion.",
+    "Exactly 12 additional targeted searches across casualties, military civilian impact, displacement, infrastructure, aid, food, water, crossings, medical evacuation, health/fuel/transport, detention/hostages and negotiations; direct Safa, WAFA and MSF pages checked. Several searches returned sparse or stale results.",
+    "All 35 preceding Dec 7–8 hourly heartbeats fetched and parsed; Dec 8 affected-system descriptions and Dec 7 IDs/titles screened. Earlier and production ledgers not independently screened.",
+    "Excluded the Al-Daraj wall-collapse reports and cumulative storm figures as duplicates, Dec 7 MSF water report as previously captured, insulin and Egyptian convoy reports as duplicates, and general UN hospital protection resolution (not Gaza-specific operational change). No new confirmed generator diesel delivery, hospital closure/restoration, detention/hostage or ceasefire policy change verified.",
+    "One current-window crossing follow-up and two same-day recall follow-ups retained with overlap caveats. No production, approval, publication or schedule changes. Completion timestamp is evidence cutoff immediately before persistence."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T004451-0800",
+  "scheduled_for": "2026-12-08T00:44:51-08:00",
+  "started_at": "2026-12-08T00:39:56-08:00",
+  "completed_at": "2026-12-08T08:41:26.244Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-07T23:47:56-08:00",
+    "end": "2026-12-08T08:41:26.244Z",
+    "basis": "Previous persisted evidence cutoff through current evidence cutoff; execution began slightly before nominal scheduled slot. Source-local dates and indexed freshness are not equivalent to Pacific observation time."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA updates https://www.ochaopt.org/updates accessible, latest situation report dated December 3 and published December 4. WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; WHO EMRO situation reports https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html inaccessible, continuing prior limitation. WHO Health Cluster December 3 fuel warning is old and projections are not proof of current outage.",
+    "Exactly 12 additional targeted searches in two batches of six covering casualties and military civilian impact, displacement and infrastructure, food/water, aid/crossings, healthcare/fuel/ambulance/evacuation, detention/hostages and negotiations; direct WAFA English and Safa homepages supplemented results. Search results sparse and often stale; no new qualifying dated operational change verified.",
+    "All 24 December 7 hourly heartbeat files fetched and parsed for duplicate screening in two batches; the first batch display was truncated by output limits, so some details were not independently visible in this execution. Prior summaries supplemented review. December 6 and earlier, historical and production ledgers not independently screened.",
+    "Excluded Reuters and Guardian December 7 storm aggregates, The National disaster designation, drainage restrictions and emergency response figures, previously captured Al-Daraj collapse and Sheikh Radwan strike, and old WHO fuel warning. December 8 WAFA weather warning is a forecast rather than newly documented harm; West Bank reports out of scope. No new verification of actual Hamad Hospital outpatient suspension, generator fuel delivery, service restoration, medical evacuation, crossing change or ceasefire development.",
+    "No additional material loss of coverage established relative to previous degraded runs. No production, approval, publication or schedule changes. Completion timestamp represents evidence cutoff immediately before persistence. Absence of findings is not evidence of absence."
+  ]
+}

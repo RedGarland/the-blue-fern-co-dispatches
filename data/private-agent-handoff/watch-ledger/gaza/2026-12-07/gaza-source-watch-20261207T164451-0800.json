@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T164451-0800",
+  "scheduled_for": "2026-12-07T16:44:51-08:00",
+  "started_at": "2026-12-07T16:46:01-08:00",
+  "completed_at": "2026-12-08T00:47:20.533Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T15:44:01.508-08:00",
+    "end": "2026-12-08T00:47:20.533Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-07/gaza-source-watch-20261207T154451-0800.json",
+    "basis": "Previous heartbeat completion to current evidence cutoff; older newly discovered reports considered only if material novelty established."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO explicitly checked first. OCHA homepage https://www.ochaopt.org/ accessible; most recent listed humanitarian situation report dated December 3, posted December 4. WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; WHO EMRO Palestine news page inaccessible. December 3 Health Cluster fuel projection is older baseline already recorded. Persistent degradation, no additional material source loss established.",
+    "12 additional targeted searches in two batches, covering civilian harm, military operations, displacement, storm damage, aid, water, food, crossings, fuel, hospital capacity, medical evacuation, detention/hostages and ceasefire, including Arabic. Returned results were sparse and included unrelated/older material. Direct source opens used to verify results.",
+    "Retrieved and screened all 16 preceding December 7 and all 24 December 6 hourly heartbeat files (40 total). December 5 and earlier, historical and production ledgers not independently screened.",
+    "UN Palestine https://palestine.un.org/en/327168-gaza-suspected-meningitis-cases-quadruple dated December 7 repeats WHO Friday December 4 briefing; December 6 07:44 heartbeat explicitly identifies meningitis as already documented. No new incidence interval or confirmed change established; excluded. The National December 7 storm report repeats disaster-zone designation, 649 sites without intervention and drainage restrictions, already captured. Reuters syndicated December 7 storm totals and Al Jazeera December 3 fuel crisis reporting also previously captured. No new verified fuel delivery to facilities, service restoration, medical evacuation, crossing policy or ceasefire change surfaced. Absence of a finding is not evidence that no event occurred.",
+    "No changes to production, publication, approvals or scheduling."
+  ]
+}

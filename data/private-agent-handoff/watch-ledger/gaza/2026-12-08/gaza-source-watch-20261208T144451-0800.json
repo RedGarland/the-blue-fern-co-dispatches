@@ -1,0 +1,81 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T144451-0800",
+  "scheduled_for": "2026-12-08T14:44:51-08:00",
+  "started_at": "2026-12-08T14:41:15-08:00",
+  "completed_at": "2026-12-08T14:42:50-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T13:45:07.034-08:00",
+    "end": "2026-12-08T14:42:50-08:00",
+    "basis": "Previous persisted evidence cutoff through current cutoff; bounded same-day recall of distinct evidence."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261208-un-abu-rashid-lagoon-generator-failure-and-flood-response",
+      "canonical_source_url": "https://u.aa.com.tr/en/middle-east/un-urges-israel-to-allow-in-supplies-as-flooding-worsens-gaza-crisis/4152347",
+      "title": "UN urges Israel to allow in supplies as flooding worsens Gaza crisis",
+      "publisher": "Anadolu",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": null,
+      "event_date": "2026-12-08",
+      "event_timestamp": null,
+      "location": "Abu Rashid stormwater lagoon, northern Gaza; flood-affected locations across Gaza",
+      "affected_population_system": "UN spokesperson Farhan Haq, citing humanitarian reporting, said the lagoon was approximately 30 cm below overflow level without a working generator for its pumps; partners were exploring temporary pumping. He also reported shelters at over 500 sites damaged or destroyed since Sunday, over 200 latrines damaged or destroyed, and partners reaching 61% of 488 locations needing debris removal and related work. These figures are distinct reported response/impact metrics, not additive to previous cumulative storm figures. Actual overflow or restored pumping not established.",
+      "exact_supporting_passage": "water levels are about 30 centimeters (1 foot) below the overflow point, with no functioning generator to power the pumps",
+      "source_type": "Established wire reporting quoting UN spokesperson at news briefing",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T14:41:15-08:00",
+          "2026-12-08T14:42:50-08:00"
+        ],
+        "novelty_scope": "38 preceding December 7–8 heartbeat files fetched and findings screened; historical and production ledgers not independently screened.",
+        "publication_timing": "Published and updated December 8; exact time unavailable. Same-day recall recovery, not established as first published after previous cutoff.",
+        "method": "Targeted UN humanitarian briefing search; Anadolu article full text retrieved on accessible publisher subdomain.",
+        "limitations": "Original UN briefing page inaccessible; exact publication time and independent corroboration unavailable. Prior generic pond warnings and Jabalia pump access obstruction are not treated as separate new failures."
+      }
+    },
+    {
+      "finding_id": "gaza-20261208-al-tayaran-vehicle-strike-batn-al-sameen-injuries",
+      "canonical_source_url": "https://u.aa.com.tr/en/middle-east/1-palestinian-killed-at-least-7-injured-in-israeli-attacks-across-gaza-despite-ceasefire/4152419",
+      "title": "1 Palestinian killed, at least 7 injured in Israeli attacks across Gaza despite ceasefire",
+      "publisher": "Anadolu",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": null,
+      "event_date": "2026-12-08",
+      "event_timestamp": null,
+      "location": "Central Gaza City near al-Tayaran junction; Batn al-Sameen, south of Khan Younis",
+      "affected_population_system": "Medical sources report four Palestinians wounded in a strike on a vehicle in central Gaza City and two wounded by gunfire south of Khan Younis, the latter attributed to a Nasser Hospital medical source. Civilian/combatant status not explicitly established. These locations and reports are not present in the preceding screened ledger; potential overlap with earlier hospital casualty counts or Khan Younis injury report remains unverified. Do not add to previous totals. Previously recorded Eye Hospital vicinity fatality and east Deir al-Balah injury excluded.",
+      "exact_supporting_passage": "four Palestinians were wounded when an Israeli drone struck a vehicle",
+      "source_type": "Established wire reporting citing medical sources",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T14:41:15-08:00",
+          "2026-12-08T14:42:50-08:00"
+        ],
+        "novelty_scope": "38 preceding December 7–8 heartbeat files fetched and findings screened; historical and production ledgers not independently screened.",
+        "publication_timing": "Published and updated December 8; exact time unavailable. Same-day recall recovery, not established as first published after previous cutoff.",
+        "method": "Followed related latest-news link from Anadolu UN briefing article; full text retrieved.",
+        "limitations": "No independent corroboration, identities or verified civilian status; not a confirmed additive casualty total."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA homepage latest situation report published Dec 4, dated Dec 3; WHO global emergency and Health Cluster pages accessible, WHO EMRO regional page inaccessible (continuing degradation). No current WHO facility-specific fuel update verified.",
+    "12 additional targeted searches completed, six broad English and six targeted English/Arabic queries spanning all specified miss classes. Followed a related publisher link without an additional search. Original UN briefing URL inaccessible; accessible Anadolu publisher mirror provided full text.",
+    "38 previous December 7–8 heartbeats fetched and findings screened; one retrieval batch hit tool call limit and remaining files were fetched separately. Earlier historical and production ledgers not independently screened.",
+    "Excluded repeated casualty aggregate, Rafah movements, insulin shortage, convoy dispatch, older WHO fuel projection (not actual exhaustion), retrospective MSF water reporting and repeated storm totals. No new confirmed hospital diesel deliveries, facility closures/restorations, medical evacuations, crossing policy, detention/hostage or ceasefire negotiation changes verified.",
+    "Completion timestamp denotes evidence cutoff immediately before persistence; scheduled slot is the established 14:44:51 run identifier even though execution began earlier. No production, approval, publication or scheduling changes."
+  ]
+}

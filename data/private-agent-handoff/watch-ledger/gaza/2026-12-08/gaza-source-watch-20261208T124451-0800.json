@@ -1,0 +1,55 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T124451-0800",
+  "scheduled_for": "2026-12-08T12:44:51-08:00",
+  "started_at": "2026-12-08T12:49:18-08:00",
+  "completed_at": "2026-12-08T12:50:32-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T11:49:59-08:00",
+    "end": "2026-12-08T12:50:32-08:00",
+    "basis": "Prior persisted evidence cutoff through current evidence cutoff; bounded same-day recall of distinct operational evidence permitted."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261208-unicef-al-amal-stormwater-pump-installation",
+      "canonical_source_url": "https://europeansting.com/2026/12/08/world-news-in-brief-heavy-rains-in-gaza-hunger-worsens-in-yemen-drone-attacks-in-sudan/",
+      "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+      "publisher": "UN News, republished by The European Sting",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Al Amal stormwater basin, southern Gaza Strip",
+      "affected_population_system": "UN News republication reports UNICEF said on Monday (Dec 7) its teams had installed a dewatering pump at Al Amal stormwater basin to help protect thousands of families. OCHA reported more than 550 flood-response interventions since rains began; this is cumulative and not additive to local emergency committee totals. The same report corroborates entry of Sheikh Radwan repair equipment already recorded, not a separate delivery or proof of repairs.",
+      "exact_supporting_passage": "its teams have installed a dewatering pump at the Al Amal stormwater basin in southern Gaza to help protect thousands of families from flooding.",
+      "source_type": "UN News attributed republication; article text accessible, original UN page inaccessible",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T12:49:18-08:00",
+          "2026-12-08T12:50:32-08:00"
+        ],
+        "method": "Targeted fresh humanitarian search, full republication read, original UN News link attempted.",
+        "novelty_scope": "36 preceding Dec 7–8 hourly heartbeats fetched and parsed; Dec 8 affected-system descriptions and Dec 7 IDs/titles and relevant descriptions screened. No Al Amal pump installation found.",
+        "novelty": "Dec 8 republication of Dec 7 UNICEF announcement, newly recovered; exact publication time and installation time unknown, so not established as occurring in this hour.",
+        "original_source_url": "https://news.un.org/en/story/2026/12/1168951",
+        "limitations": "Original UN News page inaccessible; UNICEF statement not independently retrieved. No evidence of full drainage restoration or confirmed number of protected households."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO explicitly checked first. OCHA homepage latest situation report published Dec 4 (report Dec 3). WHO global and Health Cluster search results accessible; regional EMRO situation report page inaccessible, continuing degradation. Dec 3 fuel projection does not establish actual Dec 8 exhaustion.",
+    "Exactly 12 additional targeted search queries executed, covering health/fuel/ambulances/evacuations, humanitarian aid, displacement, water/food, infrastructure, crossings, detention/hostages, ceasefire and civilian impact. Direct Safa and WAFA homepages and relevant articles reviewed. Results often stale or duplicate.",
+    "36 preceding Dec 7–8 hourly heartbeats fetched and parsed in batches; one batch exceeded tool-call limit after returning 18 Dec 7 results, remaining six fetched separately. Earlier historical and production ledgers not independently screened.",
+    "Excluded cumulative casualties and previously recorded strikes, storm deaths and shelter damage, Egyptian convoy, gas delivery, insulin shortage and MSF water assessment as duplicates or recycled. UNRWA mandate extension is broader institutional policy, no immediate Gaza-specific access or service change established. AIDA retrospective analysis excluded. No new confirmed generator fuel delivery, facility closure/restoration, medical evacuation, crossing, detention/hostage or ceasefire change verified.",
+    "One same-day recall follow-up retained; original UN News page inaccessible, republished article reviewed. No production, publication, approvals or schedule changes. Completion timestamp is evidence cutoff immediately before persistence."
+  ]
+}

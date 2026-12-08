@@ -1,0 +1,28 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T184451-0800",
+  "scheduled_for": "2026-12-07T18:44:51-08:00",
+  "started_at": "2026-12-07T18:42:04-08:00",
+  "completed_at": "2026-12-08T02:44:07.003Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-08T01:45:56.413Z",
+    "end": "2026-12-08T02:44:07.003Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-07/gaza-source-watch-20261207T174451-0800.json",
+    "basis": "Previous heartbeat completion to current evidence cutoff; older newly discovered material eligible only if novelty established. Execution began slightly before nominal scheduled slot."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO explicitly searched first; OCHA updates https://www.ochaopt.org/updates and WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible on direct verification. Latest OCHA report dated December 3, posted December 4. WHO Health Cluster December 3 fuel warning previously recorded. WHO EMRO news endpoint https://www.emro.who.int/opt/news/index.html inaccessible, consistent with prior regional access degradation.",
+    "Exactly 12 additional targeted search queries (six fast and six slow); covered civilian casualties, displacement, infrastructure, aid, food/water, health facilities, transport, fuel, evacuation, crossings, detainees/hostages and ceasefire. Direct source opens and one linked report review used for validation. Results sparse and often older.",
+    "All 42 prior December 6–7 heartbeat records retrieved and their findings screened. Initial bulk call exceeded tool limit; recovered with smaller batches. December 5 and earlier, historical and production ledgers not independently screened.",
+    "Sawa report https://palsawa.com/en/palestinian-news/2026/12/07/gaza-s-hamad-hospital-halts-outpatient-care-after-main-generator-fails confirms an announced December 8 outpatient suspension, not a newly verified completed closure; same development already recorded in December 7 06:44 heartbeat, so excluded. Sawa linked report https://palsawa.com/en/palestinian-news/2026/12/07/gaza-civil-defense-rappels-to-rescue-children-trapped-in-al-daour-tower describes older Saturday rescue following jammed door, with no injury or documented military/weather cause; associated Al-Shati partial collapse may duplicate 06:44 record and no new material impact established; excluded. WAFA casualty intake, wall collapse, storm impacts, Reuters displacement figures and MSF water insecurity repeated prior findings.",
+    "No newly verified operational changes in hospital fuel supplies, evacuation, healthcare service restoration, crossings or ceasefire identified. Absence of findings does not establish absence of developments. Persistent WHO regional access limitation, no additional material coverage degradation.",
+    "Production, publication, approvals and scheduling unchanged."
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T084451-0800",
+  "scheduled_for": "2026-12-08T08:44:51-08:00",
+  "started_at": "2026-12-08T08:48:29-08:00",
+  "completed_at": "2026-12-08T08:49:51-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T15:49:35.223Z",
+    "end": "2026-12-08T08:49:51-08:00",
+    "basis": "Previous persisted evidence cutoff through current evidence cutoff; same-day recall and article updates with unknown publication/update clock time explicitly labeled."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261208-eye-hospital-vicinity-fatality-followup",
+      "canonical_source_url": "https://safa.ps/post/425924/",
+      "title": "شهيد ومصابون بقصف إسرائيلي وإطلاق نار وقصف مدفعي بالقطاع",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": "2026-12-08T14:55:00+02:00",
+      "event_date": "2026-12-08",
+      "event_timestamp": null,
+      "location": "Al-Nasr neighborhood, western Gaza City, near Eye Hospital",
+      "affected_population_system": "Updated report names a 29-year-old man, Abd al-Latif Abu Qamar, as killed and reports others injured in an Israeli strike near Eye Hospital. Earlier watch recorded injuries only; this is a follow-up, not a separate strike or additive casualty count. No damage to hospital established.",
+      "exact_supporting_passage": "باستشهاد المواطن عبد اللطيف أبو قمر (29 عامًا) وإصابة آخرين، جراء قصف إسرائيلي في محيط مستشفى العيون بحي النصر غربي مدينة غزة.",
+      "source_type": "Local news agency correspondent report",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T15:49:35.223Z",
+          "2026-12-08T08:49:51-08:00"
+        ],
+        "method": "Direct Safa homepage marked article updated; article body compared with 05:44 heartbeat finding on same post 425924.",
+        "novelty_scope": "All 32 prior December 7–8 heartbeat records screened for titles, URLs and supporting passages; older and production ledgers not independently screened.",
+        "novelty": "Newly recovered named fatality in revised article, prior report only stated injuries including one critical; original displayed publication time predates window and exact update time unknown.",
+        "limitations": "No independent corroboration, civilian status independently established, or proof that deceased was the previously critically injured person; potential overlap with aggregate counts."
+      }
+    },
+    {
+      "finding_id": "gaza-20261208-insulin-shortage-diabetes-treatment-access",
+      "canonical_source_url": "https://www.middleeastmonitor.com/20261208-insulin-shortages-and-israeli-restrictions-endanger-lives-of-more-than-70000-diabetes-patients-in-gaza/",
+      "title": "Insulin shortages and Israeli restrictions endanger lives of more than 70,000 diabetes patients in Gaza",
+      "publisher": "Middle East Monitor",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; UNRWA clinics and hospital care",
+      "affected_population_system": "Article reports severe diabetes medication shortages, quoting a father via Quds Press whose six-year-old son could not get regular insulin from UNRWA clinics for five days and required twice-daily hospital trips. Gaza Government Media Office reportedly says 6,675 patients urgently need insulin pens. Not a verified count of patients with no access; no independent confirmation.",
+      "exact_supporting_passage": "had been unable to obtain his regular insulin supplies for five consecutive days after stocks at UNRWA clinics ran out.",
+      "source_type": "Secondary regional news reporting attributed interview and government office warning",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T15:49:35.223Z",
+          "2026-12-08T08:49:51-08:00"
+        ],
+        "method": "Targeted healthcare and insulin queries; full report read and attributed patient account extracted.",
+        "novelty_scope": "All 32 prior December 7–8 heartbeat records screened for titles, URLs and supporting passages; older and production ledgers not independently screened.",
+        "novelty": "Same-day recall of specific reported treatment-access interruption; article clock time and underlying event date unavailable.",
+        "limitations": "Original Quds Press interview and Government Media Office statement not retrieved; headline population estimate not independently confirmed and annual insulin figures internally inconsistent, excluded."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA latest situation report listed December 4; WHO global and December 3 Health Cluster fuel warning accessible; WHO EMRO endpoint inaccessible, continuing prior degradation.",
+    "12 additional targeted searches submitted in two batches of six. Direct article navigation and Safa homepage supplemented stale/sparse search results.",
+    "All 32 December 7–8 prior heartbeat records screened in two sets; initial request exceeded per-script tool call limit but remaining records retrieved separately. December 6 and earlier and production ledgers not screened.",
+    "Excluded WHO 950,000 flood-risk figure reissued December 8 because identical estimate was already published November 13; December 3 oxygen shutdown and December 4 staff transport halt are outside bounded recall. Excluded global UNSC medical-protection resolution adopted December 7 because not a Gaza-specific operational or ceasefire change. Repeated aid convoy, winter storm and casualty aggregates excluded.",
+    "No new verified actual hospital fuel receipt, confirmed facility closure/restoration, crossing policy, detention/hostage or ceasefire change. December 8 predicted fuel exhaustion not treated as observed fact.",
+    "No approval, publication, production or schedule changes. Evidence cutoff precedes persistence."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261207T174451-0800",
+  "scheduled_for": "2026-12-07T17:44:51-08:00",
+  "started_at": "2026-12-07T17:44:24-08:00",
+  "completed_at": "2026-12-08T01:45:56.413Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-07",
+    "start": "2026-12-07T16:47:20.533-08:00",
+    "end": "2026-12-08T01:45:56.413Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-07/gaza-source-watch-20261207T164451-0800.json",
+    "basis": "Prior heartbeat completion to current evidence cutoff; older newly discovered reports eligible only if material novelty established."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT updates https://www.ochaopt.org/updates and WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt explicitly checked first and accessible. OCHA latest listed report December 3, posted December 4. WHO EMRO situation reports https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html inaccessible; persistent rather than newly material degradation.",
+    "12 additional targeted searches in two batches, covering casualties, military operations, displacement, infrastructure, aid, food and water access, crossings, hospital fuel, ambulances, evacuation, detention/hostages and ceasefire, including Arabic and targeted UN/MSF searches. Returned results sparse for new developments.",
+    "All 17 preceding December 7 and 24 December 6 hourly heartbeat files screened using direct GitHub reads (41 total); initial bulk retrieval hit a call limit, recovered with separate December 6 batches and direct prior heartbeat read. December 5 and earlier, historical and production ledgers not independently screened.",
+    "MSF https://www.msf.org/gaza-water-systems-are-collapsing-under-israeli-restrictions-and-destruction dated December 7 repeats water access metrics captured in 15:44 heartbeat; November water trucking withdrawal plans were explicitly excluded as older in that heartbeat. WAFA December 7 reports of Sheikh Radwan strike, hospital casualty intake, child death in Jordan and Al-Daraj collapse previously captured. Reuters storm figures and The National drainage/response report previously screened. WAFA https://english.wafa.ps/Pages/Details/177658 reports a general UN Security Council medical protection resolution, but no verified Gaza-specific implementation or operational change established; excluded. No new confirmed facility fuel delivery, service restoration, medical evacuation, crossing change or ceasefire development surfaced. Absence of findings is not evidence of absence of events.",
+    "No changes to production, publication, approvals or scheduling."
+  ]
+}

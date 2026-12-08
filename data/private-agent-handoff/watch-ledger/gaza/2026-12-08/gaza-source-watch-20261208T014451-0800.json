@@ -1,0 +1,54 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T014451-0800",
+  "scheduled_for": "2026-12-08T01:44:51-08:00",
+  "started_at": "2026-12-08T01:43:46-08:00",
+  "completed_at": "2026-12-08T09:46:01.280Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T08:41:26.244Z",
+    "end": "2026-12-08T09:46:01.280Z",
+    "basis": "Previous persisted evidence cutoff to current evidence cutoff; bounded recall includes newly discovered nearby publications predating the previous cutoff, explicitly labeled."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261208-gmo-updated-winter-storm-cumulative-impact-rescue-gap",
+      "canonical_source_url": "https://safa.ps/post/425887/%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A-9-%D9%88%D9%81%D9%8A%D8%A7%D8%AA-%D9%88%D8%AA%D8%B6%D8%B1%D8%B1-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D9%86%D8%B5%D9%81-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%86%D8%A7%D8%B2%D8%AD-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9",
+      "title": "\"الإعلام الحكومي\": 9 وفيات وتضرر أكثر من نصف مليون نازح جراء المنخفضات الجوية",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": "2026-12-08T10:15:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Gaza Government Media Office cumulative winter-season statistical statement reports nine storm-related deaths recorded by the Ministry of Health, over 120,000 flooded or damaged tents, over 100,000 directly affected families, over 500,000 affected displaced people, over 1,600 affected shelter/displacement sites and about 70 building collapses (including partial collapses). Government crews reportedly received over 7,000 distress calls and could respond to only about 10%; over 650 affected sites reportedly inaccessible. These are attributed cumulative estimates, not additional deaths or newly displaced individuals.",
+      "exact_supporting_passage": "تجاوز عدد المتضررين من النازحين حاجز 500,000 مواطن، في حين تعرض أكثر من 1,600 مركز إيواء وموقع نزوح قسري للغرق أو الأضرار المباشرة",
+      "source_type": "Local news agency directly reporting a statistical statement received from Gaza Government Media Office; no independently retrieved primary statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T08:41:26.244Z",
+          "2026-12-08T09:46:01.280Z"
+        ],
+        "method": "Direct Safa homepage after 12 targeted searches, then full dated article retrieval; Arabic source read directly.",
+        "novelty_scope": "24 December 7 heartbeat files and December 8 00:44 heartbeat fetched and parsed; relevant earlier quantitative findings inspected in detail. December 6 and earlier, historical and production ledgers not independently screened.",
+        "novelty": "Newly discovered cumulative statistical release gives materially different scale from prior 103,600 tents/220,000 people, four storm deaths and 3,537 civil-defense calls. Different timeframes and agency definitions may apply; do not subtract or sum the estimates. The source appeared at 00:15 Pacific, about 26 minutes before prior evidence cutoff, and was not present in the prior heartbeat; this is a recall miss, not proof of an event during this hourly window.",
+        "limitations": "Single local agency reporting a governmental statement; precise underlying data collection periods, individual death dates, unique households and response definitions unverified. No independent confirmation of exact totals, no inference that crossings are universally closed."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA homepage https://www.ochaopt.org/ accessible; latest posted situation report December 4 covering December 3. WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; WHO EMRO homepage and emergency situation report endpoint inaccessible, continuing prior degradation. December 3 fuel warning and projected December 8 depletion do not establish actual outage.",
+    "Exactly 12 additional targeted web searches, two batches of six, covering civilian casualties/military impact, hospital/ambulance/fuel/medical evacuation, displacement and infrastructure, water/food, crossings/aid, negotiations/hostages/detention, UN and established reporting. Direct WAFA English, Safa, UNRWA and Anadolu pages supplemented searches. Search results generally sparse and stale.",
+    "All 24 December 7 heartbeat files and December 8 00:44 heartbeat retrieved and parsed; titles and source URLs screened and relevant quantitative findings inspected in full. December 6 and earlier, historical and production ledgers not independently screened.",
+    "Excluded prior Reuters flooding figures, MSF water figures, Sheikh Radwan strike, Al-Daraj collapse, Hamad Hospital planned outpatient suspension, WHO fuel projections, WAFA medical protection resolution and apparently recycled UNRWA mandate extension. Safa December 8 education ministry report confirms continuing school/tent damage but no distinct quantified change or new closure verified; excluded as insufficient novelty. WAFA journalists report predates cutoff and concerns monthly aggregate rather than verified new Gaza-specific incident. No new verified facility fuel delivery, service suspension/restoration, medical evacuation, crossing policy change or ceasefire development.",
+    "Completion timestamp is evidence cutoff immediately before persistence. No approval, publication, production or schedule changes."
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T074451-0800",
+  "scheduled_for": "2026-12-09T07:44:51-08:00",
+  "started_at": "2026-12-09T07:47:46-08:00",
+  "completed_at": "2026-12-09T15:49:02.909Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T14:47:05.841Z",
+    "end": "2026-12-09T15:49:02.909Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T064451-0800.json",
+    "basis": "Previous persisted evidence cutoff through current evidence cutoff; publication timestamps interpreted in Jerusalem local time."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261209-nuseirat-zawaida-drainage-pump-outages",
+      "canonical_source_url": "https://safa.ps/post/426071/%D8%A8%D9%84%D8%AF%D9%8A%D8%AA%D8%A7-%D8%A7%D9%84%D9%86%D8%B5%D9%8A%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D9%8A%D8%AF%D8%A9-%D8%AA%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D9%85%D8%B9-%D8%AC%D9%87%D8%A7%D8%AA-%D8%A3%D9%85%D9%85%D9%8A%D8%A9-%D9%88%D9%85%D8%AD%D9%84%D9%8A%D8%A9-%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A9-%D8%A8%D8%A4%D8%B1-%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D9%8A%D8%A7%D9%87-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1",
+      "title": "بلديتا النصيرات والزوايدة تبحثان مع جهات أممية ومحلية معالجة بؤر تجمع مياه الأمطار",
+      "publisher": "Safa (Palestinian Press Agency)",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": "2026-12-09T16:55:00+02:00",
+      "event_date": "2026-12-09",
+      "event_timestamp": null,
+      "location": "Nuseirat and Al-Zawaida, Middle Area, Gaza Strip",
+      "affected_population_system": "Nuseirat mayor Nabil al-Salhi reports several drainage pumps out of service and remaining pumps unable to handle all accumulated stormwater, compounded by high fuel consumption and unavailable oils. Al-Zawaida mayor Mohammed Ayyash reports its pump has insufficient capacity for inflows. Municipalities, an OCHA representative, Ministry of Local Government and Coastal Municipalities Water Utility discussed technical solutions and inspected affected flood hotspots on December 9. Specific local drainage capacity disruption; no confirmed repairs or new pump installations. Exact outage onset, number of pumps, affected population and current service throughput unknown.",
+      "exact_supporting_passage": "عددًا من المضخات خرج عن الخدمة، فيما تعاني المضخات العاملة من محدودية القدرة على استيعاب وتصريف كامل كميات المياه المتجمعة",
+      "source_type": "Local news agency reporting named mayors' statements and field inspection with humanitarian officials",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T14:47:05.841Z",
+          "2026-12-09T15:49:02.909Z"
+        ],
+        "method": "Direct Safa homepage navigation to dated full Arabic article; publication 06:55 Pacific within window.",
+        "novelty_scope": "55 preceding December 7–9 heartbeats screened by finding IDs and affected-system descriptions; earlier history and production ledger not screened.",
+        "novelty": "Specific Nuseirat and Al-Zawaida drainage pump outages and capacity constraint, distinct from earlier Al Amal, Abu Rashid, Sheikh Radwan and Jabalia basin reports.",
+        "limitations": "Original municipal and OCHA field visit statements not independently retrieved; exact onset unknown, no repair or restored service confirmed."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via direct endpoints and two official-source queries. OCHA latest situation report dated December 3, published December 4. WHO global resources available but stale; WHO EMRO reports endpoint inaccessible (continuing degradation). No PDF analyzed.",
+    "12 additional targeted queries submitted in two batches of six; supplemented with direct Safa, Sawa and WAFA navigation. Results sparse and predominantly duplicate or stale. Safa updated casualty article link inaccessible; no new casualty finding retained based on headline alone.",
+    "55 distinct preceding heartbeat files screened (24 December 7, 24 December 8, seven December 9). Earlier records and production corpus not independently screened.",
+    "Excluded already logged Reuters casualty and COGAT figures, earlier military injury reports, general flood warnings, December 8 report of Sheikh Radwan water level 5.1 m because temporal comparison to later municipal warning is unclear, generic Palestinian PM–UN coordination meeting with no documented operational change, and household battery shortage feature without a specific new service-capacity change. No new confirmed hospital fuel deliveries, facility closures/restorations, medical evacuation, crossing policy, detention/hostage or ceasefire change identified.",
+    "Completion timestamp is evidence cutoff immediately before persistence. Production, publication, approvals and schedule unchanged."
+  ]
+}

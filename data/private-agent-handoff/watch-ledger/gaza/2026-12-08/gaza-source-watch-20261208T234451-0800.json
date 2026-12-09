@@ -1,0 +1,110 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T234451-0800",
+  "scheduled_for": "2026-12-08T23:44:51-08:00",
+  "started_at": "2026-12-08T23:40:50-08:00",
+  "completed_at": "2026-12-09T07:42:30.362Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-09T06:47:46.131Z",
+    "end": "2026-12-09T07:42:30.362Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-08/gaza-source-watch-20261208T224451-0800.json",
+    "basis": "Prior persisted evidence cutoff through current cutoff, with bounded recent-publication recall and local source date conversion."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261209-mohammad-tubail-death-after-thalathini-strike",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/09/%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D8%B4%D8%A7%D8%A8-%D9%85%D8%AA%D8%A3%D8%AB%D8%B1%D8%A7-%D8%A8%D8%A5%D8%B5%D8%A7%D8%A8%D8%AA%D9%87-%D8%A8%D9%82%D8%B5%D9%81",
+      "title": "استشهاد شاب متأثراً بإصابته بقصف إسرائيلي على غزة",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": "2026-12-09T08:38:00+02:00",
+      "event_date": "2026-12-09",
+      "event_timestamp": null,
+      "location": "Gaza City, Al-Thalathini Street; Al-Shifa Medical Complex",
+      "affected_population_system": "Al-Shifa reportedly announced the death of a Palestinian injured in a December 8 strike. Local sources identify him as Muhammad Asaad Dheib Tubail, 37. Separate from the named Abu Qamar death in prior records; possible overlap with the prior central Gaza City vehicle-strike injury cohort remains unresolved. Civilian status not verified; no additive count asserted.",
+      "exact_supporting_passage": "أفاد مجمع الشفاء الطبي، صباح الأربعاء، باستشهاد فلسطيني متأثراً بجراح أصيب بها في قصف إسرائيلي على مدينة غزة أمس.",
+      "source_type": "Local news agency citing named hospital and local sources; separate local reporting corroborates identity",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T06:47:46.131Z",
+          "2026-12-09T07:42:30.362Z"
+        ],
+        "method": "Direct Safa and Sawa homepage navigation, full Arabic article bodies compared.",
+        "novelty_scope": "All 47 preceding December 7–8 heartbeat files retrieved and screened for matching finding titles, passages, and relevant details. Earlier historical and production ledgers not independently screened.",
+        "novelty": "Named fatal outcome absent from screened findings; Safa published at 07:46 Jerusalem and Sawa at 08:38 local, both shortly before previous cutoff but newly discovered. Source local December 9 is Pacific December 8.",
+        "corroborating_url": "https://safa.ps/post/425986/",
+        "limitations": "Hospital original statement not independently retrieved, reporting independence and injury cohort unknown; Sawa timezone inferred from locale, precise death time unknown."
+      }
+    },
+    {
+      "finding_id": "gaza-20261209-water-sanitation-monitor-contamination-and-damage",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/09/%D8%BA%D8%B2%D8%A9-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D8%B7-%D9%85%D9%8A%D8%A7%D9%87-%D8%A7%D9%84%D8%B4%D8%B1%D8%A8-%D8%A8%D8%A7%D9%84%D8%B5%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A",
+      "title": "كارثة بيئية وصحية في غزة: تلوث المياه يطرق كل خيمة والأوبئة تتفاقم",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": "2026-12-09T09:21:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip, displacement sites and water/sanitation infrastructure",
+      "affected_population_system": "Water and sanitation monitoring official Saeed al-Aklouk reports contamination extending to displaced households' water-storage vessels, food utensils and clothing. He reports destruction of six central wastewater treatment plants, about 700 km of sewer networks, 80% of water transmission/distribution networks and 68% of drinking-water wells. Cumulative damage estimates, not newly destroyed facilities; current exposure is an attributed report.",
+      "exact_supporting_passage": "بل امتد مباشرة إلى خيام النازحين وأدوات حفظ المياه والطعام والملابس",
+      "source_type": "Local news agency reporting attributed radio interview with named water and sanitation official",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T06:47:46.131Z",
+          "2026-12-09T07:42:30.362Z"
+        ],
+        "method": "Direct Sawa homepage and full original Arabic article, not AI summary.",
+        "novelty_scope": "All 47 preceding December 7–8 heartbeat files retrieved and screened for matching finding titles, passages, and relevant details. Earlier historical and production ledgers not independently screened.",
+        "novelty": "Specific current household contamination pathways and infrastructure damage metrics not captured in screened findings; publication approximately 23:21 Pacific, inside window assuming local timezone.",
+        "limitations": "Original interview, measurement methodology, damage reference date and independent verification not available; general water crisis previously documented. No newly confirmed disease outbreak or new destruction date."
+      }
+    },
+    {
+      "finding_id": "gaza-20261209-winter-committee-civil-defense-response-gap",
+      "canonical_source_url": "https://safa.ps/post/425988/",
+      "title": "غزة تحت حصار المياه.. مخيمات غارقة مع استمرار المنخفض الجوي",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": "2026-12-09T07:56:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; central governorate; Al-Mughraqa municipality",
+      "affected_population_system": "Winter Emergency Committee report through previous night describes 470 civil defense distress calls and 155 field response missions, 95 involving rescue or hazard removal. Only 94 loads of sand and crushed stone reached camps December 7–8, and Al-Mughraqa reportedly had no such interventions. Distinct response capacity measures, not additional flood-affected household counts.",
+      "exact_supporting_passage": "تلقت المديرية العامة للدفاع المدني 470 نداء استغاثة، نفذت على إثرها 155 مهمة استجابة ميدانية",
+      "source_type": "Local news agency citing named emergency committee technical report",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T06:47:46.131Z",
+          "2026-12-09T07:42:30.362Z"
+        ],
+        "method": "Direct Safa homepage and full dated article.",
+        "novelty_scope": "All 47 preceding December 7–8 heartbeat files retrieved and screened for matching finding titles, passages, and relevant details. Earlier historical and production ledgers not independently screened.",
+        "novelty": "Previously captured winter committee report focused on health-site damage and shelter supplies; these specific rescue and material-access measures are not recorded in the screened findings. Publication 21:56 Pacific precedes prior cutoff; bounded recall, not new incident.",
+        "limitations": "Primary committee report unavailable; reporting interval for distress calls not precisely stated, no one-to-one correspondence between calls and missions assumed. Material delivery figures are for December 7–8, not new deliveries during this hour."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO explicitly checked first: OCHA latest report December 3 published December 4; WHO global emergency page and Health Cluster December 3 statement accessible; WHO EMRO regional situation reports endpoint inaccessible, continuing previous degradation. Older fuel warning not proof of present outage. No PDF analyzed or relied upon.",
+    "12 additional targeted searches submitted in two batches of six, spanning healthcare/fuel/transport/evacuation, casualties/displacement, aid/food/water, crossings, detention/hostages and ceasefire; Arabic and English recent-date queries; direct Safa, Sawa and WAFA homepages and article navigation supplemented sparse and stale results.",
+    "47 preceding December 7–8 heartbeat files retrieved and screened in separate batches. Initial bulk read reached per-call limit after 16 records; remaining 31 fetched in two batches. Earlier historical and production ledgers not independently screened.",
+    "Excluded duplicate WAFA casualty aggregate, prior UN flood briefing metrics, December 8 Social Development Ministry shelter assessment and UNRWA mandate news previously noted as outside recall scope. No verified new hospital fuel deliveries, actual closure/restoration, evacuation, crossing policy, hostage/detention or ceasefire change. Proposed Gaza division not established as adopted policy. Three attributable follow-ups retained; no additive casualty or cumulative damage totals asserted.",
+    "Production, publication, approvals and scheduling unchanged. completed_at denotes evidence cutoff before persistence."
+  ]
+}

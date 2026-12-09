@@ -1,0 +1,57 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T114451-0800",
+  "scheduled_for": "2026-12-09T11:44:51-08:00",
+  "started_at": "2026-12-09T11:42:54-08:00",
+  "completed_at": "2026-12-09T11:44:32-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T10:46:03-08:00",
+    "end": "2026-12-09T11:44:32-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T104451-0800.json",
+    "basis": "Prior evidence cutoff to present evidence cutoff; retrospective discovery retained only for materially distinct operational verification."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261202-health-cluster-emergency-plan-capacity-reductions-verification",
+      "canonical_source_url": "https://healthcluster.who.int/docs/librariesprovider16/meeting-reports/opt-health-cluster-fuel-engineoil-031226.pdf?download=true",
+      "title": "Gaza: Without power, lifesaving care cannot continue",
+      "publisher": "Occupied Palestinian Territory Health Cluster (WHO-hosted)",
+      "source_date": "2026-12-03",
+      "publication_date": null,
+      "publication_timestamp": null,
+      "event_date": "2026-12-02",
+      "event_timestamp": null,
+      "location": "Gaza Strip, Ministry of Health facilities",
+      "affected_population_system": "The official December 3 Health Cluster briefing documents the Ministry of Health maximum emergency plan effective December 2: operating theatres and oxygen production reduced to 50%, scheduled surgery cancelled, theatre ventilation and sterilizers switched off, one imaging device per facility and shorter laboratory hours. This verifies specific measures of the emergency plan, not independently measured implementation at each facility or their current status on December 9. WHO-funded fuel for 40 facilities stopped December 2; that already-known background and conditional projections of fuel depletion are not separate findings.",
+      "exact_supporting_passage": "Operating theatres at 50%; scheduled surgery cancelled",
+      "source_type": "Primary humanitarian Health Cluster briefing, visually verified PDF (page 3)",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T10:46:03-08:00",
+          "2026-12-09T11:44:32-08:00"
+        ],
+        "method": "Targeted WHO/healthcare search; original WHO-hosted December 3 PDF opened and all three page images examined. Earlier fuel-exhaustion projection excluded; emergency-plan capacity measures separately verified.",
+        "corroborating_urls": [
+          "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
+        ],
+        "novelty_scope": "59 December 7–9 preceding heartbeat records screened; specific emergency plan measures not found as retained findings. Earlier ledger history and production not screened; may already be known to production.",
+        "limitations": "Retrospective December 2 plan, not a new event within this hour. Source date verified on document; exact publication date, facility-level compliance, actual service volumes and current status unverified."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO EMRO explicitly checked first. OCHA homepage latest report December 3 posted December 4; WHO EMRO situation report endpoint inaccessible (persistent degradation). WHO global emergency page and official Health Cluster briefing accessible.",
+    "12 additional targeted searches, covering humanitarian impacts, healthcare/fuel/evacuation, aid/crossings, negotiations/detention/hostages, local agencies and official sources, including Arabic. Direct opening and PDF page screenshots did not add search queries.",
+    "59 prior December 7–9 heartbeat records screened across batches (24 December 7, 24 December 8, 11 December 9). Earlier records and production ledgers not independently screened.",
+    "Excluded duplicate Jabalia and Khan Younis deaths, WHO 950,000 flood risk estimate, Al-Awda reception flooding, medical tent damage, civil-defense response metrics, COGAT shelter supplies and monthly storm deaths. QNN claim of 200 healthcare centers damaged excluded because prior reconciliation identifies latrines. No newly verified current fuel delivery/exhaustion, facility closure/restoration, medical evacuation, crossing change, hostage/detention or ceasefire change found.",
+    "One retrospective high-value verification follow-up retained, not a current-hour event. Completion timestamp is evidence cutoff immediately before persistence; nominal schedule is 11:44:51 and runtime began early. Production, publication, approvals and schedule unchanged."
+  ]
+}

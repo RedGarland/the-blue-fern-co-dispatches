@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T144451-0800",
+  "scheduled_for": "2026-12-09T14:44:51-08:00",
+  "started_at": "2026-12-09T14:41:21-08:00",
+  "completed_at": "2026-12-09T14:42:21-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T13:46:13-08:00",
+    "end": "2026-12-09T14:42:21-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T134451-0800.json",
+    "basis": "Prior evidence cutoff through current evidence cutoff; newly recovered older reports only if distinct and supported. Runtime began before nominal scheduled slot; actual observed timestamps retained."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via direct official pages. OCHA homepage latest situation report dated December 3, published December 4. WHO global page accessible; WHO EMRO situation reports endpoint inaccessible, continuing known degradation. No newer official Gaza healthcare situation report identified.",
+    "12 additional targeted searches submitted in two batches of six, covering casualties, displacement, hospital fuel, ambulance and evacuation, humanitarian aid, water, food, crossings, detention/hostages and ceasefire/negotiations. English and Arabic queries included ReliefWeb, UN, humanitarian agencies, WAFA, Sawa and Safa. Direct Sawa and Safa homepage and article navigation supplemented searches. Results predominantly repeated previously recorded material.",
+    "All 14 earlier December 9 heartbeats retrieved and screened; first 18 December 7 heartbeats additionally retrieved for targeted retrospective duplicate checks. Connector call limit prevented completing older screening; December 8 and production ledger not independently rescanned this run. No qualifying new candidate identified.",
+    "Excluded duplicate Reuters Jabalia casualties and COGAT cumulative winter supplies; repeated storm deaths and respiratory capacity reporting; previously logged Mawasi water main rupture; battery market feature previously excluded because no discrete service-capacity change; December 7 cemetery erosion feature explicitly considered in previous watches; Singapore reconstruction discussions without confirmed operational commitment; previously reported unconfirmed disarmament proposal; unrelated West Bank detention incident. No verified new hospital fuel deliveries, closures/restorations, medical evacuations, crossing changes, Gaza detention/hostage or ceasefire changes in retrieved material. This is not evidence none occurred.",
+    "Completion timestamp records evidence cutoff before persistence. No publication, approval, production or scheduling changes."
+  ]
+}

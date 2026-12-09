@@ -1,0 +1,106 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T154451-0800",
+  "scheduled_for": "2026-12-09T15:44:51-08:00",
+  "started_at": "2026-12-09T15:48:17-08:00",
+  "completed_at": "2026-12-09T15:49:23-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T14:42:21-08:00",
+    "end": "2026-12-09T15:49:23-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T144451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff; newly discovered distinct older events labeled with event dates."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261209-unicef-eleven-flood-pumps-sewage-removal",
+      "canonical_source_url": "https://www.un.org/sg/fr/node/401528",
+      "title": "Noon Briefing",
+      "publisher": "United Nations Secretary-General spokesperson / UN Secretariat",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; Az Zaytoon and As Saftawi, Gaza City",
+      "affected_population_system": "UN briefing excerpt reports UNICEF deployed 11 pumps in flood-risk areas; the two named Gaza City areas have combined reported removal of more than one million litres of sewage-contaminated water per hour. Deployment date, site-specific flow, operating duration and independent measurement unknown. Distinct reported operational response, not confirmation of municipal pump repair.",
+      "exact_supporting_passage": "deployed 11 pumps in flood risk areas",
+      "source_type": "Official UN briefing, search-index excerpt only",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T14:42:21-08:00",
+          "2026-12-09T15:49:23-08:00"
+        ],
+        "method": "Twelfth additional targeted search (UN noon briefing); direct French and English page access failed. Substantive English-language search excerpt attributed to UN Secretariat retrieved; no independent full transcript verification.",
+        "novelty_scope": "All 15 preceding December 9 heartbeats plus December 8 19:44–23:44 heartbeats screened for matching operational details; no match identified. Earlier historical and production ledgers not rescanned.",
+        "limitations": "Exact publication time unavailable; discovery is within observation window, not proof that publication or event occurred within it. UN reporting excerpt only, independently unverified; no additive totals."
+      }
+    },
+    {
+      "finding_id": "gaza-20261208-un-storm-response-55000-additional-meals",
+      "canonical_source_url": "https://www.un.org/sg/fr/node/401528",
+      "title": "Noon Briefing",
+      "publisher": "United Nations Secretary-General spokesperson / UN Secretariat",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": null,
+      "event_date": "2026-12-08",
+      "event_timestamp": null,
+      "location": "More than 60 rainstorm-affected sites across Gaza",
+      "affected_population_system": "UN briefing excerpt reports partners provided over 55,000 extra meals on December 8 at more than 60 storm-affected sites, in addition to routine cooked-meal distribution across over 1,000 locations. Meal count is not unique people or a daily total.",
+      "exact_supporting_passage": "delivered over 55,000 additional meals",
+      "source_type": "Official UN briefing, search-index excerpt only",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T14:42:21-08:00",
+          "2026-12-09T15:49:23-08:00"
+        ],
+        "method": "Twelfth additional targeted search (UN noon briefing); direct French and English page access failed. Substantive English-language search excerpt attributed to UN Secretariat retrieved; no independent full transcript verification.",
+        "novelty_scope": "All 15 preceding December 9 heartbeats plus December 8 19:44–23:44 heartbeats screened for matching operational details; no match identified. Earlier historical and production ledgers not rescanned.",
+        "limitations": "Exact publication time unavailable; discovery is within observation window, not proof that publication or event occurred within it. UN reporting excerpt only, independently unverified; no additive totals."
+      }
+    },
+    {
+      "finding_id": "gaza-20261208-un-joint-distribution-mechanism-household-support",
+      "canonical_source_url": "https://www.un.org/sg/fr/node/401528",
+      "title": "Noon Briefing",
+      "publisher": "United Nations Secretary-General spokesperson / UN Secretariat",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": null,
+      "event_date": "2026-12-08",
+      "event_timestamp": null,
+      "location": "Gaza Strip, individual sites unspecified",
+      "affected_population_system": "UN briefing excerpt reports Joint Distribution Mechanism teams assessed nearly 2,700 households on December 8 and supported 1,350. Nature of assistance and unique beneficiary counts beyond households are unspecified.",
+      "exact_supporting_passage": "provided support to 1,350 of them",
+      "source_type": "Official UN briefing, search-index excerpt only",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T14:42:21-08:00",
+          "2026-12-09T15:49:23-08:00"
+        ],
+        "method": "Twelfth additional targeted search (UN noon briefing); direct French and English page access failed. Substantive English-language search excerpt attributed to UN Secretariat retrieved; no independent full transcript verification.",
+        "novelty_scope": "All 15 preceding December 9 heartbeats plus December 8 19:44–23:44 heartbeats screened for matching operational details; no match identified. Earlier historical and production ledgers not rescanned.",
+        "limitations": "Exact publication time unavailable; discovery is within observation window, not proof that publication or event occurred within it. UN reporting excerpt only, independently unverified; no additive totals."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO explicitly checked first by targeted searches and direct pages. OCHA homepage latest situation report December 3, posted December 4; WHO global search surfaced previously logged December 3 Health Cluster report. WHO EMRO endpoint remains inaccessible.",
+    "12 additional targeted queries submitted in two batches of six, covering casualties, displacement, hospital fuel, ambulance/evacuation, aid/crossings, water/food, detention/hostages and ceasefire/negotiations, including Arabic and UN/ReliefWeb. Second batch returned only a substantive December 9 UN briefing excerpt and a news.un.org robots denial. Full UN briefing direct retrieval failed on three URLs. Findings are explicitly medium confidence excerpt-based, not full transcript verified.",
+    "All 15 earlier December 9 heartbeat files screened (including immediate predecessor); five late December 8 files screened. Earlier historical and production ledgers not rescanned. Prior Jabalia deaths, cumulative shelter deliveries, storm deaths and disaster declarations excluded as duplicate. No new confirmed actual hospital fuel delivery/exhaustion, hospital closure/restoration, medical evacuation, crossing change, detention/hostage or ceasefire change identified; this is not evidence none occurred.",
+    "UN excerpt also reports school resumption following a one-day pause; not retained as a separate finding under the high-value miss-class focus. Unspecified structure-collapse casualty not retained due to overlap uncertainty.",
+    "Completion timestamp is evidence cutoff immediately before persistence. No production, approvals, publication or scheduling changes."
+  ]
+}

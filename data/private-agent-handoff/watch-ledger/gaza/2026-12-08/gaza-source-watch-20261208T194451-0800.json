@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T194451-0800",
+  "scheduled_for": "2026-12-08T19:44:51-08:00",
+  "started_at": "2026-12-08T19:41:32-08:00",
+  "completed_at": "2026-12-08T19:43:21-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T18:46:04.893-08:00",
+    "end": "2026-12-08T19:43:21-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-08/gaza-source-watch-20261208T184451-0800.json",
+    "basis": "Prior persisted completion to current evidence cutoff; bounded same-day recall for distinct substantive details."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via targeted search and direct access. OCHA response update index latest report dated December 3, published December 4 (https://www.ochaopt.org/publications/humanitarian-response-update). WHO EMRO situation reports page inaccessible; WHO Health Cluster December 3 warning accessible, but projected December 8 fuel exhaustion does not establish an actual outage (https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue).",
+    "12 additional targeted searches submitted: six broad English/Arabic searches covering hospital fuel and transport, casualties, crossings/food/water, displacement and flooding, ceasefire/detention, and Arabic operational reporting; six narrower searches for hospitals/WAFA, UN humanitarian briefings, PRCS/UNICEF/UNRWA/WFP/evacuation, WAFA casualties, UN briefings, and December 9 Gaza reporting. UN News direct homepage inaccessible. Results were predominantly stale, sparse or duplicative, consistent with prior degraded runs.",
+    "43 preceding December 7–8 heartbeats directly retrieved and screened (24 December 7 and 19 December 8). December 8 Ministry of Health storm deaths, daily hospital intake and collapse injury; Al-Nasr fatality; PJS medical evacuation case; MSF water access; cumulative flood impacts; and UN Abu Rashid generator failure/latrine damage were previously documented. No additional casualty count inferred.",
+    "The UNRWA dismissal article was excluded as opinion referring to June 2026. WAFA search index surfaced a WHO flood-risk headline but direct index retrieval showed an older list; no full current article independently verified for that headline. No verified fresh event or distinct substantive follow-up retained. Earlier historical and production ledgers not independently screened.",
+    "No new confirmed hospital fuel deliveries, facility closures/restorations, medical evacuations, crossing policy changes, detention/hostage or ceasefire developments identified. Degradation reflects existing source access limitations, not additional material loss of coverage. Production, approvals, publication and scheduling unchanged. completed_at represents evidence cutoff before persistence."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T184451-0800",
+  "scheduled_for": "2026-12-08T18:44:51-08:00",
+  "started_at": "2026-12-08T18:44:15-08:00",
+  "completed_at": "2026-12-09T02:46:04.893Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T17:47:54-08:00",
+    "end": "2026-12-09T02:46:04.893Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-08/gaza-source-watch-20261208T174451-0800.json",
+    "basis": "Prior persisted completion to current evidence cutoff, plus bounded same-observation-day recall of distinct substantive details."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261207-al-daraj-wall-collapse-five-injured-followup",
+      "canonical_source_url": "https://www.timesofisrael.com/liveblog_entry/gaza-woman-reported-killed-as-heavy-rains-bring-down-wall/",
+      "title": "Gaza woman reported killed as heavy rains bring down wall",
+      "publisher": "The Times of Israel",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": null,
+      "event_date": "2026-12-07",
+      "event_timestamp": null,
+      "location": "Eastern Gaza City; Al-Daraj neighborhood per prior Safa and WAFA reporting",
+      "affected_population_system": "Displaced people sheltering in tents. Five injuries now specifically reported alongside the previously documented death of a woman; no new attack or collapse, and no additive casualty tally.",
+      "exact_supporting_passage": "A Gazan woman was killed and five were injured yesterday",
+      "source_type": "Established news outlet citing Palestinian media; linked Al Jazeera Arabic report attributes the count to medical sources.",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T17:47:54-08:00",
+          "2026-12-09T02:46:04.893Z"
+        ],
+        "method": "Targeted web search followed by full article review and direct screening of preceding heartbeat findings.",
+        "novelty_scope": "42 December 7–8 hourly heartbeat files directly screened; detailed records of the two prior wall-collapse findings checked and neither specified an injury count.",
+        "novelty": "Five injured is a newly recovered quantitative detail for the already recorded December 7 collapse. Published December 8 at 10:09 am as displayed, timezone not explicitly confirmed. Earlier same-day recall, not an event or publication confirmed within the latest hourly window.",
+        "corroborating_urls": [
+          "https://safa.ps/post/425837/",
+          "https://english.wafa.ps/Pages/Details/177653"
+        ],
+        "limitations": "Count reported via Palestinian media and not independently corroborated; no names or severity confirmed. Existing sources corroborate the incident, not the precise injury count. Do not add to cumulative storm casualties."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct homepage access and targeted searches. OCHA homepage latest situation report dated December 3, published December 4; WHO EMRO inaccessible. WHO Health Cluster resources accessible; December 3 warning of fuel exhaustion is not proof of a December 8 outage.",
+    "12 additional targeted searches submitted: hospital fuel and medical transport; casualties; humanitarian flood/displacement/water; crossings/aid/food/fuel; ceasefire/hostages/detention; hospital service suspensions; two Arabic searches; ReliefWeb; UN News; WAFA; and PRCS/ICRC/UNRWA/WFP. UN News blocked by robots.txt; available search results unusually sparse and predominantly stale or duplicate, consistent with recent degraded runs.",
+    "All 42 preceding December 7–8 hourly heartbeats directly retrieved and findings screened, 24 December 7 and 18 December 8. Earlier historical and production ledgers not independently screened.",
+    "The December 8 Times of Israel item concerns an already recorded December 7 wall collapse; only the exact injury count is retained as a same-day recall follow-up. No new distinct collapse or death claimed. AIDA analysis is retrospective and was previously excluded; December 6 Yeni Safak casualty article concerns December 5, excluded as out of window.",
+    "No new confirmed hospital fuel deliveries, facility closures/restorations, medical evacuations, crossing policy changes, detention/hostage or ceasefire developments identified. Production, approval, publication and scheduling unchanged. Completed_at is evidence cutoff before persistence."
+  ]
+}

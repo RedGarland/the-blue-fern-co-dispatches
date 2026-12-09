@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T224451-0800",
+  "scheduled_for": "2026-12-08T22:44:51-08:00",
+  "started_at": "2026-12-08T22:46:07-08:00",
+  "completed_at": "2026-12-09T06:47:46.131Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-09T05:51:58.429Z",
+    "end": "2026-12-09T06:47:46.131Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-08/gaza-source-watch-20261208T214451-0800.json",
+    "basis": "Previous persisted evidence cutoff through current cutoff, plus bounded same-day publication recall."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO queried first. OCHA homepage latest listed report published December 4 (https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026). WHO Health Cluster December 3 alert (https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue) remains older evidence; December 8 fuel exhaustion forecast not verified as actual outage. WHO EMRO emergency situation reports page inaccessible. No PDF analyzed or relied upon.",
+    "12 additional targeted searches submitted: healthcare/fuel/ambulance/evacuation, casualties/displacement, humanitarian assistance/water/floods, ceasefire/detention/crossings, three Arabic current-event searches, UN briefing, humanitarian agencies, established regional reporting, Safa and Sawa. Results predominantly stale, irrelevant or duplicative; direct source follow-through on Rafah, casualties and cooking gas.",
+    "46 prior December 7–8 heartbeats retrieved and parsed (24 December 7, 22 December 8). December 8 Rafah 25 patients and 35 companions plus 60 returnees, four cooking-gas truckloads for 7,381 intended recipients, winter committee shelter figures, WAFA casualty intake, Sawa strike reporting and weekly flood recap excluded as previously reported or unresolved overlap. Updated Sawa report of death after Al-Nasr neighborhood strike may overlap previously recorded Eye Hospital vicinity fatality; no additional death asserted. Opinion on Sheikh Radwan reservoir excluded. Earlier historical and production ledgers not independently screened.",
+    "No new traceable qualifying development identified; no actual hospital fuel replenishment or new closure/restoration, additional evacuation, crossing policy, detention or ceasefire change verified. WHO regional access limitation persists from prior checks; no additional material degradation established. Production, publication, approvals and scheduling unchanged. completed_at is evidence cutoff before persistence."
+  ]
+}

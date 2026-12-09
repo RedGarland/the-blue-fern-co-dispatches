@@ -1,0 +1,28 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T054451-0800",
+  "scheduled_for": "2026-12-09T05:44:51-08:00",
+  "started_at": "2026-12-09T05:44:59-08:00",
+  "completed_at": "2026-12-09T05:46:50-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T04:44:43.039-08:00",
+    "end": "2026-12-09T05:46:50-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T044451-0800.json",
+    "basis": "Previous persisted evidence cutoff through current evidence cutoff; bounded recall of earlier reporting separately considered."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first using direct pages and targeted domain queries. OCHA homepage latest situation report published Dec 4 (dated Dec 3); WHO global emergency page and search accessible; WHO EMRO regional reports inaccessible, continuing known degradation. No new primary health operational update found.",
+    "12 additional targeted queries submitted (6 English cross-topic; 6 Arabic/local and humanitarian news). Results sparse, mostly duplicate or stale. Direct reads of returned Quds article and previously recorded Anadolu report and attempted UN briefing URLs were not additional searches. UN briefing URLs inaccessible.",
+    "53 distinct December 7–9 previous heartbeats screened by finding ID/title and supporting details where necessary (24 December 7, 24 December 8, 5 December 9). Initial tool-call limit interrupted retrieval after 20 records; remaining 33 retrieved in smaller calls. Earlier dates and production ledgers not independently screened.",
+    "Quds News Dec 9 article https://qudsn.co/post?id=219326 attributes to UN spokesperson Farhan Haq a claim of more than 200 damaged health facilities. Established Anadolu reporting of the same Dec 8 briefing https://u.aa.com.tr/en/middle-east/un-urges-israel-to-allow-in-supplies-as-flooding-worsens-gaza-crisis/4152347 explicitly says more than 200 latrines, not health facilities. Both cite over 500 shelter sites and 61% response coverage. The earlier ledger gaza-source-watch-20261208T144451-0800 already preserves the latter metrics and latrine figure. Excluded the contradictory health-facility count as probable translation/category error pending original UN transcript; not a new confirmed development.",
+    "Excluded previously recorded bus service, convoy 329 dispatch (not hospital fuel delivery), storm toll and cumulative displacement/response metrics. No newly qualifying confirmed casualty incident, hospital fuel delivery, closure/restoration, medical evacuation, crossing policy change, detention/hostage or ceasefire development identified within available coverage. No additional material degradation beyond persistent source access limitations.",
+    "Completion timestamp denotes evidence cutoff immediately before persistence. No production, approvals, publication or scheduling changes."
+  ]
+}

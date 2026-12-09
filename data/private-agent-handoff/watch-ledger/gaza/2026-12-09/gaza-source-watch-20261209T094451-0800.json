@@ -1,0 +1,85 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T094451-0800",
+  "scheduled_for": "2026-12-09T09:44:51-08:00",
+  "started_at": "2026-12-09T09:40:41-08:00",
+  "completed_at": "2026-12-09T17:44:28.069Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T16:49:28.179Z",
+    "end": "2026-12-09T17:44:28.069Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T084451-0800.json",
+    "basis": "Prior persisted evidence cutoff through current evidence cutoff. Earlier reports excluded unless material new evidence about a previously recorded incident or distinct recovery."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261209-cooking-gas-four-truckloads-entry",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/09/%D8%BA%D8%B2%D8%A9-%D9%88%D8%B5%D9%88%D9%84-4-%D8%B4%D8%A7%D8%AD%D9%86%D8%A7%D8%AA-%D8%BA%D8%A7%D8%B2-%D9%88%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%B4%D9%81",
+      "title": "غزة: وصول 4 شاحنات غاز وإصدار الكشف السادس لفئة (8 كجم) - رابط",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": "2026-12-09T18:35:00+02:00",
+      "event_date": "2026-12-09",
+      "event_timestamp": null,
+      "location": "Gaza Strip, all governorates",
+      "affected_population_system": "Gaza Petroleum Authority reportedly announced entry of four cooking-gas trucks Wednesday, intended for 7,174 beneficiaries on the December 2 10 kg allocation list. Sawa also reports a separate 8 kg allocation list covering 62,764 families dated December 11; this is a planned list, not delivery. Distinct from December 7 and 8 shipments; actual distribution, total cargo mass and crossing unspecified. Not hospital generator fuel.",
+      "exact_supporting_passage": "أعلنت هيئة البترول في قطاع غزة، اليوم الأربعاء 9 ديسمبر/كانون الأول 2026، عن دخول حمولة 4 شاحنات محملة بغاز الطهي إلى القطاع",
+      "source_type": "Local news agency report of attributed authority statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T16:49:28.179Z",
+          "2026-12-09T17:44:28.069Z"
+        ],
+        "method": "Direct navigation from Sawa and Safa homepages to full reports; publication 08:35 Pacific preceded prior cutoff by approximately 14 minutes, newly recovered.",
+        "corroborating_urls": [
+          "https://safa.ps/post/426083/%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84-%D8%AF%D8%AE%D9%88%D9%84-4-%D8%B4%D8%A7%D8%AD%D9%86%D8%A7%D8%AA-%D8%BA%D8%A7%D8%B2-%D9%84%D8%BA%D8%B2%D8%A9"
+        ],
+        "novelty_scope": "57 prior December 7–9 heartbeat records screened; distinct date and beneficiary count; production and earlier history not screened.",
+        "limitations": "Underlying authority statement not separately retrieved; reports may share source."
+      }
+    },
+    {
+      "finding_id": "gaza-20261209-tubail-abu-qamar-military-affiliation-claim-followup",
+      "canonical_source_url": "https://palsawa.com/israeli-news/2026/12/09/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D9%8A%D9%8A%D9%86-%D9%81%D9%8A",
+      "title": "إسرائيل تعلن اغتيال قياديين في حماس بغارات جوية على غزة",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": "2026-12-09T19:16:00+02:00",
+      "event_date": "2026-12-08",
+      "event_timestamp": null,
+      "location": "Gaza City, Gaza Strip",
+      "affected_population_system": "Sawa attributes to a joint Israeli military and Shin Bet statement claims that Mohammed Tubail and Abd al-Latif Abu Qamar held Hamas military roles. Names appear to match prior recorded fatalities from December 8 strikes, including Eye Hospital vicinity and Al-Thalathini reporting. This is material casualty-classification evidence, not a new fatality, independent confirmation of affiliation, or proof of lawfulness. Identity match and civilian status remain unresolved; do not classify as confirmed civilian fatalities.",
+      "exact_supporting_passage": "الغارة الأولى أسفرت عن اغتيال محمد طبيل، ووصفه بأنه قيادي في جهاز الاستخبارات العسكرية التابع لحركة حماس",
+      "source_type": "Local news agency reporting attributed Israeli military and security agency statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T16:49:28.179Z",
+          "2026-12-09T17:44:28.069Z"
+        ],
+        "method": "Direct Sawa homepage navigation; publication 09:16 Pacific falls within evidence window.",
+        "corroborating_urls": [],
+        "novelty_scope": "57 preceding heartbeat records screened. Related finding IDs gaza-20261208-eye-hospital-vicinity-fatality-followup and gaza-20261209-mohammad-tubail-death-after-thalathini-strike; no additional fatality counted.",
+        "limitations": "Original joint statement not independently retrieved; military affiliation claims not independently verified. No new civilian impact documented in this report."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA homepage inaccessible but its December 3 report posted December 4 retrieved through search. WHO global page accessible; WHO EMRO situation-report page inaccessible (continuing degradation).",
+    "12 targeted search queries in two batches of six, including two priority-source queries; a direct ReliefWeb filtered URL was also attempted unsuccessfully (still below 12 additional searches after priority-source checks). Direct navigation to Sawa, Safa and UNRWA reports supplemented coverage. Results mostly duplicate or stale.",
+    "57 previous heartbeat files screened: 24 December 7, 24 December 8, nine December 9. Historical records before December 7 and production ledger not screened.",
+    "UNRWA report 240 indexed by Humara December 9 but official UNRWA listing and report date December 4: excluded as republished older material. UNICEF December 5 report search excerpt describes earlier Nasser emergency service suspension and nutrition service-point pauses; full page inaccessible and earlier production/history not screened, so excluded as new development. Current restoration status unknown.",
+    "Reuters Jabalia fatalities, storm deaths and tent supply numbers already recorded; no new confirmed hospital fuel delivery, facility closure/restoration, medical evacuation, crossing policy, detention/hostage or ceasefire change identified within this bounded search.",
+    "Completion timestamp is evidence cutoff immediately before persistence; invocation began before nominal scheduled slot. Production, publication, approvals and schedule unchanged."
+  ]
+}

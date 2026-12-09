@@ -1,0 +1,55 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T214451-0800",
+  "scheduled_for": "2026-12-08T21:44:51-08:00",
+  "started_at": "2026-12-08T21:49:37-08:00",
+  "completed_at": "2026-12-09T05:51:58.429Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-09T04:42:45.716Z",
+    "end": "2026-12-09T05:51:58.429Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-08/gaza-source-watch-20261208T204451-0800.json",
+    "basis": "Prior persisted completion through current evidence cutoff, with bounded same-day publication recall."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261208-naama-building-precautionary-evacuation",
+      "canonical_source_url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585352",
+      "title": "Egypt sends over 2,657 tonnes of aid to Gaza as winter storms kill nine",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Naama residential building, Al-Wahda Street, Al-Rimal, Gaza City",
+      "affected_population_system": "Egyptian Relief Committee reportedly evacuated families from a cracked seven-storey residential building at risk of collapse. Heavy machinery deployed December 6; safety work continued December 7, with Palestinian Civil Defence and Ministry of Public Works removing parts of the building. Exact evacuation date, number of people, destination and current habitability unknown.",
+      "exact_supporting_passage": "the Egyptian Relief Committee evacuated families from the seven-storey Naama residential building",
+      "source_type": "Established reporting citing Egyptian Relief Committee spokesman and Palestinian Civil Defence",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T04:42:45.716Z",
+          "2026-12-09T05:51:58.429Z"
+        ],
+        "method": "Full December 8 dated Ahram Online article retrieved; distinct evacuation detail within previously recorded convoy report.",
+        "novelty_scope": "All 45 preceding December 7–8 heartbeats parsed and findings screened; earlier historical and production ledgers not independently checked.",
+        "novelty": "Previously recorded convoy and storm totals excluded; named precautionary evacuation absent from screened records. Earlier event recalled from same-day publication, not asserted to have occurred in latest hour.",
+        "limitations": "No original committee statement or independent corroboration retrieved; evacuation date and affected household count unknown. No verified actual collapse or newly displaced total."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via targeted search. OCHA latest situation report published December 4; WHO Health Cluster December 3 fuel warning remains a forecast, not proof of actual December 8 hospital outage. WHO regional page inaccessible; UN News and UN briefing direct access also failed. No PDF relied upon.",
+    "Eleven additional targeted searches executed with returned responses (casualties, healthcare, flooding/food/water, crossings/detention/negotiations, Arabic current reports, MSF water, current reporting, UN briefing, UNRWA vote, local Arabic sources). An initial attempted six-query batch returned no tool response and did not yield executed search results; retried narrower batches. No further targeted searches. Results predominantly stale or duplicative.",
+    "45 previous December 7–8 heartbeat records screened (24 December 7 and 21 December 8). WAFA journalist death and medical travel needs, WHO flood exposure, MSF water conditions, earlier flooding and strikes excluded as duplicates. December 7 MSF report republished December 8, not treated as a fresh development. UNRWA resolution reaffirmed existing mandate through June 2029, not a new extension or demonstrated operational change.",
+    "Anadolu December 9 report describes the same shelter material quantities as needs that Safa December 8 attributed to distributions; discrepancy requires original committee report reconciliation, not an additional distribution claim. Original Safa page and Anadolu full page inaccessible on direct retrieval. No prior record changed.",
+    "No new confirmed hospital fuel delivery, actual closure/restoration, medical evacuation, crossing policy, detention or ceasefire change identified. Historical records before December 7 and production ledgers not independently screened. completed_at is evidence cutoff before persistence. Production, publication, approvals and schedule unchanged."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T124451-0800",
+  "scheduled_for": "2026-12-09T12:44:51-08:00",
+  "started_at": "2026-12-09T12:45:37-08:00",
+  "completed_at": "2026-12-09T12:46:09-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T11:44:32-08:00",
+    "end": "2026-12-09T12:46:09-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T114451-0800.json",
+    "basis": "Prior heartbeat evidence cutoff through current evidence cutoff; retrospective material only if distinct and supported."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA homepage and publication index still list December 3 report posted December 4; WHO EMRO situation reports endpoint remains inaccessible. WHO global search returned previously recorded December 3 Health Cluster briefing and unrelated/stale material.",
+    "12 additional targeted searches submitted, covering hospital fuel/ambulance/evacuation, aid/water/shelter, casualties/displacement, crossings, ceasefire/hostages/detention, UN and humanitarian agencies, including Arabic searches. Aggregate response was unusually sparse, with chiefly the existing OCHA report and QNN December 9 storm coverage; no fresh independently traceable qualifying change was returned. Coverage is not exhaustive.",
+    "Read immediate prior heartbeat from ops/watch-ledger and compared returned items against prior watch summaries in conversation. Full older ledger and production ledger not rescanned; no positive candidate warranted broader duplicate checks. Rejected QNN storm report as previously covered, including its previously identified disputed healthcare-facility count; no duplicate finding recorded. Older OCHA data not treated as current-hour events.",
+    "No newly verified hospital fuel deliveries, actual fuel exhaustion, facility closures/restorations, medical evacuations, crossing changes, detention/hostage or ceasefire changes identified in returned material. This is not evidence that none occurred.",
+    "Completion timestamp is the observed evidence cutoff immediately before persistence. Production, publication, approvals and schedule unchanged."
+  ]
+}

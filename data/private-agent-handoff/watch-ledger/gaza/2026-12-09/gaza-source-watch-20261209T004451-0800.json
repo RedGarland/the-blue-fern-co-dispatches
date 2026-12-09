@@ -1,0 +1,82 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T004451-0800",
+  "scheduled_for": "2026-12-09T00:44:51-08:00",
+  "started_at": "2026-12-09T00:48:52-08:00",
+  "completed_at": "2026-12-09T08:51:05.294Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T07:42:30.362Z",
+    "end": "2026-12-09T08:51:05.294Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-08/gaza-source-watch-20261208T234451-0800.json",
+    "basis": "Prior persisted evidence cutoff to current evidence cutoff; publication times interpreted as Gaza local time."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261209-moh-24h-hospital-casualty-intake",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/09/%D8%B5%D8%AD%D8%A9-%D8%BA%D8%B2%D8%A9-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%86-%D9%8815-%D9%85%D8%B5%D8%A7%D8%A8%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-24",
+      "title": "صحة غزة: شهيدان و15 مصاباً خلال 24 ساعة مع تحديث الحصيلة الإجمالية",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": "2026-12-09T10:32:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip hospitals",
+      "affected_population_system": "Gaza Ministry of Health reportedly recorded two fatalities and 15 injured people arriving at hospitals in preceding 24 hours in its daily statistical report. Also reports one death from a building collapse; overlap with previously recorded storm fatalities or other cases unknown. Aggregate update, not a distinct new incident; do not add to previously reported casualties. Civilian status not independently established.",
+      "exact_supporting_passage": "وصول شهيدين و15 مصاباً إلى مستشفيات القطاع خلال الساعات الـ24 الماضية",
+      "source_type": "Local news agency citing Gaza Ministry of Health daily report",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T07:42:30.362Z",
+          "2026-12-09T08:51:05.294Z"
+        ],
+        "method": "Direct Sawa homepage navigation and dated Arabic article body; excluded AI-generated summaries.",
+        "novelty_scope": "48 preceding December 7–8 heartbeats screened for matching finding IDs and relevant details; earlier history and production ledgers not independently screened.",
+        "novelty": "New December 9 reporting interval; December 8 ledger reported a different daily aggregate (two fatalities and nine injured). Published 00:32 Pacific assuming Gaza time.",
+        "limitations": "Original ministry bulletin not independently retrieved. Timing of individual casualties and overlap unknown; no additive count."
+      }
+    },
+    {
+      "finding_id": "gaza-20261209-sheikh-radwan-pond-municipal-water-level-update",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/09/%D8%A8%D9%84%D8%AF%D9%8A%D8%A9-%D8%BA%D8%B2%D8%A9-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%A8%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B1%D8%B6%D9%88%D8%A7%D9%86",
+      "title": "بلدية غزة تحذر: بركة الشيخ رضوان على وشك الفيضان وآلاف المباني مهددة بالانهيار",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": "2026-12-09T10:13:00+02:00",
+      "event_date": "2026-12-09",
+      "event_timestamp": null,
+      "location": "Sheikh Radwan stormwater pond, Gaza City",
+      "affected_population_system": "Municipal spokesperson Hosni Muhanna reports water level exceeded four metres and is less than one metre below the threshold for declaring maximum emergency. Sewage-mixed rainwater threatens nearby shelter sites and tens of thousands of displaced people. Current quantified warning after prior reports of equipment entry; neither actual overflow nor repair/restored drainage confirmed.",
+      "exact_supporting_passage": "منسوب المياه فيها تجاوز 4 أمتار ولم يعد يفصلها عن إعلان حالة الطوارئ القصوى سوى أقل من متر واحد",
+      "source_type": "Local news agency reporting attributed radio interview with municipal spokesperson",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T07:42:30.362Z",
+          "2026-12-09T08:51:05.294Z"
+        ],
+        "method": "Direct Sawa homepage navigation and dated Arabic article body; excluded AI-generated summaries.",
+        "novelty_scope": "48 preceding December 7–8 heartbeats screened for matching finding IDs and relevant details; earlier history and production ledgers not independently screened.",
+        "novelty": "Specific measured water level and emergency threshold not present in screened December 7–8 findings. Earlier generic overflow warnings and equipment entry excluded as duplicates. Published 00:13 Pacific assuming Gaza time.",
+        "limitations": "Original radio interview and gauge data not independently retrieved; emergency threshold is not necessarily physical overflow level."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first; OCHA latest report December 3, published December 4. WHO EMRO regional reports endpoint inaccessible; global WHO search returned stale material. WHO statements in December 4 UN transcript were available but not new.",
+    "12 additional targeted search queries submitted in two batches of six. Supplemented by direct Safa, Sawa, WAFA Arabic homepage and article navigation; WAFA English homepage inaccessible. Search results largely stale. No PDF analyzed.",
+    "48 preceding December 7–8 heartbeat files retrieved and screened in batches; December 7 screening used IDs and candidate-specific text, December 8 included affected-system details. Earlier history and production ledgers not independently screened.",
+    "Excluded previously captured medical relief fuel disruption, general flooding warnings, and Bank of Palestine tower feature (historical damage and removal agreement; no verified new operational event). Excluded strike alerts without documented civilian impact and speculative governance plans. No new verified hospital fuel delivery, closure/restoration, medical evacuation, crossing policy, detention/hostage or ceasefire change.",
+    "Production, publication, approvals and schedule unchanged. completed_at is evidence cutoff before persistence."
+  ]
+}

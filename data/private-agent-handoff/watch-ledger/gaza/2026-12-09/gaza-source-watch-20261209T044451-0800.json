@@ -1,0 +1,82 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T044451-0800",
+  "scheduled_for": "2026-12-09T04:44:51-08:00",
+  "started_at": "2026-12-09T04:42:15-08:00",
+  "completed_at": "2026-12-09T12:44:43.039Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T03:47:21-08:00",
+    "end": "2026-12-09T12:44:43.039Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T034451-0800.json",
+    "basis": "Previous persisted evidence cutoff through current cutoff; earlier reporting recovered in bounded recall separately labeled."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261209-civil-defense-displacement-address-dispatch-adaptation",
+      "canonical_source_url": "https://palsawa.com/exclusive/2026/12/09/%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AD%D8%A7%D8%AC%D8%A9-%D9%88%D8%A7%D9%84%D8%AD%D9%86%D9%8A%D9%86-%D9%86%D8%A7%D8%B2%D8%AD%D9%88%D9%86-%D9%8A%D8%B9%D9%8A%D8%AF%D9%88%D9%86",
+      "title": "بين الحاجة والحنين.. نازحون يعيدون تشكيل جغرافيا غزة!",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": "2026-12-09T13:31:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; Gaza City Civil Defense operations room",
+      "affected_population_system": "Civil Defense worker Raed al-Dahshan reports that destroyed landmarks impede emergency response, particularly at night, and that the operations room has adopted informal names used for displacement camps to assist callers in identifying locations. Ambulance officer Khaled Abu Saada describes reliance on callers' phone flashlights to locate patients. Newly reported operational adaptation and access barrier; no quantified improvement or start date established.",
+      "exact_supporting_passage": "اعتمدت غرفة العمليات هذه التسميات الجديدة تسهيلاً على المواطنين لوصف المنطقة كما يجب",
+      "source_type": "Local news agency original reporting with named emergency responder interviews",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T03:47:21-08:00",
+          "2026-12-09T12:44:43.039Z"
+        ],
+        "method": "Direct Sawa homepage navigation and full Arabic article body; named interviewees, not AI summary.",
+        "novelty_scope": "52 distinct December 7–9 preceding heartbeat records screened by finding ID/title and selected affected-system details; earlier records and production not independently screened.",
+        "novelty": "Published 03:31 Pacific assuming Gaza local time, about 16 minutes before prior cutoff; previously unrecorded operational detail, not a newly dated implementation.",
+        "limitations": "No official dispatch protocol or response-time data retrieved; implementation date unknown."
+      }
+    },
+    {
+      "finding_id": "gaza-20261209-health-information-centre-respiratory-ward-pressure",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/09/%D8%BA%D8%B2%D8%A9-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D9%85%D9%86-%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7",
+      "title": "غزة: تحذيرات من تفاقم أعداد الضحايا والمصابين مع استمرار المنخفضات الجوية",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": "2026-12-09T09:49:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip hospitals",
+      "affected_population_system": "Zaher al-Wahidi, director of Gaza's Health Information Center, reportedly described unprecedented pressure on pediatric and internal medicine departments from patients with acute respiratory illnesses during winter storms. This is an attributed current capacity warning, not evidence that a hospital ward has closed or an independently measured utilization change. Previously recorded storm deaths excluded; source age breakdown conflicts with earlier report.",
+      "exact_supporting_passage": "تشهد فيه أقسام الأطفال والباطنة في المستشفيات ضغطاً غير مسبوق للمصابين بالأمراض التنفسية الحادة",
+      "source_type": "Local news agency reporting named health official's radio remarks",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T03:47:21-08:00",
+          "2026-12-09T12:44:43.039Z"
+        ],
+        "method": "Direct Sawa homepage navigation and full Arabic article body; named interviewees, not AI summary.",
+        "novelty_scope": "52 distinct December 7–9 preceding heartbeat records screened by finding ID/title and selected affected-system details; earlier records and production not independently screened.",
+        "novelty": "Recovered from earlier December 9 Gaza-local reporting (December 8 23:49 Pacific); newly recovered specific departmental pressure statement, not a new hourly event.",
+        "limitations": "No occupancy, admissions series or named facilities supplied. Original radio interview unavailable. Conflicting child/older adult breakdown of previously documented cold deaths excluded; other uncorroborated aid and malnutrition figures not retained."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA most recent retrieved report dated December 3, published December 4; WHO global sources available but stale; WHO EMRO reports endpoint inaccessible.",
+    "Exactly 12 additional targeted search queries in two batches of six. Direct Safa and Sawa article navigation supplemented results. WAFA English homepage and UN News linked story inaccessible; older WAFA article returned via search.",
+    "52 preceding December 7–9 heartbeat records retrieved across batches; initial per-script tool-call cap interrupted first retrieval after 20, remaining 32 recovered in separate scripts. Candidate-specific older details checked. Earlier than December 7 and production ledgers not screened.",
+    "Excluded duplicates of 56,705 household assessment, 13 storm deaths, Jabalia camp attack, earlier deaths from wounds, MSF water trucking and general winter warnings. UNRWA vote previously noted as older out-of-window material; excluded. No new verified hospital fuel delivery, closure/restoration, medical evacuation, crossing policy, detention/hostage or ceasefire change. Both retained findings are earlier reporting recall, not verified new events in hourly window.",
+    "completed_at is evidence cutoff before persistence; production, publication, approvals and schedule unchanged."
+  ]
+}

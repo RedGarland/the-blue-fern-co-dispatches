@@ -1,0 +1,82 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T024451-0800",
+  "scheduled_for": "2026-12-09T02:44:51-08:00",
+  "started_at": "2026-12-09T02:43:41-08:00",
+  "completed_at": "2026-12-09T10:45:24.110Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T09:45:12.929Z",
+    "end": "2026-12-09T10:45:24.110Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T014451-0800.json",
+    "basis": "Prior persisted evidence cutoff to current cutoff; earlier-event recall labeled separately."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261209-winter-committee-all-camps-disaster-mobile-shelter-need",
+      "canonical_source_url": "https://safa.ps/post/426039/",
+      "title": "لجنة الطوارئ: جميع مخيمات النزوح بغزة منكوبة ونطالب بإدخال 100 ألف وحدة سكنية متنقلة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": "2026-12-09T12:20:00+02:00",
+      "event_date": "2026-12-09",
+      "event_timestamp": null,
+      "location": "Gaza Strip, displacement camps and shelters",
+      "affected_population_system": "Winter Emergency Committee spokesperson Hassan al-Najjar describes all forced-displacement camps as disaster-stricken and requests at least 100,000 mobile housing units; warns of risks to over 1.5 million people in camps and shelters. Updated scope and quantified mobile shelter request, not independently verified damage to every camp, newly displaced count, or confirmed supply commitment.",
+      "exact_supporting_passage": "إدخال ما لا يقل عن 100 ألف وحدة سكنية متنقلة",
+      "source_type": "Local news agency quoting named emergency committee spokesperson",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T09:45:12.929Z",
+          "2026-12-09T10:45:24.110Z"
+        ],
+        "method": "Direct Safa and Sawa homepage navigation; dated Arabic article bodies compared.",
+        "novelty_scope": "50 prior heartbeats for December 7–9 screened for candidate-specific details; earlier records and production corpus not screened.",
+        "novelty": "Specific mobile housing request and all-camp characterization not found in screened records. Safa timestamp 02:20 Pacific, within observation interval.",
+        "corroboration_url": "https://palsawa.com/local/2026/12/09/%D8%BA%D8%B2%D8%A9-%D8%AC%D9%85%D9%8A%D8%B9-%D9%85%D8%AE%D9%8A%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%B2%D9%88%D8%AD-%D9%85%D9%86%D9%83%D9%88%D8%A8%D8%A9",
+        "limitations": "Both outlets attribute to same committee; original statement not independently retrieved; no independent field validation."
+      }
+    },
+    {
+      "finding_id": "gaza-20261208-egyptian-relief-free-emergency-bus-service",
+      "canonical_source_url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585464",
+      "title": "Egyptian relief committee runs free buses across Gaza as winter storm death toll reaches 13",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": null,
+      "event_date": "2026-12-08",
+      "event_timestamp": null,
+      "location": "Gaza Strip; Gaza City, northern Gaza, Nuseirat, Deir El-Balah, Khan Younis, Rafah",
+      "affected_population_system": "Egyptian Relief Committee reportedly began a free bidirectional emergency bus service on Tuesday December 8 during winter storm, including stops serving Nasser Hospital and a UN agency clinic in Nuseirat. Reported civilian transport access measure; passenger counts and operating reliability unknown. Not an ambulance service or medical evacuation.",
+      "exact_supporting_passage": "The Egyptian Relief Committee in the Gaza Strip began running free buses on Tuesday to help residents travel during the winter storm",
+      "source_type": "Established regional reporting attributing service to Egyptian Relief Committee",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T09:45:12.929Z",
+          "2026-12-09T10:45:24.110Z"
+        ],
+        "method": "Targeted recent English search followed by dated full Ahram article.",
+        "novelty_scope": "50 preceding December 7–9 heartbeats screened for candidate-specific details.",
+        "novelty": "Reported December 8 commencement newly recovered; publication day December 9 but exact time unavailable. No claim that operation began in current hourly interval.",
+        "limitations": "Original committee announcement and independent corroboration not retrieved; precise publication time and actual ridership unknown."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA latest report dated December 3, posted December 4. Global WHO page available but no fresh update; WHO EMRO regional report endpoint inaccessible, continuing prior degradation. December 3 Health Cluster warning not treated as confirmation of actual fuel exhaustion; no PDF relied upon.",
+    "12 additional targeted searches submitted across English and Arabic in three batches of four; later batches returned sparse or no separately surfaced search results. Direct Safa, Sawa and Ahram article navigation supplemented search coverage. Classes included casualty/displacement, aid/water/food, transport/health/fuel, crossings/detention/ceasefire.",
+    "50 prior heartbeat files screened: 24 December 7, 24 December 8 and two December 9. Earlier history and production ledgers not independently screened. Previously reported 120,000 tents, 13 storm deaths, Naama evacuation, convoy 329, clinic fuel impacts and daily casualty aggregates excluded as duplicates. Sawa health interview has conflicting age breakdown compared with earlier ministry report, not retained as new casualty data. Other military reporting lacked verified new civilian impact.",
+    "No new confirmed hospital fuel delivery, closure/restoration, medical evacuation, crossing policy, detention/hostage or ceasefire change. No approvals, publication, production or schedule changes. completed_at is evidence cutoff before persistence."
+  ]
+}

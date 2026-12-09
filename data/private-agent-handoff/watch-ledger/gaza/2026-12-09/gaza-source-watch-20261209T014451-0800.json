@@ -1,0 +1,82 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T014451-0800",
+  "scheduled_for": "2026-12-09T01:44:51-08:00",
+  "started_at": "2026-12-09T01:42:24-08:00",
+  "completed_at": "2026-12-09T09:45:12.929Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T08:51:05.294Z",
+    "end": "2026-12-09T09:45:12.929Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T004451-0800.json",
+    "basis": "Previous persisted evidence cutoff to current evidence cutoff, with explicitly labeled earlier-publication supplementary recall."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261207-msf-water-trucking-withdrawal-coverage-gap",
+      "canonical_source_url": "https://www.msf.org/gaza-water-systems-are-collapsing-under-israeli-restrictions-and-destruction",
+      "title": "Gaza’s water systems are collapsing under Israeli restrictions and destruction",
+      "publisher": "Médecins Sans Frontières",
+      "source_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "MSF reports that 15 humanitarian organizations announced plans in November to withdraw from water trucking, potentially affecting 698 distribution sites. Replacement coverage identified for approximately 85% of sites, leaving over 100 without replacement support; further withdrawals anticipated by end of December. Planned withdrawals and identified replacement coverage are not confirmed actual closures or operational handovers.",
+      "exact_supporting_passage": "more than 100 remain without replacement support, with further withdrawals anticipated by the end of December.",
+      "source_type": "Primary humanitarian organization press release",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T08:51:05.294Z",
+          "2026-12-09T09:45:12.929Z"
+        ],
+        "novelty_scope": "49 preceding heartbeat files dated December 7–9 screened for candidate IDs and relevant details; earlier dates and production ledger not independently screened.",
+        "method": "Direct MSF Palestine country page to December 7 press release after Sawa secondary report; article body checked.",
+        "novelty": "Newly recovered specific service continuity gap from older December 7 source, distinct from previously recorded MSF water consumption and trucking dependence metrics.",
+        "limitations": "Not a new December 9 event. Actual service cessation and identities of affected sites not verified."
+      }
+    },
+    {
+      "finding_id": "gaza-20261209-abdel-khaleq-al-farra-death-following-treatment",
+      "canonical_source_url": "https://safa.ps/post/425986/%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%86-%D9%85%D8%AA%D8%A3%D8%AB%D8%B1%D8%A7%D9%86-%D8%A8%D8%AC%D8%B1%D9%88%D8%AD%D9%87%D9%85%D8%A7-%D9%88%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D9%88%D9%82%D8%B5%D9%81-%D9%85%D8%AF%D9%81%D8%B9%D9%8A-%D8%A8%D8%BA%D8%B2%D8%A9",
+      "title": "شهيدان متأثران بجروحهما وإطلاق نار وقصف مدفعي بغزة",
+      "publisher": "Safa Palestinian Press Agency",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": "2026-12-09T07:46:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza (original injury); treatment location outside Gaza, country unknown, according to secondary reporting",
+      "affected_population_system": "Safa correspondent reports death of Abdel-Khaleq Mohammed al-Farra from injuries sustained in an Israeli strike early in the war. Palestinian Refugees Portal attributes death during treatment outside Gaza to family sources. Reports disagree on additional name elements; use shortened name only. Civilian status and exact death date not independently established. Not a new strike or additive fatality to the prior Ministry aggregate.",
+      "exact_supporting_passage": "متأثرًا بإصابته جراء قصف إسرائيلي في بداية حرب الإبادة الجماعية على قطاع غزة",
+      "source_type": "Local news agency correspondent; secondary family-attributed reporting",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T08:51:05.294Z",
+          "2026-12-09T09:45:12.929Z"
+        ],
+        "novelty_scope": "49 preceding heartbeat files dated December 7–9 screened for candidate IDs and relevant details; earlier dates and production ledger not independently screened.",
+        "method": "Arabic targeted search and direct Safa homepage article; corroborating family-attributed report in Palestinian Refugees Portal, also reproduced by Elbalad.",
+        "novelty": "Distinct reported death not found in screened findings; published before current search window (December 8 21:46 Pacific), recovered during this run.",
+        "limitations": "Hospital or original family statement not retrieved; conflicting middle names and possible overlap with aggregate casualty data.",
+        "corroboration_url": "https://refugeesps.net/post/38096/%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%88%D9%82%D8%B5%D9%81-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%85%D8%AD%D9%8A%D8%B7-%D9%85%D8%AE%D9%8A%D9%85-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%AC-%D9%88%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86"
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first; latest OCHA report dated December 3, posted December 4. WHO global site accessible but no current update; WHO EMRO situation-report endpoint inaccessible. 12 additional targeted searches (two batches of six) completed, supplemented with direct navigation to Sawa, Safa, WAFA Arabic and MSF. Most English results were stale or duplicates.",
+    "49 preceding heartbeat files: 24 December 7, 24 December 8, one December 9. Initial retrieval hit a per-script tool call limit; subsequent smaller batches covered the complete set. Screened candidate-specific details and IDs, not entire historical ledger or production corpus.",
+    "Excluded already logged Abu Qamar and Tubail fatalities, Al-Tayaran vehicle strike and Deir al-Balah injuries, storm response and risk totals. Did not retain northern tent injury from vague roundup without sufficient incident attribution. December 6 Qatar 150,000 L fuel grant outside immediate interval; delivery not verified. No new confirmed hospital fuel delivery, facility closure/restoration, medical evacuation, crossing policy, detention/hostage or ceasefire change.",
+    "Both retained findings are supplementary earlier-source recall, not verified events occurring within the hourly window. Production, approvals, publishing and schedule unchanged. completed_at is evidence cutoff before persistence."
+  ]
+}

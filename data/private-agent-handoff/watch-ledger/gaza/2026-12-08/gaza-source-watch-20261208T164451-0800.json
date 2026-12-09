@@ -1,0 +1,28 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T164451-0800",
+  "scheduled_for": "2026-12-08T16:44:51-08:00",
+  "started_at": "2026-12-08T16:43:20-08:00",
+  "completed_at": "2026-12-09T00:45:15.561Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T15:47:32-08:00",
+    "end": "2026-12-09T00:45:15.561Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-08/gaza-source-watch-20261208T154451-0800.json",
+    "basis": "Prior persisted completion through current evidence cutoff; bounded same-day recall of substantively distinct evidence."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO explicitly checked first: OCHA homepage https://www.ochaopt.org/ latest situation report remains December 3 published December 4; WHO EMRO regional emergency situation reports page inaccessible, continuing prior degradation. WHO Health Cluster search results accessible; no new facility-specific fuel status verified.",
+    "12 additional targeted searches completed: healthcare/fuel/transport, casualty reporting, aid/crossings, food/water/displacement, ceasefire/detention, UN briefing, MSF water, PRCS/ICRC, Arabic evening healthcare/crossing, UNICEF, WFP, and UN News. UN News domain blocked, continuing prior access limitation. Search results sparse, stale or duplicative. Subsequent source opens and in-page text checks were verification, not additional targeted searches.",
+    "40 preceding December 7–8 hourly heartbeat files retrieved and findings screened; December 7 retrieval exceeded per-script call limit after 16 and remaining 8 fetched separately. Earlier historical and production ledgers not independently screened.",
+    "Excluded previously recorded WAFA casualty aggregate, Eye Hospital vicinity fatality, vehicle strike, Nasser injury, Rafah evacuation, aid convoy, UN Abu Rashid lagoon/latrine and flood-response metrics, storm deaths and distress-call/field-response figures. MSF December 7 water metrics already recorded; November trucking withdrawal plans and remaining coverage gap were not established as a new operational change. Ahram December 8 stabilization-force article predominantly recaps December 3 and weekend statements; no new negotiated agreement or deployment verified.",
+    "No new confirmed hospital diesel deliveries, facility closures/restorations, medical evacuations, crossing policy changes, detention/hostage developments or ceasefire negotiation changes verified. WHO's earlier projected fuel exhaustion not treated as actual exhaustion. No additional material degradation relative to previous watch.",
+    "Evidence cutoff recorded immediately before persistence; no changes to production, approvals, publication or scheduling."
+  ]
+}

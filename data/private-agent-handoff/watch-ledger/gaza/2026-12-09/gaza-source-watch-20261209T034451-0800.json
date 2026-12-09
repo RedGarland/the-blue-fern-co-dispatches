@@ -1,0 +1,82 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T034451-0800",
+  "scheduled_for": "2026-12-09T03:44:51-08:00",
+  "started_at": "2026-12-09T03:44:35-08:00",
+  "completed_at": "2026-12-09T03:47:21-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T02:45:24.110-08:00",
+    "end": "2026-12-09T03:47:21-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T024451-0800.json",
+    "basis": "Prior persisted evidence cutoff to current evidence cutoff; earlier event recall explicitly distinguished."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261209-jabalia-halawa-displacement-camp-fatalities",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/09/%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D8%B4%D8%A7%D8%A8-%D9%85%D8%AA%D8%A3%D8%AB%D8%B1%D8%A7-%D8%A8%D8%A5%D8%B5%D8%A7%D8%A8%D8%AA%D9%87-%D8%A8%D9%82%D8%B5%D9%81",
+      "title": "شهيدان أحدهما طفلة بقصف مسيّرة إسرائيلية للنازحين في جباليا",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": "2026-12-09T13:04:00+02:00",
+      "event_date": "2026-12-09",
+      "event_timestamp": null,
+      "location": "Halawa displacement camp, Jabalia al-Balad, northern Gaza",
+      "affected_population_system": "Two people, including a six-year-old girl, reportedly killed and others injured in an Israeli strike on a displacement camp. Adult victim identified as Mohammed Wahib Nabhan; sources disagree on his age, which is not asserted. No verified injury count or adult civilian status. Do not add to earlier aggregate casualty totals without reconciliation.",
+      "exact_supporting_passage": "استشهد مواطنان أحدهما طفلة وأصيب آخرون، الأربعاء",
+      "source_type": "Local news agency reporting attributed to local sources; second local agency correspondent corroborates core incident",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T02:45:24.110-08:00",
+          "2026-12-09T03:47:21-08:00"
+        ],
+        "method": "Direct Sawa and Safa homepage navigation, dated article bodies checked.",
+        "novelty_scope": "36 prior heartbeats screened for candidate-specific finding IDs and affected populations; 15 earlier December 7 heartbeats not successfully screened; production corpus not checked.",
+        "novelty": "Sawa updated article published 03:04 Pacific within interval; Safa article first timestamp 07:46 Jerusalem, earlier than interval, with update time unknown. Exact incident time not established.",
+        "corroboration_url": "https://safa.ps/post/425986/",
+        "limitations": "Two local outlets agree on location, deaths and child's age, but disagree on adult age (30 vs 35); independent official confirmation unavailable."
+      }
+    },
+    {
+      "finding_id": "gaza-20261209-who-meningitis-683-through-dec8",
+      "canonical_source_url": "https://safa.ps/post/426045/",
+      "title": "الصحة العالمية: 683 إصابة بالسحايا و3 وفيات بغزة خلال شهرين",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": "2026-12-09T12:59:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "WHO spokesperson Tarik Jasarevic reportedly told Anadolu that 683 meningitis cases (486 believed viral, 197 bacterial) and three deaths were recorded from October 15 to December 8. Limited testing constrains differentiation; over 70% of affected people were displaced. Aggregate surveillance update, not 683 new hourly cases or laboratory-confirmed infections. Age breakdown not retained due to possible discrepancy noted in previous watch.",
+      "exact_supporting_passage": "تسجيل 683 إصابة بالتهاب السحايا في قطاع غزة بين 15 أكتوبر/ تشرين الأول و8 ديسمبر/ كانون الأول الجاري، فضلًا عن 3 وفيات بالمرض.",
+      "source_type": "Local news agency citing named WHO spokesperson's interview with Anadolu",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T02:45:24.110-08:00",
+          "2026-12-09T03:47:21-08:00"
+        ],
+        "method": "Direct Safa homepage navigation; dated full article checked.",
+        "novelty_scope": "36 prior heartbeats screened for candidate-specific finding IDs and affected populations; earlier December 7 records and production not fully checked.",
+        "novelty": "Newly recovered attributed cumulative count through December 8; publication 02:59 Pacific within interval. Not necessarily new since prior surveillance reporting.",
+        "limitations": "Original Anadolu interview and WHO regional source not independently retrieved; case definition/testing and previous cumulative baseline require reconciliation."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via direct endpoints and two targeted official-source searches. OCHA latest situation report dated December 3, posted December 4; global WHO available, regional WHO EMRO endpoint inaccessible. No PDF relied upon.",
+    "12 additional targeted searches submitted in three batches of four; sparse returns, supplemented by direct local news homepage and article navigation. Covered casualty/displacement, aid/water/food, healthcare/transport/fuel, crossings/detention/hostages and ceasefire.",
+    "36 distinct prior heartbeat files successfully screened for candidate-specific details (all 24 December 8, three December 9, nine December 7). Initial oversized retrieval exceeded tool call limit; recovered in batches but remaining 15 December 7 files and older history not screened. Production ledgers not screened. MSF 18,500 medical evacuation needs estimate excluded as duplicate of December 8 05:44 heartbeat. Other casualty reports with potential overlap or insufficient attribution excluded.",
+    "No new confirmed actual hospital fuel deliveries, closures/restorations, medical evacuation operations, crossing policy changes, detention/hostage developments or ceasefire changes. No production, publication, approval or schedule change. completed_at is evidence cutoff before persistence."
+  ]
+}

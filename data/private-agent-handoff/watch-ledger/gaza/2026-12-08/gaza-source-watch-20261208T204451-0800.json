@@ -1,0 +1,108 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T204451-0800",
+  "scheduled_for": "2026-12-08T20:44:51-08:00",
+  "started_at": "2026-12-08T20:40:09-08:00",
+  "completed_at": "2026-12-09T04:42:45.716Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T19:43:21-08:00",
+    "end": "2026-12-09T04:42:45.716Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-08/gaza-source-watch-20261208T194451-0800.json",
+    "basis": "Prior persisted completion through current evidence cutoff; bounded same-day recall of distinct substantive developments."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": null,
+      "event_timestamp": null,
+      "publisher": "Sawa News Agency",
+      "source_type": "established local reporting of attributed official statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "finding_id": "gaza-20261208-who-flood-exposure-950000",
+      "canonical_source_url": "https://palsawa.com/international/2026/12/08/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D9%84-%D9%88%D9%86%D9%82%D8%B5",
+      "title": "الصحة العالمية تحذر: السيول ونقص الإمدادات يهددان 950 ألف نازح في غزة",
+      "event_date": null,
+      "location": "Gaza Strip, flood-prone displacement areas",
+      "affected_population_system": "Sawa attributes to WHO an estimate of more than 950,000 people living in flood-prone displacement areas; contaminated water, sewage and inadequate medical supplies heighten health risks. This is a risk-exposure estimate, not an actual flood casualty, newly displaced population or confirmed new disease outbreak.",
+      "exact_supporting_passage": "أكثر من 950 ألف شخص يقيمون في مناطق تؤوي نازحين ومعرضة لخطر الفيضانات",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T19:43:21-08:00",
+          "2026-12-09T04:42:45.716Z"
+        ],
+        "method": "Direct Sawa homepage navigation and full dated Arabic article; WHO EMRO unavailable.",
+        "novelty_scope": "44 preceding December 7–8 heartbeat files retrieved and findings screened in separate batches; historical records before December 7 and production ledgers not independently screened.",
+        "novelty": "Previously excluded WHO flood-risk headline now recovered with attributable full text and distinct numerical exposure estimate; same-day recall, not a new event in the past hour. Displayed publication 18:47, timezone unspecified.",
+        "limitations": "Original WHO post on X not retrieved; estimate methodology, reference period and whether changed from prior WHO estimates unknown. Do not add to actual affected counts."
+      }
+    },
+    {
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": null,
+      "event_timestamp": null,
+      "publisher": "Sawa News Agency",
+      "source_type": "established local reporting of attributed official statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "finding_id": "gaza-20261208-imam-al-shafii-centre-collapse-injury-detail",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/08/%D8%A7%D9%95%D8%B5%D8%A7%D8%A8%D8%A9-%D9%86%D8%A7%D8%B2%D8%AD%D8%A9-%D8%A8%D9%83%D8%B3%D9%88%D8%B1-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%B3%D9%88%D8%B1",
+      "title": "غزة: إصابة نازحة إثر انهيار سور متضرر من القصف في مركز تدريب مهني",
+      "event_date": "2026-12-08",
+      "location": "Imam al-Shafii vocational training center, Gaza governorate",
+      "affected_population_system": "Gaza Ministry of Labor reports a displaced woman sustained head and hand fractures when part of the previously damaged center wall collapsed; she was rescued. Specific location and injury details may clarify the previously recorded December 8 building-collapse injury. Do not treat as an additional casualty without reconciliation.",
+      "exact_supporting_passage": "أصيبت سيدة نازحة بكسور متوسطة في الرأس واليدين، اليوم الثلاثاء، إثر انهيار جزء من سور مركز تدريب مهني الإمام الشافعي في محافظة غزة",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T19:43:21-08:00",
+          "2026-12-09T04:42:45.716Z"
+        ],
+        "method": "Direct Sawa homepage and full article quoting Gaza Ministry of Labor statement.",
+        "novelty_scope": "44 preceding December 7–8 heartbeat files retrieved and findings screened in separate batches; historical records before December 7 and production ledgers not independently screened.",
+        "novelty": "Same-day recall of named location and injury detail absent from previous heartbeats. Displayed publication 20:13, timezone unspecified.",
+        "limitations": "Original ministry statement and independent corroboration unavailable; overlap with December 8 Ministry of Health injury report not established. Separate from December 7 fatal collapse only as reported, not independently reconciled."
+      }
+    },
+    {
+      "source_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "publication_timestamp": null,
+      "event_timestamp": null,
+      "publisher": "Sawa News Agency",
+      "source_type": "established local reporting of attributed official statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "finding_id": "gaza-20261208-winter-committee-health-sites-damage-al-awda-reception",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/08/%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D8%AA%D8%B6%D8%B1%D8%B1-37-%D8%A3%D9%84%D9%81",
+      "title": "المنخفض الجوي في غزة: تضرر 37 ألف أسرة وسط تحذيرات من غرق 270 مخيماً",
+      "event_date": null,
+      "location": "Gaza Strip; Al-Awda Hospital, Nuseirat",
+      "affected_population_system": "Winter Emergency Committee fourth technical report for December 2–8 cites damage to more than 90 medical tents and health centers and flooding in the reception department of Al-Awda Hospital in Nuseirat. Distinct quantified and named healthcare infrastructure impact; prior response distribution and general field hospital damage already recorded.",
+      "exact_supporting_passage": "تضرر أكثر من 90 خيمة طبية ومركز رعاية صحية. ... وغرق قسم الاستقبال بمشفى العودة في النصيرات",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-08T19:43:21-08:00",
+          "2026-12-09T04:42:45.716Z"
+        ],
+        "method": "Direct Sawa homepage and full dated Arabic article citing the committee fourth technical report.",
+        "novelty_scope": "44 preceding December 7–8 heartbeat files retrieved and findings screened in separate batches; historical records before December 7 and production ledgers not independently screened.",
+        "novelty": "Same-day recall of distinct health facility impacts, absent from earlier committee response outputs and general PRCS damage reporting. Displayed publication 19:59, timezone unspecified.",
+        "limitations": "Original report and hospital confirmation not retrieved; damage severity, individual incident dates, current reception functioning and actual service closure not verified. Do not infer 90 hospitals or closures."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct access and targeted searches. OCHA homepage latest report dated December 3, published December 4 (https://www.ochaopt.org/). WHO EMRO unavailable, accessible WHO Health Cluster December 3 fuel warning is a forecast not proof of December 8 outage (https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue). No PDF relied upon.",
+    "12 additional targeted searches submitted: casualty/strikes, healthcare/fuel/evacuation, UN flooding, crossings, food/water, detention/ceasefire, WAFA December 9, December 9 reporting, insulin, PRCS/MSF/ICRC, UN briefing and Anadolu. Direct navigation of Safa, Sawa and candidate articles; UN News homepage inaccessible. Results mostly stale or duplicative.",
+    "44 preceding December 7–8 heartbeats screened (24 December 7 and 20 December 8). Initial retrieval batch hit tool call limit after first 15 December 8 records; remaining five and all 24 December 7 records retrieved in separate calls. Prior insulin, storm fatality totals, daily casualty aggregate, earlier strikes, medical evacuation and distributions excluded as duplicates.",
+    "Three distinct same-day recall follow-ups retained, not asserted to be events occurring since last check. No verified fresh hospital fuel deliveries, actual service closure/restoration, new evacuation, crossing policy, detention or ceasefire changes. Earlier historical and production ledgers not screened. All three findings are attributed secondary reporting; original official releases not independently retrieved. Production, publication, approvals and scheduling unchanged. completed_at is evidence cutoff before persistence."
+  ]
+}

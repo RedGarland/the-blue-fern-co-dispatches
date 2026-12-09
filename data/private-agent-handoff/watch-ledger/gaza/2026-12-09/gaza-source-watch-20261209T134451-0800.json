@@ -1,0 +1,56 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T134451-0800",
+  "scheduled_for": "2026-12-09T13:44:51-08:00",
+  "started_at": "2026-12-09T13:45:12-08:00",
+  "completed_at": "2026-12-09T13:46:13-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T12:46:09-08:00",
+    "end": "2026-12-09T13:46:13-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T124451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff; publication time distinguished from event time."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261209-mawasi-khan-younis-water-main-burst-camp-flooding",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/09/%D8%BA%D8%B1%D9%82-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D9%85-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%B5%D9%8A-%D8%AE%D8%A7%D9%86-%D9%8A%D9%88%D9%86%D8%B3",
+      "title": "غرق عشرات خيام النازحين بمواصي خان يونس إثر أمطار وانفجار خط مياه",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": "2026-12-09T22:55:00+02:00",
+      "event_date": "2026-12-09",
+      "event_timestamp": null,
+      "location": "Al-Mawasi, Khan Younis, southern Gaza; Othman 2 camp, Bir 19 and nearby displacement camps",
+      "affected_population_system": "Sawa reports dozens of tents flooded after heavy rain and a water main burst, with bedding damaged and families including children and older people left exposed. Safa correspondent corroborates flooding at Othman 2 and reports other affected camps in Khan Younis and near Muawiya mosque in Rafah. Main rupture independently unverified; no confirmed water supply outage, repair, unique affected-household count, or additional casualties.",
+      "exact_supporting_passage": "وتزامن هطول الأمطار مع انفجار خط مياه رئيسي في شارع المحررات عند تقاطع شارع زعرب",
+      "source_type": "Local news agency citing local sources; separate correspondent reporting corroborates camp flooding",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T12:46:09-08:00",
+          "2026-12-09T13:46:13-08:00"
+        ],
+        "method": "Direct Sawa and Safa homepage navigation; original Arabic article bodies, not AI summaries.",
+        "novelty_scope": "All 13 preceding December 9 heartbeats screened for relevant details; December 7–8 and production ledgers not independently rescanned.",
+        "novelty": "Sawa publication 12:55 Pacific (assuming Gaza local time); Safa publication 13:08 Pacific; both within window. Specific water-main rupture and named camp impacts distinguish from earlier general Khan Younis flooding/disaster declaration. Exact event time unknown.",
+        "corroboration_url": "https://safa.ps/post/426106/",
+        "limitations": "Safa corroborates flooding, not the pipe rupture. No utility or municipal confirmation; no additive tent count due to possible overlap with prior storm totals."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first with two targeted domain searches. OCHA latest listed report dated December 3, published December 4; WHO global search returned stale Gaza material; WHO EMRO situation-report endpoint inaccessible, continuing known degradation.",
+    "12 additional targeted search queries submitted (6, then 5, then 1) covering humanitarian assistance, water, healthcare, fuel, medical evacuation, casualties, displacement, crossings, detention/hostages and ceasefire. Supplemented with direct local news homepage and article reads. Search results largely stale or duplicative.",
+    "All 13 earlier December 9 heartbeats retrieved and screened, including immediate prior heartbeat. Earlier dates and production ledger not independently screened. Excluded duplicate Jabalia, al-Farra, Tubail and al-Dali fatalities; duplicate casualty aggregate and existing storm figures; WHO and MSF earlier reports. Ministry daily bulletin surfaced through its attributed Telegram channel, but underlying aggregate already logged. UN rights chief's assessment did not establish a new ceasefire policy or operational change.",
+    "No new verified hospital fuel delivery, facility closure/restoration, medical evacuation, crossing policy, detention/hostage or ceasefire change found in returned material. Coverage not exhaustive.",
+    "Completion timestamp is evidence cutoff before persistence. Production, publication, approvals and scheduling unchanged."
+  ]
+}

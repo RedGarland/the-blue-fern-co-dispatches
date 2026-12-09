@@ -1,0 +1,80 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T064451-0800",
+  "scheduled_for": "2026-12-09T06:44:51-08:00",
+  "started_at": "2026-12-09T06:45:05-08:00",
+  "completed_at": "2026-12-09T14:47:05.841Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T05:46:50-08:00",
+    "end": "2026-12-09T14:47:05.841Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T054451-0800.json",
+    "basis": "Previous persisted evidence cutoff through current evidence cutoff; earlier reporting considered separately as bounded recall."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261209-khan-younis-municipal-disaster-declaration-response-capacity",
+      "canonical_source_url": "https://safa.ps/post/426065/بلديات-خان-يونس-ت-علن-المدينة-ومخيمات-النازحين-مناطق-منكوبة",
+      "title": "بلديات خان يونس تُعلن المدينة ومخيمات النازحين مناطق منكوبة",
+      "publisher": "Safa (Palestinian Press Agency)",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": "2026-12-09T16:15:00+02:00",
+      "event_date": "2026-12-09",
+      "event_timestamp": null,
+      "location": "Khan Younis governorate, southern Gaza Strip",
+      "affected_population_system": "Khan Younis municipalities reportedly declared the city and displacement camps disaster areas. Their statement estimates about 900,000 residents in displacement areas on agricultural land lacking drainage infrastructure, says hundreds of distress appeals arrive daily and only a limited portion can be addressed, and describes critical shortages of spare parts, tires, lubricants and operating supplies for vehicles and generators. Local declaration and municipal capacity assessment, not additional displaced-person or affected-site counts.",
+      "exact_supporting_passage": "أعلنت بلديات محافظة خان يونس جنوبي قطاع غزة، يوم الأربعاء، مدينة خان يونس ومخيمات النازحين فيها مناطق منكوبة",
+      "source_type": "Local news agency quoting municipal joint statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T05:46:50-08:00",
+          "2026-12-09T14:47:05.841Z"
+        ],
+        "method": "Direct Safa homepage navigation and full Arabic article; publication 06:15 Pacific within current window.",
+        "novelty_scope": "54 preceding December 7–9 heartbeats screened; prior general Gaza camp declarations excluded, distinct Khan Younis municipality declaration and local response limitations retained.",
+        "limitations": "Original municipal statement not independently retrieved. No precise response fraction, actual new displacement count or newly closed facility established."
+      }
+    },
+    {
+      "finding_id": "gaza-20261209-cogat-winter-supply-entry-and-pending-tent-count",
+      "canonical_source_url": "https://www.reuters.com/world/middle-east/israeli-airstrike-kills-two-gaza-heavy-rains-soak-tent-encampments-2026-12-09/",
+      "title": "Israeli airstrike kills two in Gaza as heavy rains soak tent encampments",
+      "publisher": "Reuters",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; entry crossings not specified",
+      "affected_population_system": "COGAT told or was cited by Reuters as reporting cumulative entry of more than 114,000 tents and 9,700 truckloads of winter supplies, and approval of 67,000 further tents not yet entered. Distinct attributed supply/access figures; reporting period unspecified, no independent confirmation of receipt by families, and no claim of new hourly deliveries or change in crossing policy.",
+      "exact_supporting_passage": "It said it had approved another 67,000 tents, which had yet to enter.",
+      "source_type": "Established international wire service reporting official Israeli aid agency figures",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T05:46:50-08:00",
+          "2026-12-09T14:47:05.841Z"
+        ],
+        "method": "Targeted search followed by Reuters article read, December 9 dateline.",
+        "novelty_scope": "54 preceding December 7–9 heartbeats screened; specific COGAT figures not found in those records. Previously recorded Jabalia fatalities, 13 storm deaths and broad storm damage excluded.",
+        "limitations": "Original COGAT release, measurement period and precise publication time not independently verified; figures not additive to UN or local tallies."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA homepage latest report dated Dec 3, published Dec 4; WHO global emergency resources available but stale, WHO EMRO report endpoint inaccessible (continuing degradation). Dec 3 fuel exhaustion projections are not actual service closures.",
+    "12 additional targeted queries submitted in two batches of six, plus direct navigation of returned articles and Sawa/Safa homepages. Second batch yielded sparse, mostly stale results.",
+    "54 preceding heartbeats screened: 24 Dec 7, 24 Dec 8, 6 Dec 9. Earlier dates and production ledgers not independently screened.",
+    "Reuters independently corroborates previously recorded Jabalia camp fatalities but reports girl aged eight versus Safa six; no separate casualty finding created. WFP undated emergency page excluded because timing of assistance reductions not verified. Unconfirmed disarmament proposal excluded as not an agreed change. No new confirmed hospital fuel delivery, facility closure/restoration, medical evacuation, crossing policy, detention/hostage or ceasefire change identified.",
+    "Completion timestamp is evidence cutoff before persistence. Production, approvals, publication and schedule unchanged."
+  ]
+}

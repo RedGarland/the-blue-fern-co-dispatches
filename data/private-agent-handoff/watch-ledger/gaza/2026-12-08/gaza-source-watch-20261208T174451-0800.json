@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261208T174451-0800",
+  "scheduled_for": "2026-12-08T17:44:51-08:00",
+  "started_at": "2026-12-08T17:46:58-08:00",
+  "completed_at": "2026-12-08T17:47:54-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-08",
+    "start": "2026-12-08T16:45:15.561-08:00",
+    "end": "2026-12-08T17:47:54-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-08/gaza-source-watch-20261208T164451-0800.json",
+    "basis": "Prior persisted completion through current evidence cutoff; bounded same-day recall of substantively distinct evidence."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via targeted searches and direct homepages. OCHA latest situation report dated December 3 and published December 4; WHO EMRO https://www.emro.who.int/opt/ inaccessible. WHO Health Cluster search results accessible but December 3 fuel exhaustion projection is not confirmation of an actual December 8 outage. No new facility-specific status verified.",
+    "12 additional targeted searches submitted in one batch: healthcare fuel/transport, casualty reporting, aid/crossings, flooding/displacement/food/water, ceasefire/detention, UN briefing, MSF, PRCS/ICRC, Arabic evening healthcare/casualties, UNICEF, WFP and UN News. UN News blocked by robots.txt; results sparse and mostly older. No additional material degradation versus previous watch.",
+    "41 preceding December 7–8 hourly heartbeat files fetched and findings screened (24 on December 7, 17 on December 8). Earlier historical and production ledgers not independently screened.",
+    "Excluded December 6 WAFA apartment strike, December 1 MSF winter statement, December 7 MSF water report already captured, and WFP standing emergency page without verified new update timestamp. OCHA result on December 8 medical evacuations is from 2025, not 2026. No new traceable operational development confirmed in the available results.",
+    "No new confirmed hospital fuel deliveries, service closures/restorations, medical evacuations, crossing policy changes, detention/hostage developments or ceasefire changes. No changes to production, approvals, publication or scheduling. Completed_at marks evidence cutoff immediately before persistence."
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T104451-0800",
+  "scheduled_for": "2026-12-09T10:44:51-08:00",
+  "started_at": "2026-12-09T10:44:23-08:00",
+  "completed_at": "2026-12-09T10:46:03-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T17:44:28.069Z",
+    "end": "2026-12-09T10:46:03-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T094451-0800.json",
+    "basis": "Prior evidence cutoff through current cutoff; earlier material included only when newly recovered distinct evidence or material verification follow-up."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261205-unicef-nasser-emergency-nutrition-service-suspension-verification",
+      "canonical_source_url": "https://www.unicef.org/media/186916/file/UNICEF-State-of-Palestine-Humanitarian-Situation-Update(Gaza-Strip-and-West-Bank-Winterization)-5-December-2026.pdf",
+      "title": "Gaza Strip and West Bank: Winter Situation Update and Humanitarian Response",
+      "publisher": "UNICEF State of Palestine",
+      "source_date": "2026-12-05",
+      "publication_date": "2026-12-05",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "source_type": "Primary UN humanitarian situation report",
+      "confidence": "high",
+      "location": "Nasser Medical Complex, Khan Younis, and unspecified Gaza Strip nutrition service points",
+      "affected_population_system": "UNICEF's December 5 report confirms flooding forced Nasser Medical Complex to suspend emergency services and approximately 55 nutrition service points paused activities. At least 52 child protection service points also temporarily closed. Exact onset, duration and December 9 operating status unknown; no assertion of current closure. Prior 09:44 watch saw an excerpt but excluded it because full source was inaccessible; primary PDF and page images now retrieved.",
+      "exact_supporting_passage": "flooding forced Nasser Medical Complex to halt emergency services",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T17:44:28.069Z",
+          "2026-12-09T10:46:03-08:00"
+        ],
+        "method": "Direct retrieval and visual verification of both pages of official UNICEF PDF following targeted humanitarian searches. Page 1. Older report, newly verified rather than an event in the current hour.",
+        "corroborating_urls": [],
+        "novelty_scope": "58 December 7–9 heartbeats screened by finding IDs/titles or detailed content; last run mentioned unverified excerpt, no accepted finding on this specific Nasser suspension. Historical records before December 7 and production not screened.",
+        "limitations": "Source report dated December 5; current status unknown; report landing page inaccessible but PDF retrieved."
+      }
+    },
+    {
+      "finding_id": "gaza-20261205-unicef-75-incubators-delivered-ten-nicus",
+      "canonical_source_url": "https://www.unicef.org/media/186916/file/UNICEF-State-of-Palestine-Humanitarian-Situation-Update(Gaza-Strip-and-West-Bank-Winterization)-5-December-2026.pdf",
+      "title": "Gaza Strip and West Bank: Winter Situation Update and Humanitarian Response",
+      "publisher": "UNICEF State of Palestine",
+      "source_date": "2026-12-05",
+      "publication_date": "2026-12-05",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "source_type": "Primary UN humanitarian situation report",
+      "confidence": "high",
+      "location": "Ten neonatal intensive care sites in Gaza Strip; site names not stated",
+      "affected_population_system": "UNICEF reports delivery of 75 incubators to ten neonatal intensive care sites. Delivery is a reported completed equipment provision, not confirmation of installation, powered operation, added staffed beds, or actual current capacity. Exact delivery date and site names not specified.",
+      "exact_supporting_passage": "75 incubators were delivered to 10 Neonatal Intensive Care sites",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T17:44:28.069Z",
+          "2026-12-09T10:46:03-08:00"
+        ],
+        "method": "Direct official UNICEF PDF retrieval and page 2 screenshot. Distinct operational supply metric recovered from older December 5 report, not an hourly delivery.",
+        "corroborating_urls": [],
+        "novelty_scope": "58 December 7–9 heartbeat records screened by finding IDs/titles or detailed content; no matching incubator delivery finding identified. Earlier history and production not screened.",
+        "limitations": "Delivery date, installation, facility names, power supply and current operating status unknown."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first; OCHA homepage accessible, latest report dated December 3 posted December 4. WHO global emergency page and Health Cluster December 3 warning accessible via search; WHO EMRO situation report page remains inaccessible.",
+    "12 additional targeted searches (6 English/Arabic broad and humanitarian, 4 focused, 2 local agency queries); direct navigation to Sawa and Safa and UNICEF PDF supplemented coverage. Results mostly stale or duplicative; both findings recovered from December 5 official report, not events confirmed in hourly window.",
+    "58 preceding December 7–9 heartbeat files screened by IDs/titles or detailed descriptions, in batches. Initial larger batch exceeded call cap after 16 successful reads; remaining batches retrieved. Earlier historical and production ledgers not screened.",
+    "Excluded duplicate Jabalia deaths, cooking gas shipment, flood levels, shelter aid figures, previously reported military affiliation claims, proposed negotiation policy, and generalized battery market conditions. December 3 fuel exhaustion projections not treated as actual December 8 closures. UNICEF report contains differing descriptions of Sheikh Radwan pumping (minimal on p1 versus full on p2), so no restoration finding asserted. No new confirmed current hospital fuel deliveries, medical evacuation, crossing policy, detention or ceasefire changes identified.",
+    "Completion timestamp represents evidence cutoff immediately before persistence; start precedes nominal schedule. Production, approvals, publication and schedule unchanged."
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T114451-0800",
+  "scheduled_for": "2026-12-10T11:44:51-08:00",
+  "started_at": "2026-12-10T11:45:23-08:00",
+  "completed_at": "2026-12-10T11:46:51-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T10:48:26-08:00",
+    "end": "2026-12-10T11:46:51-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T104451-0800.json",
+    "basis": "Previous verified evidence cutoff through current verified research cutoff. Publication time and event time distinguished."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261209-erc-convoy-330-dispatch-1752-tonnes",
+      "canonical_source_url": "https://www.egyptindependent.com/egyptian-red-crescent-sends-1752-tons-of-aid-to-gaza/",
+      "title": "Egyptian Red Crescent sends 1,752 tons of aid to Gaza",
+      "publisher": "Egypt Independent (MENA)",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": null,
+      "event_date": "2026-12-09",
+      "event_timestamp": null,
+      "location": "Egypt–Gaza humanitarian aid corridor; dispatch point and crossing unspecified",
+      "affected_population_system": "Egyptian Red Crescent reportedly dispatched convoy 330 with more than 1,752 tons of supplies on December 9, including 926 tons of food baskets and flour, 355 tons of relief and medical supplies, and more than 471 tons of petroleum products intended for bakeries, hospitals and other facilities, as well as winter shelter supplies. Dispatch does not prove entry, receipt or distribution in Gaza or delivery of hospital fuel.",
+      "exact_supporting_passage": "its 330th aid convoy, carrying more than 1,752 tons of humanitarian and relief supplies to the Gaza Strip",
+      "source_type": "Established newspaper carrying Egyptian state news agency MENA report attributing information to ERC statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T10:48:26-08:00",
+          "2026-12-10T11:46:51-08:00"
+        ],
+        "method": "Targeted aid and displacement search; dated full article retrieved; all 11 prior December 10 and 24 December 9 heartbeat files screened across multiple batches.",
+        "prior_finding_id": null,
+        "novelty": "Newly recovered December 9 dispatch, numbered 330, distinct from convoy 331 already logged on December 10. Article publication time unknown; no assertion of occurrence or publication within latest hourly window.",
+        "limitations": "Original ERC statement not independently retrieved; border entry and distribution not verified. Do not sum with Gaza crossing throughput or other aid aggregate without reconciliation."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first: OCHA homepage directly retrieved, latest listed situation report December 3 published December 4; WHO global search produced older or previously logged material. WHO EMRO direct situation reports inaccessible, continuing known degradation. No PDF analyzed.",
+    "12 additional targeted searches submitted in two batches of six, covering casualties and military impact, hospital fuel/ambulance/evacuation, aid/food/water/crossings, displacement/infrastructure, detention/hostages/ceasefire, UN and humanitarian agencies, Arabic Safa/WAFA, and local municipal conditions. Direct source homepage/article navigation supplemented search. UN briefing landing page blocked by bot verification.",
+    "All eleven preceding December 10 and all 24 December 9 heartbeat files retrieved and screened in smaller batches after a 24-file request exceeded the per-call limit. Earlier historical and production ledgers not independently rescanned. Khan Younis municipal disaster declaration and COGAT supply figures duplicate December 9 06:44 findings; Safa winter committee assessment duplicates December 9 23:44; previously recorded infant death, collapse deaths, casualties, PRCS food poisoning and cooking gas excluded. Reuters Jabalia police vehicle strike remains disputed as to civilian status. Other storm totals withheld because overlap unresolved.",
+    "One recall recovery, no newly timed hourly event confirmed. No newly verified hospital fuel delivery/exhaustion, hospital closure/restoration, ambulance change, medical evacuation, crossing policy, detention/hostage or ceasefire change. Persistent source-access degradation; no material additional deterioration identified.",
+    "Completion timestamp is verified research cutoff immediately before persistence. No approval, publication, production or schedule changes."
+  ]
+}

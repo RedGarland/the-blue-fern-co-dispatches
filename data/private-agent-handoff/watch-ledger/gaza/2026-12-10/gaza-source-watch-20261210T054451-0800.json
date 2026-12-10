@@ -1,0 +1,82 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T054451-0800",
+  "scheduled_for": "2026-12-10T05:44:51-08:00",
+  "started_at": "2026-12-10T05:46:38-08:00",
+  "completed_at": "2026-12-10T05:47:55-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T04:46:14-08:00",
+    "end": "2026-12-10T05:47:55-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T044451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff; publication and event time distinguished."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261210-rafah-bidirectional-closure-returnees-sent-back",
+      "canonical_source_url": "https://safa.ps/post/426189/%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D9%85%D8%B9%D8%A8%D8%B1-%D8%B1%D9%81%D8%AD-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AC%D8%A7%D9%87%D9%8A%D9%86",
+      "title": "إغلاق معبر رفح في الاتجاهين",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T14:57:00+02:00",
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "location": "Rafah crossing; Egyptian side, Al-Arish",
+      "affected_population_system": "Safa correspondent reports Israeli authorities closed Rafah crossing in both directions and returning travelers who reached the Egyptian side were sent back to Al-Arish. Reason, reopening time and number of travelers unknown. Potential medical evacuation implications, but no confirmed canceled patient evacuation. Earlier same-day departure of 20 patients and 23 companions remains a separate recorded event.",
+      "exact_supporting_passage": "تم إغلاق المعبر في كلا الاتجاهين، وارجاع العائدين الذين وصلوا إلى الجانب المصري إلى مدينة العريش",
+      "source_type": "Local news agency correspondent report",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T04:46:14-08:00",
+          "2026-12-10T05:47:55-08:00"
+        ],
+        "method": "Direct Safa homepage and full dated article after bounded targeted searches; compared with ten directly retrieved recent heartbeats and prior run screening notes.",
+        "prior_finding_id": "gaza-20261210-rafah-medical-evacuation-20-patients-23-companions",
+        "novelty": "Published at 04:57 PST, inside observation window; distinct subsequent reported crossing operation change.",
+        "limitations": "No independent confirmation from crossing authorities, WHO or EUBAM Rafah; duration and patient-specific impact unknown."
+      }
+    },
+    {
+      "finding_id": "gaza-20261210-shujaiya-war-damaged-residential-building-collapse",
+      "canonical_source_url": "https://safa.ps/post/426194/%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%A8%D9%86%D8%A7%D9%8A%D8%A9-%D9%85%D8%AA%D8%B6%D8%B1%D8%B1%D8%A9-%D9%85%D9%86-%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%B3%D8%A7%D8%A8%D9%82-%D8%B4%D8%B1%D9%82%D9%8A-%D8%BA%D8%B2%D8%A9",
+      "title": "انهيار بناية متضررة من قصف إسرائيلي سابق شرقي غزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T15:20:00+02:00",
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "location": "Near Shujaiya junction, eastern Gaza City",
+      "affected_population_system": "Previously bombardment-damaged residential building reportedly collapsed amid heavy rain and wind; rescue and Civil Defense teams were moving to inspect the site and check for trapped people. Occupancy, injuries, fatalities and completed rescue outcomes unknown. Distinct location from Tel al-Hawa and Al-Jawazat collapses.",
+      "exact_supporting_passage": "انهارت بناية سكنية متضررة من قصف إسرائيلي سابق، يوم الخميس، قرب مفترق الشجاعية شرقي مدينة غزة",
+      "source_type": "Local news agency correspondent report",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T04:46:14-08:00",
+          "2026-12-10T05:47:55-08:00"
+        ],
+        "method": "Targeted Safa search and full dated article; compared with ten directly retrieved recent heartbeats.",
+        "prior_finding_id": null,
+        "novelty": "Published 05:20 PST within window; geographically distinct reported infrastructure damage.",
+        "limitations": "Single source; no confirmed casualty or trapped-person count; no official incident statement independently retrieved."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first; OCHA homepage confirms latest listed situation report dated December 3, published December 4. WHO global emergency page accessible; WHO EMRO endpoint inaccessible (known degradation).",
+    "Exactly 12 additional targeted searches submitted, supplemented by direct source homepage and article navigation. Search results often stale; AP syndicated article and Al Manassa full article retrieval failed; Reuters full article accessible. UN briefing transcript not independently retried in this run.",
+    "Ten preceding heartbeat files directly screened (five December 9 and five December 10); earlier December 9 records represented by prior run screening notes, not independently rescanned. Earlier historical and production ledgers not rescanned.",
+    "Reuters corroboration of prior Tel al-Hawa and Beit Lahia casualties excluded as duplicate; COGAT winter supply totals already reported December 7 and excluded. Jabalia police-vehicle strike excluded because civilian status not established. No newly confirmed hospital fuel delivery, facility closure/restoration, additional medical evacuation, detention/hostage or negotiation change identified. Rafah closure duration and patient impact remain unverified.",
+    "Evidence cutoff recorded immediately before persistence; production, publication, approvals and schedule unchanged."
+  ]
+}

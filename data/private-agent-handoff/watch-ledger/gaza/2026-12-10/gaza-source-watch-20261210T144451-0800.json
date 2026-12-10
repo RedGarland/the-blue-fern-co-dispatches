@@ -1,0 +1,54 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T144451-0800",
+  "scheduled_for": "2026-12-10T14:44:51-08:00",
+  "started_at": "2026-12-10T14:45:07-08:00",
+  "completed_at": "2026-12-10T14:46:21-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T13:47:05-08:00",
+    "end": "2026-12-10T14:46:21-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T134451-0800.json",
+    "basis": "Prior verified research cutoff to current research cutoff; older material recovered only when distinct from screened records."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261124-prison-service-reported-detention-regulation-amendments",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177727",
+      "title": "Prisoner Institutions: Israeli Prison Service turn emergency restrictions into permanent rules governing Palestinian detainees' lives",
+      "publisher": "WAFA",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "published_at": "2026-12-10T14:21:00+02:00",
+      "event_date": "2026-11-24",
+      "location": "Israeli prisons and detention facilities; specific facilities unknown",
+      "affected_population_or_system": "Palestinian detainees, including detainees from Gaza; exact Gaza-specific application and affected count unknown",
+      "summary": "A joint statement by the Commission of Detainees and Ex-Detainees Affairs and Palestinian Prisoners' Society, reported by WAFA, says prison-service amendments effective November 24 formalize restrictions on detention conditions, including legal and family contact, phone calls, correspondence, and exercise for prisoners in isolation. Gaza detainees are explicitly discussed in the statement. Actual applicability to each Gaza detainee category is unverified.",
+      "exact_supporting_passage": "the amendments took effect on November 24 and were numbered (07.10.23)",
+      "source_type": "Established news agency reporting a joint prisoner-institution statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T13:47:05-08:00",
+          "2026-12-10T14:46:21-08:00"
+        ],
+        "method": "Direct WAFA English homepage navigation and dated full article retrieval after bounded searches; compared prior December 9–10 watch records.",
+        "prior_finding_id": null,
+        "novelty": "Newly recovered report of a specific reported rule change; publication at 04:21 PST predates this window and effective date is November 24. Not a new hourly event.",
+        "limitations": "Original joint statement and Israeli government regulation not independently retrieved. The statement covers Palestinian prisoners generally, with Gaza detainees explicitly mentioned; precise applicability by category, facility and individual is unknown. No unverified detainee death totals carried forward."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA updates page confirms latest listed report December 3, published December 4. WHO global emergency and Health Cluster indexed material accessible but not a new in-window report. WHO EMRO direct situation report endpoint remains inaccessible; persistent degradation. No PDF analyzed.",
+    "12 additional targeted searches in two batches of six covering requested miss classes, including Arabic and source-specific queries. Direct Safa and WAFA homepages and linked full articles supplemented searches; direct OCHA updates page checked. No fresh UN briefing surfaced.",
+    "All 14 preceding December 10 and 24 December 9 heartbeat files retrieved; same-day findings and notes screened, prior-day IDs and titles screened. Earlier historical and production ledgers not independently rescanned. Previously recorded storm fatalities, Tel al-Hawa collapse rescue, child fatality in Beit Lahia, infant hypothermia, and storm-response backlog excluded as duplicates. Police vehicle strike excluded for unverified civilian impact. Political reactions to new Israeli government excluded because no concrete ceasefire implementation change established. Unreconciled storm totals and older child-protection figures excluded.",
+    "One newly recovered attributed detention policy report, not an event or publication within latest hourly window; no other qualifying new development verified. No new confirmed hospital closure/restoration, fuel delivery, medical evacuation, crossing change or ceasefire implementation change. Research cutoff precedes persistence. No approval, publication, production or schedule changes."
+  ]
+}

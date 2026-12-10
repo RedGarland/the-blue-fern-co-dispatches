@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T164451-0800",
+  "scheduled_for": "2026-12-09T16:44:51-08:00",
+  "started_at": "2026-12-09T16:48:20-08:00",
+  "completed_at": "2026-12-09T16:49:31-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T15:49:23-08:00",
+    "end": "2026-12-09T16:49:31-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T154451-0800.json",
+    "basis": "Prior evidence cutoff to current evidence cutoff; older discoveries screened for distinct developments."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via targeted searches and direct endpoints. OCHA latest posted situation report remains December 4 (report dated December 3); WHO search returned already recorded December 3 Health Cluster report. WHO EMRO direct endpoint remains inaccessible; no additional material loss relative to prior watch.",
+    "Exactly 12 additional targeted searches submitted in two batches of six: casualties, hospital fuel/ambulances/medical evacuation, displacement and WASH, aid/crossings/food, detention/hostages/ceasefire, Arabic casualty and health reporting, UN briefing, ReliefWeb, early December 10 reports, Safa, Sawa, and PRCS/MSF/UNRWA/UNICEF. Results sparse and largely repeated; some queries yielded no distinct usable results.",
+    "Screened all 16 preceding December 9 heartbeats and five late December 8 heartbeats (21 total). Earlier historical and production ledgers not rescanned. Reuters/WAFA/Al Jazeera Jabalia and prior-wound fatalities, cumulative tent damage and winter aid, storm mortality, respiratory ward pressure, and December 9 UN briefing operational figures excluded as duplicates or overlapping aggregate reports. UN briefing school resumption not retained under high-value scope; unidentified collapse casualty not retained due to overlap uncertainty.",
+    "No newly verified facility closure/restoration, hospital fuel delivery, medical evacuation, crossing policy change, detention/hostage or ceasefire development identified; absence of a qualifying finding does not establish absence of events.",
+    "Completion time denotes evidence cutoff immediately prior to persistence. Production, approvals, publication and schedule unchanged."
+  ]
+}

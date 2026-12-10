@@ -1,0 +1,57 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T234451-0800",
+  "scheduled_for": "2026-12-09T23:44:51-08:00",
+  "started_at": "2026-12-09T23:46:29-08:00",
+  "completed_at": "2026-12-09T23:47:45-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T22:46:21.750-08:00",
+    "end": "2026-12-09T23:47:45-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T224451-0800.json",
+    "basis": "Previous recorded evidence cutoff to current evidence cutoff; newly recovered reports from before the cutoff labeled as recall follow-ups."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261210-winter-committee-second-storm-damage-response-update",
+      "canonical_source_url": "https://safa.ps/post/426122/%D9%86%D8%AD%D9%88-50-%D8%A3%D9%84%D9%81-%D8%A3%D8%B3%D8%B1%D8%A9-%D9%85%D8%AA%D8%B6%D8%B1%D8%B1%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+      "title": "نحو 50 ألف أسرة متضررة من المنخفض الجوي في غزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T08:20:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "event_date_range": {
+        "start": "2026-12-02",
+        "end": "2026-12-10"
+      },
+      "location": "Gaza Strip; initial household assessment excludes Gaza City and Khan Younis city",
+      "affected_population_system": "Safa attributes to the government Winter Emergency Committee's December 10 report a second-storm assessment of 1,677 damaged locations, 49,819 households (approximately 187,956 people) and 36,422 tents. The household tally excludes Gaza City and Khan Younis city because reliable initial counts were unavailable. 790 sites classified very critical; 124 fully inundated. Partial or full interventions reported at 1,144 sites, mostly temporary measures; 514 reported without any intervention. Site categories do not fully reconcile to total (19-site difference); no inference made. Updated damage and intervention assessment, not an additive count of newly displaced families or additional casualties.",
+      "exact_supporting_passage": "طالت 49,819 أسرة، تضم نحو 187,956 فردًا، وأدت إلى تضرر 36,422 خيمة",
+      "source_type": "Local news agency reporting attributed government technical assessment",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T22:46:21.750-08:00",
+          "2026-12-09T23:47:45-08:00"
+        ],
+        "method": "Direct Safa homepage and full linked article after 12 targeted searches; all 23 preceding December 9 heartbeats and two selected December 8 records screened; earlier screening notes consulted.",
+        "novelty": "Newly recovered December 10 committee assessment, published December 9 at 22:20 PST, before prior cutoff. Adds revised second-storm damage and site intervention figures not present in same-day heartbeat findings. Earlier figures of 37,000 families and 56,705 households have different or incompletely established scope; no additive or net-change calculation. Previously logged collapse fatalities excluded.",
+        "limitations": "Underlying government report not independently retrieved; source counts not independently confirmed; no claim of actual new damage during the hourly window or confirmed subsequent repairs."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO source-targeted searches performed first. OCHA publication index directly retrieved and latest listed situation report dated December 3, published December 4; WHO search returned older material and direct WHO EMRO endpoint inaccessible, continuing known degradation. No PDF analyzed.",
+    "Exactly 12 additional targeted searches submitted in two batches of six: civilian casualties/displacement, hospital fuel/ambulance/evacuation, aid/water/food/crossings, ceasefire/detention/hostages/military impact, Arabic WAFA/Safa/Sawa, UN briefing, international wires, and humanitarian agencies. Direct Safa and WAFA navigation supplemented mostly stale or duplicative search returns.",
+    "All 23 prior December 9 heartbeat files retrieved and screened (00–22); two selected December 8 records also checked. First bulk script reached its 20-call cap; remaining records recovered separately. Earlier historical and production ledgers not independently rescanned. The National's 13 storm fatalities duplicate prior reporting; WAFA/Sama collapse reports and Safa Al-Batn al-Samin fire report overlap preceding records. WAFA flooding and older cemetery report not retained separately. No newly verified hospital fuel allocation, closure/restoration, ambulance change, medical evacuation, crossing policy, detention/hostage or ceasefire change established.",
+    "One material newly recovered assessment follow-up, not a new event within the window. WHO EMRO persistent degradation. Completion timestamp denotes evidence cutoff before persistence. Production, publication, approvals and scheduling unchanged."
+  ]
+}

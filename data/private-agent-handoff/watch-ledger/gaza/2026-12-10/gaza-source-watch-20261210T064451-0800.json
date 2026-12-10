@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T064451-0800",
+  "scheduled_for": "2026-12-10T06:44:51-08:00",
+  "started_at": "2026-12-10T06:45:26-08:00",
+  "completed_at": "2026-12-10T06:46:30-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T05:47:55-08:00",
+    "end": "2026-12-10T06:46:30-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T054451-0800.json",
+    "basis": "Prior verified heartbeat evidence cutoff to current evidence cutoff; completion time refers to research completion immediately before persistence."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA updates https://www.ochaopt.org/updates lists December 3 report published December 4 as latest. WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible, no in-window update. WHO EMRO emergency report endpoint remains inaccessible.",
+    "Exactly 12 additional targeted searches: Rafah/Shujaiya, hospital fuel/ambulance/evacuation, UN aid/food/water/displacement, civilian casualties/ceasefire, detention/hostages/negotiations, WAFA, Safa, UN News, Arabic Rafah/collapse, Arabic healthcare/fuel/aid, meningitis, late-day humanitarian developments. Direct source navigation supplemented these searches. UN News inaccessible by robots; WAFA English homepage inaccessible but article search results available. Search results frequently stale.",
+    "Thirty preceding heartbeat files directly retrieved and screened (24 December 9, 6 December 10). Earlier historical and production ledgers not independently rescanned.",
+    "Excluded European Sting December 10 UN syndication of older WHO Friday briefing reporting 570 suspected meningitis cases; prior December 9 heartbeat already documents newer 683-case WHO assessment. No evidence of a fresh increase or revised WHO assessment. Excluded duplicate Shujaiya collapse and Beit Lahia/Al-Jawazat casualty and Al-Mawasi flooding reports. Safa police vehicle report confirms police casualties but no distinct verified civilian impact. Local government waste statement does not specify new Gaza operational change. December 7 cemetery report outside bounded window and not established as new. No additional crossing change, healthcare operation change, medical evacuation, aid access, detention/hostage or negotiation change verified.",
+    "Known source access limitations persist; no material new deterioration established. Zero qualifying findings is bounded, not proof of no developments. No production/publication/approval/schedule changes."
+  ]
+}

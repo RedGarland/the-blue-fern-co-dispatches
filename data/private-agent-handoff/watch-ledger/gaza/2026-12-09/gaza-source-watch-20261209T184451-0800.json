@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T184451-0800",
+  "scheduled_for": "2026-12-09T18:44:51-08:00",
+  "started_at": "2026-12-09T18:43:58-08:00",
+  "completed_at": "2026-12-10T02:45:10.706+00:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T17:50:20-08:00",
+    "end": "2026-12-10T02:45:10.706+00:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T174451-0800.json",
+    "basis": "Previous heartbeat evidence cutoff to current evidence cutoff; earlier reporting screened for distinct recoveries."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first, with direct homepage checks. OCHA's latest listed report remains dated December 3 and published December 4. WHO search returned the previously recorded December 3 Health Cluster warning. WHO EMRO direct access failed; persistent degradation, not a newly lost source.",
+    "Exactly 12 additional targeted searches in two batches of six: English and Arabic casualty/displacement, healthcare/fuel/medical evacuation, aid/crossings/water/food, detention/hostages/ceasefire, UN and humanitarian organization updates. Direct Safa and Sawa homepage/article reads supplemented searches. Full UN briefing at https://www.un.org/sg/fr/node/401528 remains inaccessible, although indexed excerpts were returned.",
+    "All 18 preceding December 9 heartbeats retrieved and screened. Earlier dates and production ledgers not rescanned. Safa updated casualty article confirms only already recorded deaths (Jabalia, al-Dali, prior wounds). Reuters report, MoH daily totals, flood damage, UNICEF December 5 report and UN pumps/meals/household assistance were duplicates. MSF evacuation need of 18,500 patients is not a new change: same estimate appears in https://www.msf.org/international-staff-leave-gaza-needs-remain-enormous and https://www.doctorswithoutborders.org/msf-operations-gaza. No new evacuation movement documented. Rubio comments on disarmament and ongoing police training do not establish a changed agreement or new implementation milestone.",
+    "No distinct qualifying development within the window or meaningful new recovery established. No newly verified hospital fuel delivery/exhaustion, facility closure/restoration, medical evacuation, crossing policy change, Gaza detention/hostage or ceasefire change. Absence of findings is not proof of absence of events.",
+    "Completion timestamp is evidence cutoff immediately before persistence. Production, publication, approvals and scheduling unchanged."
+  ]
+}

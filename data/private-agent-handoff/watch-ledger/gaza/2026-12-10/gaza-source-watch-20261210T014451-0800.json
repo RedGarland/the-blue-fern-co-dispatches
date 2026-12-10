@@ -1,0 +1,55 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T014451-0800",
+  "scheduled_for": "2026-12-10T01:44:51-08:00",
+  "started_at": "2026-12-10T01:45:27-08:00",
+  "completed_at": "2026-12-10T01:46:38-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T00:46:20-08:00",
+    "end": "2026-12-10T01:46:38-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T004451-0800.json",
+    "basis": "Previous recorded evidence cutoff to current evidence cutoff; source publication time distinct from event time."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261210-moh-24h-hospital-casualty-intake",
+      "canonical_source_url": "https://safa.ps/post/426161/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-74-826-%D8%B4%D9%87%D9%8A%D8%AF-%D8%A7-%D9%85%D9%86%D8%B0-%D8%A8%D8%AF%D8%A1-%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%A5%D8%A8%D8%A7%D8%AF%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+      "title": "الصحة: 74,826 شهيدًا منذ بدء حرب الإبادة في غزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T11:26:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Gaza Ministry of Health daily report, as reported by Safa, records four fatalities and 14 injured people arriving at hospitals over the preceding 24 hours. Civilian status, individual incidents and exact reporting cutoff not independently established. This is a new daily aggregate update, not an additive toll or four verified new incident deaths.",
+      "exact_supporting_passage": "وصول 4 شهداء و14 إصابة إلى مستشفيات القطاع خلال الساعات الـ24 الماضية",
+      "source_type": "Local news agency reporting attributed official Ministry of Health daily statistical report",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T00:46:20-08:00",
+          "2026-12-10T01:46:38-08:00"
+        ],
+        "method": "Direct Safa homepage navigation to full dated article after the bounded searches; compared against all 24 December 9 heartbeats and the December 10 00:44 heartbeat.",
+        "prior_finding_id": "gaza-20261209-moh-24h-hospital-casualty-intake",
+        "novelty": "New daily report published at 01:26 PST, within the observation window; preceding report recorded two fatalities and 15 injured. No inference that the reporting windows or individual cases are disjoint.",
+        "limitations": "Original Ministry report not independently retrieved; no incident-level reconciliation, civilian-status confirmation or exact intake cutoff."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via two targeted searches and direct endpoints. OCHA homepage latest situation report December 3, published December 4; WHO global results returned no new Gaza update, WHO EMRO endpoint inaccessible (continuing degradation).",
+    "12 additional targeted searches submitted covering casualties, displacement, aid, food/water, health/fuel/ambulance/transport/evacuation, infrastructure, crossings, detention/hostages and ceasefire/military civilian impact; English and Arabic queries. Returned results limited and mostly duplicative; supplemented by direct Safa, WAFA and Al Jazeera navigation. UN briefing transcript endpoint remained inaccessible.",
+    "25 preceding heartbeats directly retrieved and screened: all 24 December 9 files plus December 10 00:44 file. Historical and production ledgers not independently rescanned. Initial oversized GitHub batch hit tool-call limit; smaller batches succeeded.",
+    "Updated Safa collapse article suggests a possible additional recovered body but lacks a separate update timestamp and conflicts with its own missing-person count; withheld pending reconciliation with the previous second-body report. Other collapse/flood figures and response counts are recycled or already logged. Shooting report lacks verified new civilian outcome; senators' letter does not establish changed access policy. No newly confirmed hospital fuel delivery, service closure/restoration, medical evacuation, crossing policy or ceasefire/detention change identified.",
+    "Completion timestamp denotes evidence cutoff immediately before persistence. Production, publication, approvals and schedule unchanged."
+  ]
+}

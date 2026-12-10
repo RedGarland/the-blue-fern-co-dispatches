@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T174451-0800",
+  "scheduled_for": "2026-12-09T17:44:51-08:00",
+  "started_at": "2026-12-09T17:49:12-08:00",
+  "completed_at": "2026-12-09T17:50:20-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T16:49:31-08:00",
+    "end": "2026-12-09T17:50:20-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T164451-0800.json",
+    "basis": "Previous heartbeat evidence cutoff to current evidence cutoff; earlier reporting checked for distinct recoveries."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via two targeted searches. OCHA publication index directly verified latest listed report dated December 3 and posted December 4. WHO search returned previously recorded December 3 Health Cluster warning. WHO EMRO direct situation-report endpoint remains inaccessible, continuing known degradation; no additional material deterioration.",
+    "Exactly 12 additional targeted searches submitted in two batches of six, covering casualties, displacement, infrastructure, water, food, aid/crossings, hospital fuel, ambulance/evacuation, detention/hostages and ceasefire, including Arabic, UN, ReliefWeb and humanitarian organizations. Direct Sawa and Safa homepage and article reads supplemented searches. Returns sparse and largely duplicative; full UN briefing still inaccessible.",
+    "All 17 prior December 9 heartbeat files retrieved and screened. Earlier dates and production ledgers not independently rescanned. Excluded previously logged Jabalia fatalities, al-Dali and prior-wound deaths, COGAT cumulative winter supplies, storm mortality and shelter damage, UN pump/meal/household assistance figures, and medical relief fuel-related clinic access disruption reported December 8 (previously recorded per earlier heartbeat notes). Safa December 10 detainee release concerns a Bethlehem resident completing his sentence, with no Gaza nexus established. No distinct confirmed new civilian-impact incident or operational commitment identified.",
+    "No newly verified actual hospital fuel delivery or exhaustion, facility closure/restoration, medical evacuation, crossing policy change, Gaza detention/hostage or ceasefire change in retrieved material. Absence of qualifying findings does not establish absence of events.",
+    "Completion time is evidence cutoff immediately before persistence. Production, approvals, publication and scheduling unchanged."
+  ]
+}

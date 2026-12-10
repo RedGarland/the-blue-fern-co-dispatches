@@ -1,0 +1,80 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T004451-0800",
+  "scheduled_for": "2026-12-10T00:44:51-08:00",
+  "started_at": "2026-12-10T00:45:26-08:00",
+  "completed_at": "2026-12-10T00:46:20-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-09T23:47:45-08:00",
+    "end": "2026-12-10T00:46:20-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T234451-0800.json",
+    "basis": "Prior recorded evidence cutoff to current evidence cutoff; older or untimed reports classified as newly recovered follow-ups."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261210-tel-al-hawa-kashkou-second-body-rescue-update",
+      "canonical_source_url": "https://safa.ps/post/426147/%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-%D9%8A%D9%86%D8%AA%D8%B4%D9%84-%D8%AC%D8%AB%D9%85%D8%A7%D9%86-%D8%B4%D9%87%D9%8A%D8%AF-%D8%AB%D8%A7%D9%86-%D9%85%D9%86-%D8%AA%D8%AD%D8%AA-%D8%A3%D9%86%D9%82%D8%A7%D8%B6-%D9%85%D8%A8%D9%86%D9%89-%D9%85%D9%86%D9%87%D8%A7%D8%B1-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%88%D9%8A%D9%86%D9%82%D8%B0-40-%D9%85%D9%88%D8%A7%D8%B7%D9%86-%D8%A7",
+      "title": "الدفاع المدني ينتشل جثمان شهيد ثانٍ من تحت أنقاض مبنى منهار في غزة وينقذ 40 مواطنًا",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T09:57:00+02:00",
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "location": "Tel al-Hawa, southwest Gaza City, Gaza Strip",
+      "affected_population_system": "Civil Defense reportedly recovered a second body from the previously logged collapsed Kashkou family building and reported rescuing 40 people. Search continued; remaining missing count is not reliably reconciled. Coordination with Gaza municipality and Egyptian Committee to secure heavy machinery reported, not confirmed arrival or use. A spokesperson warned ten nearby buildings are at risk of collapse. The 40 rescued may overlap the previously logged 11 evacuated families, not an additive count. Second recovered body is a new incident outcome, not a separate collapse; do not add to unreconciled aggregate storm mortality.",
+      "exact_supporting_passage": "انتشال جثمان شهيد ثانٍ من تحت أنقاض المنزل المنهار في حي تل الهوى",
+      "source_type": "Local news agency reporting attributed Civil Defense statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T23:47:45-08:00",
+          "2026-12-10T00:46:20-08:00"
+        ],
+        "method": "Direct Safa homepage and linked full article; updated earlier Safa report also records second body, with inconsistent missing count.",
+        "prior_finding_id": "gaza-20261210-tel-al-hawa-kashkou-building-collapse-rescue",
+        "novelty": "Published December 9 23:57 PST, after previous cutoff; material rescue outcome update. Incident and earlier fatality already recorded.",
+        "limitations": "Underlying Civil Defense statement not independently retrieved. Remaining missing count, victim identity, rescue count overlap and exact recovery time unknown."
+      }
+    },
+    {
+      "finding_id": "gaza-20261210-civil-defense-storm-missions-pending-distress-calls",
+      "canonical_source_url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population",
+      "title": "Storms claim more victims as they batter Gaza’s displaced population",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza City and Gaza Strip; precise geographic scope of counts not specified",
+      "affected_population_system": "Gaza City Civil Defense director Raed al-Dahshan told Al Jazeera that crews had performed more than 5,000 storm-response missions and up to 500 distress calls remained pending. He estimated the agency had lost 85 percent of its capacity during the war. These are attributed operational workload and backlog figures, not unique households or new hourly incidents. Earlier reports already documented equipment shortages and limited response; this adds quantified workload and pending calls.",
+      "exact_supporting_passage": "up to 500 distress calls are still waiting for a response",
+      "source_type": "Established news outlet direct interview with Civil Defense director",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T23:47:45-08:00",
+          "2026-12-10T00:46:20-08:00"
+        ],
+        "method": "Targeted Arabic/international reporting search followed by full article retrieval; compared with 24 preceding December 9 heartbeat findings.",
+        "novelty": "Quantified response workload/backlog not present in same-day findings; precise publication time unknown, so no claim it first occurred or was published during this hour.",
+        "limitations": "No independent operational log, scope or counting period reconciliation; capacity loss is not a new reduction. Earlier historical and production ledgers not independently rescanned."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via two targeted queries and direct endpoints. OCHA latest listed report remains December 3 (published December 4). WHO global emergency page accessible but stale; WHO EMRO direct endpoint remains inaccessible, continuing known degradation.",
+    "Exactly 12 additional targeted searches (six English queries, six Arabic/source-targeted queries), supplemented by direct Safa and WAFA navigation. Covered casualties, displacement, health/fuel/ambulance/evacuations, food/water/aid/crossings, infrastructure, detention/hostages/ceasefire and military civilian impact. Search results predominantly stale or duplicative.",
+    "All 24 December 9 heartbeats directly retrieved and screened (00–23). Earlier historical and production ledgers not independently rescanned. Duplicate child fatality, earlier woman fatality, 11 evacuated families, storm assessment and crossing throughput excluded as standalone findings. Al-Batn al-Samin shooting report lacks documented new civilian outcome and was excluded. No newly verified hospital fuel delivery, closure/restoration, medical evacuation, crossing policy, detention/hostage or ceasefire change identified.",
+    "Two material follow-ups, one with a verified in-window publication timestamp. No new material source-access deterioration beyond continuing WHO EMRO limitation. Completion timestamp denotes evidence cutoff immediately before persistence. Production, publication, approvals and schedule unchanged."
+  ]
+}

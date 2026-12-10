@@ -1,0 +1,55 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T104451-0800",
+  "scheduled_for": "2026-12-10T10:44:51-08:00",
+  "started_at": "2026-12-10T10:47:34-08:00",
+  "completed_at": "2026-12-10T10:48:26-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T09:42:38-08:00",
+    "end": "2026-12-10T10:48:26-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T094451-0800.json",
+    "basis": "Prior heartbeat recorded completion through current verified observation cutoff."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261210-prcs-north-field-hospital-42-food-poisoning-cases",
+      "canonical_source_url": "https://safa.ps/post/426209/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-42-%D9%85%D9%88%D8%A7%D8%B7%D9%86-%D8%A7-%D8%A8%D8%AA%D8%B3%D9%85%D9%85-%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A-%D8%B4%D9%85%D8%A7%D9%84-%D8%BA%D8%B2%D8%A9",
+      "title": "إصابة 42 مواطنًا بتسمم غذائي شمال غزة",
+      "publisher": "Safa",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T19:51:00+02:00",
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "location": "Palestine Red Crescent Society North Field Hospital, northern Gaza Strip",
+      "affected_population_system": "42 reported food poisoning cases treated in the emergency department; PRCS says the facility continues round-the-clock emergency services. Cases assessed and treated; severity, cause and patient outcomes not specified.",
+      "exact_supporting_passage": "قسم الطوارئ في مستشفى الشمال الميداني التابع لجمعية الهلال الأحمر تعامل مع 42 حالة تسمم غذائي.",
+      "source_type": "Local news agency quoting Palestine Red Crescent Society press statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T09:42:38-08:00",
+          "2026-12-10T10:48:26-08:00"
+        ],
+        "method": "Direct Safa homepage and full dated article; all ten earlier same-day heartbeat files retrieved and compared.",
+        "prior_finding_id": null,
+        "novelty": "Published 09:51 PST within window; no corresponding same-day finding.",
+        "limitations": "PRCS original statement not independently retrieved; specific food source, clinical severity, outcomes and exact onset not verified. Not evidence of facility closure."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO queried first. OCHA listing shows latest situation report published December 4; WHO global and Health Cluster results showed no new verified in-window Gaza report. WHO EMRO emergency situation reports page inaccessible.",
+    "12 additional targeted searches: casualties/storm, health/crossings, humanitarian aid, negotiations/detention, Safa Arabic, WAFA Arabic, Reuters/AP, UN briefing, WHO EMRO, evening incident updates, Arabic evening updates, established outlet aid/health. Direct page navigation separate. Some queries returned no distinct results.",
+    "All ten prior December 10 heartbeats directly fetched and screened. Prior-day and production ledgers not independently rescanned; older storm totals and weekly crossing figures excluded due to uncertain overlap and earlier withholding. Broad detention regulation report published earlier and taking effect November 24 withheld because novelty and Gaza-specific scope not established.",
+    "Previously reported infant death, collapse deaths, shootings and disputed police vehicle strike excluded as duplicates or lacking verified civilian impact. No new confirmed crossing change, fuel delivery to health facilities, medical evacuation, hospital closure/restoration or ceasefire change.",
+    "No approval, publication, production or schedule changes."
+  ]
+}

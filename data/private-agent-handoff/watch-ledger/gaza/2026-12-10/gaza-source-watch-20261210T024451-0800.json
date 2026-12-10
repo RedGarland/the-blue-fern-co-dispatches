@@ -1,0 +1,135 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T024451-0800",
+  "scheduled_for": "2026-12-10T02:44:51-08:00",
+  "started_at": "2026-12-10T02:40:44-08:00",
+  "completed_at": "2026-12-10T02:42:12-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T01:46:38-08:00",
+    "end": "2026-12-10T02:42:12-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T014451-0800.json",
+    "basis": "Previous recorded evidence cutoff to current verified local time; early invocation relative to nominal slot; older publications labeled recall recoveries."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261210-rafah-medical-evacuation-20-patients-23-companions",
+      "canonical_source_url": "https://safa.ps/post/426163/%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-43-%D9%85%D8%B1%D9%8A%D8%B6-%D8%A7-%D9%85%D8%B9-%D9%85%D8%B1%D8%A7%D9%81%D9%82%D9%8A%D9%87%D9%85-%D8%B9%D8%A8%D8%B1-%D9%85%D8%B9%D8%A8%D8%B1-%D8%B1%D9%81%D8%AD",
+      "title": "مغادرة 43 مريضًا مع مرافقيهم عبر معبر رفح",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T11:45:00+02:00",
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "location": "Rafah crossing, southern Gaza Strip",
+      "affected_population_system": "Safa correspondent reports 20 patients and 23 companions departed through Rafah on Thursday morning for treatment abroad in cooperation with WHO; ambulance crews transported patients. Total 43 travelers, not 43 patients. Destination facilities, admission and treatment completion unconfirmed.",
+      "exact_supporting_passage": "من بين المسافرين 20 مريضًا و23 مرافقًا",
+      "source_type": "Local news agency correspondent report",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T01:46:38-08:00",
+          "2026-12-10T02:42:12-08:00"
+        ],
+        "method": "Direct dated full article retrieval from Safa/WAFA after bounded searches; compared against 26 preceding December 9–10 heartbeats.",
+        "prior_finding_id": null,
+        "novelty": "Published at 01:45 PST, about two minutes before previous cutoff; newly recovered in this execution, not asserted to be a new hourly event.",
+        "limitations": "WHO confirmation and patient-level records not independently retrieved."
+      }
+    },
+    {
+      "finding_id": "gaza-20261210-beit-lahia-child-reported-fatality",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/10/%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D8%B7%D9%81%D9%84-%D8%A8%D8%B1%D8%B5%D8%A7%D8%B5-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%AA-%D9%84%D8%A7%D9%87%D9%8A%D8%A7-%D8%B4%D9%85%D8%A7%D9%84",
+      "title": "استشهاد طفل برصاص الاحتلال في بيت لاهيا شمال قطاع غزة",
+      "publisher": "WAFA (Palestinian News and Information Agency)",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T12:06:00+02:00",
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "location": "Beit Lahia, northern Gaza Strip",
+      "affected_population_system": "WAFA reports a child killed by Israeli military gunfire on Thursday. Identity, age, circumstances and independent corroboration unavailable. Do not add to Ministry aggregate without reconciliation.",
+      "exact_supporting_passage": "استشهد طفل، اليوم الخميس، برصاص قوات الاحتلال الإسرائيلي في بلدة بيت لاهيا شمال قطاع غزة.",
+      "source_type": "Official Palestinian news agency report",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T01:46:38-08:00",
+          "2026-12-10T02:42:12-08:00"
+        ],
+        "method": "Direct dated full article retrieval from Safa/WAFA after bounded searches; compared against 26 preceding December 9–10 heartbeats.",
+        "prior_finding_id": null,
+        "novelty": "Published 02:06 PST inside the observation window; distinct from previously logged storm-related child fatality.",
+        "limitations": "Single brief report; no independent incident confirmation or exact time."
+      }
+    },
+    {
+      "finding_id": "gaza-20261210-tel-al-hawa-kashkou-third-body-update",
+      "canonical_source_url": "https://safa.ps/post/426147/%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-%D9%8A%D9%86%D8%AA%D8%B4%D9%84-%D8%AC%D8%AB%D8%A7%D9%85%D9%8A%D9%86-3-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%85%D9%86-%D8%AA%D8%AD%D8%AA-%D8%A3%D9%86%D9%82%D8%A7%D8%B6-%D9%85%D8%A8%D9%86%D9%89-%D9%85%D9%86%D9%87%D8%A7%D8%B1-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%88%D9%8A%D9%86%D9%82%D8%B0-40-%D9%85%D9%88%D8%A7%D8%B7%D9%86-%D8%A7",
+      "title": "الدفاع المدني ينتشل جثامين 3 شهداء من تحت أنقاض مبنى منهار في غزة وينقذ 40 مواطنًا",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T09:57:00+02:00",
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "location": "Tel al-Hawa, southwest Gaza City",
+      "affected_population_system": "Updated Safa article attributes recovery of three bodies in total to Civil Defense, versus previously logged two. Related Safa article names three family members; independent confirmation unavailable. Existing 40 rescued and 11 evacuated families are not new counts. Remaining missing count unresolved.",
+      "exact_supporting_passage": "انتشال جثامين ثلاثة شهداء من تحت أنقاض المنزل المنهار في حي تل الهوى",
+      "source_type": "Local news agency reporting attributed Civil Defense statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T01:46:38-08:00",
+          "2026-12-10T02:42:12-08:00"
+        ],
+        "method": "Direct dated full article retrieval from Safa/WAFA after bounded searches; compared against 26 preceding December 9–10 heartbeats.",
+        "prior_finding_id": "gaza-20261210-tel-al-hawa-kashkou-second-body-rescue-update",
+        "novelty": "Updated article headline and body explicitly report three recovered bodies; previous run withheld possible third fatality due to inconsistency. Update timestamp unknown; not confirmed to have occurred during this window.",
+        "limitations": "Same publisher; no independently retrieved Civil Defense statement. Related earlier article has inconsistent missing-person count; do not add to storm or Ministry aggregates."
+      }
+    },
+    {
+      "finding_id": "gaza-20261210-missing-persons-centre-yellow-line-rubble-assessment",
+      "canonical_source_url": "https://safa.ps/post/426164/%D9%85%D8%B1%D9%83%D8%B2-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%AF%D9%88%D9%84%D9%8A-%D9%81%D9%8A-%D9%85%D8%B5%D9%8A%D8%B1-%D9%85%D9%81%D9%82%D9%88%D8%AF%D9%8A%D9%86-%D8%AA%D8%AD%D8%AA-%D8%A3%D9%86%D9%82%D8%A7%D8%B6-%D8%A3%D8%B2%D8%A7%D9%84%D9%87%D8%A7-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A8%D8%BA%D8%B2%D8%A9",
+      "title": "مركز يطالب بتحقيق دولي في مصير مفقودين تحت أنقاض أزالها الاحتلال بغزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T11:44:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip, areas within the Yellow Line",
+      "affected_population_system": "Palestinian Center for Missing and Forcibly Disappeared reports a December 10 assessment of 280 missing or unrecovered victims in a sample of 12,000 deceased persons, extrapolating approximately 1,800 in the restricted area. It alleges removal of rubble containing remains without documented recovery. This is a traceable attributed assessment and allegation, not 1,800 confirmed new fatalities or verified removal of all remains. Dates of individual removals unknown.",
+      "exact_supporting_passage": "280 شهيدًا من ضمن هذه العينة لا يزالون عالقين تحت أنقاض منازلهم أو في عداد المفقودين",
+      "source_type": "Local news agency reporting attributed civil society research statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T01:46:38-08:00",
+          "2026-12-10T02:42:12-08:00"
+        ],
+        "method": "Direct dated full article retrieval from Safa/WAFA after bounded searches; compared against 26 preceding December 9–10 heartbeats.",
+        "prior_finding_id": null,
+        "novelty": "Published at 01:44 PST just before previous cutoff; newly recovered assessment with stated sample and extrapolation, not an hourly event.",
+        "limitations": "Underlying statement, dataset, representativeness and allegations not independently verified; estimate cannot be treated as observed count."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO explicitly searched first; OCHA index latest report December 3 published December 4. WHO global emergency page accessible but no current update; WHO EMRO direct endpoint inaccessible, continuing degradation.",
+    "Exactly 12 additional targeted searches across English and Arabic covering requested miss classes; direct Safa and WAFA homepage/article navigation supplemented predominantly stale search results. UN transcript endpoint inaccessible; alternate official French UN page recovered December 9 briefing, which duplicated already recorded pump, meals and household figures.",
+    "26 preceding heartbeat files directly retrieved and screened: all 24 December 9 and two December 10 files. Historical and production ledgers not independently rescanned. Daily Ministry aggregate, earlier storm fatalities, crossing delivery and child protection warning excluded as duplicates or lacking new outcomes.",
+    "No newly confirmed hospital fuel allocation, facility closure/restoration, crossing policy, detention/hostage or ceasefire change identified. Actual medical evacuation is newly reported. Completion timestamp is verified evidence cutoff before persistence; production, publication, approvals and schedule unchanged."
+  ]
+}

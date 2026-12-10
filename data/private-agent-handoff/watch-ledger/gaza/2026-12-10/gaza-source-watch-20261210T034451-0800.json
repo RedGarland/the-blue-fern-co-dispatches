@@ -1,0 +1,82 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T034451-0800",
+  "scheduled_for": "2026-12-10T03:44:51-08:00",
+  "started_at": "2026-12-10T03:40:20-08:00",
+  "completed_at": "2026-12-10T03:41:36-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T02:42:12-08:00",
+    "end": "2026-12-10T03:41:36-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T024451-0800.json",
+    "basis": "Previous recorded evidence cutoff to current verified local time; early invocation relative to nominal slot; older reports marked recall follow-up."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261209-mawasi-khan-younis-water-main-burst-wafa-scope-verification",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177715",
+      "title": "Heavy rains flood hundreds of tents sheltering displaced Palestinians in Khan Younis",
+      "publisher": "WAFA (Palestinian News and Information Agency)",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": "2026-12-09T23:16:00+02:00",
+      "event_date": "2026-12-09",
+      "event_timestamp": null,
+      "location": "Al-Mawasi, southwest Khan Younis; Jamil Wadi roundabout in Al-Qarara, Al-Attar and Bir 19",
+      "affected_population_system": "WAFA cites eyewitnesses reporting hundreds of flooded displacement tents on Wednesday evening, identifying three particularly affected areas and corroborating the previously reported water-main rupture that worsened flooding. Earlier record described dozens of tents and an uncorroborated rupture. Counts may overlap, scopes not reconciled; no new unique beneficiary or casualty total, water service interruption, confirmed repair or completed evacuation asserted.",
+      "exact_supporting_passage": "a rupture in a main water pipeline in Al-Mawasi caused water to pool and worsened the flooding",
+      "source_type": "Official Palestinian news agency reporting eyewitness accounts",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T02:42:12-08:00",
+          "2026-12-10T03:41:36-08:00"
+        ],
+        "method": "Direct WAFA English homepage and dated article after bounded search; screened 27 preceding December 9–10 heartbeats.",
+        "prior_finding_id": "gaza-20261209-mawasi-khan-younis-water-main-burst-camp-flooding",
+        "novelty": "Newly recovered separate publisher corroboration of rupture plus reported wider scope and named hotspots; published December 9 at 13:16 PST, before current observation window. Not a new hourly event.",
+        "limitations": "No direct utility confirmation; eyewitness source independence and spatial overlap unknown. Older aggregate storm mortality and tent figures excluded."
+      }
+    },
+    {
+      "finding_id": "gaza-20261210-beit-lahia-child-age-identity-verification",
+      "canonical_source_url": "https://safa.ps/post/426116/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%AE%D8%B1%D9%88%D9%82%D8%A7%D8%AA%D9%87-%D8%A8%D8%BA%D8%B2%D8%A9-%D8%B4%D9%87%D9%8A%D8%AF-%D8%B7%D9%81%D9%84-%D9%88%D9%82%D8%B5%D9%81-%D9%88%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D8%AA%D8%AC%D8%A7%D9%87-%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86",
+      "title": "الاحتلال يواصل خروقاته بغزة.. شهيد طفل وقصف وإطلاق نار تجاه خيام النازحين",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T08:02:00+02:00",
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "location": "Western Beit Lahia, northern Gaza Strip",
+      "affected_population_system": "Safa correspondent names the child reported killed by Israeli military gunfire as Mustafa Saber al-Shishi (transliteration), aged three. The prior WAFA report did not name the child or give an age. Apparent match by date, location and incident type; not a second fatality. WAFA English version published 03:28 PST repeats the existing report without additional identity details.",
+      "exact_supporting_passage": "استشهاد الطفل مصطفى صابر الشيشي 3 سنوات",
+      "source_type": "Local news agency correspondent report",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T02:42:12-08:00",
+          "2026-12-10T03:41:36-08:00"
+        ],
+        "method": "Direct Safa full article and WAFA English dated report; compared with immediately prior heartbeat and other December 9–10 records.",
+        "prior_finding_id": "gaza-20261210-beit-lahia-child-reported-fatality",
+        "novelty": "Newly recovered identity, age and more precise locality from a separate publisher; Safa publication at December 9 22:02 PST predates window; WAFA English version is a duplicate of previous Arabic report.",
+        "limitations": "No independently retrieved casualty record or verification of identity and circumstances; do not add to aggregate or treat as another event."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO explicitly searched first; OCHA homepage latest report December 3 published December 4. WHO global search returned older health cluster material; WHO EMRO direct endpoint remained inaccessible.",
+    "Exactly 12 additional targeted searches in English and Arabic; direct Safa and WAFA homepage/article navigation supplemented largely stale or nonresponsive search output. UN December 9 full transcript endpoint and WAFA AllNews endpoint inaccessible; WAFA Arabic and English homepages accessible.",
+    "27 preceding heartbeat files directly screened: all 24 December 9 plus three December 10. Initial batch hit call limit; remaining five recovered separately. Historical and production ledgers not independently rescanned.",
+    "No distinct new event identified; two material verification/scope follow-ups retained. Previously recorded collapse toll, medical evacuation, daily casualty aggregate and storm figures excluded as duplicates. Statements of condemnation, calls for aid, and military activity without additional documented civilian consequences excluded. No newly confirmed hospital fuel delivery, facility closure/restoration, medical evacuation, crossing policy, detention/hostage or negotiation change.",
+    "Completion timestamp is verified evidence cutoff before persistence. Production, publication, approvals and schedule unchanged."
+  ]
+}

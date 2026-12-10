@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T194451-0800",
+  "scheduled_for": "2026-12-09T19:44:51-08:00",
+  "started_at": "2026-12-09T19:42:37-08:00",
+  "completed_at": "2026-12-09T19:43:50-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T18:45:10.706-08:00",
+    "end": "2026-12-09T19:43:50-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T184451-0800.json",
+    "basis": "Previous evidence cutoff to current evidence cutoff; earlier reports considered only for distinct recoveries."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via direct homepage/situation-report access and two source-targeted searches. OCHA latest listed report remains dated December 3, published December 4 (https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026). WHO EMRO direct page remains inaccessible; WHO search yielded older material. Persistent degradation, not a newly lost source.",
+    "12 additional targeted searches completed in two batches of six: casualty and military impact, health/fuel/ambulance/evacuation, aid/crossings/food/water, detention/hostages/ceasefire, displacement/infrastructure, WAFA, Arabic Safa/Sawa, UN briefing, Al-Awda flooding, humanitarian agencies and December 10 local developments. Direct article retrieval followed. Full UN briefing https://www.un.org/sg/fr/node/401528 remains inaccessible; indexed excerpt repeats pumps, meals and household support already logged at 15:44.",
+    "All 19 preceding December 9 heartbeats and 12 December 8 afternoon/evening heartbeats read and screened. A 24-file batch exceeded connector per-call limit; smaller batch succeeded for relevant December 8 reports. Earlier dates and production ledgers not rescanned. Al-Awda reception flooding and damage to 90+ medical sites duplicate December 8 20:44 finding; distress-call/rescue counts and 94 material truckloads duplicate December 8 23:44 finding. Al Jazeera December 9 casualty report overlaps previously logged Jabalia, Khan Younis and earlier-wound deaths; no additive count. WHO flood-exposure estimate already logged December 8. UN school resumption not retained as outside priority scope in this bounded run; no new primary confirmation of healthcare operation changes.",
+    "No distinct qualifying development established. No newly verified facility closure/restoration, fuel delivery/exhaustion, ambulance changes, evacuation movement, crossing policy change, Gaza detention/hostage or ceasefire development. Absence of findings does not establish absence of events.",
+    "Scheduled slot is used for stable run ID; actual invocation and evidence cutoff precede nominal scheduled time according to supplied runtime and clock. Completion timestamp represents evidence cutoff immediately before persistence. Production, approvals, publication and schedule unchanged."
+  ]
+}

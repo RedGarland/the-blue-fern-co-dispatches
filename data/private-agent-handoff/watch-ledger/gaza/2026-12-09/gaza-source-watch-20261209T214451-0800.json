@@ -1,0 +1,82 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T214451-0800",
+  "scheduled_for": "2026-12-09T21:44:51-08:00",
+  "started_at": "2026-12-09T21:41:42-08:00",
+  "completed_at": "2026-12-09T21:42:50-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T20:42:49-08:00",
+    "end": "2026-12-09T21:42:50-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T204451-0800.json",
+    "basis": "Previous evidence cutoff to current evidence cutoff; older source timestamps accepted only for distinct newly recovered developments."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261210-tel-al-hawa-kashkou-building-collapse-rescue",
+      "canonical_source_url": "https://safa.ps/post/426113/%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D9%85%D8%B3%D9%86%D8%A9-%D9%88%D8%B7%D9%81%D9%84-%D9%81%D9%8A-%D8%AD%D8%A7%D8%AF%D8%AB%D9%8A-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%A8%D9%81%D8%B9%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D8%A8%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%BA%D8%B2%D8%A9",
+      "title": "استشهاد مسنة وطفل في حادثي انهيار بفعل المنخفض الجوي بمدينة غزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T05:32:00+02:00",
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "source_type": "Local news agency correspondent report, including attributed Civil Defense statement",
+      "classification": "new",
+      "confidence": "medium",
+      "location": "Tel al-Hawa, southern Gaza City, Gaza Strip",
+      "affected_population_system": "Safa reports a 65-year-old woman, Basima Said Kashkou (transliteration), died when her apartment ceiling collapsed in a building previously damaged by Israeli bombardment. Civil Defense reportedly recovered her body, was searching for two missing people and evacuated 11 displaced families without reported injuries among those evacuated. Roya News independently reports the distress call and collapse response, but not casualty or evacuation outcomes; underlying source is Civil Defense in both.",
+      "exact_supporting_passage": "تتواصل عمليات البحث عن شخصين آخرين مفقودين تحت أنقاض العمارة",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T20:42:49-08:00",
+          "2026-12-09T21:42:50-08:00"
+        ],
+        "method": "Direct Safa homepage and linked article retrieval after bounded searches; all 21 prior December 9 heartbeats screened.",
+        "novelty": "Newly recovered incident; source timestamp 19:32 PST December 9 precedes previous cutoff, so not asserted as a new event within the hourly window. Article describes Thursday local developments; exact incident time unknown.",
+        "limitations": "No independent primary Civil Defense statement retrieved. Do not add to aggregate storm mortality without reconciliation.",
+        "corroborating_url": "https://en.royanews.tv/news/77054",
+        "corroboration_scope": "Collapse and response only; relative publication time displayed as 48 minutes ago, absolute timestamp unknown."
+      }
+    },
+    {
+      "finding_id": "gaza-20261210-gaza-city-oday-al-deeb-wall-collapse-fatality",
+      "canonical_source_url": "https://safa.ps/post/426113/%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D9%85%D8%B3%D9%86%D8%A9-%D9%88%D8%B7%D9%81%D9%84-%D9%81%D9%8A-%D8%AD%D8%A7%D8%AF%D8%AB%D9%8A-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%A8%D9%81%D8%B9%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D8%A8%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%BA%D8%B2%D8%A9",
+      "title": "استشهاد مسنة وطفل في حادثي انهيار بفعل المنخفض الجوي بمدينة غزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T05:32:00+02:00",
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "source_type": "Local news agency correspondent report, including attributed Civil Defense statement",
+      "classification": "new",
+      "confidence": "medium",
+      "location": "Gaza City, Gaza Strip; neighborhood unspecified",
+      "affected_population_system": "Safa correspondent reports 14-year-old Oday Mohammed al-Deeb (transliteration) died in a separate storm-related wall collapse. No independent corroboration, precise location, time or other casualty information established.",
+      "exact_supporting_passage": "في حادث منفصل جراء انهيار حائط",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T20:42:49-08:00",
+          "2026-12-09T21:42:50-08:00"
+        ],
+        "method": "Direct Safa homepage and linked article retrieval after bounded searches; all 21 prior December 9 heartbeats screened.",
+        "novelty": "Newly recovered incident; source timestamp 19:32 PST December 9 precedes previous cutoff, so not asserted as a new event within the hourly window. Article describes Thursday local developments; exact incident time unknown.",
+        "limitations": "Single correspondent report for this separate incident. Do not conflate with Tel al-Hawa collapse or previously reported wall collapse; no additive aggregate count without reconciliation."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via direct home/emergency pages and two source-targeted queries. OCHA latest situation report remains December 3, published December 4. WHO EMRO endpoint remains inaccessible; WHO search returned older reports and previously logged December 3 Health Cluster material. No new confirmed hospital operating status.",
+    "Exactly 12 additional targeted searches in two batches of six, covering casualties, displacement, healthcare/fuel/ambulances/evacuation, aid/food/water/crossings, detention/hostages/ceasefire, infrastructure, WAFA, Arabic Safa/Sawa and humanitarian agencies. Direct Safa, Sawa, Roya, Al Jazeera and UN transcript retrieval followed. Many query results old or duplicative; second batch returned sparse results. Previously recovered UN transcript endpoint inaccessible on this invocation; prior full-transcript evidence remains recorded.",
+    "All 21 preceding December 9 heartbeats retrieved and screened for findings and relevant exclusion notes; previous run's documented December 8 screening relied upon for earlier coverage. Earlier historical and production ledgers not independently rescanned. Previously reported Jabalia and Khan Younis strike fatalities, flooding and pipe rupture, UN aid response, WHO flood exposure, and COGAT supply figures excluded. Roya aggregate distress calls not retained separately because overlap with earlier rescue reports unresolved.",
+    "Two distinct newly recovered storm-related collapse incidents from Safa, one corroborated at incident level by Roya. Safa publication timestamp precedes prior cutoff, explicitly recorded as recall recovery rather than a newly timed hourly event. No new verified fuel delivery/exhaustion, hospital closure/restoration, medical evacuation, crossing policy, detention/hostage or ceasefire change. No production, approval, publication or scheduling changes.",
+    "Stable run ID uses nominal scheduled slot. Actual start and evidence cutoff precede nominal slot; completion timestamp represents evidence cutoff immediately before persistence."
+  ]
+}

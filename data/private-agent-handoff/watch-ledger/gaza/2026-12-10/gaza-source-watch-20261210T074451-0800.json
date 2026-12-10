@@ -1,0 +1,59 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T074451-0800",
+  "scheduled_for": "2026-12-10T07:44:51-08:00",
+  "started_at": "2026-12-10T07:45:51-08:00",
+  "completed_at": "2026-12-10T07:46:57-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T06:46:30-08:00",
+    "end": "2026-12-10T07:46:57-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T064451-0800.json",
+    "basis": "Prior verified evidence cutoff through current research cutoff; completion precedes persistence."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261210-nasser-11-day-old-infant-hypothermia-death",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177732",
+      "title": "Newborn dies from extreme cold in Gaza, bringing child death toll this winter to two",
+      "publisher": "WAFA",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T17:07:00+02:00",
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "location": "Nasser Medical Complex, Khan Younis, southern Gaza Strip",
+      "affected_population_system": "Medical sources report an 11-day-old infant died of extreme cold at Nasser Medical Complex. Gaza Ministry of Health statement reported by Safa describes this as the second child cold-related death this winter; Reuters also reports the death and distinguishes it from the infant death reported on Wednesday. No additive aggregate casualty count inferred.",
+      "exact_supporting_passage": "An 11-day-old infant died on Thursday at Nasser Medical Complex in Khan Younis, southern Gaza Strip, due to exposure to a severe cold wave",
+      "source_type": "Official Palestinian news agency reporting medical sources; corroborated by local agency quoting Ministry of Health and international wire reporting",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T06:46:30-08:00",
+          "2026-12-10T07:46:57-08:00"
+        ],
+        "method": "Reuters targeted search and article retrieval followed by direct WAFA and Safa homepage navigation to dated full reports; seven December 10 preceding heartbeats retrieved.",
+        "prior_finding_id": null,
+        "novelty": "WAFA published 07:07 PST and Safa 07:11 PST within window. No matching incident in seven directly retrieved same-day heartbeats. Sources distinguish earlier cold-related death.",
+        "corroboration_urls": [
+          "https://safa.ps/post/426203",
+          "https://www.reuters.com/business/environment/rainstorm-kills-three-including-child-gaza-floods-wash-away-tents-displaced-2026-12-10/"
+        ],
+        "limitations": "Original Ministry statement and hospital record not independently retrieved; identity and exact time unknown. Multiple outlets may share source. Prior-day direct batch screening failed; earlier prior-day coverage notes and conversation used for context, not complete historical deduplication."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA homepage latest situation report dated December 3, published December 4. WHO global emergency page accessible; no new in-window WHO report verified. WHO EMRO emergency reports endpoint inaccessible, UN News blocked by robots; same known limitations.",
+    "12 additional targeted searches: Gaza crossing/medical evacuation; WAFA casualties/collapse; Arabic crossing/hospital/fuel/injuries; UN aid/food/water/displacement; infant/Jabalia; healthcare fuel/ambulance; detention/hostages/ceasefire; Arabic infant/Jabalia; UN News; Safa Arabic crossings/fuel/collapse; WAFA Arabic casualties; aid/water/fuel/COGAT/EUBAM. Direct source navigation used separately.",
+    "Seven preceding December 10 heartbeats directly retrieved and screened including latest zero-result record. Attempt to retrieve 24 prior-day records in a separate batch exceeded tool call limit; not counted as screened. Prior-day coverage notes and preceding run summaries consulted; earlier historical and production ledgers not independently rescanned. This reduces independent deduplication coverage.",
+    "Reuters confirms already recorded wall collapse, Tel al-Hawa and Beit Lahia fatality reports; excluded as duplicates. Police vehicle strike excluded for unverified civilian status. Reuters storm injury, tent and COGAT supply aggregates not counted as new because scope, as-of dates, and overlap with prior figures unresolved. No additional verified hospital closure/restoration, fuel delivery, evacuation, crossing status change or negotiation change found. WAFA English homepage accessible this run.",
+    "No production, approval, publication or schedule changes."
+  ]
+}

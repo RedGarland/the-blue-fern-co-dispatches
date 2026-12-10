@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T154451-0800",
+  "scheduled_for": "2026-12-10T15:44:51-08:00",
+  "started_at": "2026-12-10T15:40:12-08:00",
+  "completed_at": "2026-12-10T15:41:05-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T14:46:21-08:00",
+    "end": "2026-12-10T15:41:05-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T144451-0800.json",
+    "basis": "Prior heartbeat cutoff to actual research cutoff; runtime began ahead of nominal hourly slot."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first: OCHA homepage latest report dated December 3, published December 4; WHO Health Cluster December 3 fuel release remains accessible (https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue). WHO EMRO direct situation reports and UN noon briefing endpoint inaccessible; no new primary update verified.",
+    "12 additional targeted searches (six English and six Arabic/source-specific or humanitarian-focused) plus direct navigation of WAFA and Safa. Screened casualty, displacement, shelter, water, food, healthcare capacity, fuel, transport, evacuation, crossing, aid, detention and ceasefire coverage.",
+    "All 15 preceding December 10 heartbeat files retrieved and findings screened. Previous 14:44 heartbeat documents screening 24 December 9 records; direct re-fetch attempt exceeded connector call limit. Prior day covered indirectly; historical/production ledgers not rescanned. Initial connector parameter error corrected on same-day reads.",
+    "Reuters storm, infant, collapse and Beit Lahia reports duplicate earlier findings; Jabalia police vehicle strike excluded because civilian status unverified. WAFA parliamentary appeal excluded as advocacy without operational change. Safa winter emergency committee figures (https://safa.ps/post/426122/) predate window and overlap unresolved storm totals; excluded rather than double counting. No new verified hospital closure, fuel delivery, evacuation, crossing or ceasefire implementation change found.",
+    "Research cutoff recorded before persistence. No production, publication, approval or schedule changes."
+  ]
+}

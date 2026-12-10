@@ -1,0 +1,140 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T084451-0800",
+  "scheduled_for": "2026-12-10T08:44:51-08:00",
+  "started_at": "2026-12-10T08:48:34-08:00",
+  "completed_at": "2026-12-10T08:49:58-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T07:46:57-08:00",
+    "end": "2026-12-10T08:49:58-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T074451-0800.json",
+    "basis": "Previous recorded evidence cutoff through current verified research cutoff; older discoveries distinguished from in-window events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261210-egyptian-red-crescent-convoy-331-dispatch",
+      "canonical_source_url": "https://sis.gov.eg/en/media-center/news/erc-sends-winter-supplies-to-gaza-as-part-of-331st-zad-al-ezza-convoy/",
+      "title": "ERC sends winter supplies to Gaza as part of 331st Zad Al-Ezza convoy",
+      "publisher": "Egypt State Information Service (MENA)",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": null,
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "location": "Egypt–Gaza humanitarian supply corridor",
+      "affected_population_system": "Egyptian Red Crescent dispatched convoy 331 with approximately 47,000 food parcels, over 644 tons of flour, 440 tons of medical and relief supplies, over 459 tons of fuel and more than 1,045 tents. Fuel intended for essential facilities including bakeries and hospitals. Dispatch is not proof of crossing entry, receipt or delivery to facilities; no addition to Gaza truck-entry totals.",
+      "exact_supporting_passage": "dispatched the 331st “Zad Al-Ezza: From Egypt to Gaza” aid convoy carrying humanitarian and relief supplies",
+      "source_type": "Official government news service indexed report, corroborated by established reporting attributed to ERC",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T07:46:57-08:00",
+          "2026-12-10T08:49:58-08:00"
+        ],
+        "method": "Targeted search and linked source retrieval; 32 preceding December 9–10 heartbeats screened.",
+        "prior_finding_id": null,
+        "novelty": "Distinct numbered convoy, absent from 32 directly screened heartbeats. Al-Quds full article published at 01:55 PST, before current cutoff; newly recovered, not a new hourly event.",
+        "limitations": "Official SIS result text retrieved via search, direct page inaccessible. Independent delivery and exact dispatch time not verified.",
+        "corroboration_urls": [
+          "https://alquds.com/en/posts/284972-egypt-dispatches-a-massive-aid-convoy-to-gaza-to-address-the-repercussions-of",
+          "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585586"
+        ]
+      }
+    },
+    {
+      "finding_id": "gaza-20261210-qatar-charity-upgraded-tent-distribution",
+      "canonical_source_url": "https://alquds.com/en/posts/284889-responding-to-a-displaced-child-s-plea-batches-of-upgraded-qatari-tents-arrive",
+      "title": "Responding to a displaced child's plea: Batches of upgraded Qatari tents arrive in the Gaza Strip",
+      "publisher": "Al-Quds",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T10:39:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Al-Zawaida, central Gaza Strip",
+      "affected_population_system": "Report describes Qatar Charity upgraded winter tent batches reaching a central Gaza warehouse and distribution beginning, including a displaced family on Al-Zawaida beach. A 25,000-tent campaign is a target, not a delivered total; more than 10,000 reportedly at supply points, not necessarily inside Gaza. Actual distribution volume unknown.",
+      "exact_supporting_passage": null,
+      "source_type": "Local news report with attributed beneficiary accounts; retrieved as rewritten summary",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T07:46:57-08:00",
+          "2026-12-10T08:49:58-08:00"
+        ],
+        "method": "Targeted search and linked source retrieval; 32 preceding December 9–10 heartbeats screened.",
+        "prior_finding_id": null,
+        "novelty": "Published 00:39 PST, before this window; recovered via linked related article, no match in 32 preceding heartbeats.",
+        "limitations": "No direct Qatar Charity record, actual delivered count, or independently verified distribution start date. Historical deduplication incomplete."
+      }
+    },
+    {
+      "finding_id": "gaza-20261210-al-awda-nuseirat-reception-flooding-recall",
+      "canonical_source_url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585586",
+      "title": "Egypt sends 47,000 food parcels to Gaza as overnight collapses kill four",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Al-Awda Hospital, Nuseirat, central Gaza Strip",
+      "affected_population_system": "Ahram Online cites Safa reporting floodwater entered the hospital reception department. This is a reported facility-level infrastructure impact, not confirmed emergency department closure, reduced throughput, patient harm or current flooding.",
+      "exact_supporting_passage": null,
+      "source_type": "Established news outlet secondary attribution; retrieved as rewritten summary",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T07:46:57-08:00",
+          "2026-12-10T08:49:58-08:00"
+        ],
+        "method": "Targeted search and linked source retrieval; 32 preceding December 9–10 heartbeats screened.",
+        "prior_finding_id": null,
+        "novelty": "December 10 report; precise publication and event times unknown. No matching Al-Awda reception flooding finding in 32 preceding heartbeats; newly recovered, not established as an hourly event.",
+        "limitations": "Original Safa report and hospital statement not independently retrieved. Operational impact and timing unknown."
+      }
+    },
+    {
+      "finding_id": "gaza-20261210-tel-al-hawa-heavy-machinery-rescue-followup",
+      "canonical_source_url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585586",
+      "title": "Egypt sends 47,000 food parcels to Gaza as overnight collapses kill four",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": null,
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "location": "Kashkou family building, Tel al-Hawa, Gaza City",
+      "affected_population_system": "Ahram reports heavy machinery used for rubble clearance and that the Egyptian Relief Committee and Gaza Municipality helped bring excavators to the collapse site. Prior heartbeat recorded efforts to secure heavy machinery but not arrival or use. Site-specific deployment, not general restoration of Civil Defense capacity. No new fatalities or evacuees counted.",
+      "exact_supporting_passage": null,
+      "source_type": "Established news report attributing Civil Defense and Al Qahera News; retrieved as rewritten summary",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T07:46:57-08:00",
+          "2026-12-10T08:49:58-08:00"
+        ],
+        "method": "Targeted search and linked source retrieval; 32 preceding December 9–10 heartbeats screened.",
+        "prior_finding_id": "gaza-20261210-tel-al-hawa-kashkou-second-body-rescue-update",
+        "novelty": "Newly recovered operational detail; date verified, precise publication and equipment deployment times unknown.",
+        "limitations": "Original Civil Defense operational record and independent machinery inventory unavailable."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA updates page accessible; latest report December 3 published December 4. WHO global and Health Cluster search results accessible; no new in-window report verified. WHO EMRO direct endpoint inaccessible; no new WHO confirmation.",
+    "12 additional targeted searches total: Gaza latest casualties/closure, WAFA Arabic, Safa Arabic, Reuters/AP, UN humanitarian agencies, healthcare fuel/evacuation, Egyptian convoy, Jabalia casualty, Rafah crossing, detention/negotiations, UN aid and flooding, Arabic broad humanitarian. Direct links/navigation separately inspected. Official Egyptian SIS and Egypt Today full-page requests failed but indexed text and Al-Quds corroboration available.",
+    "32 prior heartbeats directly retrieved and screened (all 24 December 9 plus eight December 10). Older historical and production ledgers not independently rescanned. Four findings: three newly recovered distinct reports and one material operational follow-up; none confirmed as an in-window publication or event. No new confirmed crossing change or medical evacuation, fuel receipt, or hospital closure/restoration.",
+    "Police vehicle strike withheld because civilian status not verified; previous infant death, storm totals, bus service and collapse casualty counts excluded as duplicates or unreconciled. Qatari campaign targets and Egyptian dispatched aid not treated as confirmed Gaza receipt. Exact supporting passage null for rewritten summaries.",
+    "No production, approval, publication or schedule changes."
+  ]
+}

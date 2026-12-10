@@ -1,0 +1,80 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T224451-0800",
+  "scheduled_for": "2026-12-09T22:44:51-08:00",
+  "started_at": "2026-12-09T22:44:45-08:00",
+  "completed_at": "2026-12-09T22:46:21.750-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T21:42:50-08:00",
+    "end": "2026-12-09T22:46:21.750-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T214451-0800.json",
+    "basis": "Previous evidence cutoff to current cutoff; newly recovered earlier reports classified explicitly."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261209-kerem-shalom-165-trucks-institutional-diesel",
+      "canonical_source_url": "https://safa.ps/post/426120/%D8%AF%D8%AE%D9%88%D9%84-165-%D8%B4%D8%A7%D8%AD%D9%86%D8%A9-%D8%A5%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-%D8%B9%D8%A8%D8%B1-%D9%83%D8%B1%D9%85-%D8%A3%D8%A8%D9%88-%D8%B3%D8%A7%D9%84%D9%85-%D8%A3%D9%85%D8%B3-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1",
+      "title": "دخول 165 شاحنة إلى غزة عبر كرم أبو سالم أمس الأربعاء",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T08:12:00+02:00",
+      "event_date": "2026-12-09",
+      "event_timestamp": null,
+      "location": "Kerem Shalom / Karm Abu Salem crossing, Gaza Strip",
+      "affected_population_system": "Safa attributes to Gaza's Crossings and Borders Authority a statement reporting actual entry of 165 trucks on December 9: 126 commercial, 31 aid, eight fuel (four institutional diesel and four commercial gas). Cargo breakdown included ten trucks of medicines/medical and health supplies and three of transport equipment/means. Zikim and Kissufim reportedly remained closed. Institutional diesel recipients, fuel volumes, hospital delivery and actual distribution are unknown. Four commercial gas trucks may overlap the already logged December 9 gas shipment; do not count separately. Cargo categories are not additional truck counts.",
+      "exact_supporting_passage": "126 شاحنة تجارية، و31 شاحنة مساعدات، إضافة إلى 8 شاحنات محروقات، منها 4 شاحنات سولار مخصصة للمؤسسات، و4 شاحنات غاز تجاري.",
+      "source_type": "Local news agency report attributing figures to official Gaza crossing authority statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T21:42:50-08:00",
+          "2026-12-09T22:46:21.750-08:00"
+        ],
+        "method": "Direct Safa homepage and linked article retrieval after 12 targeted searches; all 22 previous same-date heartbeats screened.",
+        "novelty": "Published December 9 at 22:12 PST within window; refers to December 9 truck movements, not necessarily hourly movements. Earlier commercial gas shipment and cumulative COGAT winter supply figures screened.",
+        "limitations": "Underlying official statement not independently retrieved; no direct hospital allocation or independent crossing reconciliation. Continued crossing closures are not a new policy change."
+      }
+    },
+    {
+      "finding_id": "gaza-20261210-gaza-city-oday-al-deeb-wall-collapse-location-verification",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/10/%D9%85%D8%AD%D8%AF%D8%AB-%D9%88%D9%81%D8%A7%D8%A9-%D8%B7%D9%81%D9%84-%D9%88%D8%A7%D9%85%D8%B1%D8%A3%D8%A9-%D9%88%D9%81%D9%82%D8%AF%D8%A7%D9%86-%D8%B4%D8%A7%D8%A8%D9%8A%D9%86-%D8%AC%D8%B1%D8%A7%D8%A1",
+      "title": "(محدث) وفاة طفل وامرأة وفقدان شابين جراء انهيار مبانٍ في مدينة غزة",
+      "publisher": "WAFA (Palestinian News and Information Agency)",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T07:11:00+02:00",
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "location": "Al-Jawazat area, western Gaza City, Gaza Strip",
+      "affected_population_system": "WAFA correspondent corroborates previously recorded death of 14-year-old Oday Mohammed al-Deeb and newly specifies that a wall fell onto a tent sheltering displaced people in Al-Jawazat. Same report corroborates the previously recorded Tel al-Hawa fatality, two missing persons and evacuation of 11 families. No new death or additional evacuees counted.",
+      "exact_supporting_passage": "إثر انهيار جدار على خيمة تؤوي نازحين في منطقة الجوازات غرب مدينة غزة.",
+      "source_type": "Official Palestinian news agency correspondent report",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T21:42:50-08:00",
+          "2026-12-09T22:46:21.750-08:00"
+        ],
+        "method": "WAFA homepage link retrieved full updated article after search result initially inaccessible.",
+        "prior_finding_id": "gaza-20261210-gaza-city-oday-al-deeb-wall-collapse-fatality",
+        "novelty": "Material new location and shelter type detail plus second outlet confirmation; publication timestamp 21:11 PST precedes prior cutoff, exact update time unknown. Recall verification, not a new fatality.",
+        "limitations": "Underlying source independence not established; exact incident time unknown."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO source-targeted searches performed first; OCHA publication index directly verified latest listed report dated December 3, published December 4. WHO EMRO direct endpoint remains inaccessible; WHO returned previously logged December 3 Health Cluster material, not current actual facility closure evidence.",
+    "Exactly 12 additional targeted searches submitted in two batches of six, covering casualties, displacement, healthcare/fuel/ambulance/evacuation, aid/food/water/crossings, military impact, detention/hostages/ceasefire, WAFA, Safa, Sawa, and humanitarian agencies in English and Arabic. Direct source homepage and article navigation supplemented sparse and mostly recycled returns.",
+    "All 22 prior December 9 heartbeat files fetched and screened (00 through 21); earlier historical and production ledgers not independently rescanned. Excluded repeat Jabalia, al-Dali, storm aggregate and municipal warnings. Alghad and WAFA reports of Tel al-Hawa collapse are not new incidents. Safa report of fire toward displacement tents at Al-Batn al-Samin lacked documented injury, damage or displacement outcome, so excluded as a separate finding. No new confirmed hospital fuel delivery, facility closure/restoration, ambulance capacity, medical evacuation, Gaza detention/hostage or ceasefire change established.",
+    "One new crossing throughput finding and one material location/verification follow-up. Persistent WHO EMRO degradation; no further material deterioration established. No production, approval, publication or scheduling changes. Completion timestamp denotes evidence cutoff immediately before persistence."
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261209T204451-0800",
+  "scheduled_for": "2026-12-09T20:44:51-08:00",
+  "started_at": "2026-12-09T20:42:09-08:00",
+  "completed_at": "2026-12-09T20:42:49-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-09",
+    "start": "2026-12-09T19:43:50-08:00",
+    "end": "2026-12-09T20:42:49-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T194451-0800.json",
+    "basis": "Previous heartbeat evidence cutoff to current evidence cutoff. Older reports retained only for material verification upgrades; no new event asserted."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261209-unicef-eleven-flood-pumps-sewage-removal-full-transcript-verification",
+      "canonical_source_url": "https://transcripts.un.org/en/briefing/sg/2026-12-09.txt",
+      "title": "UN Secretary-General spokesperson noon briefing — 9 December 2026",
+      "publisher": "United Nations Secretariat",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Al-Zeitoun and Al-Safawi, Gaza City; Gaza Strip flood-risk areas",
+      "affected_population_system": "Full UN transcript confirms UNICEF reported 11 pumps deployed and removal of more than one million litres of sewage-contaminated water per hour in the two areas. Actual deployment date, duration and independent measurement unknown; no municipal restoration established.",
+      "exact_supporting_passage": "deployed 11 pumps in flood risk areas",
+      "source_type": "Official UN full briefing transcript (plain text)",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T19:43:50-08:00",
+          "2026-12-09T20:42:49-08:00"
+        ],
+        "method": "Direct full transcript retrieval via official UN Transcripts alternate endpoint, lines 25–29; French briefing endpoint still inaccessible.",
+        "prior_finding_id": "gaza-20261209-unicef-eleven-flood-pumps-sewage-removal",
+        "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T154451-0800.json",
+        "novelty": "Material source-verification upgrade from indexed excerpt to full official transcript; not a new event, beneficiary count, or independent corroboration.",
+        "limitations": "Exact publication timestamp unknown. High confidence in what UN reported, not independently audited field outcomes. Do not count again."
+      }
+    },
+    {
+      "finding_id": "gaza-20261208-un-storm-response-55000-additional-meals-full-transcript-verification",
+      "canonical_source_url": "https://transcripts.un.org/en/briefing/sg/2026-12-09.txt",
+      "title": "UN Secretary-General spokesperson noon briefing — 9 December 2026",
+      "publisher": "United Nations Secretariat",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": null,
+      "event_date": "2026-12-08",
+      "event_timestamp": null,
+      "location": "More than 60 rainstorm-affected sites in Gaza",
+      "affected_population_system": "Full UN transcript confirms more than 55,000 additional meals delivered December 8 across more than 60 storm-affected sites beyond routine distribution; not unique beneficiaries.",
+      "exact_supporting_passage": "delivered over 55,000 additional meals",
+      "source_type": "Official UN full briefing transcript (plain text)",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T19:43:50-08:00",
+          "2026-12-09T20:42:49-08:00"
+        ],
+        "method": "Direct full transcript retrieval via official UN Transcripts alternate endpoint, lines 25–29; French briefing endpoint still inaccessible.",
+        "prior_finding_id": "gaza-20261208-un-storm-response-55000-additional-meals",
+        "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T154451-0800.json",
+        "novelty": "Material source-verification upgrade from indexed excerpt to full official transcript; not a new event, beneficiary count, or independent corroboration.",
+        "limitations": "Exact publication timestamp unknown. High confidence in what UN reported, not independently audited field outcomes. Do not count again."
+      }
+    },
+    {
+      "finding_id": "gaza-20261208-un-joint-distribution-mechanism-household-support-full-transcript-verification",
+      "canonical_source_url": "https://transcripts.un.org/en/briefing/sg/2026-12-09.txt",
+      "title": "UN Secretary-General spokesperson noon briefing — 9 December 2026",
+      "publisher": "United Nations Secretariat",
+      "source_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "publication_timestamp": null,
+      "event_date": "2026-12-08",
+      "event_timestamp": null,
+      "location": "Gaza Strip, sites unspecified",
+      "affected_population_system": "Full UN transcript confirms Joint Distribution Mechanism teams assessed nearly 2,700 households and supported 1,350 on December 8; assistance type unspecified.",
+      "exact_supporting_passage": "provided support to 1,350 of them",
+      "source_type": "Official UN full briefing transcript (plain text)",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-09T19:43:50-08:00",
+          "2026-12-09T20:42:49-08:00"
+        ],
+        "method": "Direct full transcript retrieval via official UN Transcripts alternate endpoint, lines 25–29; French briefing endpoint still inaccessible.",
+        "prior_finding_id": "gaza-20261208-un-joint-distribution-mechanism-household-support",
+        "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-09/gaza-source-watch-20261209T154451-0800.json",
+        "novelty": "Material source-verification upgrade from indexed excerpt to full official transcript; not a new event, beneficiary count, or independent corroboration.",
+        "limitations": "Exact publication timestamp unknown. High confidence in what UN reported, not independently audited field outcomes. Do not count again."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via direct homepage and WHO EMRO situation-report endpoint, then two source-targeted searches. OCHA latest report remains December 3, published December 4; WHO Health Cluster returned previously recorded December 3 fuel warning, not proof of current shutdowns. WHO EMRO remains inaccessible; degradation is persistent rather than new.",
+    "Exactly 12 additional targeted queries (two batches of six) covering civilian impact, hospital fuel/ambulances/evacuations, food/water/crossings, detention/hostages/ceasefire, displacement/infrastructure, WAFA, Arabic Safa/Sawa, official UN briefing and humanitarian agencies. Sparse or recycled returns. Official UN transcript alternate endpoint now accessible, resolving previous transcript verification limitation for December 9. Original French briefing URL remains inaccessible.",
+    "Read immediate preceding heartbeat and the original 13:44 and 15:44 findings; relied on preceding run's documented screening of 31 records and prior conversation summaries for other duplicate checks. Full historical/production ledgers not independently rescanned this run. WAFA December 9 report (https://english.wafa.ps/Pages/Details/177715) repeats Al-Mawasi flood and main pipeline rupture reported at 13:44; not counted again. Safa casualties overlap earlier reported events. QNN storm/medical damage repeats December 8–9 reports. No distinct new casualty, displacement, infrastructure, hospital fuel delivery/exhaustion, facility closure/restoration, evacuation, crossing, detention/hostage or ceasefire change established.",
+    "Zero new qualifying developments; three source-verification follow-ups only. No material additional loss of coverage. Absence of new evidence does not prove absence of events.",
+    "Nominal scheduled slot used for stable run ID; invocation and evidence cutoff precede nominal slot as shown by runtime and clock. Completion timestamp represents evidence cutoff immediately before persistence. No production, approval, publication or schedule changes."
+  ]
+}

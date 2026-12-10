@@ -1,0 +1,166 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T094451-0800",
+  "scheduled_for": "2026-12-10T09:44:51-08:00",
+  "started_at": "2026-12-10T09:41:19-08:00",
+  "completed_at": "2026-12-10T09:42:38-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T08:49:58-08:00",
+    "end": "2026-12-10T09:42:38-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T084451-0800.json",
+    "basis": "Prior recorded evidence cutoff through current verified time; early invocation relative to nominal slot; recall recoveries distinguished."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261210-jabalia-al-nazla-child-gunfire-injury",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177733",
+      "title": "Child, man wounded by Israeli gunfire in separate incidents in Gaza",
+      "publisher": "WAFA",
+      "publication_timestamp": "2026-12-10T19:14:00+02:00",
+      "location": "Jabalia al-Nazla, northern Gaza Strip",
+      "affected_population_system": "Local sources report that a child, Hassan Mahmoud Abu Warda, was shot and wounded by Israeli forces. Distinct from previously reported Beit Lahia child fatality. No severity or hospital confirmed.",
+      "exact_supporting_passage": "the child, Hassan Mahmoud Abu Warda, was shot and injured by Israeli forces",
+      "source_type": "Official Palestinian news agency reporting local sources",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T08:49:58-08:00",
+          "2026-12-10T09:42:38-08:00"
+        ],
+        "method": "Direct WAFA homepage and dated full report; nine same-day heartbeats screened.",
+        "prior_finding_id": null,
+        "novelty": "Published 09:14 PST inside window; distinct location and outcome.",
+        "limitations": "Single publisher; no independent clinical record or exact time; no addition to daily aggregate."
+      }
+    },
+    {
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261210-central-khan-younis-man-gunfire-injury",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177733",
+      "title": "Child, man wounded by Israeli gunfire in separate incidents in Gaza",
+      "publisher": "WAFA",
+      "publication_timestamp": "2026-12-10T19:14:00+02:00",
+      "location": "Center of Khan Younis, southern Gaza Strip",
+      "affected_population_system": "Local sources report a man wounded by Israeli gunfire in a separate incident. Identity, civilian status, severity and treatment not independently verified.",
+      "exact_supporting_passage": "a Palestinian man was wounded by Israeli gunfire in the center of Khan Younis",
+      "source_type": "Official Palestinian news agency reporting local sources",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T08:49:58-08:00",
+          "2026-12-10T09:42:38-08:00"
+        ],
+        "method": "Direct WAFA dated full report; nine same-day heartbeats screened.",
+        "prior_finding_id": null,
+        "novelty": "Published 09:14 PST within window; distinct incident from Jabalia al-Nazla.",
+        "limitations": "Single publisher, civilian status and clinical outcome unverified; no addition to daily aggregate."
+      }
+    },
+    {
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261210-petroleum-authority-three-cooking-gas-trucks",
+      "canonical_source_url": "https://safa.ps/post/426205/دخول-3-شاحنات-غاز-طهي-إلى-غزة",
+      "title": "دخول 3 شاحنات غاز طهي إلى غزة",
+      "publisher": "Safa",
+      "publication_timestamp": "2026-12-10T18:27:00+02:00",
+      "location": "Gaza Strip, all governorates",
+      "affected_population_system": "General Petroleum Authority reports entry of three cooking-gas trucks and planned allocation to approximately 5,889 listed beneficiaries: 1,445 in the 10 kg category and 4,444 in the 8 kg category. Entry reported, actual distribution not verified; not hospital diesel.",
+      "exact_supporting_passage": "دخول حمولة 3 شاحنات من غاز الطهي إلى القطاع، على أن تُوزع الكميات على نحو 5,889 مستفيدًا",
+      "source_type": "Local news agency reporting attributed Petroleum Authority statement",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T08:49:58-08:00",
+          "2026-12-10T09:42:38-08:00"
+        ],
+        "method": "Direct Safa full article plus targeted corroboration in Shehab News; nine same-day heartbeats screened.",
+        "prior_finding_id": null,
+        "novelty": "Published 08:27 PST before cutoff, newly recovered; no corresponding same-day finding.",
+        "limitations": "Authority statement not independently retrieved; two outlets may share source; prior-day dedup incomplete.",
+        "corroboration_urls": [
+          "https://shehabnews.net/en/post?id=172585&slug=gaza-three-cooking-gas-trucks-enter-distributed-to-5889-beneficiaries"
+        ]
+      }
+    },
+    {
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261210-rafah-crossing-authority-day-cancellation-followup",
+      "canonical_source_url": "https://www.sadanews.ps/en/news/360588.html",
+      "title": "Occupation Closes Rafah Crossing in Both Directions and Halts Traveler Movement",
+      "publisher": "Sada News Agency",
+      "publication_timestamp": "2026-12-10T15:47:00+02:00",
+      "location": "Rafah land crossing, southern Gaza Strip",
+      "affected_population_system": "Report attributes to Crossings and Borders Authority cancellation of travel and arrival operations for December 10, following cancellation of the European-side mission due to delays obtaining coordination clearance. Material explanation and same-day scope of previously logged closure; not a second closure or evidence of subsequent reopening or patient cancellation.",
+      "exact_supporting_passage": "after the mission was canceled from the European side, due to delays in obtaining the necessary green light to complete coordination procedures",
+      "source_type": "Local news agency indexed text attributing crossing authority statement",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T08:49:58-08:00",
+          "2026-12-10T09:42:38-08:00"
+        ],
+        "method": "Targeted crossing search returned article text; direct page inaccessible. Compared earlier Safa closure report.",
+        "prior_finding_id": "gaza-20261210-rafah-bidirectional-closure-returnees-sent-back",
+        "novelty": "Published before window, newly recovered attributed authority explanation and day-specific cancellation.",
+        "limitations": "Underlying authority or European mission statement not retrieved; exact timing, subsequent resumption and patient impact unverified."
+      }
+    },
+    {
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "event_date": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261210-moh-hospital-intake-primary-source-reconciliation",
+      "canonical_source_url": "https://t.me/MOHMediaGaza/7808",
+      "title": "Gaza Ministry of Health daily statistical report, 10 December 2026",
+      "publisher": "Gaza Ministry of Health",
+      "publication_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Ministry public channel dated December 10 reports four fatalities received (three new deaths and one recovered body) and 13 injured, rather than the 14 injuries in the previously logged Safa report. The Ministry also separately notes three building-collapse deaths. Reconcile to source rather than add counts; exact reporting cutoff and civilian status unknown.",
+      "exact_supporting_passage": "4 شهداء، 3 شهداء جدد، 1 شهيد انتشال.\n▪️13 إصابة.",
+      "source_type": "Primary attributed Ministry public statement on its Telegram channel; not unsupported social commentary",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T08:49:58-08:00",
+          "2026-12-10T09:42:38-08:00"
+        ],
+        "method": "Indexed Ministry public channel, full channel text and individual post permalink retrieved; compared prior 01:44 heartbeat.",
+        "prior_finding_id": "gaza-20261210-moh-24h-hospital-casualty-intake",
+        "novelty": "Newly recovered original report resolves injury-count discrepancy in favor of primary source, pending reconciliation.",
+        "limitations": "Post time zone unknown; direct individual link shows embed only, full statement visible at https://t.me/s/mohmediagaza; channel identity not independently authenticated and incident-level reconciliation unavailable."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first; OCHA homepage latest report December 3 published December 4. WHO global and Health Cluster accessible, no new in-window report verified. WHO EMRO inaccessible; UN News blocked by robots.txt.",
+    "12 additional targeted searches: civilian casualties, aid/crossings/health, UN humanitarian, negotiations/detention, Arabic local news, Reuters storm, UN News, UN briefing, cooking gas, health agencies, crossing authorities, detainees. Direct source navigation separate.",
+    "Nine prior December 10 heartbeats directly retrieved and screened; December 9 batch exceeded tool-call limit. Previous coverage notes used indirectly; older historical and production ledgers not rescanned. Two in-window incident reports (same WAFA article), three newly recovered reports/follow-ups. No new confirmed medical evacuation, hospital closure/restoration or diesel receipt.",
+    "Excluded prior infant death, collapse figures, police vehicle strike (civilian impact unclear), convoy 330 and NCF weekly crossing data as older and not adequately deduplicated. Sada direct retrieval failed; indexed source retained with caveat. Primary Ministry channel used for reconciliation, not unsupported social claims.",
+    "No production, approval, publication or scheduling changes."
+  ]
+}

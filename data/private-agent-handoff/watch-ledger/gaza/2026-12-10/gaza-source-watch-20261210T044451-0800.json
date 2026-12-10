@@ -1,0 +1,55 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T044451-0800",
+  "scheduled_for": "2026-12-10T04:44:51-08:00",
+  "started_at": "2026-12-10T04:44:56-08:00",
+  "completed_at": "2026-12-10T04:46:14-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T03:41:36-08:00",
+    "end": "2026-12-10T04:46:14-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T034451-0800.json",
+    "basis": "Previous heartbeat evidence cutoff through verified current local evidence cutoff; publication and incident times distinguished."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261210-al-jawazat-wall-collapse-four-child-injuries",
+      "canonical_source_url": "https://safa.ps/post/426184/%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D9%8A%D9%81%D8%A7%D9%82%D9%85-%D9%85%D8%A3%D8%B3%D8%A7%D8%A9-%D8%BA%D8%B2%D8%A9-%D9%88%D9%8A%D8%AD%D8%B5%D8%AF-%D8%A3%D8%B1%D9%88%D8%A7%D8%AD-4-%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D8%A8%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+      "title": "\"الإعلام الحكومي\": المنخفض الجوي يفاقم مأساة غزة ويحصد أرواح 4 مواطنين بانهيارات جديدة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": "2026-12-10T14:04:00+02:00",
+      "event_date": "2026-12-10",
+      "event_timestamp": null,
+      "location": "Al-Jawazat area, western Gaza City, Gaza Strip",
+      "affected_population_system": "Gaza Government Media Office statement received by Safa reports four other children injured when a damaged concrete wall fell onto a displaced family's tent. The previously logged child fatality is not new. The same statement reconciles the Tel al-Hawa building rescue counts: 11 displaced families comprising more than 40 people, rather than two separate groups. It repeats the three previously logged building-collapse deaths; no additional fatalities inferred. The four injuries are a material update to an existing incident; overlap with Ministry hospital aggregate unknown.",
+      "exact_supporting_passage": "ما أدى إلى استشهاد طفل وإصابة 4 أطفال آخرين بجروح متفاوتة.",
+      "source_type": "Local news agency reporting a directly attributed government media office statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T03:41:36-08:00",
+          "2026-12-10T04:46:14-08:00"
+        ],
+        "method": "Direct Safa homepage and full article retrieval after bounded searches; compared with 28 directly retrieved December 9–10 heartbeats.",
+        "prior_finding_id": "gaza-20261210-gaza-city-oday-al-deeb-wall-collapse-location-verification",
+        "novelty": "Published at 04:04 PST within the observation window; four additional injured children newly reported, plus clarification of previously recorded evacuation count. Not a distinct new incident.",
+        "limitations": "Underlying government statement not independently retrieved; severity, identities and hospital intake overlap unknown. No independent verification."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first and direct endpoints checked. OCHA homepage latest situation report remains December 3, published December 4. WHO global emergency page accessible; WHO EMRO endpoint inaccessible, continuing known degradation.",
+    "Exactly 12 additional targeted searches submitted (six English and six Arabic/source-targeted); direct Safa, WAFA and linked article navigation supplemented largely stale results. UN News robots block and UN December 9 transcript endpoint inaccessible; known UN transcript access issue persists.",
+    "28 preceding heartbeat files directly retrieved and screened (24 December 9 and four December 10). Earlier historical and production ledgers not independently rescanned. Khan Younis disaster declaration, meningitis republication (older than December 9 WHO 683-case update), prior storm fatalities and evacuation counts excluded as duplicates or stale.",
+    "Safa separately reports a strike on an anti-narcotics police vehicle in Jabalia with fatalities and injuries among officers; civilian impact and status not established, so withheld. Government media office broader shelter damage figures have unclear counting periods and may overlap or conflict with earlier assessment; withheld as separate update.",
+    "No newly confirmed hospital fuel delivery, facility closure/restoration, medical evacuation, crossing policy, detention/hostage or negotiation change identified. Completion timestamp is evidence cutoff before persistence. Production, publication, approvals and schedule unchanged."
+  ]
+}

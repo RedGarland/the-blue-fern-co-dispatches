@@ -1,0 +1,59 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T124451-0800",
+  "scheduled_for": "2026-12-10T12:44:51-08:00",
+  "started_at": "2026-12-10T12:46:51-08:00",
+  "completed_at": "2026-12-10T12:47:47-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T11:46:51-08:00",
+    "end": "2026-12-10T12:47:47-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T114451-0800.json",
+    "basis": "Previous verified research cutoff through current research cutoff; publication time and event time distinguished."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261210-crossings-authority-weekly-bulletin-medical-supply-decline",
+      "canonical_source_url": "https://www.nextcenturyfoundation.org/gaza-information-index-10-december-2026/",
+      "title": "Gaza Information Index 10 December 2026",
+      "publisher": "Next Century Foundation",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; Kerem Shalom, Rafah, Zikim and Kissufim crossings",
+      "affected_population_system": "Gaza humanitarian and healthcare supply access. Weekly Gaza Crossings and Borders Authority bulletin figures reproduced by NCF for 27 November–3 December: 14 trucks of medical and health supplies compared with 31 the preceding week; shelter and relief supplies 82 versus 134; total goods movement 1,152 versus 1,166 trucks. Kerem Shalom was the only goods crossing operating, for six of seven days. Separate passenger figures report 104 patients and 153 companions departed across Egypt and Jordan routes. No proof of onward delivery to individual facilities or new hourly crossing closure.",
+      "exact_supporting_passage": "medical supplies fell from 31 to 14",
+      "source_type": "Secondary research organization reproducing an attributed official Gaza-side crossings authority weekly bulletin; not independently retrieved",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T11:46:51-08:00",
+          "2026-12-10T12:47:47-08:00"
+        ],
+        "method": "Targeted humanitarian access searches returned December 10 dated NCF report with detailed weekly crossing tables and explicit attribution; prior watch finding IDs screened.",
+        "prior_finding_id": null,
+        "novelty": "Newly recovered dated weekly supply/access assessment, not a new hourly event. No duplicate weekly bulletin finding located in the 36 preceding December 9–10 heartbeats.",
+        "event_period": {
+          "start": "2026-11-27",
+          "end": "2026-12-03"
+        },
+        "limitations": "Original bulletin unavailable independently; source publication hour unknown; NCF interpretive commentary excluded; figures are not additive to daily crossing or convoy counts. Historical and production ledgers not independently rescanned."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first: OCHA homepage lists December 3 situation report published December 4; WHO global search did not surface a new qualifying current report. WHO EMRO situation-report URL inaccessible; persistent degradation. No PDF analyzed.",
+    "12 additional targeted searches submitted in two batches of six; covered civilian harm, shelter/infrastructure, hospital/fuel/ambulance/medical evacuation, food/water/aid and crossings, detention/hostages/ceasefire, UN agencies and local Arabic/English sources. Maan blocked by robots.txt. Some searches returned stale or irrelevant results.",
+    "All 12 prior December 10 and 24 December 9 heartbeat files screened (December 9 by finding IDs; December 10 by finding IDs and summaries, including full immediately preceding heartbeat). One oversized tool batch was completed in a separate call. Previously recorded collapse, infant death, reported injuries, Rafah closure, evacuation, daily casualty correction, aid dispatch and winter damage reports excluded. Disputed police vehicle strike civilian impact remains unresolved. No production or older historical ledger rescan.",
+    "One newly recovered weekly access dataset; no new event with verified timestamp inside observation window. No newly verified hospital closure/restoration, ambulance disruption, fuel delivery to hospitals, medical evacuation or ceasefire change. Persistent source access degradation and Maan access failure; useful coverage retained.",
+    "Completion timestamp is research cutoff before persistence. No approval, publication, production or schedule changes."
+  ]
+}

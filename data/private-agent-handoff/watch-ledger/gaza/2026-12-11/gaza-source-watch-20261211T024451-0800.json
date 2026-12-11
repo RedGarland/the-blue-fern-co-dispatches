@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T024451-0800",
+  "scheduled_for": "2026-12-11T02:44:51-08:00",
+  "started_at": "2026-12-11T02:41:20-08:00",
+  "completed_at": "2026-12-11T10:42:33.086Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-11T09:44:35.810Z",
+    "end": "2026-12-11T10:42:33.086Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T014451-0800.json",
+    "basis": "Previous verified heartbeat research cutoff to current pre-commit research cutoff; actual run starts before nominal scheduled time."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct navigation: https://www.ochaopt.org/ still lists December 3 situation report published December 4; WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; WHO EMRO https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html inaccessible, continuing known limitation. Embedded dashboards not independently inspected.",
+    "12 additional targeted searches in two batches of six returned results; covered casualties, operations, displacement, infrastructure/storms, food/water, aid access, crossings, hospital/ambulance/transport/fuel/evacuation/functioning capacity, detention/hostages, ceasefire/negotiations, official humanitarian agencies and Arabic local reporting. Direct Safa and Arabic/English WAFA homepages and linked articles supplemented searches; sparse indexed coverage, particularly for humanitarian operational changes.",
+    "Three previous heartbeat files directly retrieved (December 10 23:44 and December 11 00:44 and 01:44 PST). Safa post 426229 and Al Jazeera article updated 12:19 Mecca time repeat prior recorded third fatality in northern Khan Younis and earlier two deaths/seven injuries in Al-Zaytoun and Al-Mawasi; no substantive newer information. Al Jazeera search snippet was older than its opened article. Safa feature posts 426066, 425811 and 426157 dated December 7–10 excluded as outside window without newly established material developments; WAFA latest Gaza article repeats prior incident. December 10 storm reporting excluded as older and not established as novel. Historical and production ledgers not independently rescanned.",
+    "No qualifying new development verified. No material additional deterioration compared with previous run; persistent WHO EMRO limitation remains. Production, publication, approvals and schedule unchanged. Completion timestamp is pre-commit research cutoff."
+  ]
+}

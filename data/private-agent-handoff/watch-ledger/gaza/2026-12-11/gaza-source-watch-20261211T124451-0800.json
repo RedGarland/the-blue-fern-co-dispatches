@@ -1,0 +1,60 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T124451-0800",
+  "scheduled_for": "2026-12-11T12:44:51-08:00",
+  "started_at": "2026-12-11T12:46:03-08:00",
+  "completed_at": "2026-12-11T20:47:20.544Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-11T11:47:20-08:00",
+    "end": "2026-12-11T20:47:20.544Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T114451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit research cutoff; material article revision observed, exact revision hour unknown."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261211-wafa-177751-al-daraj-school-shelter-second-fatality-update",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177751",
+      "title": "Israeli strike kills two Palestinians, injures others in central Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-11",
+      "publication_date": "2026-12-11",
+      "publication_timestamp": "2026-12-11T20:22:00+02:00",
+      "update_timestamp": null,
+      "event_date": "2026-12-11",
+      "event_timestamp": null,
+      "location": "Gaza Girls’ School, Al-Daraj neighborhood, Gaza City, Gaza Strip",
+      "affected_population_system": "WAFA now reports two fatalities and several injuries at the school sheltering displaced people, compared with one fatality in its previously recorded version. The reported daily total rises from nine to ten. Reuters separately reports two deaths at the school, attributed to medics, and at least ten people killed across Gaza, attributed to Palestinian health officials. Reuters also identifies the previously reported Maghazi fatality as Palestinian national basketball player Musa Khaled Musa, corroborated by a Safa report quoting the Palestinian Sports Network at 22:32 Jerusalem time (12:32 PST). The Maghazi death is not an additional fatality. Individual civilian status and second school victim identity are not independently established.",
+      "exact_supporting_passage": "Two Palestinians were killed and several others were injured in an Israeli strike on a school in central Gaza City",
+      "source_type": "Established Palestinian news agency correspondent report, substantively revised; corroborating international wire report citing medics and health officials",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-11T11:47:20-08:00",
+          "2026-12-11T20:47:20.544Z"
+        ],
+        "method": "Direct WAFA homepage and linked current article 177751, compared with previous heartbeat explicitly recording one school fatality and nine overall; Reuters original article inspected after targeted search; Safa homepage, existing casualty article and sports-network statement checked. Six prior heartbeat files retrieved and screened.",
+        "corroborating_source_url": "https://www.reuters.com/world/middle-east/palestinian-basketball-player-among-10-killed-israeli-strikes-gaza-2026-12-11/",
+        "additional_source_url": "https://safa.ps/post/426274/%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%AA%D9%86%D8%B9%D9%89-%D9%84%D8%A7%D8%B9%D8%A8-%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A9-%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF-%D9%85%D9%88%D8%B3%D9%89-%D8%AE%D8%A7%D9%84%D8%AF-%D9%85%D9%88%D8%B3%D9%89",
+        "prior_finding_ids": [
+          "gaza-20261211-wafa-177751-al-daraj-school-shelter-strike",
+          "gaza-20261211-safa-426229-eight-deaths-substantive-update"
+        ],
+        "novelty": "Current WAFA article and Reuters report converge on two school deaths and ten overall; prior 11:44 heartbeat recorded one school death and nine overall. This is one additional reported death, not a separate strike or ten new deaths.",
+        "limitations": "WAFA retains its original publication time; revision time and Reuters publication hour not displayed. Safa's casualty article still says nine; counts are attributed rather than independently verified. No independent identification of second school fatality."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct navigation. OCHA still lists December 10 situation report published December 11, previously captured. WHO global emergency page accessible; WHO EMRO situation reports inaccessible (persistent). Embedded dashboards not independently inspected.",
+    "Exactly 12 additional targeted searches in two batches of six covering specified miss classes, English and Arabic, humanitarian and established reporting. Direct WAFA and Safa navigation also used. Search results largely stale or duplicate; cached WAFA result still showed one school fatality but current original article showed two. Reuters confirmed revised figures as attributed reports. MSF FAQ displays December 11 project update but search index indicates earlier original publication; current footprint and prior restrictions discussed without a verifiable new operational change in this window, so excluded as uncertain novelty. Uncorroborated automated crossing reports excluded. No separate new humanitarian operational change or ceasefire implementation change verified.",
+    "Six prior same-day heartbeats (06:44 through 11:44 PST) fetched and screened. Historical and production ledgers not independently rescanned. One material follow-up recorded; no duplicate casualty entries. Sparse coverage is not proof no events occurred.",
+    "No material additional degradation relative to prior run. Production, publication, approvals and scheduling unchanged. completed_at is pre-commit research cutoff."
+  ]
+}

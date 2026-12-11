@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T174451-0800",
+  "scheduled_for": "2026-12-10T17:44:51-08:00",
+  "started_at": "2026-12-10T17:42:35-08:00",
+  "completed_at": "2026-12-10T17:43:37-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T16:44:10-08:00",
+    "end": "2026-12-10T17:43:37-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T164451-0800.json",
+    "basis": "Prior verified research cutoff through current research cutoff; invocation preceded nominal scheduled slot."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA homepage latest report dated December 3, published December 4; WHO global and Health Cluster results returned older material; WHO EMRO OPT direct retrieval failed, a persistent limitation.",
+    "12 additional targeted searches: casualties/storm, crossings/health/fuel, humanitarian aid/water/food/shelter, ceasefire/detention/military impacts, WAFA late news, Arabic late casualties/health/crossings, Arabic civil defence/aid, ReliefWeb, UN, MSF/ICRC/UNRWA, English late news, Arabic December 11 late news. Direct navigation of Safa succeeded; WAFA homepage failed but indexed WAFA reports were accessible.",
+    "17 same-day prior heartbeat files (00 through 16 nominal hours) retrieved and screened. Earlier-day and production ledgers not independently screened in this run.",
+    "Reuters and other reporting on storm casualties, infant hypothermia, shelter damage and attacks substantially overlapped earlier reporting; no demonstrably novel incident or quantified follow-up admitted. Older MSF and Health Cluster material and recycled 2025 reports excluded. No current verified change to crossing operations, hospital functioning, medical evacuation, or ceasefire implementation located.",
+    "Persistent WHO EMRO access failure, WAFA homepage access failure and sparse late-window results limit completeness; no material additional degradation identified. No changes to production, publication, approvals or scheduling."
+  ]
+}

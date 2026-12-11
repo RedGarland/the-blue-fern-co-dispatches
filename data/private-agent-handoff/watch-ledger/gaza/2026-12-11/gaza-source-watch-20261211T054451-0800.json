@@ -1,0 +1,55 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T054451-0800",
+  "scheduled_for": "2026-12-11T05:44:51-08:00",
+  "started_at": "2026-12-11T05:42:16-08:00",
+  "completed_at": "2026-12-11T13:43:41.984Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-11T12:46:22.167Z",
+    "end": "2026-12-11T13:43:41.984Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T044451-0800.json",
+    "basis": "Previous verified research cutoff to current pre-commit cutoff; newly discovered same-day reporting included provisionally when publication hour unknown."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261211-unrwa-jones-flooding-medical-evacuation-operational-disruption-aa-4155528",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/interview-gazas-suffering-from-man-made-winter-crisis-expected-to-continue-for-months-unrwa-official/4155528",
+      "title": "INTERVIEW – Gaza's suffering from 'man-made' winter crisis expected to continue for months: UNRWA official",
+      "publisher": "Anadolu",
+      "source_date": "2026-12-11",
+      "publication_date": "2026-12-11",
+      "publication_timestamp": null,
+      "update_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "UNRWA Gaza director Sean Jones reports more than 228,000 people affected by recent flooding; over 2,500 families in UNRWA shelters affected within a 24-hour period, with relocations to dry spaces. Medical evacuation convoys halted for several days; number of patients delayed unknown. Approximately half of UNRWA generators and vehicles are inoperable, attributed to restrictions on fuel, motor oil and parts. About 15,000 of 110,000 normally attending students can reach school; 60–70% of UNRWA education facilities closed to students. Recent supply approvals reported, not confirmation of delivery.",
+      "exact_supporting_passage": "Flooding has also halted medical evacuation convoys for several days, leaving Palestinians requiring treatment outside Gaza facing further delays.",
+      "source_type": "Established news agency direct interview with named UN humanitarian operational official",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-11T12:46:22.167Z",
+          "2026-12-11T13:43:41.984Z"
+        ],
+        "method": "Targeted humanitarian winter/aid search, then full original Anadolu article opened and checked. Four preceding same-day heartbeat files (01:44–04:44 PST) retrieved and screened; no matching interview or operational details recorded in those files.",
+        "novelty": "Newly recovered operational details for continuing flooding crisis, particularly medical evacuation convoy suspension and UNRWA fleet/generator impairment; not a claim these disruptions began within the hour.",
+        "limitations": "Publication and update dates verified, but no hour visible; exact first publication time relative to hourly cutoff not established. Interview timing and onset/resumption dates unknown. Earlier full historical and production ledgers not checked. Independent corroboration of operational metrics not established.",
+        "prior_finding_ids": []
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA homepage https://www.ochaopt.org/ latest situation report remains December 3, published December 4. WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; WHO EMRO situation reports inaccessible, persistent limitation. Embedded dashboards not inspected.",
+    "12 additional targeted searches in two batches of six returned results. Covered civilian harm, displacement, humanitarian aid, food/water, crossings, hospitals/ambulances/fuel/evacuations, infrastructure, detention/hostages, ceasefire and negotiations, Arabic and English reporting, UN agencies and humanitarian organizations. Safa and English WAFA homepages also inspected.",
+    "Four preceding same-day heartbeats directly fetched and screened. WAFA and Safa casualty stories repeat prior recorded incidents; December 10 storm reports and December 3 health cluster material excluded as older without demonstrated new development. Newly recovered Anadolu interview has substantive operational details not present in screened heartbeat records; publication hour unavailable, provisional temporal novelty. No independent full historical or production ledger scan.",
+    "Production, publication, approvals and schedule unchanged. Completion timestamp is pre-commit research cutoff."
+  ]
+}

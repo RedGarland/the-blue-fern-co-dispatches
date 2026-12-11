@@ -1,0 +1,61 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T064451-0800",
+  "scheduled_for": "2026-12-11T06:44:51-08:00",
+  "started_at": "2026-12-11T06:40:11-08:00",
+  "completed_at": "2026-12-11T14:41:51.934Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-11T13:43:41.984Z",
+    "end": "2026-12-11T14:41:51.934Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T054451-0800.json",
+    "basis": "Prior verified research cutoff to current pre-commit cutoff; newly available report, publication hour not displayed."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261211-ocha-sitrep-20261210-health-flooding-aid-operational-update",
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+      "title": "Humanitarian Situation Report | 10 December 2026",
+      "publisher": "UN OCHA occupied Palestinian territory",
+      "source_date": "2026-12-10",
+      "publication_date": "2026-12-11",
+      "publication_timestamp": null,
+      "update_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "event_date_range": {
+        "start": "2026-12-01",
+        "end": "2026-12-10"
+      },
+      "location": "Gaza Strip; Sheikh Hamad Hospital, Rafah, Gaza City, Jabaliya and Khan Younis",
+      "affected_population_system": "OCHA reports the following distinct operational updates: fuel distribution to WHO-supported health facilities resumed 6 Dec after Qatar contribution, but 20/47 functioning Ministry of Health generators overdue for maintenance; around 20,000 patients including over 5,000 children need evacuation, with around 90 pediatric inpatient beds operational versus about 350 before Oct 2023. Scheduled 6 Dec evacuations and return movements canceled for Rafah road repairs; nearby road access restored 7 Dec, not confirmation that evacuations resumed. Sheikh Hamad rehabilitation hospital announced 8 Dec outpatient suspension after main generator failed reportedly for lack of engine oil; selected rehabilitation, prosthetic and hearing/balance services were scheduled to resume 9–10 Dec, while outpatient clinics, pain management, lab and radiology remained suspended in the announcement. 58 nutrition treatment sites temporarily closed by 4 Dec affecting more than 2,000 children; 12 still closed 8 Dec. Shelters damaged or destroyed at 510 displacement sites 2–7 Dec; emergency assistance reached 4,981 of 32,830 assessed weather-affected households. At Kerem Shalom 394 of 539 manifested humanitarian trucks offloaded 1–7 Dec, 36% more than the prior week. Replacement generator restored pumping at Sheikh Radwan lagoon after 3 Dec breakdown, but capacity remains inadequate; all major lagoons at critical levels. UNICEF facilitated entry of two additional generators, sewage pipes and 11 dewatering pumps. On 8 Dec partners provided over 55,000 additional cooked meals to flood-affected communities across over 60 sites. 189 child protection service points temporarily closed as of 6 Dec.",
+      "exact_supporting_passage": "However, outpatient clinics, pain management, laboratory and radiology services would remain temporarily suspended.",
+      "source_type": "Primary official UN humanitarian coordination situation report, aggregating named humanitarian clusters and hospital announcements",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-11T13:43:41.984Z",
+          "2026-12-11T14:41:51.934Z"
+        ],
+        "method": "OCHA homepage checked first, now lists December 10 report published December 11; previous verified heartbeat explicitly recorded December 3 report as latest. Opened original report and inspected Gaza section including health, logistics, shelter, nutrition and WASH. Three prior hourly heartbeats directly fetched and screened.",
+        "novelty": "Newly available official report with distinct operational capacity and response data. Flooding and evacuation disruption overlap prior Anadolu interview, but dated fuel restoration, Rafah road restoration, hospital service suspension, nutrition closures, shelter/assistance metrics and crossing volumes add substantive details. Not a claim events occurred during this hour.",
+        "limitations": "Publication day verified, exact hour unavailable; first discovery within watch window supported by prior OCHA homepage check. Hospital reopening is announced rather than independently confirmed; current status beyond report unknown. Full historical and production ledgers not rescanned.",
+        "prior_finding_ids": [
+          "gaza-20261211-unrwa-jones-flooding-medical-evacuation-operational-disruption-aa-4155528"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via direct navigation and targeted source searches. OCHA new situation report dated December 10 published December 11; WHO global emergency page accessible, WHO EMRO situation reports inaccessible (persistent). Embedded dashboards not independently inspected.",
+    "12 additional targeted searches in two batches of six, covering all specified miss classes, English and Arabic, UNRWA, UNICEF, WFP, ICRC, PRCS, WAFA, Safa and established reporting. Both batches returned results; second batch sparse. Anadolu interview duplicated prior finding; older WHO, ICRC, OCHA and other reports excluded. No separate newly verified incident identified from supplementary searches.",
+    "Three previous hourly heartbeat files (03:44, 04:44, 05:44 PST) fetched directly and screened. One source-level finding groups related but distinct operational updates from the newly available OCHA report to avoid duplicating the source. Full historical and production ledgers not independently rescanned.",
+    "Production, publication, approvals and scheduling unchanged. completed_at is pre-commit research cutoff."
+  ]
+}

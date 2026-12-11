@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T044451-0800",
+  "scheduled_for": "2026-12-11T04:44:51-08:00",
+  "started_at": "2026-12-11T04:45:10-08:00",
+  "completed_at": "2026-12-11T12:46:22.167Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-11T11:49:09.648Z",
+    "end": "2026-12-11T12:46:22.167Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T034451-0800.json",
+    "basis": "Previous verified heartbeat cutoff to current pre-commit research cutoff."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. https://www.ochaopt.org/updates lists December 3 situation report published December 4 as latest. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html inaccessible, a persistent known limitation. Embedded dashboards not independently inspected.",
+    "12 additional targeted searches attempted in two batches of six, both returning results, with sparse and predominantly stale or duplicative coverage. Topics included civilian harm, displacement, military operations, aid/crossings, food/water, hospital/ambulance/transport/fuel/evacuation, infrastructure/storms, detention/hostages and ceasefire/negotiations; official humanitarian sources and English/Arabic reporting. Direct Safa and Arabic/English WAFA homepages and linked articles checked.",
+    "Three previous heartbeat files directly retrieved and screened (December 11 01:44, 02:44, 03:44 PST). Safa post 426229 and Al Jazeera Arabic article last updated 12:19 Mecca time repeat previously recorded three fatalities and injuries; WAFA repeats earlier casualty report. December 10 Al Jazeera/AFP storm reporting and Safa posts 425811 and 426157 outside window and novelty not established; Safa 426238 historical retrospective. WAFA latest WHO global health expenditure article and West Bank-only developments outside scope. No new qualifying development verified. Historical and production ledgers not independently rescanned.",
+    "No material additional deterioration compared with prior heartbeat; persistent WHO EMRO access issue and sparse humanitarian operational coverage. Production, publication, approvals and schedule unchanged. Completion timestamp is pre-commit research cutoff."
+  ]
+}

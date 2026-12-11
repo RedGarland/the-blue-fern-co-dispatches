@@ -1,0 +1,57 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T224451-0800",
+  "scheduled_for": "2026-12-10T22:44:51-08:00",
+  "started_at": "2026-12-10T22:46:53-08:00",
+  "completed_at": "2026-12-11T06:49:12.889Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T21:44:35-08:00",
+    "end": "2026-12-11T06:49:12.889Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T214451-0800.json",
+    "basis": "Previous heartbeat's verified cutoff through current pre-commit research cutoff."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261211-wafa-gaza-khan-younis-reported-casualty-count-followup",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/11/شهيدان-و7-إصابات-في-قصف-الاحتلال-مدينتي-غزة-وخان-يونس",
+      "title": "شهيدان و7 إصابات في قصف الاحتلال مدينتي غزة وخان يونس",
+      "publisher": "Palestinian News and Information Agency (WAFA)",
+      "source_date": "2026-12-11",
+      "publication_date": "2026-12-11",
+      "publication_timestamp": "2026-12-11T08:26:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza City and Khan Younis, Gaza Strip",
+      "affected_population_system": "WAFA's timestamped headline reports two killed and seven injured in Israeli strikes on Gaza City and Khan Younis. This is a possible follow-up to Safa's earlier two killed and five injured in strikes on displacement tents; the identity of incidents and victims and civilian status are not independently established. Do not add the figures to prior counts or infer two additional confirmed casualties.",
+      "exact_supporting_passage": "شهيدان و7 إصابات في قصف الاحتلال مدينتي غزة وخان يونس",
+      "source_type": "Official Palestinian news agency; timestamped publisher homepage headline only",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T21:44:35-08:00",
+          "2026-12-11T06:49:12.889Z"
+        ],
+        "method": "Direct Arabic WAFA homepage https://www.wafa.ps/ latest-news listing, timestamp 11 December 08:26 local (10 December 22:26 PST); linked article failed to load twice. English homepage did not yet show the report.",
+        "prior_finding_ids": [
+          "gaza-20261211-zaytoun-displacement-tent-reported-fatalities",
+          "gaza-20261211-mawasi-al-attar-displacement-tent-reported-injuries"
+        ],
+        "novelty": "A new timestamped publisher report with a differing injury total in the same two cities, after the preceding cutoff. Classified only as possible follow-up, not a separate incident or verified increase.",
+        "limitations": "Headline-only evidence; underlying source attribution, incident linkage, casualty identities, civilian status and breakdown by location unknown. Confidence medium in published headline, low in same-incident linkage."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA updates https://www.ochaopt.org/updates latest report December 3 published December 4; WHO Health Cluster country page accessible, no newer dated update identified; WHO EMRO https://www.emro.who.int/opt/ inaccessible. Embedded live dashboards not independently inspected.",
+    "12 additional targeted search queries attempted in two batches of six covering civilian casualties, military operations, displacement, aid, food/water, hospitals and medical transport/fuel/evacuation, infrastructure, crossings, ceasefire and detention/hostages. Both batches returned some results but sparse, mostly stale or duplicative. Direct Safa and Arabic/English WAFA homepage navigation supplemented searches. WAFA linked article inaccessible; its timestamped headline is traceable on the publisher's homepage.",
+    "Two most recent prior heartbeats directly retrieved and screened, including 20:44 report with both Safa incidents and 21:44 no-findings record with summary of earlier screening. Earlier same-day files and historical/production ledgers not independently rescanned. No separate new incident admitted; differing reported casualty total retained only as provisional follow-up. Older storm reports and previously logged incidents excluded. No newly verified hospital closure, evacuation, aid crossing or ceasefire implementation change established.",
+    "Production, approvals, publication and scheduling unchanged."
+  ]
+}

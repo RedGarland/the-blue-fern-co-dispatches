@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T144451-0800",
+  "scheduled_for": "2026-12-11T14:44:51-08:00",
+  "started_at": "2026-12-11T14:47:59-08:00",
+  "completed_at": "2026-12-11T14:48:37-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-11T13:48:11.979-08:00",
+    "end": "2026-12-11T14:48:37-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T134451-0800.json",
+    "basis": "Prior persisted research cutoff to current pre-commit research cutoff."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct navigation. OCHA https://www.ochaopt.org/ still lists December 10 situation report published December 11, previously recorded at 06:44 PST. WHO global emergency overview https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; WHO EMRO https://www.emro.who.int/opt/ inaccessible, persistent limitation. Embedded operational dashboards not independently inspected.",
+    "Twelve additional targeted searches in two batches of six (English and Arabic), across casualty reporting, humanitarian/health operations, shelter, infrastructure, food, water, crossings, detention/hostages and ceasefire negotiations. Search results sparse, mostly stale or duplicates; no material new humanitarian operational update identified. Direct WAFA and Safa homepages and casualty articles, Reuters casualty report, and WAFA aid statement also inspected.",
+    "WAFA https://english.wafa.ps/Pages/Details/177751 and Reuters https://www.reuters.com/world/middle-east/palestinian-basketball-player-among-10-killed-israeli-strikes-gaza-2026-12-11/ retain previously recorded two school fatalities and ten total. Safa still reports nine. Al-Araby report updated 20:54 Jerusalem time (10:54 PST) corroborates ten and repeats previously reported incidents; excluded. Al Jazeera Arabic casualty report last updated 10:34 Mecca time (23:34 PST December 10) and Alghad casualty article at 16:45 Jerusalem time with inconsistent date wording are older/duplicative. WAFA https://english.wafa.ps/Pages/Details/177749 at 20:02 Jerusalem time (10:02 PST) reports a diplomatic statement on aid restrictions and existing health/water/shelter metrics without underlying dated source or concrete new operational change; excluded. Safa political appeal previously screened, not an implementation change.",
+    "Eight earlier same-day heartbeats (05:44, 06:44, 07:44, 09:44, 10:44, 11:44, 12:44, 13:44 PST) retrieved and screened; historical and production ledgers not independently rescanned. No qualifying developments established; sparse search coverage does not establish absence of events.",
+    "No material additional deterioration relative to preceding DEGRADED run. Production, publication, approvals and scheduling unchanged. completed_at denotes pre-commit research cutoff."
+  ]
+}

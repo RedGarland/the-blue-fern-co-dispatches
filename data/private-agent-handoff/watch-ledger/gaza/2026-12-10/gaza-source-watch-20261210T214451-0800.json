@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T214451-0800",
+  "scheduled_for": "2026-12-10T21:44:51-08:00",
+  "started_at": "2026-12-10T21:43:26-08:00",
+  "completed_at": "2026-12-10T21:44:35-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T20:43:43.427-08:00",
+    "end": "2026-12-10T21:44:35-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T204451-0800.json",
+    "basis": "Prior heartbeat verified research cutoff converted from UTC to PST through current observation cutoff; nominal scheduled time follows early execution start."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first: https://www.ochaopt.org/ latest situation report December 3 published December 4; WHO Health Cluster country page accessible, no newly dated qualifying update identified; WHO EMRO https://www.emro.who.int/opt/ inaccessible, continuing prior degradation. Embedded live dashboard not independently inspected.",
+    "12 additional targeted queries attempted in two batches of six. Both batches returned results; coverage included civilian casualties, military operations with civilian impact, displacement, medical care and transport, aid, water/food, infrastructure, crossings, detainees/hostages and ceasefire. Direct Safa https://safa.ps/ and WAFA https://www.wafa.ps/ navigation also succeeded. Safa's tent-strike report was already captured by the immediately preceding heartbeat. WAFA's latest displayed reports predate the cutoff, and its 42 food poisoning cases were already logged.",
+    "All 21 preceding same-day heartbeat files (00–20) retrieved and findings screened. Earlier storm reports, infant death, building collapse outcomes, Rafah closure and aid convoy 331 overlap prior records. Reuters republication on https://www.khaosodenglish.com/news/international/2026/12/11/heavy-rain-kills-five-floods-120000-shelters-across-gaza/ is dated earlier than the current window; not admitted as a new event. Al Manassa https://almanassa.com/en/news/35428 reports earlier events including partial Sheikh Radwan Bridge collapse and a reported Hamad City fatality, but predates the window and novelty against historical/production records was not established; neither admitted. No newly dated concrete hospital capacity, crossing, medical evacuation, detention or ceasefire implementation change established.",
+    "Historical and production ledgers not independently rescanned. Search results sparse and frequently stale; absence of qualifying findings is not evidence of absence. No material additional deterioration from previous run. Production, publication, approvals and schedule unchanged."
+  ]
+}

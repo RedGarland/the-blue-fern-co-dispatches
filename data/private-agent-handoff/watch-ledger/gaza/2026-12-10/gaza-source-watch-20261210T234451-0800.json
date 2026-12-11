@@ -1,0 +1,58 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T234451-0800",
+  "scheduled_for": "2026-12-10T23:44:51-08:00",
+  "started_at": "2026-12-10T23:43:49-08:00",
+  "completed_at": "2026-12-11T07:45:29.724Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-11T06:49:12.889Z",
+    "end": "2026-12-11T07:45:29.724Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T224451-0800.json",
+    "basis": "Previous recorded completion cutoff to current pre-commit cutoff; includes substantive newly recovered evidence from an already reported incident."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261211-wafa-mawasi-medical-attribution-women-children-evidence-followup",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/11/%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%86-%D9%887-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D9%81%D9%8A-%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%85%D8%AF%D9%8A%D9%86%D8%AA%D9%8A-%D8%BA%D8%B2%D8%A9",
+      "title": "شهيدان و7 إصابات في قصف الاحتلال مدينتي غزة وخان يونس",
+      "publisher": "Palestinian News and Information Agency (WAFA)",
+      "source_date": "2026-12-11",
+      "publication_date": "2026-12-11",
+      "publication_timestamp": "2026-12-11T08:26:00+02:00",
+      "event_date": "2026-12-11",
+      "event_timestamp": null,
+      "location": "Al-Mawasi, Khan Younis; Al-Zaytoun, Gaza City",
+      "affected_population_system": "Newly accessible full text attributes seven injuries, mostly women and children, in a strike on a displacement tent in Al-Mawasi to medical sources at Nasser Medical Complex; two fatalities in Al-Zaytoun are attributed to medical sources at Al-Shifa. Strengthens linkage to prior Safa reports. No additional incident or additive casualty count inferred.",
+      "exact_supporting_passage": "وفي خان يونس جنوب القطاع، أفادت مصادر طبية في مجمع ناصر الطبي، بإصابة سبعة مواطنين، معظمهم من النساء والأطفال، جراء قصف الاحتلال خيمة تؤوي نازحين",
+      "source_type": "Official Palestinian news agency, full article with attributed medical sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-11T06:49:12.889Z",
+          "2026-12-11T07:45:29.724Z"
+        ],
+        "method": "Targeted WAFA search and direct publisher homepage article link; full text now accessible. Prior run retained headline only.",
+        "prior_finding_ids": [
+          "gaza-20261211-wafa-gaza-khan-younis-reported-casualty-count-followup",
+          "gaza-20261211-zaytoun-displacement-tent-reported-fatalities",
+          "gaza-20261211-mawasi-al-attar-displacement-tent-reported-injuries"
+        ],
+        "novelty": "Newly recovered medical-source attribution, exact injury location and affected population (mostly women and children), not a new publication or incident.",
+        "limitations": "Published before the current window; exact patient identities and independent medical confirmation absent; precise incident linkage remains probable rather than proven."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first; OCHA updates page still lists December 3 report published December 4. WHO global emergency page accessible; WHO EMRO situation reports inaccessible. UN News blocked by robots.txt; prior UN briefing access limitations known.",
+    "12 additional targeted searches attempted in two batches of six covering casualties, military operations, displacement, water and food, healthcare, transport, fuel, medical evacuation, aid, crossings, infrastructure, detention, hostages and ceasefire. Both batches returned results, largely older or overlapping; direct WAFA and Safa pages supplemented. Live dashboards not independently inspected.",
+    "Two relevant earlier heartbeat files retrieved and screened (20:44 and 22:44), including the previously recorded headline-only report. Earlier food poisoning, cold deaths, storm impacts and Rafah travel restrictions did not establish new developments within the window; older records and production ledger not independently rescanned. No new separate casualty incident or verified operational change identified.",
+    "Production, publication, approvals and scheduling unchanged. Completion timestamp is pre-commit research cutoff."
+  ]
+}

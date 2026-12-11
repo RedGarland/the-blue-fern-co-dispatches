@@ -1,0 +1,80 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T204451-0800",
+  "scheduled_for": "2026-12-10T20:44:51-08:00",
+  "started_at": "2026-12-10T20:42:23-08:00",
+  "completed_at": "2026-12-11T04:43:43.427Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T19:47:27-08:00",
+    "end": "2026-12-11T04:43:43.427Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T194451-0800.json",
+    "basis": "Prior verified research cutoff through current research cutoff; execution began shortly before nominal scheduled time."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://safa.ps/post/426229/شهيدان-و5-مصابين-في-قصف-إسرائيلي-على-خيام-النازحين-بقطاع-غزة",
+      "title": "شهيدان و5 مصابين في قصف إسرائيلي على خيام النازحين بقطاع غزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-11",
+      "publication_date": "2026-12-11",
+      "publication_timestamp": "2026-12-11T05:52:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "source_type": "Established local news agency; attributed correspondent reporting",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T19:47:27-08:00",
+          "2026-12-11T04:43:43.427Z"
+        ],
+        "method": "Direct Safa homepage and full dated article, post 426229; all 20 earlier same-day heartbeat records retrieved and checked for overlapping findings.",
+        "prior_finding_id": null,
+        "novelty": "Published December 10 at 19:52 PST, after preceding verified cutoff. Specific incident and reported casualty outcome absent from earlier same-day records.",
+        "limitations": "Single publisher; no independently verified patient identities, clinical records, or exact event date/time. Historical and production ledgers not independently checked."
+      },
+      "finding_id": "gaza-20261211-zaytoun-displacement-tent-reported-fatalities",
+      "location": "Al-Zaytoun neighborhood, southern Gaza City",
+      "affected_population_system": "Safa correspondent reports two people killed in a strike on a tent sheltering displaced people.",
+      "exact_supporting_passage": "أفاد مراسل وكالة \"صفا\" باستشهاد مواطنين اثنين"
+    },
+    {
+      "canonical_source_url": "https://safa.ps/post/426229/شهيدان-و5-مصابين-في-قصف-إسرائيلي-على-خيام-النازحين-بقطاع-غزة",
+      "title": "شهيدان و5 مصابين في قصف إسرائيلي على خيام النازحين بقطاع غزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-11",
+      "publication_date": "2026-12-11",
+      "publication_timestamp": "2026-12-11T05:52:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "source_type": "Established local news agency; attributed correspondent reporting",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-10T19:47:27-08:00",
+          "2026-12-11T04:43:43.427Z"
+        ],
+        "method": "Direct Safa homepage and full dated article, post 426229; all 20 earlier same-day heartbeat records retrieved and checked for overlapping findings.",
+        "prior_finding_id": null,
+        "novelty": "Published December 10 at 19:52 PST, after preceding verified cutoff. Specific incident and reported casualty outcome absent from earlier same-day records.",
+        "limitations": "Single publisher; no independently verified patient identities, clinical records, or exact event date/time. Historical and production ledgers not independently checked."
+      },
+      "finding_id": "gaza-20261211-mawasi-al-attar-displacement-tent-reported-injuries",
+      "location": "Al-Attar area, Al-Mawasi, Khan Younis, southern Gaza Strip",
+      "affected_population_system": "Safa correspondent reports five people injured in a separate strike on a tent sheltering displaced people.",
+      "exact_supporting_passage": "قال \"مراسلنا\" إن 5 مواطنين أُصيبوا"
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA homepage https://www.ochaopt.org/ latest report December 3, published December 4; WHO global emergency and Health Cluster pages accessible, no new qualifying update located. WHO EMRO https://www.emro.who.int/opt/ inaccessible, continuing prior degradation.",
+    "12 additional targeted searches attempted, in two batches of six; categories covered civilian casualties, health and medical transport, aid and food/water, crossings and detention/ceasefire, Arabic dawn incidents, agency coverage, storm and infrastructure, aid convoys, and local hospital reporting. Both batches returned results but many were stale or irrelevant. Direct Safa and WAFA homepages opened; direct Safa article yielded two distinct newly reported incidents.",
+    "All 20 preceding same-day heartbeats (00–19) fetched; prior cutoff verified. Older storm casualties, convoy 330 and 331 and previously recorded reports excluded. Historical and production ledgers not independently rescanned. No new crossing, hospital closure, evacuation or ceasefire implementation change verified. No production, publication, approvals or schedule changes."
+  ]
+}

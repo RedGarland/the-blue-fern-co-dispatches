@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T084451-0800",
+  "scheduled_for": "2026-12-11T08:44:51-08:00",
+  "started_at": "2026-12-11T08:43:47-08:00",
+  "completed_at": "2026-12-11T08:44:30-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-11T07:47:55-08:00",
+    "end": "2026-12-11T08:44:30-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T074451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit research cutoff."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via OCHA homepage, WHO EMRO situation report direct URL, and two source-specific searches. OCHA latest report remains December 10, published December 11, already captured at 06:44 PST. WHO global emergency page accessible; WHO EMRO situation reports inaccessible, same persistent degradation. Embedded dashboards not independently inspected.",
+    "Exactly 12 additional targeted searches in two batches of six, English and Arabic, covering all requested miss classes and humanitarian/established media sources. Both batches returned results, mostly stale or duplicative. Direct WAFA and Safa homepages inspected; latest WAFA 177748 and Safa 426229 full article repeat prior findings; no increase beyond previously captured eight reported fatalities. Safa December 7 and 9 features resurfaced on homepage but excluded as older. UNICEF December 5 and MSF December 7 reports excluded as outside window. Unverified secondary dashboard crossing claims excluded; no corroborated new operational change.",
+    "Three preceding heartbeat files (05:44, 06:44, 07:44 PST) directly fetched and screened; earlier casualty reports also compared against current conversation summaries. Full historical and production ledgers not independently rescanned. Search coverage sparse, not proof that no new events occurred.",
+    "No material additional degradation relative to preceding run. Production, publication, approvals and scheduling unchanged. Completion timestamp is pre-commit research cutoff."
+  ]
+}

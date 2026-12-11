@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T164451-0800",
+  "scheduled_for": "2026-12-10T16:44:51-08:00",
+  "started_at": "2026-12-10T16:43:12-08:00",
+  "completed_at": "2026-12-10T16:44:10-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T15:41:05-08:00",
+    "end": "2026-12-10T16:44:10-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T154451-0800.json",
+    "basis": "Prior verified heartbeat research cutoff to current research cutoff; execution started before nominal scheduled slot."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by targeted searches; OCHA homepage independently confirms latest listed situation report dated December 3 and published December 4 (https://www.ochaopt.org/). WHO global and Health Cluster indexed results accessible but no new qualifying current update verified. WHO EMRO situation reports direct access still fails, a known persistent degradation.",
+    "12 additional targeted searches submitted, covering casualties, displacement, shelter, aid, food/water, health capacity, fuel, ambulances, evacuation, crossings, detention, ceasefire and military impacts, in English and Arabic with humanitarian and source-specific queries. Aggregate search response was sparse; supplemented by direct WAFA and Safa homepage navigation and article screening. UN briefing not independently retrieved. No PDF analyzed.",
+    "Nine previous same-day heartbeats directly retrieved (07:44 through 15:44 inclusive). Prior 15:44 heartbeat documents screening 15 same-day records and indirect prior-day coverage; earlier conversation records used for duplicate context. Historical and production ledgers not independently rescanned.",
+    "Reuters storm, infant death, building collapse and Beit Lahiya casualty reporting overlaps earlier watch records; WAFA injury report and Safa food poisoning duplicate prior findings. Safa December 7 cemetery flooding and December 9 battery shortages reports predate the window without demonstrated novelty against historical coverage. Israeli government formation and Hamas statements about ceasefire obligations are contextual political developments, not verified changes to implementation, negotiations or humanitarian access; excluded. No new verified service closure, evacuation, aid delivery, crossing change, or other qualifying development identified.",
+    "Research cutoff recorded before persistence. No material additional deterioration in known WHO EMRO access limitation; no publication, approval, production or schedule changes."
+  ]
+}

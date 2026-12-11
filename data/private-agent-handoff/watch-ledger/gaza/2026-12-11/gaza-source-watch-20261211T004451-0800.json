@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T004451-0800",
+  "scheduled_for": "2026-12-11T00:44:51-08:00",
+  "started_at": "2026-12-11T00:46:56-08:00",
+  "completed_at": "2026-12-11T00:47:48-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-10T23:45:29.724-08:00",
+    "end": "2026-12-11T00:47:48-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T234451-0800.json",
+    "basis": "Previous verified heartbeat completion to pre-commit research cutoff; crosses local midnight."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first (two searches, then direct pages). OCHA updates https://www.ochaopt.org/updates lists December 3 report published December 4 as latest. WHO global and Health Cluster pages accessible; WHO EMRO situation reports https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html inaccessible, a persistent limitation. Live dashboards not independently inspected.",
+    "Twelve additional targeted searches in two batches of six: English and Arabic casualty/operations, healthcare/ambulance/fuel/evacuation, food/water/aid/displacement/crossings, ceasefire/hostage/detention, WAFA and Safa, UN/ReliefWeb, WFP/UNICEF/UNRWA, ICRC/MSF/PRCS, Arabic healthcare/aid and casualties, infrastructure/storm/crossings and established reporting. Both batches returned results, mostly stale or duplicative. Direct Arabic and English WAFA and Safa homepages supplemented searches.",
+    "Two preceding heartbeat files directly retrieved and screened (22:44 and 23:44 PST December 10). WAFA English report https://english.wafa.ps/Pages/Details/177741 published December 11 at 09:12 local (December 10 23:12 PST) repeats the two deaths and seven injuries with medical-source attribution already recorded; Safa and Palestinian Information Center reports repeat the two strikes. No separate incident or materially new evidence established. Palestinian Information Center cumulative casualty figures were not admitted because the report lacked clear fresh Ministry reporting and contained inconsistent figures. Historical reminiscence and West Bank-only reports excluded.",
+    "No new qualifying humanitarian, medical capacity, crossing, detention/hostage, infrastructure or ceasefire implementation change verified. Sparse indexed results limit completeness; older heartbeat files and production ledger not independently rescanned. No material deterioration beyond previously recorded source-access limitation.",
+    "Production, publication, approvals and scheduling unchanged. Completion timestamp is pre-commit research cutoff."
+  ]
+}

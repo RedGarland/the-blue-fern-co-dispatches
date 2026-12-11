@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T194451-0800",
+  "scheduled_for": "2026-12-10T19:44:51-08:00",
+  "started_at": "2026-12-10T19:46:25-08:00",
+  "completed_at": "2026-12-10T19:47:27-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T18:47:19-08:00",
+    "end": "2026-12-10T19:47:27-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T184451-0800.json",
+    "basis": "Prior verified research cutoff through current research cutoff."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA homepage https://www.ochaopt.org/ latest report dated December 3, published December 4. WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible but no December 2026 update located. WHO EMRO emergency reports page inaccessible; persistent limitation.",
+    "12 additional distinct targeted searches attempted in two batches of six (late civilian casualties, health/fuel/transport, aid/food/water/displacement, ceasefire/detention, Arabic late news, international humanitarian agencies, WFP report, WAFA/Safa, UN/ICRC, Ma'an/Al Jazeera, Arabic dawn incidents, infrastructure/health). Both batches returned results, but several were stale or irrelevant; Ma'an blocked by robots.txt. No new searches beyond cap.",
+    "Direct Safa and English WAFA homepages accessible. Their late reports largely repeat prior developments or are advocacy/political statements without concrete implementation changes. Ministry of Health December 10 daily update already captured. WFP December 10 situation report #101 indexed via https://humara.org/report/9e37adb3-bf61-43ce-a5e3-4c81bf2a6d68 (November reporting period); direct page returned no readable text; original report not independently retrieved. Indexed highlights describe overlapping winter food access and crossing restrictions without demonstrably new operational figures, so withheld rather than treating older conditions as a new event. WFP emergency page accessible but undated operational figures not admitted.",
+    "19 preceding same-day heartbeats retrieved (00–18); prior cutoff directly verified. Prior-day bulk retrieval exceeded connector call limit; prior watch summaries used as supplemental context. Historical and production ledgers not independently rescanned. No qualifying novelty verified; absence of evidence is not evidence of no events.",
+    "No changes to production, publication, approvals or scheduling."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T114451-0800",
+  "scheduled_for": "2026-12-11T11:44:51-08:00",
+  "started_at": "2026-12-11T11:46:37-08:00",
+  "completed_at": "2026-12-11T11:47:20-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-11T18:43:27.115Z",
+    "end": "2026-12-11T11:47:20-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T104451-0800.json",
+    "basis": "Prior persisted research cutoff to current pre-commit research cutoff."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct navigation. OCHA updates index https://www.ochaopt.org/updates still lists December 10 situation report published December 11, previously captured. WHO global emergency page accessible; WHO EMRO situation report URL inaccessible, persistent degradation. Embedded dashboards not independently inspected.",
+    "Exactly 12 additional targeted searches, two batches of six, English and Arabic, covering all specified miss classes. Both batches returned sparse, predominantly old or duplicate results. Direct WAFA and Safa homepages and current articles inspected; WAFA latest Gaza article 177751 and Safa 426229 remain at nine reported fatalities and repeat the already recorded Al-Daraj school shelter strike. An-Najah report at 20:27 local time repeats the same strike, outside this window; separate reported offshore firing lacked documented civilian impact. Anadolu UNRWA interview and OCHA situation report already recorded; Safa December 9 and 10 features and Al Jazeera December 10 storm report excluded as older. No distinct new verified operational change or civilian impact established.",
+    "Six preceding same-day heartbeats (05:44 through 10:44 PST) directly fetched and screened. Historical and production ledgers not independently rescanned. Sparse coverage is not evidence no events occurred.",
+    "No material additional degradation compared with prior run. Production, publication, approvals and scheduling unchanged. completed_at is pre-commit research cutoff."
+  ]
+}

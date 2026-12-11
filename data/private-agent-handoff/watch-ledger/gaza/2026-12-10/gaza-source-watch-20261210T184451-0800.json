@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261210T184451-0800",
+  "scheduled_for": "2026-12-10T18:44:51-08:00",
+  "started_at": "2026-12-10T18:46:24-08:00",
+  "completed_at": "2026-12-10T18:47:19-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-10",
+    "start": "2026-12-10T17:43:37-08:00",
+    "end": "2026-12-10T18:47:19-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-10/gaza-source-watch-20261210T174451-0800.json",
+    "basis": "Prior verified research cutoff through current research cutoff."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA homepage (https://www.ochaopt.org/) latest report dated December 3, published December 4; WHO global search returned no current Gaza update; WHO EMRO OPT (https://www.emro.who.int/opt/) direct retrieval failed, a persistent limitation.",
+    "12 distinct supplementary targeted queries attempted: initial batch of 12 returned no tool response; split batch of six returned useful results (casualties, hospitals/crossings/fuel, water/food/shelter, ceasefire/detention, WAFA and Arabic late news); remaining six-query batch returned no tool response (Arabic civil defence/aid, ReliefWeb, UN, medical humanitarian agencies and late English/Arabic news). Six distinct queries yielded responses; no further distinct targeted queries were issued. This is an additional material coverage limitation.",
+    "Direct navigation of Safa and English WAFA homepages succeeded; Safa casualty and winter emergency reports inspected. Reuters storm report, WAFA injury/death reports and Safa storm/casualty reports overlapped previously captured or screened incidents. No demonstrably novel civilian development or material follow-up admitted. Government formation and statements without implementation changes excluded.",
+    "15 same-day heartbeat records directly retrieved and screened (00–12, 14, 17). Other prior records available only from earlier watch summaries; earlier-day, historical and production ledgers were not independently rescanned. No qualifying new developments verified; absence of evidence is not evidence of no events.",
+    "No changes to production, publication, approvals or scheduling."
+  ]
+}

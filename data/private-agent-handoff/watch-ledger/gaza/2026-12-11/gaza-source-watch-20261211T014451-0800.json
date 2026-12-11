@@ -1,0 +1,61 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T014451-0800",
+  "scheduled_for": "2026-12-11T01:44:51-08:00",
+  "started_at": "2026-12-11T01:43:10-08:00",
+  "completed_at": "2026-12-11T09:44:35.810Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-11T00:47:48-08:00",
+    "end": "2026-12-11T09:44:35.810Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T004451-0800.json",
+    "basis": "Previous verified research cutoff to current pre-commit cutoff; newly recovered update to previously recorded article."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261211-northern-khan-younis-reported-fatality-injury-safa-update",
+      "canonical_source_url": "https://safa.ps/post/426229/3-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D9%81%D9%8A-%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D9%85%D8%AA%D9%81%D8%B1%D9%82%D8%A9-%D8%A8%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+      "title": "3 شهداء ومصابون في قصف إسرائيلي على مناطق متفرقة بقطاع غزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-11",
+      "publication_date": "2026-12-11",
+      "publication_timestamp": "2026-12-11T05:52:00+02:00",
+      "update_timestamp": null,
+      "event_date": "2026-12-11",
+      "event_timestamp": null,
+      "location": "Near Al-Taleem area, northern Khan Younis, Gaza Strip",
+      "affected_population_system": "Safa correspondent reports Abbas Mahmoud al-Aqqad killed and another person injured in an Israeli strike; civilian status and identities independently unverified. A distinct reported location from the previously recorded Al-Mawasi and Al-Zaytoun incidents. Al Jazeera's updated report attributes a third reported death to Anadolu citing a medical source, but does not independently establish identity or location. Do not add the aggregate three deaths to earlier two.",
+      "exact_supporting_passage": "وأفاد مراسل وكالة \"صفا\"، باستشهاد المواطن عباس محمود العقاد وإصابة آخر، جراء قصف من طائرة مسيّرة إسرائيلية قرب منطقة التعليم شمالي مدينة خان يونس",
+      "source_type": "Established local news agency, correspondent reporting; additional established media report citing medical source via Anadolu",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-11T00:47:48-08:00",
+          "2026-12-11T09:44:35.810Z"
+        ],
+        "method": "Direct Safa homepage and updated article post 426229; compared with original 20:44 PST heartbeat and recent three heartbeat files. Targeted search also located Al Jazeera article whose opened version changed from two reported deaths at 10:34 Mecca time to three at 12:19 Mecca time (01:19 PST).",
+        "prior_finding_ids": [
+          "gaza-20261211-zaytoun-displacement-tent-reported-fatalities",
+          "gaza-20261211-mawasi-al-attar-displacement-tent-reported-injuries",
+          "gaza-20261211-wafa-gaza-khan-younis-reported-casualty-count-followup"
+        ],
+        "novelty": "Updated Safa article now identifies a third reported fatality and separate injury in northern Khan Younis; absent from original archived account. Al Jazeera update timestamp within observation window.",
+        "limitations": "Original Safa timestamp retained; exact update time unknown. Al Jazeera does not confirm name/location or injury. Exact event time and civilian status not independently verified. No additive total of injuries inferred.",
+        "corroborating_source_url": "https://www.aljazeera.net/news/2026/12/11/%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%86-%D9%887-%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D9%86-%D9%81%D9%8A-%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81",
+        "corroborating_update_timestamp": "2026-12-11T12:19:00+03:00"
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via direct pages and two targeted source searches. OCHA homepage still lists December 3 report published December 4 as latest. WHO global emergency page accessible; WHO EMRO situation reports inaccessible, continuing known limitation. Embedded dashboards not independently inspected.",
+    "12 additional targeted searches in two batches of six covering civilian harm, military operations, displacement, hospital/ambulance/fuel/evacuation, aid, food/water, crossings, infrastructure/storms, detention/hostages, ceasefire, Arabic local reporting, UN agencies and humanitarian organizations. Both batches returned results; sparse and mainly stale or duplicative. Direct Safa and English WAFA and linked article navigation supplemented.",
+    "Four previous heartbeat files directly retrieved: December 10 20:44, 22:44, 23:44 and December 11 00:44 PST. Previously recorded two fatalities and seven injuries in Al-Zaytoun and Al-Mawasi excluded as duplicates. Earlier storm damage and West Bank-only stories excluded. No new verified health capacity, crossing, aid access, detention or ceasefire operational change found. Historical and production ledgers not independently rescanned.",
+    "Production, approvals, publication and scheduling unchanged. Completion timestamp is pre-commit research cutoff."
+  ]
+}

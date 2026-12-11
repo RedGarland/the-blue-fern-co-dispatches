@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T154451-0800",
+  "scheduled_for": "2026-12-11T15:44:51-08:00",
+  "started_at": "2026-12-11T15:44:44-08:00",
+  "completed_at": "2026-12-11T23:45:48.048Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-11T14:48:37-08:00",
+    "end": "2026-12-11T23:45:48.048Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T144451-0800.json",
+    "basis": "Prior persisted research cutoff through current pre-commit research cutoff."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct navigation and two source-specific searches. OCHA https://www.ochaopt.org/ still lists December 10 report published December 11, already recorded in 06:44 heartbeat. WHO global overview https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; regional WHO EMRO https://www.emro.who.int/opt/ inaccessible, persistent limitation. Embedded dashboards not independently inspected.",
+    "12 additional targeted searches (two batches of six) across English and Arabic casualty reporting, health, transport, fuel, medical evacuation, shelter, food, water, aid, crossings, infrastructure, detention/hostages and ceasefire implementation. Search returns sparse and predominantly older or duplicative. Direct navigation to WAFA, Safa and Reuters and selected linked Safa reports supplemented coverage.",
+    "WAFA homepage https://english.wafa.ps/ retains headline of two deaths at school; direct article 177751 failed on this run, but Reuters https://www.reuters.com/world/middle-east/palestinian-basketball-player-among-10-killed-israeli-strikes-gaza-2026-12-11/ still reports ten total and two at school, both previously recorded. Safa homepage retains nine. No additional qualifying development verified. Safa posts 425811, 426066 and 426157 concern older flood and casualty events (Dec 7, 9 and 10). Safa post 426270 (Dec 11 19:17 Jerusalem time) is a disputed government statement responding to Dec 9 reporting, not a verified new operational change. Political appeals not evidence of ceasefire implementation changes.",
+    "Ten prior same-day heartbeats (05:44 through 14:44 PST inclusive) retrieved and screened. Historical and production ledgers not independently rescanned. Absence of qualifying discoveries is not evidence of absence of events.",
+    "Persistent WHO regional access failure; WAFA article direct access failed but homepage and Reuters provide useful redundancy. No material additional degradation relative to prior run. Production, publication, approvals and scheduling unchanged. completed_at records pre-commit research cutoff."
+  ]
+}

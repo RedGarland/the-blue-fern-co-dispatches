@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T134451-0800",
+  "scheduled_for": "2026-12-11T13:44:51-08:00",
+  "started_at": "2026-12-11T13:47:06-08:00",
+  "completed_at": "2026-12-11T21:48:11.979Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-11T20:47:20.544Z",
+    "end": "2026-12-11T21:48:11.979Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T124451-0800.json",
+    "basis": "Prior persisted research cutoff to current pre-commit research cutoff."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct navigation. OCHA homepage https://www.ochaopt.org/ still lists December 10 situation report published December 11, already recorded at 06:44 PST. WHO global emergency page accessible; WHO EMRO situation reports inaccessible, persistent limitation. Embedded humanitarian dashboards not independently inspected.",
+    "Twelve additional targeted searches in two batches of six, in English and Arabic, covering requested miss classes including humanitarian/health operations, water, food, displacement, crossings, civilian casualties, detention/hostages, and ceasefire negotiations. Search responses sparse, mostly old or duplicate. Direct WAFA and Safa homepages and current articles, Reuters casualty article and related political report also reviewed. WAFA 177751 and Reuters retain previously recorded revised figures of two school fatalities and ten overall; Safa still reports nine. No additional verified civilian impact. Alghad report repeats earlier incidents and contains inconsistent date wording; excluded. Anadolu UNRWA interview and OCHA material already recorded. Safa post 426276 at 23:25 Jerusalem time is a call for implementation and monitoring, not a verified implementation or negotiation change; excluded. Reuters report on new prime minister does not establish a concrete new Gaza ceasefire or humanitarian change in this window. Safa post 426270 is an earlier disputed government statement, not a verified new operational change.",
+    "Seven same-day earlier heartbeat files (05:44, 06:44, 07:44, 09:44, 10:44, 11:44, 12:44 PST) retrieved and screened. Historical and production ledgers not independently rescanned. Sparse coverage does not establish absence of events.",
+    "No material additional degradation relative to previous run. Production, publication, approvals and scheduling unchanged. completed_at is pre-commit research cutoff."
+  ]
+}

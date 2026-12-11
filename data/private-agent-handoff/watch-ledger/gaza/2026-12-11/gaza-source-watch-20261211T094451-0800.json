@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T094451-0800",
+  "scheduled_for": "2026-12-11T09:44:51-08:00",
+  "started_at": "2026-12-11T09:42:14-08:00",
+  "completed_at": "2026-12-11T17:43:18.324Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-11T08:44:30-08:00",
+    "end": "2026-12-11T17:43:18.324Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T084451-0800.json",
+    "basis": "Prior persisted research cutoff to current pre-commit research cutoff."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via direct navigation and source-specific queries. OCHA homepage and updates index continue to show December 10 report published December 11, already captured at 06:44 PST. WHO global emergency page accessible; WHO EMRO landing page inaccessible (persistent degradation). Embedded dashboards not independently inspected.",
+    "Exactly 12 additional targeted searches in two batches of six, English and Arabic, covering requested miss classes and humanitarian/established media sources. First batch yielded mostly older or duplicative items; second batch returned no distinct search results in the tool response, but direct Safa homepage and article were accessible. English WAFA homepage failed; direct article 177748 and its latest-news index were accessible, mitigating that failure. Safa remains at eight reported deaths; WAFA repeats Nuseirat and Gaza City incidents; Al-Araby updated 17:42 Jerusalem time (07:42 PST), before this window, repeats the same eight reported fatalities and previously captured locations. No additional distinct operational or casualty development verified. Political statements without concrete implementation changes excluded.",
+    "Four preceding heartbeat files (05:44 through 08:44 PST) directly retrieved and screened; older casualty context compared with prior summaries. Full historical and production ledgers not independently rescanned. Search sparsity limits recall and is not evidence that no events occurred.",
+    "No material additional degradation relative to prior runs: direct article and index access mitigated the WAFA homepage failure, first search batch and direct navigation supplied useful coverage. Production, publication, approvals and scheduling unchanged. Completion timestamp is pre-commit research cutoff."
+  ]
+}

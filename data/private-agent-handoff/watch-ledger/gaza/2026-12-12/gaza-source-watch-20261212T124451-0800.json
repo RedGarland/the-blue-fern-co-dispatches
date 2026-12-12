@@ -1,0 +1,98 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T124451-0800",
+  "scheduled_for": "2026-12-12T12:44:51-08:00",
+  "started_at": "2026-12-12T12:47:30-08:00",
+  "completed_at": "2026-12-12T20:49:12.091Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T19:42:10.838Z",
+    "end": "2026-12-12T20:49:12.091Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T114451-0800.json",
+    "basis": "Prior persisted research cutoff to current pre-commit cutoff; newly recovered reporting need not describe an event within this window."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.arab48.com/%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%B9%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-2023/2026/12/12/%D8%BA%D8%B2%D8%A9-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D8%A8%D9%82%D8%B5%D9%81-%D9%85%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D9%84%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86",
+      "title": "غزة: 20 شهيدا منذ فجر الجمعة بينهم 11 شهيدا السبت",
+      "publisher": "Arab48",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": null,
+      "update_timestamp": null,
+      "event_date": "2026-12-12",
+      "event_timestamp": null,
+      "source_type": "Established regional news live coverage citing local press sources",
+      "confidence": "medium",
+      "finding_id": "gaza-20261212-arab48-tuffah-mashahara-injuries",
+      "location": "Al-Mashahara area, Al-Tuffah neighborhood, northeastern Gaza City",
+      "affected_population_system": "Arab48 reports three people injured in Israeli shelling/airstrike; Safa reports injuries at same location without count. Civilian status, identities, severity and exact time unverified.",
+      "exact_supporting_passage": "3 جرحى بقصف طيران الاحتلال منطقة المشاهرة في حي التفاح بمدينة غزة.",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T19:42:10.838Z",
+          "2026-12-12T20:49:12.091Z"
+        ],
+        "method": "Two final targeted Arabic/English searches; Arab48 live entry displayed 21:59 local page time; direct Safa revised post 426280; twelve earlier same-day heartbeats screened.",
+        "novelty": "Distinct location and injury report not recorded in earlier same-day findings. Not an additional aggregate casualty count.",
+        "limitations": "Reporting may share sources; exact revision and incident timestamps unknown; no independent medical confirmation.",
+        "corroborating_source_urls": [
+          "https://safa.ps/post/426280/11-%D8%B4%D9%87%D9%8A%D8%AF-%D8%A7-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B3%D9%8A%D8%AF%D8%A9-%D8%AD%D8%A7%D9%85%D9%84-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9"
+        ],
+        "prior_finding_ids": []
+      }
+    },
+    {
+      "canonical_source_url": "https://www.arab48.com/%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%B9%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-2023/2026/12/12/%D8%BA%D8%B2%D8%A9-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D8%A8%D9%82%D8%B5%D9%81-%D9%85%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D9%84%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86",
+      "title": "غزة: 20 شهيدا منذ فجر الجمعة بينهم 11 شهيدا السبت",
+      "publisher": "Arab48",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": null,
+      "update_timestamp": null,
+      "event_date": "2026-12-12",
+      "event_timestamp": null,
+      "source_type": "Established regional news live coverage citing local press sources",
+      "confidence": "medium",
+      "finding_id": "gaza-20261212-arab48-rafah-mawasi-naval-injuries-followup",
+      "location": "Near Muawiya mosque, Al-Mawasi coast, Rafah, southern Gaza Strip",
+      "affected_population_system": "Arab48 reports injuries of unspecified number from Israeli naval fire; WAFA separately corroborates the previously recorded fatality off the Al-Mawasi coast. Injury and fatality reports may concern the same episode; no additive count or separate attack inferred.",
+      "exact_supporting_passage": "مصابون جرّاء إطلاق نار مكثف من الزوارق الحربية الإسرائيلية في محيط مسجد معاوية على ساحل بحر مدينة رفح جنوبي قطاع غزة.",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T19:42:10.838Z",
+          "2026-12-12T20:49:12.091Z"
+        ],
+        "method": "Arab48 live entry displayed 20:02 local page time; direct WAFA 177775 and Safa revised post reviewed.",
+        "novelty": "Prior 11:44 heartbeat recorded one death, not the separate report of unspecified injuries near the mosque. WAFA's confirmation of death is corroboration only.",
+        "limitations": "Injury number, identity, severity, overlap and independent medical confirmation unknown. WAFA corroborates fatality only, not injuries.",
+        "corroborating_source_urls": [
+          "https://english.wafa.ps/Pages/Details/177775",
+          "https://safa.ps/post/426280/11-%D8%B4%D9%87%D9%8A%D8%AF-%D8%A7-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B3%D9%8A%D8%AF%D8%A9-%D8%AD%D8%A7%D9%85%D9%84-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9"
+        ],
+        "prior_finding_ids": [
+          "gaza-20261212-safa-426280-rafah-mawasi-displaced-person-fatality"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first: homepage and December 10 situation report published December 11; no newer report identified. https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+      "who": "Checked first: EMRO situation report URL inaccessible; global WHO and Health Cluster search returned older material, no new Gaza-specific update."
+    },
+    "additional_targeted_searches": 12,
+    "prior_heartbeats_screened": 12,
+    "coverage": "Targeted searches covered humanitarian shelter/displacement, food/water, hospital/medical evacuation/fuel, crossings/aid, detention/hostages/ceasefire and military civilian impact. Direct WAFA and Safa indexes/articles and Arab48 live coverage reviewed. Search results sparse for several categories.",
+    "exclusions": "WAFA 177775 confirms previous Rafah fatality; not a new death. Earlier Safa weather-related profiles dated Dec 9/10 not promoted as new. OCHA Dec 11 report predates window and was already checked. No additive aggregate casualty totals. Other political statements did not establish a concrete negotiation change. No qualifying additional developments established.",
+    "limitations": "WHO EMRO inaccessible; direct Safa bare post path failed but full article was retrieved. Local reports may share sources; no independent medical records. Twelve same-day heartbeats screened; historical and production ledgers not independently rescanned. Search coverage is bounded, not exhaustive.",
+    "production": "Supplementary handoff only. No approval, publication, schedule change or task disabling."
+  }
+}

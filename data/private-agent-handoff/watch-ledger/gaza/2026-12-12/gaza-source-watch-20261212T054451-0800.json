@@ -1,0 +1,92 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T054451-0800",
+  "scheduled_for": "2026-12-12T05:44:51-08:00",
+  "started_at": "2026-12-12T05:49:12-08:00",
+  "completed_at": "2026-12-12T13:51:22.823Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T12:48:48.054Z",
+    "end": "2026-12-12T13:51:22.823Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T044451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit cutoff; newly recovered substantive details distinguished from events occurring in window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261212-aljazeera-civil-defence-response-capacity-distress-backlog",
+      "canonical_source_url": "https://www.aljazeera.net/news/2026/12/12/%D8%BA%D8%B2%D8%A9-136",
+      "title": "الدفاع المدني بغزة: القصف يرهق فرق الإنقاذ ويقوض قدرتها على الاستجابة",
+      "publisher": "Al Jazeera Arabic",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": null,
+      "update_timestamp": null,
+      "event_date": "2026-12-11",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Civil Defence spokesman Mahmoud Basal says recent strikes diverted crews from recovery and hazard-removal work, with virtually no routine missions performed the previous day. He reports approximately 350,000 listed distress requests, less than a tenth of which the agency can address, and estimates approximately 85% of its capabilities were destroyed during the war. Backlog and destruction figures are attributed estimates, not new losses within this hour.",
+      "exact_supporting_passage": "وأضاف أن طواقم الدفاع المدني لم تنفذ خلال اليوم السابق مهام اعتيادية تقريبا، باستثناء الاستجابة لعمليات الاستهداف",
+      "source_type": "Established news outlet direct interview with named Civil Defence spokesman",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T12:48:48.054Z",
+          "2026-12-12T13:51:22.823Z"
+        ],
+        "method": "Targeted civilian impact and rescue-capacity searches; full Al Jazeera Arabic interview read; compared with 29 preceding December 11–12 heartbeats.",
+        "novelty": "Operational diversion and quantified distress-request capacity not present in screened findings; publication date verified but exact publication time unknown; previous-day operational change not an event within this hour.",
+        "limitations": "No independent Civil Defence operational log or validation of backlog figures; interview date December 12; event date refers to previous-day diversion only.",
+        "prior_finding_ids": [
+          "gaza-20261212-safa-426318-tel-al-hawa-building-roof-collapse-rescue"
+        ]
+      }
+    },
+    {
+      "finding_id": "gaza-20261212-wafa-177767-ocha-flood-exposure-shelter-stock-warning",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177767",
+      "title": "OCHA: Restrictions on Gaza are flooding tents and putting Palestinian lives at risk",
+      "publisher": "WAFA",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": "2026-12-12T14:48:00+02:00",
+      "update_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip displacement sites",
+      "affected_population_system": "WAFA and Safa attribute to a Saturday OCHA statement an estimate of more than 950,000 displaced people in flood-risk areas, near depletion of tents, tarpaulins and blankets inside Gaza, and more than 150,000 tents plus water and sewage equipment remaining outside. Roughly 1.4 million living in temporary shelters repeats earlier reporting. These are newly recovered risk/stock figures, not a verified increase or new displacement count; earlier OCHA report identified approximately 899,000 at risk in a partial-site survey and used different assessment dates/scope.",
+      "exact_supporting_passage": "More than 950,000 displaced people are living in areas at risk of flooding.",
+      "source_type": "Official Palestinian news agency attributing information to OCHA statement; corroborating local agency",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T12:48:48.054Z",
+          "2026-12-12T13:51:22.823Z"
+        ],
+        "method": "Direct WAFA and Safa indexes and articles; compared with OCHA December 10 report and 29 prior heartbeat records.",
+        "novelty": "Newly recovered quantitative risk estimate and shelter-stock warning; WAFA publication at 04:48 PST immediately before previous cutoff, Safa at 04:29 PST; not claimed to have first occurred during window.",
+        "limitations": "Original Saturday OCHA statement not found on OCHA OPT homepage; both agencies may share same statement. Underlying assessment date and denominator unverified; older stock-pipeline figures already reported and not treated as new restrictions or an additive total.",
+        "corroborating_source_urls": [
+          "https://safa.ps/post/426339/%D8%A3%D9%88%D8%AA%D8%B4%D8%A7-%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%88%D8%B3%D8%B7-%D8%BA%D8%B1%D9%82-%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D9%85-%D8%A8%D9%85%D9%8A%D8%A7%D9%87-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1",
+          "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+        ],
+        "prior_finding_ids": [
+          "gaza-20261211-ocha-sitrep-20261210-health-flooding-aid-operational-update",
+          "gaza-20261212-safa-426331-unicef-sheikh-radwan-flood-risk-shelter-response"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct navigation. OCHA latest December 10 report published December 11 already recorded; WHO global emergency page accessible, no newer dated Gaza update; WHO EMRO situation reports inaccessible as before. Embedded dashboards not independently inspected.",
+    "Exactly 12 additional targeted searches in two batches of six covering casualties, civilian impact, displacement, aid, food/water, crossings, hospital/ambulance/transport/fuel/evacuation, infrastructure, detention/hostages and ceasefire/negotiations. Direct WAFA and Safa indexes and relevant full articles checked. Search returns mostly stale or duplicate.",
+    "All 29 previous December 11–12 heartbeat files retrieved and screened (five current-day full records and 24 previous-day finding IDs/details). Al-Shifa remains, casualty aggregate and family-strike reports repeat prior findings. Egypt-Israel ministerial contact dated December 11 as reported by Al Jazeera did not establish a concrete ceasefire or aid-access change; excluded. No other qualifying development established. Historical and production ledgers not independently rescanned.",
+    "No material additional source-access deterioration. Production, publication, approvals and scheduling unchanged. completed_at is pre-commit research cutoff."
+  ]
+}

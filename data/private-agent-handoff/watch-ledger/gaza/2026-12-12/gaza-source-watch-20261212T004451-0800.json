@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T004451-0800",
+  "scheduled_for": "2026-12-12T00:44:51-08:00",
+  "started_at": "2026-12-12T00:48:14-08:00",
+  "completed_at": "2026-12-12T08:50:22.304Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T07:45:15.986Z",
+    "end": "2026-12-12T08:50:22.304Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T234451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit research cutoff; Palestine local December 12 searched; window crosses Pacific midnight."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct navigation. OCHA latest report https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026 published December 11 already captured in 06:44 heartbeat. WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; no newer dated Gaza update on page. WHO EMRO situation reports https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html inaccessible, persistent limitation. Embedded dashboards not independently inspected.",
+    "Exactly 12 additional targeted searches in two batches of six, English and Arabic, covering casualties, military operations, displacement, infrastructure, food/water, aid access, crossings, hospitals, ambulances, transport, fuel, medical evacuation, capacity, detention/hostages and ceasefire/negotiations. Results were sparse, older or duplicate; no new operational change verified. Direct WAFA and Safa indexes and linked reports read.",
+    "All 24 prior-day heartbeat files retrieved, parsed and screened successfully in three batches following recovery from an initial oversized connector call. WAFA 177754 and 177757 and Safa 426280 repeat already recorded Abu Musa family strike, al-Samer correction, Ard al-Tayba injury, school death, al-Qarara injury and al-Maghazi death from wounds. Safa 426280 current text names the al-Samer victim, but the article revision time is unverified and the previously reported incident is unchanged; not counted as new development. Safa 426229 previous-day casualty report and older flood/collapse features 425811 and 426157 were excluded as recycled or outside the window. No aggregate revision inferred.",
+    "No material additional degradation relative to the previous run. Historical and production ledgers were not independently rescanned; no qualifying new development verified in bounded coverage, not evidence of absence. Production, publication, approvals and scheduling unchanged. completed_at is pre-commit research cutoff."
+  ]
+}

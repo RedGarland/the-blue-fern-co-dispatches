@@ -1,0 +1,57 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T184451-0800",
+  "scheduled_for": "2026-12-11T18:44:51-08:00",
+  "started_at": "2026-12-11T18:45:24-08:00",
+  "completed_at": "2026-12-11T18:46:14-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-12T01:46:53.331Z",
+    "end": "2026-12-11T18:46:14-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T174451-0800.json",
+    "basis": "Previous persisted research cutoff through current pre-commit research cutoff; searched December 12 Palestinian local date as well. Late-indexed supplementary recall separately labeled."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261212-safa-426280-west-khan-younis-displacement-tent-abu-musa",
+      "canonical_source_url": "https://safa.ps/post/426280/%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D8%B1%D8%AC%D9%84-%D9%88%D8%B2%D9%88%D8%AC%D8%AA%D9%87-%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D9%84-%D8%A8%D9%82%D8%B5%D9%81-%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D8%BA%D8%B1%D8%A8%D9%8A-%D8%AE%D8%A7%D9%86-%D9%8A%D9%88%D9%86%D8%B3",
+      "title": "استشهاد رجل وزوجته الحامل بقصف خيام النازحين غربي خان يونس",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": "2026-12-12T02:54:00+02:00",
+      "update_timestamp": null,
+      "event_date": "2026-12-12",
+      "event_timestamp": null,
+      "location": "Western Khan Younis, southern Gaza Strip; Al-Mawasi area per Masdar News",
+      "affected_population_system": "Safa correspondent reports an Israeli strike on tents sheltering displaced people killed a man and his pregnant wife, and injured three other people, one seriously. Named victims Tawfiq Munawwar Atiya Abu Musa (38) and Rawaya Abd al-Rahman Abu Musa (37). Safa reports their baby was delivered and transferred to neonatal care. Masdar News reports the same incident and attributes delivery to medical staff at Nasser Medical Complex. No independent primary hospital statement located; newborn's subsequent condition unknown.",
+      "exact_supporting_passage": "استشهد رجل وزوجته الحامل، وأصيب ثلاثة آخرون، بينهم إصابة خطيرة، جراء قصف إسرائيلي استهدف خيام النازحين غربي مدينة خان يونس جنوبي قطاع غزة.",
+      "source_type": "Established local Palestinian news agency correspondent report; supplementary local news report",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T01:46:53.331Z",
+          "2026-12-11T18:46:14-08:00"
+        ],
+        "method": "Direct Safa homepage showed new lead article post 426280; opened full text, then targeted English and Arabic searches located matching Masdar report. All 18 earlier same-day watch heartbeats (00:44 through 17:44 PST) fetched and screened.",
+        "novelty": "Newly discovered distinct named incident absent from prior watch findings. Safa displayed publication time 02:54 Jerusalem December 12 equals 16:54 PST December 11, before previous cutoff; prior heartbeat explicitly reported no newer incident on Safa index. Admit as late-discovered recall, not a claim of publication or event occurring in the current hour.",
+        "corroborating_source_url": "https://msdrnews.com/133011/%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D8%A7%D8%AB%D9%86%D9%8A%D9%86-%D8%A8%D9%8A%D9%86%D9%87%D9%85%D8%A7-%D8%A7%D9%85%D8%B1%D8%A3%D8%A9-%D8%AD%D8%A7%D9%85%D9%84-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%AE%D9%8A%D9%85%D8%A9-%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%81%D9%8A-%D8%AE%D8%A7%D9%86-%D9%8A%D9%88%D9%86%D8%B3",
+        "prior_finding_ids": [],
+        "limitations": "Exact event time and initial indexing time unknown. Masdar displays midnight without timezone and reports an inconsistent aggregate Friday casualty figure; not admitted as a separate finding or additive total. Independence of reports unverified. No primary hospital statement or independent confirmation of victim status obtained. Do not conflate this early Saturday local incident with Friday casualty aggregate."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via direct navigation. OCHA latest report https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026 was already recorded in the 06:44 heartbeat. WHO global overview https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible, but WHO EMRO emergency situation reports inaccessible, a persistent limitation. Embedded dashboards not independently inspected.",
+    "Exactly 12 additional targeted searches (two batches of six) covered casualties and operations, shelter and displacement, healthcare and evacuation, aid/food/water, crossings and infrastructure, detention/hostages, negotiations and ceasefire. English and Arabic sources checked. Search results largely stale or duplicative; direct navigation supplied the key new finding.",
+    "WAFA https://english.wafa.ps/Pages/Details/177751 and Reuters retained previously recorded two school deaths and ten Friday fatalities; Al Jazeera Arabic updated sports article at 05:32 Mecca time December 12, but repeats Reuters and was excluded. Masdar's inconsistent Friday total of 11 excluded pending reliable corroboration. Older Safa articles 426066 and 425811 excluded. No distinct new humanitarian operational, crossing or negotiation change established.",
+    "All 18 earlier same-day heartbeat files directly retrieved and screened; historical and production ledgers not independently rescanned. One newly recovered incident recorded, with publication outside the current hourly interval explicitly labeled late discovery. No material additional source-access deterioration relative to previous DEGRADED run.",
+    "Production, publication, approvals and scheduling unchanged. completed_at is pre-commit research cutoff."
+  ]
+}

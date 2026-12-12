@@ -1,0 +1,33 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T154451-0800",
+  "scheduled_for": "2026-12-12T15:44:51-08:00",
+  "started_at": "2026-12-12T15:44:43-08:00",
+  "completed_at": "2026-12-12T15:45:34-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T22:42:34Z",
+    "end": "2026-12-12T15:45:34-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T144451-0800.json",
+    "basis": "Prior persisted cutoff to current research cutoff; newly recovered older material evaluated for substantive novelty."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; homepage https://www.ochaopt.org/ lists December 11 publication of December 10 situation report as latest; already covered.",
+      "who": "Checked first; WHO global search returned December 3 Health Cluster fuel release (https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue), predating window; direct WHO EMRO emergency situation reports page inaccessible."
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 3,
+    "prior_heartbeats_screened": 15,
+    "coverage": "English and Arabic queries across all requested high-value categories in three batches (6,3,3); all returned some results. Directly read all 15 same-day prior heartbeat files (00 through 14). No newly qualifying development established. Search results largely repeated earlier reports; per-query response success not independently measurable.",
+    "exclusions": "WAFA/Safa reports of Rafah, Bureij, Jabalia, Beit Lahia, Bani Suheila, al-Shifa remains, Matrabaei and Abu Mousa incidents and Ministry of Health statistics overlap earlier findings. Conflicting Bureij and aggregate counts not promoted without clarification; body transfer to Red Cross field hospital adds routine recovery detail rather than a new operational change. PLO Negotiations Affairs Department daily report dated December 12 describes December 11 crossing status, with no demonstrated new change or publication time in the window; excluded as stale/unconfirmed novelty. Reuters newborn report previously captured. Older OCHA/WHO reports and unsupported claims excluded.",
+    "limitations": "Continuing WHO EMRO accessibility failure; limited relevance for non-casualty categories; exact article revision times unavailable. Historical and production ledgers not independently rescanned. No newly established material degradation beyond ongoing limitations; no inference of absence of incidents.",
+    "production": "Supplementary handoff only; no approvals, publication, schedule changes or disabling."
+  }
+}

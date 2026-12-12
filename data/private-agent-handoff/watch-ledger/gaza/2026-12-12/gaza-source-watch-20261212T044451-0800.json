@@ -1,0 +1,57 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T044451-0800",
+  "scheduled_for": "2026-12-12T04:44:51-08:00",
+  "started_at": "2026-12-12T04:46:45-08:00",
+  "completed_at": "2026-12-12T12:48:48.054Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T11:45:46.081Z",
+    "end": "2026-12-12T12:48:48.054Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T034451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit cutoff."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261212-wafa-177766-al-shifa-remains-recovered",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177766",
+      "title": "Remains of six Palestinians recovered from Al-Shifa Hospital grounds in Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": "2026-12-12T14:28:00+02:00",
+      "update_timestamp": null,
+      "event_date": "2026-12-12",
+      "event_timestamp": null,
+      "location": "Al-Shifa Hospital courtyard, Gaza City",
+      "affected_population_system": "Medical sources told WAFA that rescue teams recovered the remains of six Palestinians during renovation and rehabilitation of hospital grounds. Safa reports the remains had been buried during an earlier raid on the hospital. This is a newly reported recovery of previously deceased persons, not six newly occurring deaths; identities and original death dates unknown.",
+      "exact_supporting_passage": "the remains of six Palestinians were found in the courtyard of Al-Shifa Hospital during renovation work",
+      "source_type": "Official Palestinian news agency reporting attributed to medical sources; corroborating local news agency correspondent",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T11:45:46.081Z",
+          "2026-12-12T12:48:48.054Z"
+        ],
+        "method": "Direct WAFA and Safa indexes and full articles after mandatory official-source checks and 12 targeted searches; compared against findings IDs/titles from 28 preceding December 11–12 heartbeats and full recent five records.",
+        "novelty": "WAFA published at 04:28 PST, Safa at 04:18 PST, both within window; no matching recovery in screened ledger.",
+        "corroborating_source_url": "https://safa.ps/post/426338/%D8%A7%D9%84%D8%B9%D8%AB%D9%88%D8%B1-%D8%B9%D9%84%D9%89-%D8%B1%D9%81%D8%A7%D8%AA-6-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%81%D9%8A-%D8%B3%D8%A7%D8%AD%D8%A9-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D8%B4%D9%81%D8%A7%D8%A1-%D8%A8%D8%BA%D8%B2%D8%A9",
+        "corroborating_passage": "وأفلد مراسل وكالة \"صفا\" بالعثور على رفات ستة شهداء في ساحة مستشفى الشفاء بمدينة غزة كانوا دُفنوا أثناء اقتحام قوات الاحتلال المجمّع الطبي قبل أشهر.",
+        "limitations": "No original rescue-team or hospital statement retrieved; sources may share underlying reporting. No additive casualty total or hospital capacity change inferred.",
+        "prior_finding_ids": []
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct navigation. OCHA latest December 10 report published December 11 already recorded; WHO global emergency page accessible with no new dated Gaza update; WHO EMRO OPT page inaccessible, persistent degradation. Embedded dashboards not independently inspected.",
+    "Exactly 12 additional targeted searches in two batches of six, covering civilian impact, casualties, displacement, infrastructure, aid, food/water, crossings, healthcare, fuel, transport, ambulances, evacuation, detention/hostages and negotiations; English and Arabic. Direct WAFA and Safa indexes and relevant full articles checked. Search results largely stale or duplicate.",
+    "All 28 preceding December 11–12 heartbeats retrieved and screened by finding ID/title (five most recent read in full); oversized initial attempt exceeded connector call limit, recovered using smaller batches. Reuters/Guardian December 11 strike summaries and Al Jazeera December 12 reports largely overlap prior incidents; older storm reports excluded. Safa video headline on newborn repeats known survival; no transcript or new clinical outcome confirmed. No additional substantive change established.",
+    "Historical and production ledgers not independently rescanned. No material additional source-access deterioration. Production, publication, approvals and scheduling unchanged. completed_at represents pre-commit research cutoff."
+  ]
+}

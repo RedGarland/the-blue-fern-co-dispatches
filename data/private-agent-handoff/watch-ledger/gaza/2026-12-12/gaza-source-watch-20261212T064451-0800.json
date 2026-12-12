@@ -1,0 +1,89 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T064451-0800",
+  "scheduled_for": "2026-12-12T06:44:51-08:00",
+  "started_at": "2026-12-12T06:44:52-08:00",
+  "completed_at": "2026-12-12T14:47:02.758Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T13:51:22.823Z",
+    "end": "2026-12-12T14:47:02.758Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T054451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit cutoff; publication and event timing distinguished."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "update_timestamp": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261212-wafa-177769-matrabaei-death-from-wounds",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177769",
+      "title": "Palestinian man succumbs to wounds sustained in Israeli bombing of Gaza City",
+      "publisher": "WAFA",
+      "publication_timestamp": "2026-12-12T16:23:00+02:00",
+      "event_date": "2026-12-12",
+      "location": "Gaza City, near al-Tayaran intersection (original strike)",
+      "affected_population_system": "Medical sources report Mohammad Jamil al-Matrabaei died December 12 from injuries sustained December 8 in Gaza City. Revised Safa post 426280 corroborates the name and original strike date. No additive cumulative death count inferred.",
+      "exact_supporting_passage": "Medical sources announced the death of Mohammad Jamil al-Matrabaei, who succumbed to wounds sustained in an Israeli bombing near al-Tayaran intersection",
+      "source_type": "Official Palestinian news agency citing medical sources; corroborating local news agency",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T13:51:22.823Z",
+          "2026-12-12T14:47:02.758Z"
+        ],
+        "method": "Direct WAFA index, full article and revised Safa post; compared with 30 preceding December 11–12 heartbeats.",
+        "novelty": "Published 06:23 PST within window; named death from wounds absent from prior screened findings.",
+        "limitations": "Exact death time and civilian status not independently verified; original medical statement unavailable.",
+        "corroborating_source_urls": [
+          "https://safa.ps/post/426280/7-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D8%A3%D8%A9-%D8%AD%D8%A7%D9%85%D9%84-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9"
+        ],
+        "prior_finding_ids": []
+      }
+    },
+    {
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "update_timestamp": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261212-safa-426345-cancer-patient-medical-evacuation-delay",
+      "canonical_source_url": "https://safa.ps/post/426345/%D8%A7%D9%84%D9%83%D8%A7%D8%AA%D8%A8-%D9%85%D8%A7%D8%AC%D8%AF-%D8%A7%D9%84%D8%B2%D8%A8%D8%AF%D8%A9-%D9%8A%D9%86%D8%A7%D8%B4%D8%AF-%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D8%B3%D9%81%D8%B1%D9%87-%D9%85%D9%86-%D8%BA%D8%B2%D8%A9-%D9%84%D9%84%D8%B9%D9%84%D8%A7%D8%AC-%D8%A8%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A8%D8%B9%D8%AF-%D8%A5%D8%B5%D8%A7%D8%A8%D8%AA%D9%87-%D8%A8%D8%A7%D9%84%D8%B3%D8%B1%D8%B7%D8%A7%D9%86",
+      "title": "الكاتب ماجد الزبدة يناشد تأمين سفره من غزة للعلاج بالخارج بعد إصابته بالسرطان",
+      "publisher": "Safa",
+      "publication_timestamp": "2026-12-12T16:00:00+02:00",
+      "event_date": null,
+      "location": "Gaza Strip; requested medical evacuation to Egypt",
+      "affected_population_system": "In a direct published appeal, Palestinian writer Majed al-Zabda reports progressive cancer, a medical referral since July 2026, repeated unsuccessful attempts to travel and inclusion on WHO medical evacuation lists without departure. He says the reason for delay is unknown. Individual reported case of healthcare access disruption, not a system-wide new restriction or independently verified WHO listing.",
+      "exact_supporting_passage": "وأدرج اسمه ضمن كشوفات الإجلاء الطبي التابعة لمنظمة الصحة العالمية، لكن تعذّر سفره حتى الآن لأسباب لا يعلمها.",
+      "source_type": "Local news agency direct interview/public appeal by affected patient",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T13:51:22.823Z",
+          "2026-12-12T14:47:02.758Z"
+        ],
+        "method": "Direct Safa index and full article; compared with prior 30 December 11–12 heartbeats.",
+        "novelty": "Published 06:00 PST within window; specific prolonged referral and failed evacuation case not recorded in screened ledger.",
+        "limitations": "Patient account; WHO list, referral, medical details and reason for delay not independently verified. Does not establish a change in crossing policy or evacuation capacity.",
+        "prior_finding_ids": [
+          "gaza-20261211-ocha-sitrep-20261210-health-flooding-aid-operational-update",
+          "gaza-20261211-unrwa-jones-flooding-medical-evacuation-operational-disruption-aa-4155528"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct navigation; latest OCHA report dated December 10 published December 11 already recorded. WHO global emergency page accessible; no December 2026 text found. WHO EMRO situation reports inaccessible as before. Embedded dashboards not independently rescanned.",
+    "12 additional targeted searches in two batches of six, covering casualties, military civilian impact, shelter/displacement, water/food/aid/crossings, health/ambulance/transport/fuel/evacuation, infrastructure and detention/hostages/ceasefire. Direct WAFA English/Arabic and Safa indexes and relevant full articles inspected. Many results stale or repetitive.",
+    "All 30 preceding December 11–12 heartbeats retrieved and screened in bounded batches after initial aggregate call exceeded tool-call limit; no unresolved retrieval failures. Musa Musa profile and Anadolu casualty reporting overlap prior findings; not counted again. Older collapse story excluded. No new concrete ceasefire change established. Historical and production ledgers not independently rescanned.",
+    "No material additional source-access deterioration. No publication, approval or schedule changes. completed_at is pre-commit cutoff."
+  ]
+}

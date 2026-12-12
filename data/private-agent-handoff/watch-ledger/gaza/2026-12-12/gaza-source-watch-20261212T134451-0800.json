@@ -1,0 +1,34 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T134451-0800",
+  "scheduled_for": "2026-12-12T13:44:51-08:00",
+  "started_at": "2026-12-12T13:40:33-08:00",
+  "completed_at": "2026-12-12T21:41:31.990Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T20:49:12.091Z",
+    "end": "2026-12-12T21:41:31.990Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T124451-0800.json",
+    "basis": "Prior persisted research cutoff to current pre-commit cutoff; slot identifier follows existing hourly ledger convention; actual execution began before nominal scheduled time."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first: https://www.ochaopt.org/ and https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026 ; latest report listed December 11, previously screened.",
+      "who": "Checked first: https://www.emro.who.int/opt/ inaccessible; https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible but no new Gaza-specific dated update."
+    },
+    "additional_targeted_searches": 12,
+    "additional_targeted_searches_returned": 6,
+    "additional_targeted_searches_failed": 6,
+    "prior_heartbeats_screened": 13,
+    "coverage": "First batch of six targeted English/Arabic searches covered casualties, displacement, aid and food/water, health and medical evacuation, crossings and infrastructure, ceasefire, negotiations, detention and hostages. Results sparse and largely recycled. Second batch of six targeted searches returned no tool response; counted against cap and not repeated. Direct WAFA and Safa indexes and revised Safa articles retrieved; direct WAFA 177775 failed. Useful source coverage remains.",
+    "exclusions": "Safa winter emergency committee statement 426307, hospital admissions update 426324, and revised casualty article 426280 overlap previously recorded findings. Named Bureij victim detail alone not promoted as a separate development; unspecified material damage near Al-Dhafer 9 tower lacks specific affected civilian infrastructure or independently established civilian impact. No new qualifying developments established; no inference of absence of incidents.",
+    "limitations": "WHO EMRO inaccessible (continuing limitation); six targeted searches returned no response in this run, reducing recall across all categories. Same-day hourly heartbeats 00–12 screened; historical and production ledgers not independently rescanned. Direct source revision times unverified. Bounded observation is not exhaustive.",
+    "production": "Supplementary handoff only. No approval, publication, schedule change or disabling."
+  }
+}

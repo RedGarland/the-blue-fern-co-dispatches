@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T174451-0800",
+  "scheduled_for": "2026-12-11T17:44:51-08:00",
+  "started_at": "2026-12-11T17:45:34-08:00",
+  "completed_at": "2026-12-12T01:46:53.331Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-11T16:44:51-08:00",
+    "end": "2026-12-12T01:46:53.331Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T164451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit research cutoff; December 12 local Palestinian date also searched because of timezone difference."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct navigation. OCHA https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026 remains the latest report, published December 11 and recorded in the 06:44 heartbeat. WHO global emergency overview https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; WHO EMRO https://www.emro.who.int/opt/ inaccessible, consistent with earlier runs. Embedded dashboards not independently inspected.",
+    "Exactly 12 additional targeted searches in two batches of six, in English and Arabic, covering civilian casualties, displacement, shelter/infrastructure, aid, food/water, healthcare/ambulance/fuel/medical evacuation, crossings, detention/hostages and ceasefire/negotiations. Search results exceptionally sparse and largely older or duplicated; direct OCHA, WAFA, Safa and Reuters navigation provided useful redundant coverage.",
+    "WAFA https://english.wafa.ps/Pages/Details/177751 still reports the previously recorded two school fatalities and ten total. Reuters https://www.reuters.com/world/middle-east/palestinian-basketball-player-among-10-killed-israeli-strikes-gaza-2026-12-11/ accessible again and retains the previously recorded counts. WAFA and Safa latest indexes inspected; no newer qualifying Gaza incident established. Safa posts 426066 (December 9) and 425811 (December 7) are older and previously screened. OCHA December 3 report and WAFA Nuseirat report 177748 are duplicates or outside window. Political appeals without concrete changes excluded.",
+    "Twelve prior same-day heartbeat files (05:44 through 16:44 PST) retrieved and screened directly, including positive findings at 05, 06, 07, 10 and 12. Historical and production ledgers not independently rescanned. No distinct new qualifying development established; sparse results do not establish absence of events.",
+    "Persistent WHO regional source-access limitation, but Reuters access recovered and other sources remain useful; no material additional deterioration relative to previous DEGRADED run. Production, publication, approvals and scheduling unchanged. completed_at is pre-commit research cutoff."
+  ]
+}

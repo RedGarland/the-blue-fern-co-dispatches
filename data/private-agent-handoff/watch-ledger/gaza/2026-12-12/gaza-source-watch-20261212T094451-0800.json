@@ -1,0 +1,56 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T094451-0800",
+  "scheduled_for": "2026-12-12T09:44:51-08:00",
+  "started_at": "2026-12-12T09:43:58-08:00",
+  "completed_at": "2026-12-12T17:45:22.902Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T16:47:06.299Z",
+    "end": "2026-12-12T17:45:22.902Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T084451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit research cutoff; newly recovered reports distinguished from precisely timed new events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261212-safa-426280-dhabit-residential-apartment-injuries",
+      "canonical_source_url": "https://safa.ps/post/426280/9-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D8%A3%D8%A9-%D8%AD%D8%A7%D9%85%D9%84-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+      "title": "9 شهداء بينهم امرأة حامل ومصابون بقصف إسرائيلي في قطاع غزة",
+      "publisher": "Safa",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": "2026-12-12T02:54:00+02:00",
+      "update_timestamp": null,
+      "event_date": "2026-12-12",
+      "event_timestamp": null,
+      "location": "Western Gaza City, Gaza Strip, residential apartment near Dhabit junction on al-Jalaa Street",
+      "affected_population_system": "Safa's correspondent reports four people injured in an Israeli airstrike targeting a residential apartment. Civilian status, identities and injury severity are not independently verified; no cumulative casualty adjustment inferred.",
+      "exact_supporting_passage": "إصابة 4 مواطنين في قصف من طائرات الاحتلال استهدف شقة سكنية في محيط مفترق ضبيط بشارع الجلاء غربي مدينة غزة.",
+      "source_type": "Local news agency correspondent report",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T16:47:06.299Z",
+          "2026-12-12T17:45:22.902Z"
+        ],
+        "method": "Direct Safa homepage and revised live casualty article; compared findings and relevant coverage notes from all nine previous December 12 durable heartbeats and visible previous-day summaries where available.",
+        "novelty": "Newly recovered separate residential-apartment incident described as the latest raid in the revised article; absent from the nine directly screened December 12 records. Article's original publication predates observation window; update and exact event times unknown.",
+        "limitations": "Single source; independent corroboration not retrieved. Not asserted to have occurred during this specific hour; no additive casualty total.",
+        "corroborating_source_urls": [],
+        "prior_finding_ids": []
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via direct navigation. OCHA December 10 situation report published December 11 previously recorded; WHO global emergency page accessible but no new dated Gaza update; WHO EMRO situation-report URL remains inaccessible. Embedded dashboards not independently inspected.",
+    "Exactly 12 additional targeted queries in two batches of six covering casualties, humanitarian aid, displacement, food/water, healthcare, ambulances, fuel, evacuation, crossings, detention/hostages, ceasefire, infrastructure and military civilian impact. English and Arabic. Safa homepage and linked articles inspected. No other qualifying development verified.",
+    "Nine previous December 12 durable heartbeats directly retrieved and screened, including latest 08:44 record; older December 11 records not independently rescanned this run. SANA Bureij/Bani Suheila report, Reuters neonatal reporting and Al Jazeera earlier strike/fuel reports duplicate prior evidence or contain unresolved intervals. Safa Rafah naval gunfire headline newly reported, but body does not establish injury, damage, displacement or other concrete civilian impact; excluded. December 10 wall collapse feature excluded as older/recycled. UNRWA December 11 flooding interview previously captured.",
+    "Persistent WHO regional access degradation; no material additional coverage loss established. Production and historical ledgers not independently rescanned. No approval, publication, schedule or production changes. completed_at is pre-commit research cutoff."
+  ]
+}

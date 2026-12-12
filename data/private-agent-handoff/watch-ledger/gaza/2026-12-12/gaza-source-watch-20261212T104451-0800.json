@@ -1,0 +1,88 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T104451-0800",
+  "scheduled_for": "2026-12-12T10:44:51-08:00",
+  "started_at": "2026-12-12T10:41:32-08:00",
+  "completed_at": "2026-12-12T18:43:14.997Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T17:45:22.902Z",
+    "end": "2026-12-12T18:43:14.997Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T094451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit cutoff; newly recovered details explicitly distinguished from new events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261212-safa-426280-jabalia-mahmoud-shehadeh-death-from-wounds",
+      "canonical_source_url": "https://safa.ps/post/426280/10-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B3%D9%8A%D8%AF%D8%A9-%D8%AD%D8%A7%D9%85%D9%84-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+      "title": "10 شهداء بينهم سيدة حامل ومصابون بقصف إسرائيلي في قطاع غزة",
+      "publisher": "Safa",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": "2026-12-12T02:54:00+02:00",
+      "update_timestamp": null,
+      "event_date": "2026-12-12",
+      "event_timestamp": null,
+      "location": "Jabalia al-Nazla, northern Gaza Strip",
+      "affected_population_system": "Safa correspondent reports Mahmoud Shehadeh died from wounds. This is a newly recovered named outcome associated with an already recorded northern Gaza incident; previous WAFA and Safa reports conflicted on whether the Jabalia incident had caused a death. Civilian status and exact time not independently verified. No additional fatality inferred.",
+      "exact_supporting_passage": "وفي أحدث الغارات أكد مراسلنا استشهاد المواطن محمود شحادة، متأثرًا بجروحه في منطقة النزلة بجباليا شمالي قطاع غزة.",
+      "source_type": "Local news agency correspondent report",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T17:45:22.902Z",
+          "2026-12-12T18:43:14.997Z"
+        ],
+        "method": "Direct Safa homepage and revised post 426280 compared with the previous heartbeat's nine-death headline and earlier northern Gaza finding; screened 34 preceding December 11–12 heartbeats.",
+        "novelty": "Named death from wounds not recorded in screened findings; updated article adds this passage. Original article publication predates window; revision and death times unknown.",
+        "limitations": "Single source for named outcome. Headline and article lead disagree on cumulative count; earlier WAFA Arabic report had reported a Jabalia death already. Do not count as an additional death or reconcile totals.",
+        "prior_finding_ids": [
+          "gaza-20261212-wafa-177758-northern-gaza-jabalia-beit-lahia-attacks"
+        ]
+      }
+    },
+    {
+      "finding_id": "gaza-20261212-aljazeera-nasser-neonatal-capacity-preterm-births",
+      "canonical_source_url": "https://www.aljazeera.net/news/2026/12/12/%D9%84%D9%85-%D9%8A%D9%85%D9%87%D9%84%D9%87-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D9%84%D9%8A%D8%B1%D9%89-%D9%88%D8%AC%D9%87%D9%87%D8%A7-%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D8%AC%D9%86%D9%8A%D9%86",
+      "title": "لم يمهله القصف ليرى وجهها.. إنقاذ جنين من رحم أمه إثر استشهادها بخان يونس",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": null,
+      "update_timestamp": "2026-12-12T15:37:00+03:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Nasser Medical Complex, Khan Younis; Gaza Strip neonatal services",
+      "affected_population_system": "Ahmed al-Farra, identified by Al Jazeera as director of Nasser Medical Complex, reports neonatal unit capacity has fallen 50%, with three premature infants sometimes sharing one incubator, and estimates premature births rose from about 10% before the war to 30–40%. He attributes pressure to loss of other hospitals, inability to access European Hospital and supply shortages. These are attributed estimates of current functioning capacity and patient demand, not a new hourly decline.",
+      "exact_supporting_passage": "وقال إن القدرة الاستيعابية لأقسام الحضانة تراجعت بنسبة 50%، وإن الأطباء يضطرون أحيانا إلى وضع 3 أطفال خدج في حاضنة واحدة",
+      "source_type": "Established news outlet direct hospital clinician interview",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T17:45:22.902Z",
+          "2026-12-12T18:43:14.997Z"
+        ],
+        "method": "Targeted Arabic news search and full article; compared with 34 preceding December 11–12 heartbeats, especially prior newborn clinical follow-up and OCHA health capacity report.",
+        "novelty": "Newly recovered distinct neonatal system capacity and prematurity estimates, separate from the previously recorded newborn's individual condition. Published/updated before this hourly window; recall finding, not a fresh event.",
+        "limitations": "No original hospital dataset; baseline, denominator, assessment dates and geographic scope of percentages not independently established. WHO EMRO inaccessible.",
+        "prior_finding_ids": [
+          "gaza-20261212-ap-cbs-abu-mousa-newborn-critical-condition",
+          "gaza-20261211-ocha-sitrep-20261210-health-flooding-aid-operational-update"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via two dedicated targeted queries. Latest OCHA December 10 report published December 11 already recorded; WHO global emergency page and December 3 Health Cluster fuel appeal accessible, no new dated Gaza update identified. WHO EMRO situation reports inaccessible as before. Embedded dashboards not independently inspected.",
+    "Exactly 12 additional targeted searches in two batches of six, covering all requested classes in English and Arabic. Direct Safa homepage and revised casualty article and Al Jazeera interview inspected. UN News blocked by robots.txt; other sources remained accessible. No other qualifying development identified.",
+    "All 34 previous December 11–12 durable heartbeats directly retrieved and screened, 10 from December 12 and 24 from December 11. WAFA Maghazi, Bureij, Bani Suheila and family strike reports overlap existing findings. Safa cumulative counts inconsistent and excluded. No new attack or additional fatality inferred. Historical and production ledgers not independently rescanned.",
+    "Persistent WHO EMRO access limitation and blocked UN News search. Useful coverage remains. No approval, publication, production or schedule changes. completed_at represents pre-commit research cutoff."
+  ]
+}

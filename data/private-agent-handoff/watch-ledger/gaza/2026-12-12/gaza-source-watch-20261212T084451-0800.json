@@ -1,0 +1,61 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T084451-0800",
+  "scheduled_for": "2026-12-12T08:44:51-08:00",
+  "started_at": "2026-12-12T08:45:10-08:00",
+  "completed_at": "2026-12-12T16:47:06.299Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T15:41:35.832Z",
+    "end": "2026-12-12T16:47:06.299Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T074451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit research cutoff."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261212-ap-cbs-abu-mousa-newborn-critical-condition",
+      "canonical_source_url": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/",
+      "title": "Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza",
+      "publisher": "Associated Press / CBS News",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": "2026-12-12T11:34:00-05:00",
+      "update_timestamp": null,
+      "event_date": "2026-12-12",
+      "event_timestamp": null,
+      "location": "Nasser Hospital, Khan Younis, southern Gaza Strip",
+      "affected_population_system": "Hospital nursing head Mohammad Saar told AP that the infant delivered following the previously recorded Abu Mousa family strike was critically ill, with a shrapnel injury near his heart, requiring ventilation and neonatal care; he estimated the infant's chance of survival at 50 percent. Reuters separately interviewed neonatologist Nabil Abu Gharara, confirming ventilation and penetrating shrapnel injury. No new attack or fatality is asserted.",
+      "exact_supporting_passage": "His condition is \"very critical,\" Saar said, giving him a \"50-50\" chance of survival.",
+      "source_type": "Established wire service syndicated by CBS; named hospital staff interviews; corroborating Reuters field report",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T15:41:35.832Z",
+          "2026-12-12T16:47:06.299Z"
+        ],
+        "method": "Targeted news searches, full AP syndicated article on CBS and full Reuters article read; compared immediate prior heartbeat, selected earlier durable heartbeats, and visible earlier summaries.",
+        "novelty": "Initial family strike heartbeat at 18:44 PST December 11 explicitly said subsequent newborn condition unknown. CBS/AP version dated 08:34 PST December 12 within observation window. Reuters and earlier AP syndication predate window but corroborate newly recovered clinical details; no claim of deterioration specifically within the hour.",
+        "limitations": "Direct AP URL inaccessible; syndicated AP full text available. Prognosis is a clinician's estimate at interview time, not an outcome. No independently retrieved hospital record; original Reuters timestamp not displayed.",
+        "corroborating_source_urls": [
+          "https://www.reuters.com/world/middle-east/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say-2026-12-12/",
+          "https://apnews.com/article/6bdfbc70bacaa5632eebc0f22beaee94"
+        ],
+        "prior_finding_ids": [
+          "gaza-20261212-safa-426280-west-khan-younis-displacement-tent-abu-musa"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct navigation and two primary-source search queries. OCHA latest report dated December 10 published December 11 already recorded; WHO global emergency page accessible, WHO EMRO situation-report URL inaccessible (persistent). WHO Health Cluster December 3 fuel appeal older; no new direct update found. Embedded dashboards not independently inspected.",
+    "12 additional targeted search queries covering casualties, military civilian impact, healthcare/transport/ambulance/fuel/medical evacuation, food/water/aid/displacement, infrastructure, crossings, detention/hostages, ceasefire/negotiations. English and Arabic. Direct Safa homepage and selected articles reviewed. WAFA homepage and original AP article inaccessible; WAFA indexed articles and full AP syndication available. No material additional coverage loss established.",
+    "Six prior durable heartbeats directly retrieved (December 11 18,20,21,22,23 and December 12 07:44); visible intervening summaries screened. Prior family incident expressly recorded without subsequent infant condition. Older wall collapse reports previously excluded; revised Safa casualty article and Ministry of Health statistics duplicated prior findings. Detention statement did not establish specific Gaza-linked change; political statements excluded without concrete change. Historical and production ledgers not independently rescanned.",
+    "One substantive clinical follow-up, not a duplicate attack or casualty count. No approvals, production publication, or schedule changes. completed_at is pre-commit research cutoff."
+  ]
+}

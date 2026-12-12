@@ -1,0 +1,62 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T114451-0800",
+  "scheduled_for": "2026-12-12T11:44:51-08:00",
+  "started_at": "2026-12-12T11:40:36-08:00",
+  "completed_at": "2026-12-12T19:42:10.838Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T18:43:14.997Z",
+    "end": "2026-12-12T19:42:10.838Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T104451-0800.json",
+    "basis": "Prior persisted cutoff to current pre-commit research cutoff; newly recovered details not necessarily events within this window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261212-safa-426280-rafah-mawasi-displaced-person-fatality",
+      "canonical_source_url": "https://safa.ps/post/426280/11-%D8%B4%D9%87%D9%8A%D8%AF-%D8%A7-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B3%D9%8A%D8%AF%D8%A9-%D8%AD%D8%A7%D9%85%D9%84-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+      "title": "11 شهيدًا بينهم سيدة حامل ومصابون بقصف إسرائيلي في قطاع غزة",
+      "publisher": "Safa",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": "2026-12-12T02:54:00+02:00",
+      "update_timestamp": null,
+      "event_date": "2026-12-12",
+      "event_timestamp": null,
+      "location": "Al-Mawasi, Rafah, southern Gaza Strip",
+      "affected_population_system": "Safa correspondent reports a displaced person killed by Israeli naval fire. Earlier watch noted naval fire near Rafah but excluded it for lack of documented civilian impact; this revised article specifies a death. Identity and civilian status not independently confirmed.",
+      "exact_supporting_passage": "وأفاد مراسل وكالة \"صفا\"، باستشهاد نازح بنيران زوارق الاحتلال الحربية في مواصي مدينة رفح جنوبي قطاع غزة.",
+      "source_type": "Local news agency correspondent report",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T18:43:14.997Z",
+          "2026-12-12T19:42:10.838Z"
+        ],
+        "method": "Direct Safa index and revised post 426280; two targeted Rafah corroboration searches; screened all 11 preceding December 12 heartbeats.",
+        "novelty": "Previous heartbeat used ten-death headline; current version reports a displaced person killed in Rafah, not recorded in those findings. Earlier 09:44 run excluded naval fire for absence of documented impact. Revision time unknown.",
+        "limitations": "Single source; exact time, identity and independent corroboration unavailable. Do not add to aggregate death totals. WAFA latest separately corroborates previously recorded Jabalia death, not Rafah.",
+        "corroborating_source_urls": [],
+        "prior_finding_ids": []
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first: https://www.ochaopt.org/publications/humanitarian-situation-update and December 10 report published December 11; no newer report identified.",
+      "who": "Checked first: global WHO emergency page accessible, no new Gaza-specific timed update; EMRO emergency situation report page inaccessible."
+    },
+    "additional_targeted_searches": 12,
+    "prior_heartbeats_screened": 11,
+    "coverage": "Searches covered casualties, shelter/displacement, food/water, aid/crossings, healthcare/fuel/evacuations, negotiations/detention and military civilian impact. Direct WAFA and Safa indexes and relevant articles reviewed. WFP emergency page and ICRC page returned undated or older information.",
+    "exclusions": "WAFA 177773 Jabalia death matches preceding Safa finding; not a new death. Safa armed-group statement excluded from civilian-impact findings; identity discrepancy with Bureij casualty unresolved. Unspecified material damage near Al-Dhafer tower not promoted without concrete system impact. Routine food safety seizure not evidence of access change. No additive casualty totals. No qualifying additional developments in other searched categories.",
+    "limitations": "WHO EMRO inaccessible; Rafah report not independently corroborated; only today's prior durable heartbeats screened, not historical or production ledgers. Search engine results imperfect; absence of findings does not prove absence of events.",
+    "production": "Supplementary handoff only. No approval, publication, schedule changes or task disabling."
+  }
+}

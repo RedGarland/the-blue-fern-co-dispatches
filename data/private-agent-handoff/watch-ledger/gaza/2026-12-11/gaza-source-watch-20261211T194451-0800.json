@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T194451-0800",
+  "scheduled_for": "2026-12-11T19:44:51-08:00",
+  "started_at": "2026-12-11T19:42:06-08:00",
+  "completed_at": "2026-12-11T19:43:10-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-11T18:46:14-08:00",
+    "end": "2026-12-11T19:43:10-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T184451-0800.json",
+    "basis": "Prior persisted research cutoff to current pre-commit research cutoff; December 12 Palestinian local date included."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via direct navigation and dedicated source searches. OCHA latest report https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026 is already recorded at 06:44. WHO EMRO emergency situation reports https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html inaccessible; WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible. Persistent limitation, not a new degradation. Embedded dashboards not independently inspected.",
+    "Exactly 12 additional targeted searches in two batches of six, covering civilian impact, military operations, displacement, food/water/aid, infrastructure, crossings, health capacity, ambulance, evacuation, fuel, detention/hostages and ceasefire/negotiations; English and Arabic, UN and humanitarian sources, Reuters/AP/Al Jazeera and local reporting. Results largely stale or duplicative.",
+    "Direct WAFA and Safa indexes and Reuters article inspected. Safa post 426280 on the Khan Younis Abu Musa family incident is unchanged from preceding heartbeat; no verified substantive follow-up. WAFA and Reuters school-strike reporting unchanged. Safa posts 426066 and 425811 previously screened; political appeal in post 426276 does not establish a concrete ceasefire change. No distinct new operational or humanitarian change established.",
+    "All 19 earlier same-day hourly heartbeat files (00 through 18 PST) directly retrieved and screened for duplicate findings; historical and production ledgers not independently rescanned. No qualifying new findings. No material additional source-access deterioration relative to previous run.",
+    "Production, publication, approvals and scheduling unchanged. completed_at is pre-commit research cutoff."
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T024451-0800",
+  "scheduled_for": "2026-12-12T02:44:51-08:00",
+  "started_at": "2026-12-12T02:49:25-08:00",
+  "completed_at": "2026-12-12T10:51:52.128Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T09:46:44.762Z",
+    "end": "2026-12-12T10:51:52.128Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T014451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit cutoff; includes newly recovered substantive prior-hour reports."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261212-safa-426324-moh-48-hour-casualty-statistical-update",
+      "canonical_source_url": "https://safa.ps/post/426324/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A8%D8%BA%D8%B2%D8%A9-11-%D8%B4%D9%87%D9%8A%D8%AF-%D8%A7-%D9%8841-%D9%85%D8%B5%D8%A7%D8%A8-%D8%A7-%D9%88%D8%B5%D9%84%D9%88%D8%A7-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%8048-%D8%B3%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D8%B6%D9%8A%D8%A9",
+      "title": "الصحة بغزة: 11 شهيدًا و41 مصابًا وصلوا مستشفيات القطاع خلال الـ48 ساعة الماضية",
+      "publisher": "Safa",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": "2026-12-12T12:26:00+02:00",
+      "update_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip hospitals",
+      "affected_population_system": "Safa reproduces Gaza Ministry of Health statistical update: 11 fatalities and 41 injuries received by hospitals during preceding 48 hours; 46 deaths added to cumulative statistics after records were completed and approved since previous November 21 statistical update. Ministry totals are not additional to previously recorded individual incidents; civilian status and precise individual dates unknown.",
+      "exact_supporting_passage": "أعلنت وزارة الصحة في غزة، يوم السبت، وصول 11 شهيدًا و41 مصابًا إلى مستشفيات القطاع خلال الساعات الـ48 الماضية.",
+      "source_type": "Local news agency reporting named Ministry of Health statistical bulletin",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T09:46:44.762Z",
+          "2026-12-12T10:51:52.128Z"
+        ],
+        "method": "Direct Safa homepage and article 426324 after mandatory official-source checks and 12 targeted searches; 26 preceding heartbeats screened.",
+        "novelty": "Published 02:26 PST within observation window; new official statistical reporting interval and retrospective records adjustment, not a new incident count.",
+        "limitations": "Original ministry bulletin not independently retrieved; no independent casualty verification; do not add aggregate to earlier incident counts.",
+        "prior_finding_ids": [
+          "gaza-20261211-ocha-sitrep-20261210-health-flooding-aid-operational-update"
+        ]
+      }
+    },
+    {
+      "finding_id": "gaza-20261212-safa-426318-tel-al-hawa-building-roof-collapse-rescue",
+      "canonical_source_url": "https://safa.ps/post/426318/%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-%D9%8A%D9%86%D9%82%D8%B0-%D8%B4%D8%A7%D8%A8-%D8%A7-%D8%A5%D8%AB%D8%B1-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%B3%D9%82%D9%81-%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%BA%D8%B1%D8%A8-%D8%BA%D8%B2%D8%A9",
+      "title": "الدفاع المدني ينقذ شابًا إثر انهيار سقف عمارة غرب غزة",
+      "publisher": "Safa",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": "2026-12-12T11:23:00+02:00",
+      "update_timestamp": null,
+      "event_date": "2026-12-12",
+      "event_timestamp": null,
+      "location": "Al-Salam Home 1 building, Tel al-Hawa, southwestern Gaza City",
+      "affected_population_system": "Gaza Civil Defence reports roof collapse on workers inside building; rescue personnel rescued one young man reported in good condition. Follow-up ongoing; number of other people affected, cause, and further injuries unknown.",
+      "exact_supporting_passage": "بانهيار سقف على عدد من العمال داخل عمارة “السلام هوم 1” في منطقة تل الهوى جنوب غربي مدينة غزة.",
+      "source_type": "Local news agency reporting named Civil Defence directorate statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T09:46:44.762Z",
+          "2026-12-12T10:51:52.128Z"
+        ],
+        "method": "Direct Safa homepage and article 426318; compared with all 26 prior December 11–12 heartbeats.",
+        "novelty": "Newly recovered distinct building collapse; published 01:23 PST before prior cutoff, not claimed to have occurred within this hour.",
+        "limitations": "Original Civil Defence statement and independent corroboration not retrieved; no cause attributed, no additional casualties inferred.",
+        "prior_finding_ids": []
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct navigation. OCHA December 10 situation report published December 11 already captured; WHO global emergency page accessible and no newer dated Gaza update identified; WHO EMRO situation-report page inaccessible, persistent degradation. Embedded dashboards not independently inspected.",
+    "Exactly 12 additional targeted searches in two batches of six covering casualties, displacement, aid access, food/water, crossings, health facilities/ambulances/fuel/transport/evacuation, infrastructure, detention/hostages, negotiations and military civilian impact. Direct WAFA and Safa indexes and relevant articles inspected. No other qualifying change established.",
+    "All 26 preceding December 11–12 heartbeat records retrieved and screened in smaller batches after initial oversized call and parameter validation failures recovered. Anadolu family-strike, school and al-Samer reports repeat known incidents; differing injury totals not reconciled. CNN syndication of December 10 infant death excluded as older/recycled reporting with an internal hyperthermia/hypothermia wording contradiction; historical ledger outside December 11–12 not independently checked. Food safety seizure excluded as not establishing material food access change. Production ledger not independently rescanned.",
+    "No material additional source-access deterioration. Production, publication, approvals and scheduling unchanged. completed_at is pre-commit cutoff; started_at uses supplied run start."
+  ]
+}

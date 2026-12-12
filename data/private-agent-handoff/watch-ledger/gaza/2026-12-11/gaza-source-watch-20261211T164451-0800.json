@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T164451-0800",
+  "scheduled_for": "2026-12-11T16:44:51-08:00",
+  "started_at": "2026-12-11T16:44:06-08:00",
+  "completed_at": "2026-12-11T16:44:51-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-11T15:45:48.048-08:00",
+    "end": "2026-12-11T16:44:51-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T154451-0800.json",
+    "basis": "Prior persisted research cutoff to current pre-commit research cutoff."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first, by direct navigation and two source-specific searches. OCHA https://www.ochaopt.org/ still lists Dec 10 report published Dec 11; already recorded in 06:44 heartbeat. WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible. WHO EMRO regional index and situation reports inaccessible, consistent with previous runs. Embedded dashboards not independently examined.",
+    "12 additional targeted searches (two batches of six) covering English and Arabic reporting across casualty, displacement, infrastructure, aid/food/water, healthcare/fuel/transport/evacuation, crossings, hostages/detention and ceasefire/negotiations. Direct WAFA and Safa navigation and linked article inspection supplemented sparse search returns. Search hits mostly stale, duplicative or not concrete changes.",
+    "WAFA https://english.wafa.ps/Pages/Details/177751 accessible again; still reports ten deaths across Gaza and two at the school, already recorded in 12:44 heartbeat. Safa https://safa.ps/ still lists nine. Reuters original article failed direct access this run; WAFA provides redundant coverage for previously established count. WAFA latest index has no newer Gaza incident. Arabic Al Jazeera early-day casualty report overlaps earlier coverage. Safa 426276 (23:25 Jerusalem time Dec 11) calls for ceasefire implementation rather than reporting a concrete agreement or operational change; excluded. Safa 426066, 425811, 425665 concern Dec 9, 7, 6 respectively. MSF FAQ dated Dec 11 describes existing services and prior events, no new operational change established; previously screened. MSF water report dated Dec 7 is outside window. No newly qualifying development verified.",
+    "Ten prior same-day heartbeats (06:44 through 15:44 PST) fetched and screened directly. Historical and production ledgers were not independently rescanned. Absence of qualifying discoveries is not evidence of absence of events.",
+    "Persistent regional WHO access issue; Reuters direct access failed but WAFA direct access recovered. No material additional degradation relative to prior run. Production, publication, approvals and scheduling unchanged. completed_at is pre-commit research cutoff."
+  ]
+}

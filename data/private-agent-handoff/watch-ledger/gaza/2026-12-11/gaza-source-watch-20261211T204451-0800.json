@@ -1,0 +1,27 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T204451-0800",
+  "scheduled_for": "2026-12-11T20:44:51-08:00",
+  "started_at": "2026-12-11T20:42:53-08:00",
+  "completed_at": "2026-12-11T20:44:03-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-11T19:43:10-08:00",
+    "end": "2026-12-11T20:44:03-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T194451-0800.json",
+    "basis": "Previous verified research cutoff to current pre-commit research cutoff; December 12 Palestinian local date also searched."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first (two dedicated searches and direct source pages). OCHA latest report https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026 already recorded in 06:44 heartbeat. WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; WHO EMRO situation reports https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html inaccessible, a persistent limitation. Embedded dashboards not independently inspected.",
+    "12 additional targeted searches in two batches of six, English and Arabic, covering casualty/military impact, displacement, aid, food/water, hospital and ambulance capacity, medical evacuation, fuel, crossings, infrastructure, detention/hostages and ceasefire negotiations. Results sparse and largely stale or duplicate. UN News robots restriction; other official/humanitarian coverage available, no material additional degradation identified relative to prior checks.",
+    "WAFA and Safa direct indexes and articles inspected. WAFA https://english.wafa.ps/Pages/Details/177751 unchanged. Safa 426280 and corroborating Palestinian Information Center https://palinfo.com/news/2026/12/12/1126176/ describe previously recorded Abu Musa family strike; Masdar report already cited in 18:44 finding, no verified new newborn condition. Al Jazeera early Dec 11 strike reporting predates window and overlaps previous casualty reports; no new qualifying update. Safa 426066 and 425811 are older reports, excluded. Political appeals without concrete implementation change excluded.",
+    "All 20 earlier same-day heartbeat files (00–19 PST) directly retrieved, parsed and screened for duplicate findings. Historical and production ledgers not independently rescanned. No new qualifying development verified within bounded coverage; this is not evidence of absence.",
+    "Production, publication, approvals and scheduling unchanged. completed_at is pre-commit research cutoff."
+  ]
+}

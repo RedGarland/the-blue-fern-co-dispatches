@@ -1,0 +1,58 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T034451-0800",
+  "scheduled_for": "2026-12-12T03:44:51-08:00",
+  "started_at": "2026-12-12T03:43:47-08:00",
+  "completed_at": "2026-12-12T11:45:46.081Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T10:51:52.128Z",
+    "end": "2026-12-12T11:45:46.081Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T024451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit cutoff; includes newly recovered substantive prior-hour reports."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261212-safa-426331-unicef-sheikh-radwan-flood-risk-shelter-response",
+      "canonical_source_url": "https://safa.ps/post/426331/%D9%8A%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D9%81-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%BA%D8%B2%D8%A9-%D9%8A%D9%88%D8%A7%D8%AC%D9%87%D9%88%D9%86-%D8%A7%D9%84%D8%A8%D8%B1%D8%AF-%D9%88%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%84%D8%A7-%D9%85%D8%A3%D9%88%D9%89-%D8%A2%D9%85%D9%86",
+      "title": "يونيسيف: أطفال غزة يواجهون البرد والأمطار بلا مأوى آمن",
+      "publisher": "Safa",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": "2026-12-12T13:19:00+02:00",
+      "update_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Sheikh Radwan lagoon, Gaza City; Gaza Strip displacement sites",
+      "affected_population_system": "UNICEF spokesperson Lily Carlisle, speaking to Al Jazeera as reported by Safa, warns that sewage-contaminated floodwater could inundate areas housing about 4,000 families around Sheikh Radwan amid equipment shortages and pump failures. She reports more than 1.4 million people in tents or temporary shelters, winter clothing distributed to about 200,000 children, 80,000 blankets and tarpaulins, and drainage clearance at more than 250 sites. Figures describe reported cumulative assistance and risk, not new flooding or deliveries within the hour. OCHA previously reported restoration of pumping with inadequate capacity; exact timing of pump failures in this interview unknown.",
+      "exact_supporting_passage": "حيث يمكن أن تتسبب مياه الفيضانات، المختلطة أصلا بمياه الصرف الصحي، في غمر المناطق التي تقيم فيها نحو 4 آلاف أسرة.",
+      "source_type": "Local news agency reporting named UNICEF spokesperson interview",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T10:51:52.128Z",
+          "2026-12-12T11:45:46.081Z"
+        ],
+        "method": "Direct Safa homepage and article 426331 after OCHA and WHO checks and 12 targeted searches. Compared against all 27 preceding December 11–12 heartbeat records.",
+        "novelty": "Article published 03:19 PST within window; newly recovered quantified population at risk and UNICEF response detail not present in screened heartbeats.",
+        "limitations": "Original UNICEF interview not independently retrieved; no new pump failure date or new inundation established. No additive displacement or assistance total inferred.",
+        "prior_finding_ids": [
+          "gaza-20261211-ocha-sitrep-20261210-health-flooding-aid-operational-update",
+          "gaza-20261212-safa-426307-winter-emergency-committee-displacement-site-assessment"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first: OCHA December 10 situation report published December 11 already recorded; WHO global emergency page accessible, no newer dated Gaza update identified; WHO EMRO situation-report page inaccessible, persistent degradation. Embedded dashboards not independently inspected.",
+    "Exactly 12 additional targeted searches in two batches of six, covering casualties, displacement, aid, crossings, food/water, medical capacity/fuel/transport/evacuation, infrastructure, detention/hostages, negotiations and military civilian impact. Direct Safa and WAFA indexes and relevant articles examined.",
+    "All 27 preceding December 11–12 heartbeats retrieved and screened in three batches after initial connector call limit error. Al Jazeera December 12 casualty reporting mostly duplicates known incidents. Its reported fuel-delivery cutoff conflicts or differs in scope from OCHA's December 6 resumption of distribution to WHO-supported facilities; no new fuel cutoff inferred. WAFA 177761 repeats prior Ministry casualty numbers but describes a 24-hour rather than Safa's 48-hour reporting interval; discrepancy unresolved, not a new casualty count. Older infant death reporting excluded as recycled. No further qualifying development established.",
+    "Historical ledger outside December 11–12 and production ledger not independently rescanned. No material additional source-access deterioration. Production, publication, approvals and scheduling unchanged. completed_at is pre-commit research cutoff; started_at uses supplied run start."
+  ]
+}

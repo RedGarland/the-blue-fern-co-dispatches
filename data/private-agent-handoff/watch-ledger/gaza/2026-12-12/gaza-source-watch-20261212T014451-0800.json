@@ -1,0 +1,122 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T014451-0800",
+  "scheduled_for": "2026-12-12T01:44:51-08:00",
+  "started_at": "2026-12-12T01:44:36-08:00",
+  "completed_at": "2026-12-12T09:46:44.762Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T08:50:22.304Z",
+    "end": "2026-12-12T09:46:44.762Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T004451-0800.json",
+    "basis": "Previous persisted cutoff to current pre-commit research cutoff; includes newly recovered substantive details from earlier publication times."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "update_timestamp": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261212-wafa-177758-northern-gaza-jabalia-beit-lahia-attacks",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177758",
+      "title": "Four Palestinians injured in Israeli drone attacks in northern Gaza",
+      "publisher": "WAFA",
+      "publication_timestamp": "2026-12-12T11:28:00+02:00",
+      "event_date": "2026-12-12",
+      "location": "Jabalia al-Nazla and Beit Lahia, northern Gaza Strip",
+      "affected_population_system": "WAFA English cites medical sources reporting four people injured across two incidents, including three in Jabalia al-Nazla, one critically, and another in Beit Lahia. Updated Safa reports three wounded in Jabalia and a death and other injuries in Beit Lahia. Arabic WAFA report is internally inconsistent on deaths and injuries. Record the two linked reports together; no reconciled death or injury total asserted. Civilian status not independently verified.",
+      "exact_supporting_passage": "Medical sources told our correspondents that three Palestinians were injured, one of them critically",
+      "source_type": "Official Palestinian news agency reporting attributed to medical sources; corroborating local news agency",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T08:50:22.304Z",
+          "2026-12-12T09:46:44.762Z"
+        ],
+        "method": "Direct WAFA English/Arabic homepage and article navigation, plus updated Safa article, after 12 targeted searches; compared against all 25 preceding daily/hourly ledger records retrieved.",
+        "novelty": "WAFA English publication timestamp 01:28 PST within window; both locations absent from prior screened findings.",
+        "limitations": "WAFA Arabic and Safa conflict on exact casualty disposition; Arabic WAFA headline and text also conflict. Publication timestamp precedes stated afternoon event period, so exact event time not established. Independent medical statement not located.",
+        "corroborating_source_urls": [
+          "https://www.wafa.ps/news/2026/12/12/%D9%85%D8%AD%D8%AF%D8%AB-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D9%85%D9%88%D8%A7%D8%B7%D9%86-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-3-%D8%A2%D8%AE%D8%B1%D9%8A%D9%86-%D9%81%D9%8A-%D9%82%D8%B5%D9%81",
+          "https://safa.ps/post/426280/6-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D8%A3%D8%A9-%D8%AD%D8%A7%D9%85%D9%84-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9"
+        ],
+        "prior_finding_ids": []
+      }
+    },
+    {
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "update_timestamp": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261212-safa-426280-shujaiya-reported-injury",
+      "canonical_source_url": "https://safa.ps/post/426280/6-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D8%A3%D8%A9-%D8%AD%D8%A7%D9%85%D9%84-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+      "title": "6 شهداء بينهم امرأة حامل ومصابون بقصف إسرائيلي في قطاع غزة",
+      "publisher": "Safa",
+      "publication_timestamp": "2026-12-12T02:54:00+02:00",
+      "event_date": null,
+      "location": "Near Shujaiya junction, eastern Gaza City",
+      "affected_population_system": "Safa correspondent reports one person injured in shelling near Shujaiya junction; identity, severity, civilian status and exact event time unknown.",
+      "exact_supporting_passage": "وتابع أن مواطنًا أصيب، جراء قصف مدفعي إسرائيلي قرب مفترق الشجاعية شرقي مدينة غزة.",
+      "source_type": "Local Palestinian news agency correspondent report",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T08:50:22.304Z",
+          "2026-12-12T09:46:44.762Z"
+        ],
+        "method": "Compared directly opened current Safa post 426280 with previous heartbeat and earlier source versions returned in current searches.",
+        "novelty": "Newly recovered location-specific injury detail, not in prior screened findings. Original article timestamp predates window; revision time unknown.",
+        "limitations": "Single source; possible overlap with earlier broadly located Gaza City injury reports cannot be ruled out. No aggregate adjustment.",
+        "prior_finding_ids": []
+      }
+    },
+    {
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "update_timestamp": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261212-safa-426307-winter-emergency-committee-displacement-site-assessment",
+      "canonical_source_url": "https://safa.ps/post/426307/%D9%84%D8%AC%D9%86%D8%A9-%D8%B7%D9%88%D8%A7%D8%B1%D8%A6-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1-%D8%AA-%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D8%A8%D9%8A%D8%A6%D9%8A%D8%A9-%D9%88%D8%B4%D9%8A%D9%83%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+      "title": "لجنة طوارئ الشتاء تُحذر من كارثة إنسانية وبيئية وشيكة في غزة",
+      "publisher": "Safa",
+      "publication_timestamp": "2026-12-12T10:33:00+02:00",
+      "event_date": null,
+      "event_date_range": {
+        "start": "2026-12-02",
+        "end": "2026-12-09"
+      },
+      "location": "Gaza Strip displacement sites",
+      "affected_population_system": "Gaza winter emergency committee statement says field monitoring found 90% of affected hotspots inside shelters and displaced people's tent settlements; temporary interventions during 2–9 December storm lose effectiveness with renewed rain, forcing response teams to restart. Floodwater mixed with sewage. New assessment detail, not a new displacement total.",
+      "exact_supporting_passage": "أن 90% من البؤر المتضررة تقع داخل مراكز إيواء وتجمعات خيام النازحين",
+      "source_type": "Local news agency reproducing named emergency committee press statement",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T08:50:22.304Z",
+          "2026-12-12T09:46:44.762Z"
+        ],
+        "method": "Direct Safa homepage link to post 426307; compared with prior OCHA, Anadolu UNRWA and municipal flooding findings.",
+        "novelty": "Newly recovered assessment percentage and temporary response capacity limitation. Publication 00:33 PST before prior cutoff; missed in prior hour.",
+        "limitations": "Original committee statement not independently retrieved; denominator and assessment methodology unspecified. No current new flooding incident or forecast treated as fact.",
+        "prior_finding_ids": [
+          "gaza-20261211-ocha-sitrep-20261210-health-flooding-aid-operational-update",
+          "gaza-20261211-unrwa-jones-flooding-medical-evacuation-operational-disruption-aa-4155528"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct navigation. OCHA December 10 report published December 11 already captured; WHO global emergency page accessible, WHO EMRO situation reports inaccessible as before. Embedded dashboards not independently inspected.",
+    "12 additional targeted searches (English and Arabic, two batches of six) covered casualties, military operations, displacement, infrastructure, food/water, aid access, crossings, hospital capacity, transport, fuel, medical evacuation, detention/hostages and negotiations. Direct WAFA and Safa indexes and linked articles examined. No other qualifying change verified.",
+    "Prior 25 heartbeat records screened (24 December 11, one December 12). Initial multi-batch connector call hit maximum call count after 16 successful reads; remaining eight retrieved separately. Prior family strike, al-Samer correction, school and al-Maghazi deaths, Ard al-Tayba and al-Qarara injuries excluded as duplicates. Human rights group's rubble allegation excluded because dates and independent evidence insufficient; older humanitarian reports and political appeals excluded.",
+    "Northern Gaza reports conflict; no aggregate casualty update inferred. Historical and production ledgers not independently rescanned. No material further source-access deterioration. Production, approvals, publication and scheduling unchanged. completed_at is pre-commit cutoff; started_at reflects supplied run start."
+  ]
+}

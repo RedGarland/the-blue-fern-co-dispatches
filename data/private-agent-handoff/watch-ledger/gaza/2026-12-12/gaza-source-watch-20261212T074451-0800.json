@@ -1,0 +1,89 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T074451-0800",
+  "scheduled_for": "2026-12-12T07:44:51-08:00",
+  "started_at": "2026-12-12T07:39:59-08:00",
+  "completed_at": "2026-12-12T15:41:35.832Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T14:47:02.758Z",
+    "end": "2026-12-12T15:41:35.832Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T064451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit cutoff. Execution began before nominal slot; schedule inferred from preceding hourly heartbeat."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177771",
+      "title": "Two Palestinians killed in Israeli attacks on central and southern Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": "2026-12-12T16:53:00+02:00",
+      "update_timestamp": null,
+      "event_date": "2026-12-12",
+      "event_timestamp": null,
+      "source_type": "Official Palestinian news agency citing medical sources; corroborating local news agency",
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20261212-wafa-177771-bureij-shelter-strike",
+      "location": "Bureij refugee camp, central Gaza Strip",
+      "affected_population_system": "Medical sources report one Palestinian killed and several injured in an Israeli drone strike at a shelter center; Safa reports the strike near a shelter center. Displaced people and shelter safety affected; precise location relative to shelter disputed.",
+      "exact_supporting_passage": "a Palestinian was killed and several others injured when an Israeli drone struck a shelter center",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T14:47:02.758Z",
+          "2026-12-12T15:41:35.832Z"
+        ],
+        "method": "Targeted WAFA search, full article, direct Safa homepage and revised casualty article; compared with immediate prior durable heartbeat and visible earlier hourly summaries.",
+        "novelty": "WAFA published 06:53 PST, after prior research cutoff at 06:47 PST; incident not identified in available prior summaries.",
+        "limitations": "Exact incident time, identities and individual civilian status not independently verified; Safa revision time unknown; do not add to cumulative casualty totals.",
+        "corroborating_source_urls": [
+          "https://safa.ps/post/426280/9-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D8%A3%D8%A9-%D8%AD%D8%A7%D9%85%D9%84-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9"
+        ],
+        "prior_finding_ids": []
+      }
+    },
+    {
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177771",
+      "title": "Two Palestinians killed in Israeli attacks on central and southern Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": "2026-12-12T16:53:00+02:00",
+      "update_timestamp": null,
+      "event_date": "2026-12-12",
+      "event_timestamp": null,
+      "source_type": "Official Palestinian news agency citing medical sources; corroborating local news agency",
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20261212-wafa-177771-bani-suheila-fatality",
+      "location": "Bani Suheila, east of Khan Younis, southern Gaza Strip",
+      "affected_population_system": "WAFA reports a Palestinian killed by Israeli forces' gunfire; Safa reports recovery of the body. Civilian status and identity unverified.",
+      "exact_supporting_passage": "Another Palestinian was killed by Israeli occupation forces' gunfire",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T14:47:02.758Z",
+          "2026-12-12T15:41:35.832Z"
+        ],
+        "method": "Targeted WAFA search, full article, direct Safa homepage and revised casualty article; compared with immediate prior durable heartbeat and visible earlier hourly summaries.",
+        "novelty": "WAFA published 06:53 PST, after prior research cutoff at 06:47 PST; incident not identified in available prior summaries.",
+        "limitations": "Exact incident time, identities and individual civilian status not independently verified; Safa revision time unknown; do not add to cumulative casualty totals.",
+        "corroborating_source_urls": [
+          "https://safa.ps/post/426280/9-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D8%A3%D8%A9-%D8%AD%D8%A7%D9%85%D9%84-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9"
+        ],
+        "prior_finding_ids": []
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct navigation. OCHA latest report dated December 10 published December 11 already recorded according to previous heartbeat. WHO global emergency page accessible, no December 2026 text match. WHO EMRO situation reports inaccessible as before. Embedded dashboards not independently rescanned.",
+    "12 additional targeted searches in two batches of six covering casualty, military civilian impact, infrastructure, food/water/aid/displacement, health/transport/fuel/evacuation, crossings, detention/hostages and negotiations. Direct Safa homepage and relevant articles inspected. Search results predominantly stale or duplicated.",
+    "Prior immediate heartbeat fetched and reviewed; earlier visible conversation summaries screened. Full earlier 30 heartbeat files and historical/production ledger not independently retrieved in this execution. Prior heartbeat reports full preceding screening. No cumulative casualty revision inferred because WAFA and Safa totals differ. Political statements excluded as no concrete change established.",
+    "No material additional source-access deterioration established. No publication, approvals or schedule changes. completed_at is pre-commit research cutoff."
+  ]
+}

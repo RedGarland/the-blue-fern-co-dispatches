@@ -1,0 +1,90 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261211T214451-0800",
+  "scheduled_for": "2026-12-11T21:44:51-08:00",
+  "started_at": "2026-12-11T21:44:37-08:00",
+  "completed_at": "2026-12-11T21:45:55-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-11",
+    "start": "2026-12-11T20:44:03-08:00",
+    "end": "2026-12-11T21:45:55-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-11/gaza-source-watch-20261211T204451-0800.json",
+    "basis": "Prior verified research cutoff through current pre-commit research cutoff; December 12 Palestinian local date also searched. Late-discovered detail distinguished from new publication."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://safa.ps/post/426280/%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D8%A3%D8%A9-%D8%AD%D8%A7%D9%85%D9%84-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+      "title": "شهداء بينهم امرأة حامل وجرحى بقصف إسرائيلي في قطاع غزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": "2026-12-12T02:54:00+02:00",
+      "update_timestamp": null,
+      "event_timestamp": null,
+      "source_type": "Established local Palestinian news agency correspondent report",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "finding_id": "gaza-20261212-safa-426280-gaza-city-ramzon-al-samer",
+      "event_date": "2026-12-12",
+      "location": "Near Ramzon al-Samer, Gaza City, Gaza Strip",
+      "affected_population_system": "Safa correspondent reports two Palestinians killed in an Israeli strike early Saturday. Names and civilian/combatant status unverified; no independent corroboration located. Distinct reported location from previously recorded western Khan Younis family strike.",
+      "exact_supporting_passage": "باستشهاد مواطنين اثنين جراء قصف إسرائيلي قرب رمزون السامر بمدينة غزة، فجر اليوم السبت.",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-11T20:44:03-08:00",
+          "2026-12-11T21:45:55-08:00"
+        ],
+        "method": "Direct Safa index and full article inspected after the OCHA and WHO checks and 12 targeted searches; all 21 earlier same-day heartbeats parsed and their findings screened.",
+        "novelty": "Same article ID 426280, with changed headline and additional incident detail not present in previous ledger finding or prior run notes. Original displayed publication time predates window; exact revision and initial availability times unknown. Newly recovered detail, not confirmed newly published during window.",
+        "corroborating_source_url": null,
+        "prior_finding_ids": [
+          "gaza-20261212-safa-426280-west-khan-younis-displacement-tent-abu-musa"
+        ],
+        "limitations": "Single source; exact event time, identities, status and revision time unknown. Do not add to December 11 local-date casualty totals."
+      }
+    },
+    {
+      "canonical_source_url": "https://safa.ps/post/426280/%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D8%A3%D8%A9-%D8%AD%D8%A7%D9%85%D9%84-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+      "title": "شهداء بينهم امرأة حامل وجرحى بقصف إسرائيلي في قطاع غزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-12",
+      "publication_date": "2026-12-12",
+      "publication_timestamp": "2026-12-12T02:54:00+02:00",
+      "update_timestamp": null,
+      "event_timestamp": null,
+      "source_type": "Established local Palestinian news agency correspondent report",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "finding_id": "gaza-20261212-safa-426280-al-mawasi-ard-al-tayba-serious-injury",
+      "event_date": null,
+      "location": "Ard al-Tayba camp, Al-Mawasi, western Khan Younis, Gaza Strip",
+      "affected_population_system": "Safa correspondent reports a person seriously injured by an Israeli strike at the camp. The account presents this separately from the Abu Musa family incident; overlap with previously reported injuries cannot be excluded.",
+      "exact_supporting_passage": "إصابة مواطن بجروح خطيرة جراء استهداف طائرة مسيّرة إسرائيلية مخيم أرض الطيبة",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-11T20:44:03-08:00",
+          "2026-12-11T21:45:55-08:00"
+        ],
+        "method": "Direct Safa index and full article inspected after the OCHA and WHO checks and 12 targeted searches; all 21 earlier same-day heartbeats parsed and their findings screened.",
+        "novelty": "Same article ID 426280, with changed headline and additional incident detail not present in previous ledger finding or prior run notes. Original displayed publication time predates window; exact revision and initial availability times unknown. Newly recovered detail, not confirmed newly published during window.",
+        "corroborating_source_url": null,
+        "prior_finding_ids": [
+          "gaza-20261212-safa-426280-west-khan-younis-displacement-tent-abu-musa"
+        ],
+        "limitations": "Single source; event date not explicitly stated for this separate incident, exact time and identity unknown; no additive injury count inferred."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first by direct navigation. OCHA latest report https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026 already recorded in 06:44 heartbeat. WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; WHO EMRO situation reports inaccessible, a persistent limitation. Embedded dashboards not independently inspected.",
+    "Exactly 12 additional targeted searches covering casualties, civilian impact, healthcare, ambulance and evacuation, fuel, food/water, aid, crossings, displacement, infrastructure, detention/hostages and negotiations; English and Arabic. Results sparse, mainly duplicate or stale. Direct Safa and WAFA indexes and selected articles inspected. No other distinct operational change established.",
+    "WAFA Nuseirat tent strike and school strike previously recorded; Al Jazeera December 11 early casualty reporting and December 10 winter reporting predate window. Older Safa articles 426066, 425811 and 426157 excluded. Safa 426280 now has changed headline and additional casualty detail; exact revision timing unverified. No independent corroboration for these additional details located in bounded search. No claim of new newborn condition.",
+    "All 21 earlier same-day heartbeat files (00–20 PST) retrieved and parsed, findings screened; latest and relevant earlier notes read. Historical and production ledgers not independently rescanned. Two newly recovered reported incident details, no material additional source-access deterioration relative to persistent DEGRADED baseline.",
+    "Production, publication, approvals and scheduling unchanged. completed_at is pre-commit research cutoff."
+  ]
+}

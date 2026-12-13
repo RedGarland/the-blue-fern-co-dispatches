@@ -1,0 +1,64 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T144451-0800",
+  "scheduled_for": "2026-12-13T14:44:51-08:00",
+  "started_at": "2026-12-13T14:48:41-08:00",
+  "completed_at": "2026-12-13T22:49:58.858Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T21:46:04.780Z",
+    "end": "2026-12-13T22:49:58.858Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T134451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit cutoff; revisions newly observed even when displayed publication predates window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-wafa-177806-jabalia-three-fatality-revision",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177806",
+      "title": "UPDATE: Three Palestinians killed, others injured in Israeli strike on gathering in Jabalia camp",
+      "publisher": "WAFA",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T23:15:00+02:00",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "location": "Jabalia refugee camp, northern Gaza, vicinity of Yemen Al-Saeed Hospital",
+      "affected_population_system": "WAFA revised its reported fatality count from two to three, matching the earlier Safa account. Several injuries reported; individual civilian status and hospital damage or disruption not independently established. Revision to an existing incident, not a separate attack or additive casualty count.",
+      "exact_supporting_passage": "Three Palestinians were killed and others were injured on Sunday night in an Israeli airstrike on Jabalia refugee camp",
+      "source_type": "Official Palestinian news agency; correspondent reporting corroborated by local news",
+      "classification": "follow_up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T21:46:04.780Z",
+          "2026-12-13T22:49:58.858Z"
+        ],
+        "method": "Compared directly fetched 13:44 heartbeat against current WAFA article body and Safa article.",
+        "novelty": "Prior heartbeat documented WAFA body count of two versus other reports of three. Current WAFA headline and body agree on three. Exact revision time unknown; original displayed publication precedes window.",
+        "prior_finding_id": "gaza-20261213-wafa-177806-jabalia-yemen-al-saeed-hospital-vicinity",
+        "corroborating_source_urls": [
+          "https://safa.ps/post/426372/%D8%AE%D8%B1%D9%88%D9%82%D8%A7%D8%AA-%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9-9-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9"
+        ],
+        "limitations": "Independent verification and exact revision timestamp unavailable; do not sum with prior reports."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; latest listed report dated December 10, published December 11. https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+      "who": "Checked first; EMRO emergency reports inaccessible; WHO global conflict hub and Health Cluster accessible; no newer verified Gaza-specific release found. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 2,
+    "prior_heartbeats_screened": 13,
+    "coverage": "Six fast and six slow English/Arabic searches across civilian harm, shelter, aid, crossings, water, food, health, evacuation, fuel, detention and negotiations. Direct inspection of WAFA, Safa, Sawa, PLO Negotiations Affairs Department and WHO hub; prior same-day records 00:44 through 13:44 screened (12:44 missing).",
+    "exclusions": "Earlier medical evacuation, water-line repair, winter pump appeal, IMC emergency closure protest, casualty aggregate and strike reports already covered. PLO daily report covers earlier December 12–13 period and does not establish a new crossing change or reconcile differing MoH reporting windows. Detainee ICU report explicitly concerns Bethlehem resident, other released detainees and death in custody lack verified Gaza nexus. Old shelter collapse stories, political commentary and calls to respect ceasefire without implementation excluded. No new verified humanitarian service change.",
+    "limitations": "WHO EMRO inaccessible; sparse fresh non-casualty results; exact revision timing and independent verification unavailable. Historical and production ledgers not independently rescanned. Previous 12:44 heartbeat still missing; no backdated record created. Completion timestamp is pre-commit cutoff.",
+    "production": "Supplementary handoff only; no approvals, publication, schedule or task changes."
+  }
+}

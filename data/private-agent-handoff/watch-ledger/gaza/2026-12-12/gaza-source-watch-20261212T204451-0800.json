@@ -1,0 +1,33 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T204451-0800",
+  "scheduled_for": "2026-12-12T20:44:51-08:00",
+  "started_at": "2026-12-12T20:48:54-08:00",
+  "completed_at": "2026-12-12T20:49:51.541-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T19:42:41-08:00",
+    "end": "2026-12-12T20:49:51.541-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T194451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit research cutoff; searched December 12 and 13 Palestine local dates."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; https://www.ochaopt.org/ and December 10 situation report (published December 11) accessible; no newer listed report.",
+      "who": "Checked first; https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; EMRO emergency situation reports endpoint inaccessible, continuing limitation."
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 3,
+    "prior_heartbeats_screened": 20,
+    "coverage": "English and Arabic queries covering civilian impact, displacement, aid, food, water, hospital capacity, ambulance/fuel, evacuation, crossings, infrastructure, detention and negotiations. Direct Safa and WAFA indexes and relevant articles examined. All twenty prior same-day heartbeats directly read.",
+    "exclusions": "Safa 426372 named Rafah death and Al-Mashahara injury already screened; no distinct injury established. WAFA 177766 remains recovery and Safa Majed al-Zabda appeal already recorded. Safa 426157 wall-collapse feature published December 10, outside current window, not promoted without established historical novelty. WFP emergency landing page includes ration reductions but lacks a verified current update date; no new change established. OCHA December 10 sitrep, UNICEF winter report, WHO Health Cluster fuel warning and MSF older material excluded as older or previously screened. Aggregate casualty reports and unsupported/unconfirmed military activity excluded.",
+    "limitations": "WHO EMRO inaccessible, as in prior runs. Search relevance outside casualty reporting limited; individual query success not independently measurable from batched returns. Historical records before December 12 and production ledgers not independently rescanned. No additional material degradation identified.",
+    "production": "Supplementary handoff only; no approval, publication, schedule change or disabling."
+  }
+}

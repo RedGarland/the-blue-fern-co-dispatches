@@ -1,0 +1,60 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T024451-0800",
+  "scheduled_for": "2026-12-13T02:44:51-08:00",
+  "started_at": "2026-12-13T02:48:54-08:00",
+  "completed_at": "2026-12-13T10:50:01.180Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T09:50:30.250Z",
+    "end": "2026-12-13T10:50:01.180Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T014451-0800.json",
+    "basis": "Prior persisted cutoff through current pre-commit cutoff; Palestine publication time UTC+02:00."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-sawa-qarara-mekorot-water-line-repair",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/13/%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%AE%D8%B7-%D9%85%D9%8A%D8%A7%D9%87-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1%D8%A9-%D9%88%D9%85%D9%88%D8%A7%D8%B5%D9%8A%D9%87%D8%A7",
+      "title": "إصلاح خط مياه القرارة ومواصيها بخانيونس يعيد الإمداد لـ 130 ألف نسمة",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T12:23:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Al-Qarara and Mawasi al-Qarara, Khan Younis governorate, southern Gaza Strip",
+      "affected_population_system": "Palestinian Water Authority announced completion of repairs to damaged Mekorot water supply line in cooperation with ICRC after coordination for access to the fault. Line serves approximately 130,000 residents and displaced people. Restoration reported; actual household delivery, flow and water quality not independently verified.",
+      "exact_supporting_passage": "أعلنت سلطة المياه الفلسطينية، اليوم الأحد، استكمال أعمال إصلاح خط \"ميكروت\" المغذي لبلدة القرارة ومنطقة مواصي القرارة",
+      "source_type": "Local news report quoting official Palestinian Water Authority press statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T09:50:30.250Z",
+          "2026-12-13T10:50:01.180Z"
+        ],
+        "method": "Direct Sawa homepage inspection following bounded targeted searches; opened dated full article and PWA official homepage.",
+        "novelty": "Published 02:23 PST within current window; specific water supply restoration not present in four directly screened preceding heartbeats or earlier visible run summaries.",
+        "limitations": "Original statement not located on PWA homepage; ICRC participation and restored flows not independently corroborated. Exact repair completion time unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Targeted search first; official updates page lists Dec 11 publication of Dec 10 situation report; no newer report surfaced. https://www.ochaopt.org/updates",
+      "who": "Targeted WHO search first; older health cluster material and global hub surfaced; direct EMRO situation reports endpoint inaccessible. https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html"
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 3,
+    "prior_heartbeats_screened": 4,
+    "coverage": "English and Arabic searches across casualty, hospital capacity, fuel, ambulance, evacuation, displacement, water, food, crossings, aid, detention and ceasefire topics; direct Sawa, Safa, WAFA and PWA pages inspected.",
+    "exclusions": "WAFA/QNA repeat prior Jarbou and central Gaza incidents and health ministry aggregate. Prior winter emergency pump request repeated. Safa detention reports concern West Bank residents or lack Gaza linkage. Hamad Hospital planned outpatient restoration not independently confirmed. Older UN reports, commentary and military activity without documented new civilian impact excluded.",
+    "limitations": "Continuing WHO EMRO accessibility failure; non-casualty search relevance uneven; individual search result success not independently measured; historical and production ledgers not independently rescanned. Single attributed report of water repair, no independent restoration verification.",
+    "production": "Supplementary private handoff only; no approval, publication, schedule or task change."
+  }
+}

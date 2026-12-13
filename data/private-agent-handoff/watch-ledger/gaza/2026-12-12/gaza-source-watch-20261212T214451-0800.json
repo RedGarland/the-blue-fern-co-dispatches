@@ -1,0 +1,33 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T214451-0800",
+  "scheduled_for": "2026-12-12T21:44:51-08:00",
+  "started_at": "2026-12-12T21:41:02-08:00",
+  "completed_at": "2026-12-12T21:42:34.854-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T20:49:51.541-08:00",
+    "end": "2026-12-12T21:42:34.854-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T204451-0800.json",
+    "basis": "Previous persisted cutoff through this run's pre-commit research cutoff; searched both Palestine-local dates. Invocation began before nominal scheduled time."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first: https://www.ochaopt.org/ and https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026 ; latest listed report published December 11.",
+      "who": "Checked first via EMRO endpoint and WHO domain search; EMRO situation reports endpoint inaccessible. WHO global conflict landing page accessible on follow-up; Health Cluster December 3 fuel warning older."
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 3,
+    "prior_heartbeats_screened": 21,
+    "coverage": "English and Arabic searches covering all requested miss classes; all 21 prior same-day heartbeats directly read. No verified newly qualifying event or follow-up found.",
+    "exclusions": "WAFA 177775, 177773, Safa 426280 and Alaraby December 13 summary repeat recorded Rafah/Jabalia and other December 12 incidents; Al-Quds 285963 duplicates earlier reporting and nonspecific destruction; Alaraby winter committee 90% figure previously captured; Alaraby live blog journalism losses item dated 00:26 Palestine time, before current cutoff and retrospective, not promoted. Earlier aid, fuel and flood reporting excluded; reported assassination policy repeats earlier December 12 reporting, no new independently documented civilian impact or negotiation change in window. Conflicting totals not promoted.",
+    "limitations": "Continuing WHO EMRO access failure. Non-casualty search relevance limited; the last batch returned only a clearly relevant Safa result; per-query success not independently observable. Initial oversized parallel ledger read exceeded tool call limit, recovered by smaller batches with all 21 files read. Historical records before December 12 and production ledgers not rescanned. No additional material degradation established.",
+    "production": "Supplementary handoff only; no approval, publication, schedule change or disabling."
+  }
+}

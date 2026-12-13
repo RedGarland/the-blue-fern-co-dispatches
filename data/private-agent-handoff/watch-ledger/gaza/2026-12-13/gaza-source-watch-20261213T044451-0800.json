@@ -1,0 +1,65 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T044451-0800",
+  "scheduled_for": "2026-12-13T04:44:51-08:00",
+  "started_at": "2026-12-13T04:44:13-08:00",
+  "completed_at": "2026-12-13T12:46:03.176Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T11:44:49.193Z",
+    "end": "2026-12-13T12:46:03.176Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T034451-0800.json",
+    "basis": "Prior persisted research cutoff through current pre-commit cutoff. Palestine publication timestamps interpreted as UTC+02:00."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-sawa-jabalia-abu-hussein-family-injuries",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/13/%D8%BA%D8%B2%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D8%B4%D8%A7%D8%A8-%D9%85%D8%AA%D8%A3%D8%AB%D8%B1%D8%A7-%D8%A8%D8%AC%D8%B1%D8%A7%D8%AD%D9%87",
+      "title": "شهيدان بينهما طفلة وإصابات بنيران وقصف الاحتلال في قطاع غزة",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T14:28:00+02:00",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "location": "Near Abu Hussein schools, Jabalia refugee camp, northern Gaza Strip",
+      "affected_population_system": "Sawa reports three members of one family injured in Israeli shelling near the schools on Sunday. Qatar News Agency reports the same number citing medical sources; Alghad reports injuries to members of one family. No claim of school damage or additive casualty total. Identities, severity and precise timing unknown.",
+      "exact_supporting_passage": "أُصيب 3 مواطنين من عائلة واحدة جراء قصف مدفعي إسرائيلي استهدف محيط مدارس أبو حسين بمخيم جباليا فجر اليوم",
+      "source_type": "Local news report, corroborated by state news agency search excerpt and regional broadcaster reporting",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T11:44:49.193Z",
+          "2026-12-13T12:46:03.176Z"
+        ],
+        "method": "Arabic targeted search returned QNA and Alghad reports; inspected updated Sawa article directly. Screened all 28 scheduled heartbeat files from December 12 00:44 to December 13 03:44.",
+        "novelty": "Sawa displays publication 14:28 Palestine time (04:28 PST), within window. Earlier Alghad and QNA reports predate or lack verified in-window timestamps; newly recovered distinct December 13 incident, not a new attack within the hourly window. Prior recorded Jabalia al-Nazla incident was December 12 and distinct by date and location.",
+        "corroborating_source_urls": [
+          "https://qna.org.qa/ar-QA/news/news-details?date=13%2F12%2F2026&id=%D8%A7%D8%B5%D8%A7%D8%A8%D8%A9-6-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D8%A8%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D9%82%D8%B5%D9%81-%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D9%85%D8%AA%D9%81%D8%B1%D9%82%D8%A9-%D9%85%D9%86-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+          "https://www.alghad.tv/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%BA%D8%AF/news/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-7-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%8829-%D9%85%D8%B5%D8%A7%D8%A8%D8%A7-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D8%B9%D8%A7%D8%AC%D9%84"
+        ],
+        "limitations": "QNA and Alghad direct pages inaccessible; corroboration from indexed excerpts only. Reports may share sourcing. Exact time and independent verification unavailable."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; homepage and domain search. Latest report published December 11: https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+      "who": "Checked first; WHO domain search and direct EMRO situation reports endpoint inaccessible. No fresh dated Gaza-specific WHO result. https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html"
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 3,
+    "prior_heartbeats_screened": 28,
+    "coverage": "12 English/Arabic targeted searches across requested classes; direct Sawa, Safa and WAFA Arabic/English pages inspected. Directly screened all 24 December 12 and all four earlier December 13 scheduled heartbeat files.",
+    "exclusions": "Previously logged Rafah evacuation, water line repair, newborn critical condition, Jarbou and central Gaza injuries, casualty aggregate, flooding and recovery updates excluded as repeats. Sawa updated article reports a child death east of Deir al-Balah, but evening wording conflicts with displayed 14:28 publication and potential overlap with earlier reported injuries; held pending timing and linkage clarification. Other Hamad/Beit Lahia injuries and explosive remnant injury retained for possible clarification, not counted. Arab League warning does not establish a discrete access or negotiation change; older humanitarian reports and recycled ceasefire story excluded. No confirmed Hamad hospital outpatient resumption.",
+    "statistical_caveat": "Official MoH Telegram dated December 13 states 24-hour period for same 10 fatalities and 29 injuries previously recorded as 48 hours by Sawa and government Alray. Period inconsistent; no additional casualty count or separate release inferred. https://t.me/s/MOHMediaGaza",
+    "limitations": "Continuing WHO EMRO access failure; full QNA, Alghad and Anadolu pages inaccessible. Search relevance uneven outside casualties. Historical ledgers before December 12 and production ledgers not independently rescanned. No independently verified in-window event time.",
+    "production": "Supplementary handoff only; no approval, publishing, schedule or task changes."
+  }
+}

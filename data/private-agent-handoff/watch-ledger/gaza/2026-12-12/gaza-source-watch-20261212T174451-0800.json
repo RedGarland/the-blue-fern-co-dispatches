@@ -1,0 +1,33 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T174451-0800",
+  "scheduled_for": "2026-12-12T17:44:51-08:00",
+  "started_at": "2026-12-12T17:47:43-08:00",
+  "completed_at": "2026-12-13T01:49:36.079Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-13T00:56:44.803Z",
+    "end": "2026-12-13T01:49:36.079Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T164451-0800.json",
+    "basis": "Prior persisted cutoff to current research cutoff; searched December 12 and 13 Palestine local dates; older material screened for substantive novelty."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first: https://www.ochaopt.org/ and latest report https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026 (published December 11, previously captured).",
+      "who": "Checked first: https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; no December 2026 update found on landing page. https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html inaccessible (continuing limitation)."
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 3,
+    "prior_heartbeats_screened": 17,
+    "coverage": "12 English/Arabic targeted queries covering casualty, shelter, food, water, aid, healthcare, medical transport, fuel, infrastructure, crossings, detention and negotiation classes. Direct WAFA and Safa homepages and selected articles also checked. All 17 earlier December 12 heartbeats screened, with additional detailed reads of two earlier findings. Prior run notes attest to December 11 screening; attempted independent reread of December 11 exhausted connector call limit and no additional records are claimed. No demonstrably new qualifying development established.",
+    "exclusions": "WAFA 177773 and 177775 and revised Safa 426280 repeat previously logged Jabalia/Rafah reports; Jabalia injury detail is consistent with previously recorded three affected including one critically wounded, with a subsequent death already logged. Other previously logged casualty reports excluded. WAFA 177762 describes earlier Maghazi attack, not a new event; earlier Safa wall-collapse and child fatality features dated December 10 and 9 excluded. December 13 T Times article recounts Friday events; no new event established. MENA Today December 12 ceasefire results recycle older narratives (e.g. Ramadan and February 2025 first phase), excluded. UNICEF December 5 and earlier humanitarian updates excluded. No new crossing, detention or ceasefire change established.",
+    "limitations": "WHO EMRO remains inaccessible; search relevance particularly weak outside casualties, and individual query success not independently measurable. Historical December 11 reread was blocked by connector call budget; previous run had screened that date, and all same-day prior heartbeats were independently reviewed this run. Earlier historical and production ledgers not rescanned. No newly established material degradation to current-window coverage beyond continuing limitations. Absence of findings is not evidence of absence of incidents.",
+    "production": "Supplementary handoff only; no approvals, publication, schedule changes or disabling."
+  }
+}

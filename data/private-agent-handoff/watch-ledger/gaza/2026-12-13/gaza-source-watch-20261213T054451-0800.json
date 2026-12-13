@@ -1,0 +1,64 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T054451-0800",
+  "scheduled_for": "2026-12-13T05:44:51-08:00",
+  "started_at": "2026-12-13T05:44:07-08:00",
+  "completed_at": "2026-12-13T13:45:19.240Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T12:46:03.176Z",
+    "end": "2026-12-13T13:45:19.240Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T044451-0800.json",
+    "basis": "Prior persisted research cutoff through current pre-commit cutoff. Palestine-local publication timestamps interpreted as UTC+02:00."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-wafa-177790-deir-al-balah-child-fatality-followup",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177790",
+      "title": "Child killed by Israeli gunfire east of Deir al-Balah",
+      "publisher": "WAFA",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T14:48:00+02:00",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "location": "East of Deir al-Balah, central Gaza Strip; Al-Aqsa Martyrs Hospital",
+      "affected_population_system": "WAFA reports a girl killed by Israeli gunfire, citing a medical source at Al-Aqsa Martyrs Hospital. Sawa identifies the child as seven-year-old Ghazal al-Louh (غزل اللوح). Newly located WAFA hospital-attributed corroboration of a candidate held in prior watch. Do not count as a separate additional casualty or presume distinction from previously logged injuries; linkage unresolved.",
+      "exact_supporting_passage": "A medical source at Al-Aqsa Martyrs Hospital said the child was brought to the hospital after being shot by Israeli occupation forces in Deir al-Balah.",
+      "source_type": "Official Palestinian news agency citing hospital medical source; local news agency reporting identity",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T12:46:03.176Z",
+          "2026-12-13T13:45:19.240Z"
+        ],
+        "method": "Direct WAFA latest-news index and Arabic/English article inspection, compared with updated Sawa article and five preceding same-day heartbeats.",
+        "novelty": "WAFA English report displayed 14:48 Palestine time (04:48 PST), approximately two minutes after previous cutoff; Arabic report displayed 14:44, just before cutoff. Prior heartbeat explicitly withheld candidate; new WAFA account supports preserving a non-additive follow-up rather than claiming a distinct new incident.",
+        "corroborating_source_urls": [
+          "https://www.wafa.ps/news/2026/12/13/%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D8%B7%D9%81%D9%84%D8%A9-%D8%A8%D8%B1%D8%B5%D8%A7%D8%B5-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%B4%D8%B1%D9%82-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%AF%D9%8A%D8%B1",
+          "https://palsawa.com/local/2026/12/13/%D8%BA%D8%B2%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D8%B4%D8%A7%D8%A8-%D9%85%D8%AA%D8%A3%D8%AB%D8%B1%D8%A7-%D8%A8%D8%AC%D8%B1%D8%A7%D8%AD%D9%87"
+        ],
+        "limitations": "WAFA and Sawa may share hospital sourcing. Both describe evening but display afternoon publication times; exact chronology unverified. Identity and age supplied by Sawa only. Possible linkage to earlier injuries east of Deir al-Balah remains unresolved; not additive to existing aggregate or incident counts."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first: homepage and domain search; latest report published December 11, https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+      "who": "Checked first: WHO search and direct EMRO OPT homepage attempted; global emergency page accessible, EMRO homepage and situation reports endpoint inaccessible. No fresh dated WHO-specific report located. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 3,
+    "prior_heartbeats_screened": 5,
+    "coverage": "12 supplementary English/Arabic targeted searches across casualty, healthcare, humanitarian access, water, shelter, crossings, detention and negotiation classes; direct Sawa, Safa, WAFA and WHO global page inspection. Five preceding December 13 heartbeats directly parsed; preceding-day review relied on earlier run coverage notes.",
+    "exclusions": "Sawa homepage breaking banner claims three fatalities and injuries south of Deir al-Balah but has no linked substantive report or attributed source; withheld. Previously logged Rafah evacuation, Qarara water repair, aggregate casualties, Jabalia injuries, Jarbou death and newborn critical condition excluded. Hamad hospital resumption remains an earlier announced plan, not independently confirmed operational. Detention report on Basel E'mer concerns death announced December 4; Gaza nexus not established. Palestinian Authority dialogue readiness and aid priorities do not establish actual negotiations or access change; older/recycled ceasefire item excluded. No other qualifying developments established.",
+    "limitations": "Continuing WHO EMRO access failure; uneven supplementary search recall outside casualty reporting. No direct rescan of December 12 or production ledger; prior coverage notes used. Child report timing and possible injury overlap unresolved, retained only as non-additive follow-up. Sawa breaking banner remains a candidate, not a finding.",
+    "production": "Supplementary handoff only; no approval, publishing, schedule or task changes."
+  }
+}

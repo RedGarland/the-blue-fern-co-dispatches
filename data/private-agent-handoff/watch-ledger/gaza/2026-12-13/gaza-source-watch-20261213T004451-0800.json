@@ -1,0 +1,73 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T004451-0800",
+  "scheduled_for": "2026-12-13T00:44:51-08:00",
+  "started_at": "2026-12-13T00:49:43-08:00",
+  "completed_at": "2026-12-13T08:50:37Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T07:50:30.663Z",
+    "end": "2026-12-13T08:50:37Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T234451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit cutoff. Palestine-local publication dates December 12–13 screened; explicit timestamps converted assuming Palestine UTC+02:00."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-sawa-al-wahidi-remains-recovery-capacity-followup",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/13/%D8%BA%D8%B2%D8%A9-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%AC%D8%AB%D8%A7%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%81%D9%82%D9%88%D8%AF%D8%A9-%D9%88500",
+      "title": "غزة: آلاف الجثامين المفقودة و500 جثمان انتُشلت خلال عام 2026",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T09:58:00+02:00",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "location": "Gaza Strip; Al-Shifa Medical Complex, Gaza City",
+      "affected_population_system": "Muin al-Wahidi, head of Gaza's body reception and recovery committee, says in a radio interview that only one of six recently recovered Al-Shifa bodies has been officially identified and that field search operations are confined to approximately 30% of Gaza's area. He estimates 400–500 bodies recovered during 2026, not a new casualty total, and reports consultations to form a joint technical committee with West Bank and Gaza representatives to coordinate missing-person and remains recovery work. New attributed operational details; no new deaths or confirmed establishment of committee inferred.",
+      "exact_supporting_passage": "ولفت إلى أن عمليات البحث الميداني تنحصر حالياً في قرابة 30% فقط من مساحة قطاع غزة",
+      "source_type": "Local news agency reporting named recovery committee head's radio interview",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T07:50:30.663Z",
+          "2026-12-13T08:50:37Z"
+        ],
+        "method": "Arabic targeted search surfaced Sawa homepage, followed link to timestamped interview; screened all 24 preceding-day heartbeat files.",
+        "novelty": "09:58 Palestine time is 23:58 PST December 12, within the cross-midnight observation window. Earlier recovery of six remains already logged; identification status, search coverage and committee consultations are new to the screened ledger.",
+        "prior_finding_ids": [
+          "gaza-20261212-wafa-177766-al-shifa-remains-recovered"
+        ],
+        "corroborating_source_urls": [
+          "https://english.wafa.ps/Pages/Details/177766"
+        ],
+        "limitations": "Interview claims not independently verified; WAFA corroborates only the earlier recovery, not the new capacity or identification details. Exact timing of individual recoveries or identification unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first: homepage and domain search; latest listed report published December 11, no newer report found. https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+      "who": "Checked first: WHO domain search and direct EMRO situation reports endpoint; direct endpoint inaccessible, no fresh Gaza-specific WHO result established. https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html"
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 3,
+    "prior_heartbeats_screened": 24,
+    "coverage": "Targeted English and Arabic searches for casualty, aid, displacement, food/water, healthcare, crossings, infrastructure, detention and negotiation developments. All 24 preceding-day scheduled heartbeat files directly screened via three batches of eight after an initial connector call-limit error.",
+    "exclusions": "WAFA 177781 and repeated Rafah/Jarbou/central Gaza injury reports already recorded. Refugees Portal reports two Hamad Towers injuries but lacks a precise publication timestamp; overlap with earlier Hamad City injury and Sawa child injury cannot be resolved. Sawa child injury in updated article lacks update timestamp; no distinct in-window incident confirmed. Rafah crossing statement published 09:32 Palestine time predates cutoff and reiterates existing restrictions. Older OCHA, Anadolu and retrospective updates excluded. No verified new crossing, aid, displacement, food/water or negotiation change established.",
+    "unpromoted_recall_candidate": {
+      "title": "مستشفى حمد بغزة يستأنف خدماته الخارجية كاملة وسط تحذيرات من توقف المولد",
+      "source_url": "https://palsawa.com/local/2026/12/12/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%AD%D9%85%D8%AF-%D8%A8%D8%BA%D8%B2%D8%A9-%D9%8A%D8%B3%D8%AA%D8%A3%D9%86%D9%81-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%87",
+      "publication_timestamp": "2026-12-12T18:50:00+02:00",
+      "event_date": "2026-12-13",
+      "detail": "Hospital administration announced planned full outpatient service resumption effective December 13, but generator oil not changed after approximately 800 hours and renewed breakdown possible. Announcement predates window; actual resumption not verified. Retained as a traceable candidate for production follow-up, not a qualifying in-window finding."
+    },
+    "limitations": "Continuing WHO EMRO access failure. Search relevance uneven outside casualty reporting, query-level success not independently measurable. No historical ledgers before December 12 or production ledgers independently rescanned. Initial connector call limit recovered with smaller batches.",
+    "production": "Supplementary handoff only; no approval, publishing, schedule or task changes."
+  }
+}

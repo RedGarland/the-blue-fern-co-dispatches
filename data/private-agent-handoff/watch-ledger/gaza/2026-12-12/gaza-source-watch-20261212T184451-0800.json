@@ -1,0 +1,33 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T184451-0800",
+  "scheduled_for": "2026-12-12T18:44:51-08:00",
+  "started_at": "2026-12-12T18:43:02-08:00",
+  "completed_at": "2026-12-13T02:44:23.862Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-13T01:49:36.079Z",
+    "end": "2026-12-13T02:44:23.862Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T174451-0800.json",
+    "basis": "Previous persisted cutoff to current research cutoff; searched December 12 and 13 Palestine local dates; older material screened for substantive novelty."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first: https://www.ochaopt.org/ accessible; latest report dated December 10, published December 11 (previously captured).",
+      "who": "Checked first: WHO targeted search and https://www.emro.who.int/palestine/ (inaccessible, continuing limitation); direct global landing https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible but no December 2026 entry found."
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 3,
+    "prior_heartbeats_screened": 10,
+    "coverage": "12 English/Arabic targeted queries across casualties, displacement, aid, water, food, healthcare, evacuation, fuel, crossings, infrastructure, detention, ceasefire and negotiations. Direct Safa homepage and selected candidate articles reviewed; WAFA latest news retrieved. Directly screened prior 08:44–17:44 heartbeats, including prior run's attestation of all earlier December 12 records. No clearly novel qualifying development established.",
+    "exclusions": "Alaraby December 13 report, Youm7, WAFA and Safa repeat December 12 casualties; Al-Quds December 13 02:59 Jerusalem time (16:59 PST December 12) repeats Rafah/Jabalia and unspecified destruction of residential buildings without a new independently distinguishable impact. Safa winter emergency committee 426307 is outside current window and explicitly excluded as overlap in 13:44 heartbeat. MSF December 11 FAQ, UNICEF December 5 update, Reuters December 10 storm report, and AP archive footage filmed December 7 are older. Gaza News Live unconfirmed Shujaiya report and aerial activity lack documented civilian impact. Recycled ceasefire narrative excluded. No qualifying new aid/crossing/detention/healthcare change established.",
+    "limitations": "WHO EMRO remains inaccessible. Search relevance particularly limited outside casualties; three batches returned results but individual query success cannot be independently measured. Only ten prior same-day heartbeats directly reread; earlier December 12 screening relied on previous run notes. Historical and production ledgers not rescanned. No additional material degradation established. Absence of findings is not evidence of absence of incidents. Scheduled slot is recorded separately from actual start and research cutoff, which occurred slightly before nominal slot.",
+    "production": "Supplementary handoff only; no approval, publication, schedule change or disabling."
+  }
+}

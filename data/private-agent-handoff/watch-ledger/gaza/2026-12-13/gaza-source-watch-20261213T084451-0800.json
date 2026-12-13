@@ -1,0 +1,115 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T084451-0800",
+  "scheduled_for": "2026-12-13T08:44:51-08:00",
+  "started_at": "2026-12-13T08:46:12-08:00",
+  "completed_at": "2026-12-13T16:47:15Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T15:42:48.958Z",
+    "end": "2026-12-13T16:47:15Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T074451-0800.json",
+    "basis": "Previous persisted cutoff to current pre-commit research cutoff. Same-day recall distinguished from verified in-window publication or events."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "classification": "follow-up",
+      "confidence": "medium",
+      "finding_id": "gaza-20261213-wafa-177793-deir-al-balah-four-body-revision",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177793",
+      "title": "UPDATE: Four Palestinians killed in Israeli drone strikes south of Deir al-Balah",
+      "publisher": "WAFA",
+      "publication_timestamp": "2026-12-13T16:09:00+02:00",
+      "location": "South of Deir al-Balah, central Gaza; Al-Aqsa Martyrs Hospital",
+      "affected_population_system": "WAFA English article body now attributes receipt of four bodies and several injured people to Al-Aqsa Martyrs Hospital, revising its earlier body text of three. Arabic WAFA version also states four. Safa and Sawa still report three or at least three. This is a revision of the existing incident, not an additional incident or independently confirmed fourth death. Civilian status and identities unverified.",
+      "exact_supporting_passage": "Al-Aqsa Martyrs Hospital reported receiving four bodies and several injured people following the strikes.",
+      "source_type": "Official Palestinian news agency citing hospital",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T15:42:48.958Z",
+          "2026-12-13T16:47:15Z"
+        ],
+        "method": "Direct English and Arabic WAFA linked article inspection following targeted searches; compared all eight earlier same-day heartbeats.",
+        "novelty": "06:44 heartbeat recorded English article body reporting three; 07:44 heartbeat noted Arabic body reporting four and English discrepancy. English article now explicitly reports four in its body, resolving the internal WAFA language-version discrepancy, but not the cross-publisher disagreement. Exact revision time unknown; displayed original timestamp predates window.",
+        "prior_finding_ids": [
+          "gaza-20261213-wafa-177793-deir-al-balah-strikes-followup"
+        ],
+        "limitations": "No direct hospital statement or independent corroboration of revised number. Do not add to aggregate or prior count."
+      }
+    },
+    {
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "classification": "follow-up",
+      "confidence": "medium",
+      "finding_id": "gaza-20261213-sawa-khan-younis-child-injury-ambulance-followup",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/13/%D8%BA%D8%B2%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D8%B4%D8%A7%D8%A8-%D9%85%D8%AA%D8%A3%D8%AB%D8%B1%D8%A7-%D8%A8%D8%AC%D8%B1%D8%A7%D8%AD%D9%87",
+      "title": "غزة: 5 شهداء بينهم طفلة إثر غارات إسرائيلية وقصف متواصل",
+      "publisher": "Sawa News Agency",
+      "publication_timestamp": "2026-12-13T15:28:00+02:00",
+      "location": "Khan Younis, including near Nasser Medical Complex and east of Hamad City",
+      "affected_population_system": "Updated Sawa report describes a child injured by gunfire near Nasser Medical Complex and attributes to ambulance and emergency services a child injured by gunfire in Khan Younis and another child injured by explosion of a suspicious remnant of war east of Hamad City. The first two gunfire descriptions may refer to the same child; do not count them separately. The explosive-remnant injury is a different mechanism, but linkage to other reports and precise timing unknown.",
+      "exact_supporting_passage": "كما أفاد جهاز الإسعاف والطوارئ بإصابة طفل بنيران قوات الاحتلال خارج مناطق سيطرتها في خان يونس، بينما أصيب طفل آخر إثر انفجار جسم مشبوه من مخلفات الاحتلال شرقي مدينة حمد.",
+      "source_type": "Local news agency citing ambulance and emergency services",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T15:42:48.958Z",
+          "2026-12-13T16:47:15Z"
+        ],
+        "method": "Opened updated Sawa homepage-linked full article; compared eight same-day heartbeat findings and immediately prior coverage notes.",
+        "novelty": "Prior heartbeat withheld Nasser child breaking banner and unresolved Hamad injuries. Updated article provides explicit text and ambulance attribution; no exact revision timestamp. Same-day bounded recovery, not evidence of a new event during hourly window.",
+        "limitations": "Single publisher; direct ambulance statement, names, severity, incident times and possible duplication with earlier Hamad City injury reports not independently verified. No additive count."
+      }
+    },
+    {
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "classification": "follow-up",
+      "confidence": "medium",
+      "finding_id": "gaza-20261213-safa-426372-qarara-tent-injury-followup",
+      "canonical_source_url": "https://safa.ps/post/426372/%D8%AE%D8%B1%D9%88%D9%82%D8%A7%D8%AA-%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9-5-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+      "title": "خروقات مستمرة.. 5 شهداء ومصابون بنيران جيش الاحتلال في غزة",
+      "publisher": "Safa",
+      "publication_timestamp": null,
+      "location": "Al-Qarara, northern Khan Younis, southern Gaza",
+      "affected_population_system": "Safa's correspondent reports two people injured in shelling of a tent in Al-Qarara. Prior heartbeat withheld the breaking Qarara report pending attributed coverage. Displacement status, civilian status, injury severity and exact incident time unknown; no additive count.",
+      "exact_supporting_passage": "إصابة مواطنين اثنين جراء قصف إسرائيلي على خيمة في بلدة القرارة شمالي مدينة خان يونس.",
+      "source_type": "Local news agency correspondent report",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T15:42:48.958Z",
+          "2026-12-13T16:47:15Z"
+        ],
+        "method": "Targeted Arabic query and direct full Safa article; comparison against prior eight same-day heartbeat findings.",
+        "novelty": "Prior 06:44 and 07:44 heartbeats withheld Qarara injuries. Now substantive correspondent-attributed report; page displays 04:50 Jerusalem time but headline and body appear updated and the update timestamp is unknown. Bounded recall, not verified in-window incident.",
+        "limitations": "Single attributed report, no independent corroboration. Other Hamad and Deir al-Balah injuries in same article excluded as potentially duplicative."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first: https://www.ochaopt.org/updates lists latest report dated December 10, published December 11; no later report listed.",
+      "who": "Checked first: https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html inaccessible; WHO global and Health Cluster indexed sources accessible; no newer in-window dated update found."
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 2,
+    "prior_heartbeats_screened": 8,
+    "coverage": "English and Arabic queries for casualties, health, evacuation, fuel, crossings, food/water, displacement/flooding, aid, detention, ceasefire and negotiations, plus direct article/index inspection.",
+    "exclusions": "Previously recorded water repair, gas delivery, evacuation, aggregate casualties, Jarbou death, Jabalia injuries, child fatality, flooding appeal, IMC closure protest and Hamad capacity excluded as duplicates. Anadolu UNRWA interview originally December 11, updated December 13 without identifiable change or exact update time; excluded as potentially recycled. Hamas anniversary remarks and diplomatic statements do not establish actual negotiation or ceasefire changes. Prison death report lacked verified Gaza connection. Other injury reports with uncertain overlap withheld. Hamad outpatient reopening unverified.",
+    "limitations": "Continuing WHO EMRO failure, low non-casualty search relevance, direct api.wafa.ps URL unavailable but equivalent www and English articles accessible. Exact update timestamps not verified. December 12 and production ledgers not independently rescanned this run.",
+    "production": "Supplementary handoff only; no approval, publication, scheduling or task changes."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T034451-0800",
+  "scheduled_for": "2026-12-13T03:44:51-08:00",
+  "started_at": "2026-12-13T03:43:43-08:00",
+  "completed_at": "2026-12-13T11:44:49.193Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T10:50:01.180Z",
+    "end": "2026-12-13T11:44:49.193Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T024451-0800.json",
+    "basis": "Prior persisted cutoff to current pre-commit cutoff; Palestine publication timestamps interpreted as UTC+02:00."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-wafa-prcs-rafah-medical-evacuation-22-patients",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/13/%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D9%8A%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A5%D8%AC%D9%84%D8%A7%D8%A1-22-%D9%85%D8%B1%D9%8A%D8%B6%D9%8B%D8%A7-%D9%8826",
+      "title": "الهلال الأحمر يشارك في إجلاء 22 مريضًا و26 مرافقًا للعلاج خارج قطاع غزة",
+      "publisher": "WAFA",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T12:54:00+02:00",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "location": "Al-Mawasi field hospital and Rafah crossing, southern Gaza Strip",
+      "affected_population_system": "WAFA reports Palestinian Red Crescent Society ambulance crews participated in medical evacuation of 22 patients and 26 companions through Rafah in coordination with WHO. PRCS prepared patients and provided medical and humanitarian services at its Al-Mawasi field hospital. This is a discrete medical evacuation, not evidence of general crossing reopening or unrestricted access. Destination facilities and arrival not verified.",
+      "exact_supporting_passage": "في عملية إجلاء 22 مريضًا و26 مرافقًا للعلاج خارج قطاع غزة عبر معبر رفح، بالتنسيق مع منظمة الصحة العالمية.",
+      "source_type": "Palestinian official news agency reporting PRCS operation",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T10:50:01.180Z",
+          "2026-12-13T11:44:49.193Z"
+        ],
+        "method": "Sawa homepage inspection, opened original report; directly opened Arabic WAFA and Safa reports; compared four preceding heartbeats.",
+        "novelty": "WAFA published 02:54 PST within window. Sawa first located report at 02:37 PST predates cutoff by 13 minutes, not in four screened prior heartbeats; supplementary recovery of distinct December 13 operation.",
+        "corroborating_source_urls": [
+          "https://palsawa.com/local/2026/12/13/%D8%A5%D8%AC%D9%84%D8%A7%D8%A1-22-%D9%85%D8%B1%D9%8A%D8%B6%D8%A7-%D9%8826-%D9%85%D8%B1%D8%A7%D9%81%D9%82%D8%A7-%D9%85%D9%86-%D9%82%D8%B7%D8%A7%D8%B9",
+          "https://safa.ps/post/426409/%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-48-%D9%85%D8%B1%D9%8A%D8%B6-%D8%A7-%D9%88%D9%85%D8%B1%D8%A7%D9%81%D9%82-%D8%A7-%D8%BA%D8%B2%D8%A9-%D8%B9%D8%A8%D8%B1-%D9%85%D8%B9%D8%A8%D8%B1-%D8%B1%D9%81%D8%AD"
+        ],
+        "limitations": "WAFA and Sawa agree on 22 patients and 26 companions, apparently based on same PRCS account. Safa headline and total say 48, but body says 36 companions, internally inconsistent; do not use that count. Direct PRCS/WHO statement or arrival confirmation not obtained. Exact departure time unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first via domain search and official homepage; latest listed report published December 11, no newer report surfaced. https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+      "who": "Checked first via domain search and direct EMRO situation report endpoint; continuing EMRO access failure. WHO global emergency hub checked as fallback, no new dated Gaza-specific update. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 3,
+    "prior_heartbeats_screened": 4,
+    "coverage": "English and Arabic queries spanning civilian harm, aid, food/water, displacement, healthcare and fuel, infrastructure, crossings, detention and negotiations; direct WAFA Arabic/English, Safa and Sawa pages inspected. Targeted evacuation follow-up sought PRCS corroboration.",
+    "exclusions": "Repeated Jarbou, Rafah fatality, central Gaza injuries, casualty aggregates, flooding and water line repair excluded. Child injury reports and additional injuries have unresolved overlap and publication timing; Anadolu full article inaccessible. Hamad hospital reopening reports repeat December 12 announcement, no actual restoration confirmed. Sawa electricity demonstration at 02:46 PST predates cutoff and does not establish change in electricity supply. WAFA weekly government intervention report published 02:11 PST covers December 6–12; retrospective aid, debris and water figures not promoted. West Bank detention stories, opinion, AI aggregations and military activity lacking documented new civilian impact excluded.",
+    "limitations": "Continuing WHO EMRO failure; Anadolu full article inaccessible; non-casualty search relevance uneven, query-level success not independently measured. Four preceding heartbeats directly screened; historical and production ledgers not independently rescanned. Evacuation reports share attribution, not independently verified, with Safa count discrepancy noted.",
+    "production": "Supplementary handoff only; no approval, publication, schedule or task changes."
+  }
+}

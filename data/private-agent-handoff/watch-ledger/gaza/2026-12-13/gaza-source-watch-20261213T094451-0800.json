@@ -1,0 +1,66 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T094451-0800",
+  "scheduled_for": "2026-12-13T09:44:51-08:00",
+  "started_at": "2026-12-13T09:49:36-08:00",
+  "completed_at": "2026-12-13T09:50:19-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T08:47:15-08:00",
+    "end": "2026-12-13T09:50:19-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T084451-0800.json",
+    "basis": "Previous persisted cutoff through current pre-commit research cutoff; same-day recall distinguished from verified in-window publication/event."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-alaraby-deir-al-balah-tent-five-injured-followup",
+      "canonical_source_url": "https://www.alaraby.co.uk/politics/6-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84%D8%A9-%D8%A8%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+      "accessible_source_url": "https://www.alaraby.co.uk/politics/6-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84%D8%A9-%D8%A8%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9?amp=",
+      "title": "6 شهداء بينهم طفلة بسلسلة غارات إسرائيلية على قطاع غزة",
+      "publisher": "Al-Araby Al-Jadeed",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": null,
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "location": "Al-Baraka, south of Deir al-Balah, central Gaza",
+      "affected_population_system": "Correspondent reports a tent was struck, with five injured people taken to hospital, some reportedly seriously injured. This provides a specific injury count and civilian shelter impact for the previously logged south Deir al-Balah incident. The article reports three fatalities versus four in updated WAFA; Al Jazeera's 19:59 Mecca-time update also cites the hospital reporting three. Neither the discrepancy nor identities, civilian status, or precise incident timing are resolved. No additive counts.",
+      "exact_supporting_passage": "نقل 5 آخرين وصفت جراح بعضهم بالخطيرة إلى المستشفى.",
+      "source_type": "Established regional news outlet, correspondent and field-source reporting",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T08:47:15-08:00",
+          "2026-12-13T09:50:19-08:00"
+        ],
+        "method": "Targeted searches and direct AMP article inspection; comparison against nine earlier same-day heartbeats.",
+        "novelty": "Previous heartbeats described several injured people without exact count or tent impact; newly recovered details specify five injuries and a tent. Publication hour unknown; not asserted to be a new incident in this window.",
+        "prior_finding_ids": [
+          "gaza-20261213-wafa-177793-deir-al-balah-strikes-followup",
+          "gaza-20261213-wafa-177793-deir-al-balah-four-body-revision"
+        ],
+        "limitations": "Non-AMP URL inaccessible; AMP article accessible. No direct hospital confirmation of five injuries. Al Jazeera update corroborates incident but not five injuries.",
+        "corroborating_source_url": "https://www.aljazeera.net/news/2026/12/13/%D8%BA%D8%B2%D8%A9-137"
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first: https://www.ochaopt.org/ lists latest situation report dated Dec 10, posted Dec 11; no later report listed.",
+      "who": "Checked first: https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html inaccessible; WHO global conflict page accessible but no December 2026 text located."
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 2,
+    "prior_heartbeats_screened": 9,
+    "coverage": "English and Arabic queries covering civilian casualties, aid, food/water, fuel, flood/displacement, hospitals, emergency capacity, evacuation, crossings, detention, ceasefire and negotiations; primary and established secondary sources prioritized.",
+    "exclusions": "Al Jazeera's casualty recap, Jarbou, Rafah fatality, child fatality and injuries previously recorded or overlap unresolved. Wattan Dec 13 report is based on Dec 10 joint civil-society statement, not a newly established change in shelter or aid access; older risk figures not promoted. Sawa Rafah interview repeats restrictions and was previously excluded. Hamas anniversary speech reiterates commitment, no actual negotiation change established. Al Jazeera's general infrastructure damage descriptions lack discrete timing/novelty. Older UNRWA interview and historical reports excluded. No confirmation of Hamad outpatient restoration or IMC emergency department closure.",
+    "limitations": "Continuing WHO EMRO accessibility failure. Non-casualty search results sparse. Exact Al-Araby publication time and non-AMP URL not verified; accessible AMP version retained. December 12 and production ledgers not independently rescanned. Start time based on supplied current execution context; completion timestamp is pre-commit research cutoff.",
+    "production": "Supplementary handoff only; no approval, publication, scheduling or task changes."
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T234451-0800",
+  "scheduled_for": "2026-12-12T23:44:51-08:00",
+  "started_at": "2026-12-12T23:49:03-08:00",
+  "completed_at": "2026-12-13T07:50:30.663Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T22:42:13.330-08:00",
+    "end": "2026-12-13T07:50:30.663Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T224451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit cutoff. Palestine-local publication dates December 12–13 searched; WAFA 09:39 local on Dec 13 converts to 23:39 PST Dec 12 assuming Palestine local standard time."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-wafa-177781-jarbou-death-from-wounds",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177781",
+      "title": "Palestinian succumbs to wounds from Israeli shelling in Khan Younis",
+      "publisher": "WAFA",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T09:39:00+02:00",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "location": "Al-Mawasi, Khan Younis, southern Gaza Strip",
+      "affected_population_system": "WAFA cites medical sources reporting a Palestinian died from shelling wounds on Sunday. Sawa identifies him as Mohammed Atta Issa Jarbou and attributes the original injury to a Friday evening strike, December 11; Nasser Medical Complex reportedly announced his death. Earlier Safa article now includes the same name but has an earlier publication date and unknown update time. Civilian status not independently confirmed; no new attack or additive aggregate casualty count inferred.",
+      "exact_supporting_passage": "A Palestinian succumbed to wounds sustained in an Israeli shelling of the al-Mawasi area of Khan Younis",
+      "source_type": "Palestinian news agency report citing medical sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T22:42:13.330-08:00",
+          "2026-12-13T07:50:30.663Z"
+        ],
+        "method": "Targeted English and Arabic searches; directly opened WAFA article; compared all 23 previous same-day watch files.",
+        "novelty": "WAFA report is within window; Sawa publication at 08:29 Palestine time (22:29 PST) predates prior cutoff by approximately 13 minutes, so this is a supplementary recall of a previously unlogged death-from-wounds update, not a claim that the first report appeared during this window.",
+        "corroborating_source_urls": [
+          "https://palsawa.com/en/palestinian-news/2026/12/13/gaza-youth-dies-of-wounds-others-injured-by-israeli-fire-in-khan-younis-and-deir-al-balah",
+          "https://palinfo.com/news/2026/12/13/1126246/",
+          "https://snd.ps/post/172791"
+        ],
+        "original_injury_date": "2026-12-11",
+        "prior_finding_ids": [],
+        "limitations": "Source attribution only; original injury may overlap earlier casualty reporting. Safa article update time unknown. Identity not independently confirmed."
+      }
+    },
+    {
+      "finding_id": "gaza-20261213-wafa-177781-deir-al-balah-al-musaddar-injuries",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177781",
+      "title": "Palestinian succumbs to wounds from Israeli shelling in Khan Younis",
+      "publisher": "WAFA",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T09:39:00+02:00",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "location": "East of Deir al-Balah city and east of al-Musaddar village, central Gaza Strip",
+      "affected_population_system": "WAFA correspondents report two Palestinians injured by Israeli gunfire east of Deir al-Balah and a third east of al-Musaddar. Sawa earlier reports two injuries east of Deir al-Balah; the third injury and its location are specifically reported by WAFA. Identities, severity and civilian status are unverified. No additive aggregate casualty count asserted.",
+      "exact_supporting_passage": "a third was injured east of al-Musaddar village.",
+      "source_type": "Palestinian news agency correspondent report",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T22:42:13.330-08:00",
+          "2026-12-13T07:50:30.663Z"
+        ],
+        "method": "WAFA article opened; Sawa and Arabic local reporting compared with all 23 prior same-day heartbeats.",
+        "novelty": "In-window WAFA report contains previously unlogged central Gaza injury information, including a third injury at al-Musaddar; earlier Sawa report of two injuries predates cutoff. Grouped to avoid double counting.",
+        "corroborating_source_urls": [
+          "https://palsawa.com/en/palestinian-news/2026/12/13/gaza-youth-dies-of-wounds-others-injured-by-israeli-fire-in-khan-younis-and-deir-al-balah",
+          "https://palinfo.com/news/2026/12/13/1126246/"
+        ],
+        "prior_finding_ids": [],
+        "limitations": "Third injury lacks independent corroboration; exact times and civilian status unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first: OCHA OPT homepage and latest report published December 11; no newer report listed. https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+      "who": "Checked first: WHO domain and Health Cluster search; December 3 fuel warning older. Direct EMRO situation reports endpoint inaccessible: https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html"
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 3,
+    "prior_heartbeats_screened": 23,
+    "coverage": "English and Arabic targeted searches covered all requested high-value miss classes. All 23 previous same-day heartbeats (00–22) directly fetched; two related findings recovered from current WAFA report with earlier local corroboration.",
+    "exclusions": "Prior Rafah Hazem Musleh fatality and Al-Mashahara injury reports excluded as overlaps; unspecified military activity without new documented civilian effects excluded. Older OCHA, WHO, UNRWA and Anadolu flood reports and retrospective casualty reporting excluded. No verified new aid, healthcare capacity, crossing, displacement, detention or negotiation change established. Hamad City injury reported by Sawa before cutoff and not newly corroborated in window, not promoted.",
+    "limitations": "Continuing WHO EMRO access failure; non-casualty search relevance limited, individual query success not independently measurable. Earlier publication dates of corroborating sources explicitly distinguished from new discovery. Historical and production ledgers not independently rescanned. Exact incident times and civilian status unknown.",
+    "production": "Supplementary handoff only; no approvals, publishing, schedule or task changes."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T064451-0800",
+  "scheduled_for": "2026-12-13T06:44:51-08:00",
+  "started_at": "2026-12-13T06:41:26-08:00",
+  "completed_at": "2026-12-13T14:42:46.073Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T13:45:19.240Z",
+    "end": "2026-12-13T14:42:46.073Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T054451-0800.json",
+    "basis": "Prior persisted research cutoff through pre-commit cutoff; Jerusalem displayed publication times interpreted as UTC+02:00."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-wafa-177793-deir-al-balah-strikes-followup",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177793",
+      "title": "Three Palestinians killed in Israeli drone strikes south of Deir al-Balah",
+      "publisher": "WAFA",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T16:09:00+02:00",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "location": "South of Deir al-Balah, central Gaza; Al-Aqsa Martyrs Hospital",
+      "affected_population_system": "Hospital reported receiving three bodies and several injured people after strikes. Previously withheld breaking report now has substantive hospital-attributed coverage. WAFA homepage separately displays an updated headline of four fatalities, but linked article body confirms three; fourth not verified. Civilian status, identities, exact injury count and overlap with other totals unknown. Do not add to aggregate counts.",
+      "exact_supporting_passage": "Al-Aqsa Martyrs Hospital reported receiving three bodies and several injured people following the strikes.",
+      "source_type": "Official Palestinian news agency citing hospital",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T13:45:19.240Z",
+          "2026-12-13T14:42:46.073Z"
+        ],
+        "method": "Targeted searches and direct WAFA homepage/article inspection; comparison to previous heartbeat's explicitly withheld candidate.",
+        "novelty": "New substantive WAFA article at 06:09 PST, within window. Earlier Arabic indexed WAFA article displayed 05:39 PST.",
+        "corroborating_source_urls": [
+          "https://www.wafa.ps/",
+          "https://palsawa.com/"
+        ],
+        "limitations": "WAFA homepage says four but article says three; Sawa banner says three and its linked article is stale. No independent hospital statement accessed; evening wording conflicts with displayed afternoon publication time. Additional casualty count not inferred."
+      }
+    },
+    {
+      "finding_id": "gaza-20261213-safa-426424-hamad-rehab-capacity-followup",
+      "canonical_source_url": "https://safa.ps/post/426424/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%AD%D9%85%D8%AF-%D8%A8%D8%BA%D8%B2%D8%A9-43-%D8%A3%D9%84%D9%81-%D9%85%D8%B5%D8%A7%D8%A8-%D9%8A%D8%AD%D8%AA%D8%A7%D8%AC%D9%88%D9%86-%D8%A5%D9%84%D9%89-%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%B7%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D9%85%D8%AF",
+      "title": "مستشفى حمد بغزة: 43 ألف مصاب يحتاجون إلى تأهيل طويل الأمد",
+      "publisher": "Safa",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T15:01:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Sheikh Hamad Hospital for Rehabilitation and Prosthetic Limbs, Gaza Strip",
+      "affected_population_system": "Hospital statement reports CT capacity at 30% due to missing spare parts, approximately 30% of specialized laboratory tests unavailable, around 1,000 patients who completed rehabilitation awaiting prostheses, and 31 early hearing screening devices out of service. Hospital reports having resumed work but does not establish that all outpatient services actually resumed today. These are newly recovered capacity metrics, not necessarily new deterioration.",
+      "exact_supporting_passage": "وتراجع قدرة جهاز التصوير المقطعي (CT) إلى 30% نتيجة نقص قطع الغيار",
+      "source_type": "Local news agency reporting attributed hospital statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T13:45:19.240Z",
+          "2026-12-13T14:42:46.073Z"
+        ],
+        "method": "Targeted Arabic hospital search; full Safa article inspected and compared against six preceding same-day heartbeats.",
+        "novelty": "Publication at 05:01 PST precedes cutoff by 44 minutes; new concrete operational metrics absent from prior directly screened records, retained as bounded recall rather than claiming an in-window event.",
+        "corroborating_source_urls": [],
+        "limitations": "Single attributed source; statement includes cumulative figures and no precise metric measurement date. Full outpatient reopening remains unverified."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first, homepage and targeted domain search; latest report dated December 10, published December 11: https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+      "who": "Checked first by direct EMRO situation reports endpoint and WHO search; EMRO endpoint inaccessible; global emergency page accessible, no new dated report identified. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 2,
+    "prior_heartbeats_screened": 6,
+    "coverage": "Six fast and six slow supplementary searches across casualties, health, fuel, crossings, water, displacement, food and aid, detention and negotiations; direct WAFA, Sawa and Safa checks. Six preceding December 13 heartbeats directly parsed.",
+    "exclusions": "Repeated Jarbou, child fatality, Jabalia injuries, water repair, Rafah evacuation, flooding pump appeal and rolling casualty totals excluded. Qarara tent injury breaking banner lacks attributed linked article; withheld. Hamad City injury counts conflict and overlap unresolved. West Bank detainee Hasasneh excluded on geographic scope. Older humanitarian material and unsupported negotiation commentary excluded.",
+    "limitations": "Continuing WHO EMRO access failure; poor non-casualty search relevance; WAFA Arabic article accessible only via indexed excerpt. WAFA four-fatality headline conflicts with linked three-fatality article. Safa hospital metrics earlier than cutoff, newly recovered; actual full outpatient restoration unverified. December 12 and production ledgers not independently rescanned.",
+    "production": "Supplementary handoff only; no approval, publishing, schedule or task changes."
+  }
+}

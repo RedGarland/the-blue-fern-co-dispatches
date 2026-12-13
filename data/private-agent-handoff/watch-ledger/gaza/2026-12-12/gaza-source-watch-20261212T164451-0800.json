@@ -1,0 +1,33 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T164451-0800",
+  "scheduled_for": "2026-12-12T16:44:51-08:00",
+  "started_at": "2026-12-12T16:55:05-08:00",
+  "completed_at": "2026-12-13T00:56:44.803Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T15:45:34-08:00",
+    "end": "2026-12-13T00:56:44.803Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T154451-0800.json",
+    "basis": "Previous persisted cutoff to current research cutoff; newly recovered older material assessed for substantive novelty."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first: https://www.ochaopt.org/ and https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026 ; latest report published December 11, previously captured.",
+      "who": "Checked first: https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible, no new December 12 update established; https://www.emro.who.int/opt/index.html inaccessible; https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue older release, already covered."
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 3,
+    "prior_heartbeats_screened": 40,
+    "coverage": "12 English/Arabic searches across casualties, military impacts, shelter/displacement, food/water, aid, health/evacuations/fuel/ambulances, infrastructure, crossings and ceasefire/detention/hostages; direct WAFA and Safa indexes and updated Safa post also reviewed. All 16 earlier December 12 and 24 December 11 heartbeats directly retrieved and screened. No new qualifying development established.",
+    "exclusions": "WAFA and Safa casualty reports, Al-Shifa recovery, Abu Musa family, Jabalia and Rafah reports already recorded. Al Ittihad December 13 local edition presents recycled/conflicting aggregate casualty reports without demonstrably new incident. Anadolu December 11 UNRWA Sean Jones interview (https://www.aa.com.tr/ar/دولي/الأونروا-قيود-إسرائيل-تعرقل-مواجهة-فيضانات-غزة/4156172) repeats flood exposure, interrupted evacuations, school closures and supply restrictions already captured in December 11 05:44 heartbeat. No verified new crossing, aid, detention or negotiations change. Older and unrelated search results excluded.",
+    "limitations": "Continuing WHO EMRO accessibility failure. Search relevance particularly weak outside casualty reports; individual query response success not independently measurable, although all three batches returned results. Article revision times not established. Earlier historical and primary production ledgers not independently rescanned. No newly established material degradation beyond ongoing limitations; no inference of absence of incidents.",
+    "production": "Supplementary handoff only; no approvals, publication, schedule changes or disabling."
+  }
+}

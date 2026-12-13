@@ -1,0 +1,87 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T104451-0800",
+  "scheduled_for": "2026-12-13T10:44:51-08:00",
+  "started_at": "2026-12-13T10:42:31-08:00",
+  "completed_at": "2026-12-13T18:43:38.645Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T09:50:19-08:00",
+    "end": "2026-12-13T18:43:38.645Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T094451-0800.json",
+    "basis": "Previous persisted cutoff through pre-commit research cutoff. Same-day newly recovered reporting is distinguished from verified in-window publication or event."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "classification": "new",
+      "finding_id": "gaza-20261213-egypt-sis-erc-convoy-332",
+      "canonical_source_url": "https://sis.gov.eg/en/media-center/news/erc-sends-332nd-zad-al-ezza-convoy-carrying-over-2-222-tonnes-of-humanitarian-aid/",
+      "title": "ERC sends 332nd “Zad Al-Ezza” convoy carrying over 2,222 tonnes of humanitarian aid",
+      "publisher": "Egypt State Information Service",
+      "event_date": "2026-12-13",
+      "location": "Egypt–Gaza aid corridor; Gaza Strip intended destination",
+      "affected_population_system": "Egyptian Red Crescent reportedly dispatched convoy 332 carrying over 2,222 tonnes of food, medical and relief supplies and fuel intended for bakeries, hospitals and other facilities; includes more than 1,305 tents, over 11,000 blankets and 82,080 winter clothing items. Dispatch does not establish crossing clearance, arrival, unloading or beneficiary receipt.",
+      "exact_supporting_passage": "The convoy carried more than 2,222 tonnes of diverse aid, including food parcels, flour, relief and medical supplies, as well as fuel needed to operate bakeries, hospitals and vital facilities across the Strip.",
+      "source_type": "Official Egyptian government information service, reporting Egyptian Red Crescent; indexed text only",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T09:50:19-08:00",
+          "2026-12-13T18:43:38.645Z"
+        ],
+        "method": "Targeted English and Arabic aid/crossing searches; official SIS indexed text and Ahram indexed reporting citing ERC; compared ten earlier same-day heartbeats.",
+        "novelty": "No convoy 332 or matching 2,222-tonne shipment in earlier same-day findings. Sunday morning dispatch predates hourly observation; publication hour unknown. Newly recovered same-day report, not verified in-window event.",
+        "corroborating_source_url": "https://english.ahram.org.eg/NewsContent/58/1262/585776/War-on-Gaza/War-on-Gaza/Egypt-sends-over-%2C-tonnes-of-aid-to-Gaza-as-free-b.aspx",
+        "limitations": "Both full-page opens failed; indexed text agrees but derives from same ERC announcement. Actual entry into Gaza, cargo distribution and independent confirmation unavailable."
+      }
+    },
+    {
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "classification": "new",
+      "finding_id": "gaza-20261213-ahram-egyptian-relief-free-bus-flood-response",
+      "canonical_source_url": "https://english.ahram.org.eg/NewsContent/58/1262/585776/War-on-Gaza/War-on-Gaza/Egypt-sends-over-%2C-tonnes-of-aid-to-Gaza-as-free-b.aspx",
+      "title": "Egypt sends over 2,222 tonnes of aid to Gaza as free bus service continues amid flooding",
+      "publisher": "Ahram Online",
+      "event_date": "2026-12-12",
+      "location": "Gaza Strip, including Gaza City, central Gaza, Khan Younis and Rafah",
+      "affected_population_system": "Egyptian Relief Committee reportedly maintained free bus service during Saturday rainfall, covering 12 bidirectional routes including a hospital connection to Nasser Hospital. Vehicles reportedly on standby to move displaced families from dangerous areas to shelters; committee reportedly relocated families near unstable buildings, with no verified number or timing for relocations. Service launched Tuesday per report; not a newly launched service on Sunday.",
+      "exact_supporting_passage": "The service covers 12 routes operating in both directions",
+      "source_type": "Established Egyptian news outlet citing Extra News and Al-Quds; indexed text only",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T09:50:19-08:00",
+          "2026-12-13T18:43:38.645Z"
+        ],
+        "method": "Retrieved during bounded convoy follow-up search; compared ten same-day heartbeat findings.",
+        "novelty": "Newly recovered December 13 report of Saturday transport continuity and emergency displacement assistance; earlier event outside hourly window, not represented as newly initiated service. No matching bus-service finding in prior same-day heartbeats.",
+        "limitations": "Full page unavailable; underlying sources not independently retrieved. Exact publication time, passenger counts, route functioning on Sunday, and relocation timing/count unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first: https://www.ochaopt.org/ accessible, latest situation report dated Dec 10 posted Dec 11; no newer listed.",
+      "who": "Checked first: https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html inaccessible. WHO global conflict page initially accessible, follow-up find failed; no newer verified update obtained."
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 2,
+    "prior_heartbeats_screened": 10,
+    "coverage": "English and Arabic targeted queries for aid, water/food, shelter/displacement/flooding, hospitals/ambulances/medical evacuation, fuel/crossings, casualties, detention/hostages, ceasefire and negotiations.",
+    "exclusions": "Petra/QNA casualty reporting repeats previously logged central Gaza incidents, Qarara and Hamad injuries; no separate casualty count. Ministry reporting interval remains conflicting (24 versus 48 hours); no resolution. Older WHO Health Cluster/UN/UNICEF reports not promoted. Hamad planned outpatient reopening repeats Dec 12 announcement, no verification of actual restoration. IMC emergency department closure unconfirmed. AI-generated crossings report and recycled diplomatic reporting excluded; statements calling for aid access do not demonstrate changed access.",
+    "limitations": "WHO EMRO failure persists; official Egyptian and Ahram indexed text accessible but all direct full-page opens failed; exact publication hours and independent confirmation unavailable. Historical Dec 12 and primary production ledgers not independently rescanned; bus service is an earlier-event recall. Scheduled slot inferred from prior hourly run IDs and supplied schedule; execution began before nominal slot. Completion timestamp is pre-commit cutoff.",
+    "production": "Supplementary handoff only; no approval, publication, scheduling or task changes."
+  }
+}

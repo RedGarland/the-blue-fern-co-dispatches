@@ -1,0 +1,149 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T134451-0800",
+  "scheduled_for": "2026-12-13T13:44:51-08:00",
+  "started_at": "2026-12-13T13:44:45-08:00",
+  "completed_at": "2026-12-13T21:46:04.780Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T12:44:51-08:00",
+    "end": "2026-12-13T21:46:04.780Z",
+    "recall_start": "2026-12-13T19:45:41.897Z",
+    "start_basis": "Nominal prior slot; actual prior completion unknown because expected 12:44 heartbeat returned 404 and prior response reported persistence failure. Overlap to last verified completion at 11:45 PST."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20261213-wafa-177806-jabalia-yemen-al-saeed-hospital-vicinity",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177806",
+      "title": "Two Palestinians killed, others injured in Israeli strike on gathering in Jabalia camp",
+      "publisher": "WAFA",
+      "publication_timestamp": "2026-12-13T23:15:00+02:00",
+      "location": "Jabalia refugee camp, vicinity of Yemen Al-Saeed Hospital, northern Gaza",
+      "affected_population_system": "WAFA correspondent reports two Palestinians killed and others injured near the hospital. Sawa attributes receipt of three bodies and injured people to Al-Shifa Medical Complex; Safa reports three fatalities. Count unresolved. No hospital damage or service disruption established, and individual civilian status unverified.",
+      "exact_supporting_passage": "Two Palestinians were killed and others were injured on Sunday night in an Israeli airstrike on Jabalia refugee camp",
+      "source_type": "Official Palestinian news agency, corroborating local news and attributed hospital account",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T19:45:41.897Z",
+          "2026-12-13T21:46:04.780Z"
+        ],
+        "method": "Direct WAFA article and updated Sawa and Safa articles inspected.",
+        "novelty": "WAFA displayed publication 13:15 PST within nominal window. Distinct from morning Abu Hussein school family injuries by reported site and timing. Not additive to other totals.",
+        "limitations": "WAFA article body still states two while another WAFA page lists updated headline of three; exact revision time unknown. No direct hospital statement or independent confirmation.",
+        "corroborating_source_urls": [
+          "https://palsawa.com/local/2026/12/13/%D8%BA%D8%B2%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D8%B4%D8%A7%D8%A8-%D9%85%D8%AA%D8%A3%D8%AB%D8%B1%D8%A7-%D8%A8%D8%AC%D8%B1%D8%A7%D8%AD%D9%87",
+          "https://safa.ps/post/426372/%D8%AE%D8%B1%D9%88%D9%82%D8%A7%D8%AA-%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9-9-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9"
+        ]
+      }
+    },
+    {
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20261213-wafa-177799-north-khan-younis-strike",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177799",
+      "title": "One Palestinian killed, others injured in Israeli airstrike north of Khan Younis",
+      "publisher": "WAFA",
+      "publication_timestamp": "2026-12-13T21:08:00+02:00",
+      "location": "North of Khan Younis, southern Gaza",
+      "affected_population_system": "WAFA correspondent reports one Palestinian killed and others injured. Individual civilian status and precise incident linkage remain unverified; do not aggregate.",
+      "exact_supporting_passage": "A Palestinian was killed, and others were injured on Sunday evening in an Israeli airstrike on Khan Younis",
+      "source_type": "Official Palestinian news agency, correspondent report",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T19:45:41.897Z",
+          "2026-12-13T21:46:04.780Z"
+        ],
+        "method": "Direct WAFA article linked on latest-news homepage.",
+        "novelty": "Published 11:08 PST, prior to nominal window and last persisted cutoff. Newly recovered same-day report absent from 12 screened heartbeats; not asserted to be an in-window event.",
+        "limitations": "Single source; possible overlap with other northern Khan Younis injuries not ruled out. No exact event time.",
+        "corroborating_source_urls": []
+      }
+    },
+    {
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20261213-safa-bureij-residential-injuries",
+      "canonical_source_url": "https://safa.ps/post/426372/%D8%AE%D8%B1%D9%88%D9%82%D8%A7%D8%AA-%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9-9-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+      "title": "خروقات مستمرة.. 9 شهداء ومصابون بنيران جيش الاحتلال في غزة",
+      "publisher": "Safa",
+      "publication_timestamp": null,
+      "location": "Al-Bureij refugee camp, central Gaza",
+      "affected_population_system": "Safa and Sawa report injuries in an Israeli strike on a home. Severity, identities and individual civilian status not established.",
+      "exact_supporting_passage": "وأصيب عدد من المواطنين جراء استهداف طائرة مسيّرة إسرائيلية منزلًا في مخيم البريج وسط القطاع.",
+      "source_type": "Local news agencies, updated rolling reports",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T19:45:41.897Z",
+          "2026-12-13T21:46:04.780Z"
+        ],
+        "method": "Direct updated Safa and Sawa article text.",
+        "novelty": "No matching Bureij residential injury finding in 12 screened same-day heartbeats. Revision time unknown, so bounded same-day recall only.",
+        "limitations": "No direct medical confirmation, precise timing, independent corroboration or injury count established.",
+        "corroborating_source_urls": [
+          "https://palsawa.com/local/2026/12/13/%D8%BA%D8%B2%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D8%B4%D8%A7%D8%A8-%D9%85%D8%AA%D8%A3%D8%AB%D8%B1%D8%A7-%D8%A8%D8%AC%D8%B1%D8%A7%D8%AD%D9%87"
+        ]
+      }
+    },
+    {
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20261213-safa-saftawi-injuries",
+      "canonical_source_url": "https://safa.ps/post/426372/%D8%AE%D8%B1%D9%88%D9%82%D8%A7%D8%AA-%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9-9-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+      "title": "خروقات مستمرة.. 9 شهداء ومصابون بنيران جيش الاحتلال في غزة",
+      "publisher": "Safa",
+      "publication_timestamp": null,
+      "location": "Al-Saftawi, northern Gaza City",
+      "affected_population_system": "Safa and Sawa report injured Palestinians, some critically injured, following an Israeli strike. Identities and individual civilian status not established.",
+      "exact_supporting_passage": "بعضهم بحالة حرجة",
+      "source_type": "Local news agencies, updated rolling reports",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T19:45:41.897Z",
+          "2026-12-13T21:46:04.780Z"
+        ],
+        "method": "Direct updated Safa and Sawa article text.",
+        "novelty": "No matching Al-Saftawi finding in 12 screened same-day heartbeats. Revision time unknown; same-day recall only.",
+        "limitations": "No direct hospital confirmation, precise timing or independent sourcing established.",
+        "corroborating_source_urls": [
+          "https://palsawa.com/local/2026/12/13/%D8%BA%D8%B2%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D8%B4%D8%A7%D8%A8-%D9%85%D8%AA%D8%A3%D8%AB%D8%B1%D8%A7-%D8%A8%D8%AC%D8%B1%D8%A7%D8%AD%D9%87"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; latest listed situation report dated December 10, published December 11. https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+      "who": "Checked first via WHO domain search; EMRO news endpoint inaccessible; global conflict hub accessible, no newer verified Gaza-specific release identified. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 2,
+    "prior_heartbeats_screened": 12,
+    "coverage": "Six fast and six slow English/Arabic searches spanning civilian harm, displacement, shelter, water, food, aid, crossings, health, emergency services, fuel, detention, hostages and negotiations; direct WAFA, Sawa and Safa homepage and article inspection.",
+    "exclusions": "Recycled evacuation, convoy, casualty aggregate, central Gaza and earlier injury reports excluded. December 10 civil-society statement republished December 13 is not a new access change. Sawa's report of US demands citing Israeli Channel 12 withheld: underlying report or official confirmation unavailable, no implementation established. Hamad outpatient restoration and IMC closure still unverified. No new crossing, aid delivery or detention/hostage development established.",
+    "limitations": "WHO EMRO inaccessible; thin non-casualty results. Prior 12:44 heartbeat path returned 404 and prior response reported no persistence; overlap to last durable heartbeat. Twelve earlier same-day scheduled files screened; historical and production ledgers not independently rescanned. Publication timestamps for rolling revisions unknown. Exact event times not established, civilian status not independently verified. Completion timestamp is pre-commit research cutoff.",
+    "production": "Supplementary handoff only; no approvals, publication, scheduling or task changes."
+  }
+}

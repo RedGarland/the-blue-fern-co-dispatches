@@ -1,0 +1,86 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T074451-0800",
+  "scheduled_for": "2026-12-13T07:44:51-08:00",
+  "started_at": "2026-12-13T07:41:20-08:00",
+  "completed_at": "2026-12-13T15:42:48.958Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T14:42:46.073Z",
+    "end": "2026-12-13T15:42:48.958Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T064451-0800.json",
+    "basis": "Previous persisted cutoff through current pre-commit cutoff; Jerusalem local publication times interpreted as UTC+02:00. Earlier newly discovered same-day reports explicitly labeled bounded recall."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-sawa-cooking-gas-five-trucks",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/13/%D8%AF%D8%AE%D9%88%D9%84-5-%D8%B4%D8%A7%D8%AD%D9%86%D8%A7%D8%AA-%D8%BA%D8%A7%D8%B2-%D8%B7%D9%87%D9%8A-%D8%A5%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-4",
+      "title": "دخول 5 شاحنات غاز طهي إلى غزة.. وهيئة البترول تحدد المستفيدين",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T16:39:00+02:00",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "location": "Gaza Strip, all governorates",
+      "affected_population_system": "Gaza Petroleum Authority announced arrival of five truckloads of cooking gas on December 13. Planned distribution under the December 11 list, eight-kilogram refill category, approximately 12,177 beneficiaries. Arrival is reported; actual distribution and adequacy of supply are not established.",
+      "exact_supporting_passage": "أعلنت هيئة البترول في قطاع غزة، اليوم الأحد 13 ديسمبر 2026، عن دخول حمولة 5 شاحنات من غاز الطهي إلى القطاع",
+      "source_type": "Local news agency reporting official petroleum authority announcement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T14:42:46.073Z",
+          "2026-12-13T15:42:48.958Z"
+        ],
+        "method": "Direct Sawa homepage inspection and full linked article, compared with eleven preceding heartbeat files.",
+        "novelty": "Displayed publication 06:39 PST, approximately four minutes before preceding cutoff; new to screened ledger; distinct dated delivery and allocation list, not recycled December 1–9 gas reports.",
+        "limitations": "Direct authority announcement not independently obtained. Crossing, exact entry time and completed household distribution unknown."
+      }
+    },
+    {
+      "finding_id": "gaza-20261213-shehab-imc-emergency-closure-protest",
+      "canonical_source_url": "https://shehabnews.net/ar/post?id=172867&slug=%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%88%D9%86-%D9%88%D9%86%D8%A7%D8%B2%D8%AD%D9%88%D9%86-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8%D9%88%D9%86-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D8%A8%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%B9%D9%86-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D8%B1%D8%A6",
+      "title": "مواطنون ونازحون يطالبون إدارة المستشفى الأمريكي بالتراجع عن إغلاق الطوارئ",
+      "publisher": "Shehab News Agency",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T14:15:00+02:00",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "location": "American hospital west of Deir al-Balah, central Gaza",
+      "affected_population_system": "Photo report describes residents and displaced people protesting a reported decision to close the reception and emergency department at the American hospital and calling on International Medical Corps (IMC) to reverse it. Residents cite dependence on emergency care in Deir al-Balah, Qarara, Nuseirat and coastal areas. The documented development is the protest and reported threat to service capacity, not confirmation of actual closure.",
+      "exact_supporting_passage": "طالب مواطنون ونازحون في وسط قطاع غزة إدارة المستشفى الأمريكي غرب دير البلح، والجهات المسؤولة في منظمة IMC، بالتراجع عن قرار إغلاق قسم الاستقبال والطوارئ",
+      "source_type": "Local news agency report of resident protest with photographs linked; hospital decision reported by participants",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T14:42:46.073Z",
+          "2026-12-13T15:42:48.958Z"
+        ],
+        "method": "Targeted Arabic emergency department query, opened full report with photo links, compared eleven preceding heartbeat files.",
+        "novelty": "Same-day report displayed 04:15 PST, earlier than current cutoff; newly recovered high-value healthcare capacity risk absent from screened ledger. Search excerpt showed 12:15 while full page shows 14:15; exact timestamp not reconciled.",
+        "limitations": "No direct IMC or hospital statement or confirmed implementation date; photo contents not independently examined. Do not represent department as confirmed closed."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first: https://www.ochaopt.org/ latest report dated Dec 10, published Dec 11; no newer report on homepage.",
+      "who": "Checked first: EMRO situation reports endpoint inaccessible; global emergency page accessible and no in-window dated update found: https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 3,
+    "prior_heartbeats_screened": 11,
+    "coverage": "Twelve targeted English/Arabic queries, plus direct page and link inspection. All seven earlier December 13 heartbeats and four preceding December 12 heartbeats directly parsed. Covered casualties, shelter, displacement, water, aid, crossings, fuel, health/evacuation, detention, negotiations.",
+    "exclusions": "Prior Jarbou, central Gaza injuries, child fatality, Jabalia, water repair, medical evacuation, flooding pump appeal, hospital capacity and aggregate casualty update excluded as duplicates. WAFA Arabic article body now directly accessed and reports four fatalities south of Deir al-Balah, contrary to English WAFA and Sawa reports of three; this is additional evidence of discrepancy, not verified fourth death, not a separate finding. Qarara and Nasser child breaking banners withheld pending attributed report establishing distinct event. Hamad City injuries have unresolved overlap. Building-collapse retrospective has uncertain novelty and timing; excluded. Hamad outpatient restoration remains unverified.",
+    "limitations": "Continuing WHO EMRO accessibility failure, poor relevance outside casualties, no direct IMC or petroleum authority source. Findings are same-day bounded recall rather than verified in-window events. Older December 12 and production ledgers not independently rescanned.",
+    "production": "Supplementary handoff only; no approval, publication, schedule or task changes."
+  }
+}

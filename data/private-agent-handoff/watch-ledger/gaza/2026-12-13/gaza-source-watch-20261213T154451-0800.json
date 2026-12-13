@@ -1,0 +1,61 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T154451-0800",
+  "scheduled_for": "2026-12-13T15:44:51-08:00",
+  "started_at": "2026-12-13T15:44:57-08:00",
+  "completed_at": "2026-12-13T15:45:55-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T22:49:58.858Z",
+    "end": "2026-12-13T15:45:55-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T144451-0800.json",
+    "basis": "Previous persisted cutoff through current pre-commit cutoff; earlier same-day reports newly recovered are marked bounded recall, not new in-window events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-sawa-channel12-us-ceasefire-implementation-demands",
+      "canonical_source_url": "https://palsawa.com/israeli-news/2026/12/13/%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D9%95%D8%B3%D8%B1%D8%A7%D9%8A%D9%94%D9%8A%D9%84%D9%8A%D8%A9",
+      "title": "واشنطن تضغط على إسرائيل: 3 مطالب عاجلة لتطبيق «خطة النقاط العشرين» في غزة",
+      "publisher": "Sawa (attributing Israeli Channel 12)",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T22:26:00+02:00",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "location": "Gaza Strip (policy scope); meeting location not specified",
+      "affected_population_system": "Reported diplomatic meeting between Israeli foreign minister Yair Lapid and US official Josh Halpern concerning implementation of Gaza's 20-point plan. Sawa attributes to Channel 12 three demands: permit Palestinian police training in Egypt, facilitate an international force, and advance reconstruction alongside gradual withdrawal. This is an attributed negotiation development, not evidence that implementation or ceasefire terms have changed.",
+      "exact_supporting_passage": "وأفادت القناة بأن وزير الخارجية الإسرائيلي، يائير لبيد، التقى في يومه الأول لتولي منصبه بالمسؤول الأميركي الرفيع في «مجلس السلام» والمحامي السابق لترامب، جوش هالبرن",
+      "source_type": "Established local news report citing Israeli television reporting; indirect attribution",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T22:49:58.858Z",
+          "2026-12-13T15:45:55-08:00"
+        ],
+        "method": "Direct Sawa homepage navigation to full article; compared against findings in all 14 persisted same-day heartbeats.",
+        "novelty": "Newly recovered same-day reporting; displayed publication predates current observation window. Specific demands and reported meeting not present as findings in prior same-day heartbeats.",
+        "corroborating_source_urls": [],
+        "limitations": "Channel 12 original and official US/Israeli readouts not independently retrieved. No actual withdrawal, deployment, police training, or reconstruction change verified. Publication timezone inferred as Palestine UTC+02:00."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; latest report dated December 10 and published December 11 remains unchanged. https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+      "who": "Checked first; EMRO emergency situation report page inaccessible; WHO global conflict hub accessible but no December 2026 update listed. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 1,
+    "prior_heartbeats_screened": 14,
+    "coverage": "12 targeted English and Arabic searches for civilian harm, displacement, shelter/flooding, aid, water, food, crossings, healthcare, fuel, ambulance, evacuation, detention and negotiations, including Palestine-local December 14. Batch returned only a stale December 3 OCHA report. Direct source-page checks of WAFA, Safa and Sawa and linked articles recovered useful material.",
+    "exclusions": "Previously recorded casualty incidents, earlier medical evacuations, cooking gas, hospital closure protest, water repairs and aid convoy excluded as duplicates. WAFA Ofer assault and Safa scabies report did not establish Gaza detainee nexus. Earlier December 11 casualty article excluded. Reported prospective Trump meeting not explicitly tied to Gaza negotiation agenda in retrieved article; diplomatic condemnations alone excluded. No additional verified humanitarian service changes.",
+    "limitations": "WHO EMRO remains inaccessible; targeted search batch returned severely sparse results, with useful coverage recovered via direct navigation. WAFA direct Jabalia article retrieval failed; homepage retained previous revision. Historical and production ledgers not independently rescanned. Prior 12:44 heartbeat remains absent; no backdated heartbeat created. Completion timestamp is pre-commit cutoff.",
+    "production": "Supplementary handoff only; no approvals, publication, schedule or task changes."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T224451-0800",
+  "scheduled_for": "2026-12-12T22:44:51-08:00",
+  "started_at": "2026-12-12T22:41:20-08:00",
+  "completed_at": "2026-12-13T06:42:13.330Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T21:42:34.854-08:00",
+    "end": "2026-12-13T06:42:13.330Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T214451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit cutoff; both Palestine-local dates queried. Invocation started before nominal scheduled time."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "First search: OCHA OPT situation report listing and report dated December 10, published December 11; no newer report surfaced. https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+      "who": "First search: WHO domain, including Health Cluster December 3 fuel report and global emergency dashboard; no current Gaza-specific update found. Direct EMRO news endpoint https://www.emro.who.int/opt/news/index.html inaccessible."
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 3,
+    "prior_heartbeats_screened": 4,
+    "prior_same_day_paths_listed": 22,
+    "coverage": "English and Arabic searches for casualties and military civilian impact, aid/crossings, health/fuel/ambulance/evacuation, displacement/water/shelter, detention/hostages and ceasefire negotiations; UNRWA and official humanitarian sources targeted. Four prior heartbeats directly read (12:44,19:44,20:44,21:44); previous heartbeat records screening 21 earlier files. No verified new in-window qualifying finding.",
+    "exclusions": "WAFA 177761, 177771, 177773, 177754, 177766 are earlier December 12 reports, not new in this window. OCHA situation report no. 46 is from the prior year, despite matching day/month. OCHA December 11 report, earlier WHO fuel report and older UNRWA reporting excluded; global WHO dashboard not a new Gaza-specific development. Arabic results mostly historical; no new sourced negotiation, detention, or humanitarian access change established.",
+    "limitations": "Persistent WHO EMRO access failure. Search relevance poor, especially for non-casualty classes; per-query success cannot be measured independently, though all three batches returned results. Earlier same-day entries not all independently rescanned; relied on prior verified coverage for those entries. Historical and production ledgers not rescanned. No additional material degradation beyond previous baseline established.",
+    "production": "Supplementary ledger only; no approval, publication, schedule change or disabling."
+  }
+}

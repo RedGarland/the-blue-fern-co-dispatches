@@ -1,0 +1,86 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T014451-0800",
+  "scheduled_for": "2026-12-13T01:44:51-08:00",
+  "started_at": "2026-12-13T01:49:28-08:00",
+  "completed_at": "2026-12-13T09:50:30.250Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T08:50:37Z",
+    "end": "2026-12-13T09:50:30.250Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T004451-0800.json",
+    "basis": "Previous persisted cutoff to current pre-commit cutoff; Palestine local publication times interpreted as UTC+02:00."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-sawa-winter-emergency-pumps-appeal",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/13/%D9%84%D8%AC%D9%86%D8%A9-%D8%B7%D9%88%D8%A7%D8%B1%D8%A6-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%AF%D8%AE%D9%88%D9%84",
+      "title": "لجنة طوارئ الشتاء في غزة تعلن دخول القطاع مرحلة \"الخطر القصوى\"",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T11:14:00+02:00",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "location": "Gaza Strip; displacement camps and shelters",
+      "affected_population_system": "Gaza Winter Emergency Committee declared an extreme-risk phase, reported persistent flooding despite three days of receding rainfall, and said municipal response capacity is exceeded. Requested at least 80 mobile water pumps and fuel, oil and generators. Displaced residents exposed to sewage-contaminated floodwater. No delivery or independent damage assessment confirmed.",
+      "exact_supporting_passage": "ووجهت اللجنة نداءً عاجلاً إلى مجلس السلام والأمم المتحدة للتدخل الفوري وإدخال ما لا يقل عن 80 مضخة شفط مياه متحركة",
+      "source_type": "Local news reporting attributed emergency committee press statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T08:50:37Z",
+          "2026-12-13T09:50:30.250Z"
+        ],
+        "method": "Direct Sawa homepage inspection after 12 targeted English/Arabic searches; opened dated full articles; compared with prior heartbeat and earlier run summaries.",
+        "limitations": "Attributed statements not independently corroborated; no production ledger scan.",
+        "novelty": "New dated emergency declaration and specific pump request, not a repeat of general flooding coverage; 01:14 PST publication."
+      }
+    },
+    {
+      "finding_id": "gaza-20261213-sawa-moh-daily-statistical-update",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/13/%D8%BA%D8%B2%D8%A9-10-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%AE%D9%84%D8%A7%D9%84-48-%D8%B3%D8%A7%D8%B9%D8%A9-%D8%A8%D9%8A%D9%86%D9%87%D9%85",
+      "title": "غزة: 10 شهداء خلال 48 ساعة بينهم ثلاثة متأثرين بجراحهم",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T11:04:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Gaza health ministry daily statistical report as relayed by Sawa: 10 fatalities and 29 injured received by hospitals in preceding 48 hours, including three deaths from earlier injuries; cumulative reported deaths 74,893 and injuries 176,555. Rolling period may overlap prior incident reports; do not add counts to earlier reports. Civilian status not verified.",
+      "exact_supporting_passage": "أعلنت وزارة الصحة في قطاع غزة، اليوم الأحد، وصول 10 شهداء و29 مصاباً إلى المستشفيات خلال الساعات الـ48 الماضية",
+      "source_type": "Local news reporting official health ministry statistical update",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T08:50:37Z",
+          "2026-12-13T09:50:30.250Z"
+        ],
+        "method": "Direct Sawa homepage inspection after 12 targeted English/Arabic searches; opened dated full articles; compared with prior heartbeat and earlier run summaries.",
+        "limitations": "Attributed statements not independently corroborated; no production ledger scan.",
+        "novelty": "New dated statistical release at 01:04 PST, not distinct newly counted incidents; previous WAFA December 12 aggregate 74,883 deaths and 176,526 injuries. Period and cumulative changes not reconciled independently."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Homepage opened first; latest listed report published December 11; https://www.ochaopt.org/",
+      "who": "WHO global emergency hub opened first; no December 2026 update located; EMRO news and situation reports endpoints inaccessible. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 3,
+    "prior_heartbeats_screened": 1,
+    "coverage": "Four English fast searches, four Arabic targeted searches, four further English/Arabic searches; direct Sawa homepage and article links inspected; WAFA related prisoner items checked for Gaza connection.",
+    "exclusions": "WAFA 177781 and Arabic equivalent repeat prior Jarbou and central Gaza incidents; Saudi report repeats prior incidents with uncertain timing. AI-generated crossings summary and unofficial social posts excluded. Hamad hospital planned outpatient reopening previously logged; no confirmation of actual restoration. WAFA detainee cases refer to West Bank residents; excluded. Palestinian government interview reiterates humanitarian priorities without demonstrated access change. Older OCHA, UNICEF, WFP, MSF and Reuters reports excluded. No confirmed new crossing, food supply, medical evacuation or ceasefire change.",
+    "limitations": "Continuing WHO EMRO inaccessible. Search relevance uneven; individual query success not independently measurable. Directly screened only immediately preceding heartbeat, with earlier run summaries for duplicate context; historical and production ledgers not rescanned. Sawa reports single-source attributed statements; aggregate casualty report is a statistical follow-up, not additional independent incidents.",
+    "production": "Supplementary handoff only; no approval, publication, schedule or task change."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261212T194451-0800",
+  "scheduled_for": "2026-12-12T19:44:51-08:00",
+  "started_at": "2026-12-12T19:41:51-08:00",
+  "completed_at": "2026-12-12T19:42:41-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-12",
+    "start": "2026-12-12T18:44:23.862-08:00",
+    "end": "2026-12-12T19:42:41-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-12/gaza-source-watch-20261212T184451-0800.json",
+    "basis": "Previous persisted cutoff to current research cutoff; searched December 12 and 13 Palestine local dates."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-safa-426372-rafah-hazem-musleh-named-fatality-followup",
+      "canonical_source_url": "https://safa.ps/post/426372/%D8%B4%D9%87%D9%8A%D8%AF-%D9%88%D9%85%D8%B5%D8%A7%D8%A8-%D9%81%D9%8A-%D9%82%D8%B5%D9%81-%D9%88%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A8%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D9%85%D8%AA%D9%81%D8%B1%D9%82%D8%A9-%D9%85%D9%86-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+      "title": "شهيد ومصاب في قصف وإطلاق نار إسرائيلي بمناطق متفرقة من قطاع غزة",
+      "publisher": "Safa",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T04:50:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "update_timestamp": null,
+      "location": "Rafah coast, southern Gaza Strip",
+      "affected_population_system": "Safa correspondent names Hazem Musleh (حازم مصلح) as a Palestinian killed by Israeli naval fire off Rafah. This may identify the previously recorded unnamed fatality; identity linkage and exact incident time are not established. No additional death inferred.",
+      "exact_supporting_passage": "باستشهاد المواطن حازم مصلح، بنيران زوارق حربية إسرائيلية على ساحل بحر مدينة رفح جنوبي قطاع غزة.",
+      "source_type": "Local news agency correspondent report",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-12T18:44:23.862-08:00",
+          "2026-12-12T19:42:41-08:00"
+        ],
+        "method": "Direct Safa homepage and article 426372; compared to nine directly read prior heartbeats, including 11:44 and 12:44 Rafah entries, and WAFA prior report.",
+        "novelty": "Article publication at 18:50 PST Dec 12 falls within the current discovery window. Newly reported name absent from directly screened prior records. Whether same incident as earlier unnamed Rafah death remains unresolved.",
+        "limitations": "Single source for name; no independent confirmation of identity, event date, civilian status or distinct fatality. A separate injury mentioned in the same article at Al-Mashahara overlaps location of earlier reports and is not counted as a new finding.",
+        "prior_finding_ids": [
+          "gaza-20261212-safa-426280-rafah-mawasi-displaced-person-fatality"
+        ],
+        "corroborating_source_urls": []
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; https://www.ochaopt.org/ accessible; latest report dated Dec 10 and published Dec 11, previously recorded.",
+      "who": "Checked first; WHO global conflict landing accessible; EMRO situation reports endpoint inaccessible, continuing limitation."
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 3,
+    "prior_heartbeats_screened": 9,
+    "coverage": "English and Arabic targeted queries covered casualty, healthcare, evacuation, fuel, aid, food, water, displacement, crossings, detention, negotiations and infrastructure; direct Safa and WAFA homepages and Safa article reviewed.",
+    "exclusions": "Prior WAFA Rafah, Jabalia, Bureij and Maghazi reports and Safa 426280 duplicates; Safa 426372 also reports an injury at Al-Mashahara on Sunday, but overlap with previously reported injuries at that same location cannot be ruled out, so not promoted as a distinct finding. Unspecified military activity without documented additional civilian impact excluded. Older OCHA, WHO Health Cluster, UNICEF, Reuters and MSF material not promoted. No new qualifying non-casualty development established.",
+    "limitations": "WHO EMRO remains inaccessible. Search relevance outside casualty reporting limited; individual query success not independently measurable. Nine prior records directly screened, earlier records relied on previous run notes; historical and production ledgers not rescanned. No independent confirmation of named fatality or relationship to previous report. Actual research cutoff precedes nominal scheduled slot.",
+    "production": "Supplementary handoff only; no approval, publication, schedule change or disabling."
+  }
+}

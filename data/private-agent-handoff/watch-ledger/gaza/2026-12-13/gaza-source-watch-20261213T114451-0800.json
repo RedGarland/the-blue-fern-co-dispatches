@@ -1,0 +1,61 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T114451-0800",
+  "scheduled_for": "2026-12-13T11:44:51-08:00",
+  "started_at": "2026-12-13T11:44:40-08:00",
+  "completed_at": "2026-12-13T19:45:41.897Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T18:43:38.645Z",
+    "end": "2026-12-13T19:45:41.897Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T104451-0800.json",
+    "basis": "Previous persisted research cutoff to current pre-commit cutoff; same-day recall separated from verified in-window events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-aljazeera-central-gaza-conflicting-evacuation-advice",
+      "canonical_source_url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza",
+      "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Between Deir al-Balah and Khan Younis, Gaza Strip",
+      "affected_population_system": "Displaced Palestinians sheltering in central and southern Gaza faced contradictory safety guidance: Al Jazeera correspondent Hind Khoudary reported Israeli strikes intended to warn people to evacuate while humanitarian organizations advised them to stay in their shelters. Actual displacement, formal evacuation orders, affected numbers and timing are not established.",
+      "exact_supporting_passage": "The warnings came as humanitarian organisations advised displaced Palestinians in the area to remain in their shelters, leaving them facing conflicting instructions.",
+      "source_type": "Established news outlet; attributed correspondent reporting",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T18:43:38.645Z",
+          "2026-12-13T19:45:41.897Z"
+        ],
+        "method": "English and Arabic targeted searches; full English Al Jazeera article directly opened and checked at lines 76–77; all eleven earlier same-day heartbeat findings screened plus immediately preceding day final heartbeat.",
+        "novelty": "Earlier same-day heartbeat discussed Al Jazeera casualty reporting but did not log contradictory evacuation/shelter guidance. New substantive detail within an already reported incident context; not a separate casualty event or verified in-window publication.",
+        "corroborating_source_url": null,
+        "limitations": "No named humanitarian organization, direct military order, affected headcount or independent confirmation in the article. Exact publication and event times unknown; earlier same-day recall possible."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first: https://www.ochaopt.org/ accessible; latest listed situation report dated Dec 10 and published Dec 11; no newer report listed.",
+      "who": "Checked first: WHO global search and Health Cluster country results accessible, no new dated Gaza update found. https://www.emro.who.int/opt/ direct retrieval failed."
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 2,
+    "prior_heartbeats_screened": 12,
+    "coverage": "English and Arabic searches covering casualty reporting, shelter/displacement, aid, water, food, health, hospital/emergency transport/fuel, crossings, evacuation, detention/hostages and negotiations. Full pages opened for Al Jazeera, Anadolu, Wattan and Saba.",
+    "exclusions": "Anadolu casualty reports overlap already logged incidents and conflicting figures; Dec 12 final heartbeat already includes death from wounds in Khan Younis. Wattan Dec 13 article describes Dec 10 joint statement previously excluded; older estimates not promoted. Saba repeats the IMC protest via Sind News Agency, no actual closure verification. Hamad planned Dec 13 resumption repeats Dec 12 announcement; actual restoration unverified. Prior 80-pump appeal repeated; opinion/blog and stale results excluded. No documented new crossing or negotiation change.",
+    "limitations": "Persistent WHO EMRO retrieval failure; limited relevant non-casualty coverage; no corroboration or exact timing for conflicting safety guidance. All 11 earlier same-day heartbeats and one Dec 12 heartbeat directly screened; older historical and primary production ledgers not independently rescanned. Scheduled time inferred from supplied slot and prior IDs; started_at from supplied execution context; completed_at is pre-commit research cutoff.",
+    "production": "Supplementary handoff only; no approval, publication, scheduling or task changes."
+  }
+}

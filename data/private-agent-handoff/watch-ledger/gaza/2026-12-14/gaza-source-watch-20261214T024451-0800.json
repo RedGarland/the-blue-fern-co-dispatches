@@ -1,0 +1,132 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T024451-0800",
+  "scheduled_for": "2026-12-14T02:44:51-08:00",
+  "started_at": "2026-12-14T02:45:25-08:00",
+  "completed_at": "2026-12-14T10:47:07.376Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T01:43:32.804-08:00",
+    "end": "2026-12-14T10:47:07.376Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T014451-0800.json",
+    "basis": "Previous persisted completion through pre-commit cutoff."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261214-safa-426509-wall-collapse-injury",
+      "canonical_source_url": "https://safa.ps/post/426509",
+      "title": "إصابة امرأة إثر انهيار جدار شرق غزة",
+      "publisher": "Safa",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "location": "Gold Market, eastern Gaza City, Gaza Strip",
+      "affected_population_system": "Injured woman; civil defence rescue and Al-Ahli Baptist Hospital; structural safety during rainfall",
+      "supporting_passage": "وأفاد الدفاع المدني في محافظة غزة، بأن طواقمه هرعت إلى مكان الانهيار، وتمكنت من انتشال المرأة المصابة ونقلها إلى مستشفى المعمداني لتلقي العلاج.",
+      "source_type": "Local news reporting attributed to Gaza Civil Defence",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Safa homepage, opened article after 12 targeted searches.",
+        "publication_time": "2026-12-14T12:22:00+02:00",
+        "publication_time_pacific": "2026-12-14T02:22:00-08:00",
+        "details": "One woman reportedly injured when a wall collapsed during renewed rainfall, rescued and taken to Al-Ahli hospital. Specific wall's prior strike damage not independently established. Distinct from earlier fatal collapses; original Civil Defence statement not retrieved."
+      }
+    },
+    {
+      "finding_id": "gaza-20261214-safa-426506-november-relief-response-report",
+      "canonical_source_url": "https://safa.ps/post/426506",
+      "title": "التنمية بغزة: 10 آلاف زيارة ميدانية و118 ألف مساعدة وتدخل طارئ بنوفمبر",
+      "publisher": "Safa",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Displaced households; shelter, food and emergency social relief",
+      "supporting_passage": "أنها نفذت 10 آلاف زيارة ميدانية، وقدمت 118 ألف مساعدة وتدخل طارئ بالتعاون مع المؤسسات الشريكة، خلال شهر نوفمبر الماضي.",
+      "source_type": "Local reporting quoting Gaza social development ministry report supplied to outlet",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Safa homepage and full article.",
+        "publication_time": "2026-12-14T11:50:00+02:00",
+        "publication_time_pacific": "2026-12-14T01:50:00-08:00",
+        "event_period": "2026-11-01/2026-11-30",
+        "details": "Newly reported retrospective aggregate: ministry says 118,000 assistance/intervention instances in November including 83,100 shelter-related instances and 16,369 food parcels/baskets; not unique people or new deliveries today. Underlying ministry report not independently retrieved."
+      }
+    },
+    {
+      "finding_id": "gaza-20261214-sawa-ichr-higher-education-damage-assessment",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/14/%D8%AA%D8%B6%D8%B1%D8%B1-95-%D9%85%D9%86-%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D8%BA%D8%B2%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%AA%D9%88%D8%AB%D9%82",
+      "title": "تضرر 95% من جامعات غزة.. دراسة توثق خسائر تتجاوز 373 مليون دولار",
+      "publisher": "Sawa",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Higher education infrastructure and students",
+      "supporting_passage": "تضرر 95% من الحرم الجامعية وتدمير 22 حرماً جامعياً بالكامل، فيما بلغت التكلفة التقديرية للأضرار في مؤسسات التعليم العالي نحو 373.2 مليون دولار.",
+      "source_type": "Local reporting on Independent Commission for Human Rights study",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Sawa homepage and full article, excluding AI-generated summary.",
+        "publication_time": "2026-12-14T12:11:00+02:00",
+        "publication_time_pacific": "2026-12-14T02:11:00-08:00",
+        "details": "Newly reported retrospective damage assessment, not new physical destruction. Study cited as issued by ICHR and authored by Muhammad Abd Ishtiwi; study issuance date and full original report unavailable; some statistics derive from previous UNESCO assessment. No independently verified new losses."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "required_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first; latest report dated Dec 10 published Dec 11, unchanged."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked in initial search; direct page later accessible, no December 2026 match."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access failed; persistent gap."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_targeted_searches_attempted": 12,
+    "search_scope": "Six English fast and six Arabic/official-source slow searches covering all named classes; aggregate responses sparse and mainly stale, individual query success cannot be measured. Direct Safa, Sawa, WAFA, WHO and UNRWA pages supplemented search.",
+    "deduplication": "Read 23 available December 13 hourly heartbeats and both earlier December 14 heartbeats; December 13 12:44 file returned 404. No candidate match among prior findings. Production and pre-Dec 13 history not independently checked.",
+    "exclusions": [
+      {
+        "url": "https://safa.ps/post/426409",
+        "reason": "Previously logged Dec 13 evacuation, inconsistent companion count in Safa; WAFA gives 26."
+      },
+      {
+        "url": "https://safa.ps/post/426472",
+        "reason": "Renewed rainfall already logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177799",
+        "reason": "Previously logged Khan Younis strike."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177806",
+        "reason": "Previously logged Jabalia strike and revision."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177787",
+        "reason": "Previously logged Dec 13 casualty statistical update."
+      }
+    ],
+    "limitations": "WHO EMRO inaccessible. Search index sparse, no independently verified new hospital capacity, crossing or ceasefire implementation change. All three findings rely on secondary reporting; original attributed source documents unavailable. Two are newly reported retrospective aggregates, not new events. Completion timestamp is pre-commit cutoff. Earlier historical and production deduplication not performed.",
+    "production": "Supplementary watch only; no approval, publishing, scheduling or task changes."
+  }
+}

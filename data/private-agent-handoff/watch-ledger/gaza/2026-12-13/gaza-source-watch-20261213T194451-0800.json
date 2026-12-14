@@ -1,0 +1,63 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T194451-0800",
+  "scheduled_for": "2026-12-13T19:44:51-08:00",
+  "started_at": "2026-12-13T19:45:56-08:00",
+  "completed_at": "2026-12-14T03:47:33.251Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T18:45:21.960-08:00",
+    "end": "2026-12-14T03:47:33.251Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T184451-0800.json",
+    "basis": "Previous persisted completion through pre-commit observation cutoff; same-day recall explicitly distinguished from in-window developments."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-safa-nasser-neonatal-injury-followup-abu-musa",
+      "canonical_source_url": "https://safa.ps/post/426405/%D8%B4%D8%B8%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%AD%D9%85-%D9%88%D9%82%D8%A8%D8%B1-%D9%84%D8%A3%D8%A8%D9%88%D9%8A%D9%86-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%AA%D9%88%D9%81%D9%8A%D9%82",
+      "title": "شظية في الرحم وقبر لأبوين.. مراسم ولادة \"توفيق\"",
+      "publisher": "Safa",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T11:34:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Al-Mawasi, west of Khan Younis; Nasser Medical Complex, southern Gaza",
+      "affected_population_system": "Safa interviewed a surviving relative who reported a newborn injured before birth remains in neonatal intensive care at Nasser Medical Complex, after an earlier strike killed both parents. The report also describes another injured child. The newborn's condition was reportedly improving slightly; no new attack or change in hospital-wide capacity established.",
+      "exact_supporting_passage": "ويرقد الرضيع المصاب في قسم العناية المركزة بحضانة الأطفال بمجمع ناصر الطبي.",
+      "source_type": "Local original reporting, interview with family member; prior incident corroborated by same outlet's December 12 report",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T18:45:21.960-08:00",
+          "2026-12-14T03:47:33.251Z"
+        ],
+        "method": "Direct Safa homepage navigation; comparison with December 12 Safa incident report and 18 persisted same-day watch records.",
+        "novelty": "Newly recovered same-day report on neonatal injury and intensive care; earlier publication and incident, not an event occurring this hour. No matching finding title/location-specific neonatal follow-up in the 18 same-day files. Prior-day and production deduplication incomplete; do not count as a separate attack.",
+        "corroborating_source_urls": [
+          "https://safa.ps/post/426280/11-%D8%B4%D9%87%D9%8A%D8%AF-%D8%A7-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B3%D9%8A%D8%AF%D8%A9-%D8%AD%D8%A7%D9%85%D9%84-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9"
+        ],
+        "limitations": "No independent hospital confirmation; previous day ledger read exceeded tool call limit; date of clinical observation not explicitly supplied."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first: homepage lists December 10 report published December 11, unchanged. https://www.ochaopt.org/",
+      "who": "Checked first: EMRO situation report endpoint inaccessible; global WHO emergency hub and official domain search accessible with no newly dated Gaza update. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 2,
+    "prior_heartbeats_screened": 18,
+    "coverage": "English and Arabic targeted queries for casualties, hospitals, ambulance, evacuation, fuel, aid, food, water, displacement, crossing access, hostages, detention and negotiations; official UNRWA/MSF/ICRC domain queries and direct WAFA, Sawa and Safa navigation.",
+    "exclusions": "WAFA aggregate casualty figures already recorded; Safa December 14 02:30 Jerusalem UN appeal predates window and does not establish changed access; Hamas/Lapid comments do not establish implementation change; December 11 MSF FAQ and December 10 crossings report are older; Palestinian education ministry cumulative teacher casualties lack verified change from prior baseline and detention figure geography unclear. Older casualty features excluded except neonatal follow-up with specific clinical detail.",
+    "limitations": "WHO EMRO inaccessible; searches sparse, no new hospital-wide service or crossing change verified. Missing 12:44 heartbeat still absent. Attempt to check prior-day ledger exceeded tool call limit; production and historical ledgers not independently rescanned. Timestamp denotes pre-commit cutoff; if runtime clock unavailable, supplied run context used.",
+    "production": "Supplementary handoff only; no approval, publication, schedule or task change."
+  }
+}

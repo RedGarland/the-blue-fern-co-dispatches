@@ -1,0 +1,97 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T134451-0800",
+  "scheduled_for": "2026-12-14T13:44:51-08:00",
+  "started_at": "2026-12-14T13:46:32-08:00",
+  "completed_at": "2026-12-14T13:47:30-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T20:45:33.506Z",
+    "end": "2026-12-14T13:47:30-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T124451-0800.json",
+    "basis": "Prior persisted cutoff through current precommit cutoff; earlier newly recovered same-day reporting explicitly distinguished from new events in window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261212-ksrelief-25000-hot-meals-spa-dec14",
+      "canonical_source_url": "https://www.spa.gov.sa/N2754416",
+      "title": "عام / مركز الملك سلمان للإغاثة يواصل توزيع وجبات غذائية ساخنة في وسط قطاع غزة وجنوبه",
+      "publisher": "Saudi Press Agency (SPA)",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": null,
+      "event_date": "2026-12-12",
+      "event_timestamp": null,
+      "location": "Central and southern Gaza Strip",
+      "affected_population_system": "KSrelief's central kitchen reportedly distributed 25,000 hot meals to 25,000 people in vulnerable groups on December 12; operational food assistance, not a new delivery within this hourly window or a count of unique beneficiaries across days.",
+      "supporting_passage": "وزع المطبخ أمس الأول (25,000) وجبة غذائية ساخنة على الفئات الأكثر احتياجًا في وسط قطاع غزة وجنوبه، استفاد منها (25,000) فرد",
+      "source_type": "Official state news agency reporting humanitarian program activity",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Targeted official Saudi source search returned dated Arabic SPA dispatch with explicit event date relative to December 14. Full substantive indexed excerpt available; direct page opening failed. Newly recovered earlier reporting, exact publication time unknown.",
+        "corroborating_urls": [
+          "https://alsaudi.news/local/1412/138316/"
+        ],
+        "novelty": "No matching food distribution in 13 same-day and 23 previous-day readable heartbeats. December 13 SPA report N2750304 explicitly describes Friday December 11 distribution; not added to this finding. Other routine meal reports have ambiguous dates and were not counted.",
+        "limitations": "No independent delivery verification, no unique beneficiary tracking, no evidence of broader food access improvement. Secondary report does not give delivery date; may repeat official source."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "checked",
+        "notes": "Latest listed update Dec 13, latest situation report published Dec 11; no new hourly update identified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "status": "degraded",
+        "notes": "WHO index confirms December 14 HeRAMS publication, already noted in prior runs. Direct publication page and WHO EMRO OPT site inaccessible; full capacity report not retrieved."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "Hospital fuel, ambulance and medical evacuation",
+      "Casualties and ceasefire incidents",
+      "Humanitarian aid, water, food, displacement",
+      "Crossings, detention, hostage and negotiations",
+      "Arabic emergency and aid developments",
+      "Arabic crossing and hospital news",
+      "UN briefing and humanitarian access",
+      "PRCS and ambulance capacity",
+      "Official SPA food assistance",
+      "Late evening Gaza news",
+      "UNRWA and ICRC",
+      "Late evening Arabic news"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 13,
+      "previous_day_heartbeats_read": 23,
+      "missing_or_unreadable": [
+        "2026-12-13 12:44 heartbeat"
+      ],
+      "notes": "Initial 24-file parallel request exceeded tool-call maximum; smaller batches recovered 23 prior-day files. Historical production ledger not rescanned."
+    },
+    "exclusions": [
+      "Hospital fuel warnings, casualty figures, Rafah and Al-Qarara incidents already recorded; corroboration alone not a new development.",
+      "Conflicting gas truck counts and AI-generated live updates excluded.",
+      "Reported demolition operations lacked documented civilian impact or specific affected infrastructure.",
+      "Diplomatic aid appeals without verified operational change excluded."
+    ],
+    "limitations": [
+      "WHO regional site and full HeRAMS assessment inaccessible.",
+      "SPA direct article open failed, though full substantive indexed text and secondary reporting available.",
+      "No independently verified new hospital closure, medical fuel delivery, crossing or ceasefire implementation change in the strict hourly window.",
+      "This is bounded supplementary recall, not production; no publication, approval or scheduling changes."
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T184451-0800",
+  "scheduled_for": "2026-12-13T18:44:51-08:00",
+  "started_at": "2026-12-13T18:43:56-08:00",
+  "completed_at": "2026-12-14T02:45:21.960Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T17:41:49-08:00",
+    "end": "2026-12-14T02:45:21.960Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T174451-0800.json",
+    "basis": "Previous persisted completion to current pre-commit observation cutoff; same-day newly recovered follow-ups distinguished from new events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-ap-trump-eisenkot-planned-talks-gaza-agenda",
+      "canonical_source_url": "https://apnews.com/article/trump-eisenkot-israel-us-iran-meeting-1ec8198aa0dc06170c57b356ff1a8742",
+      "title": "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say",
+      "publisher": "Associated Press",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Palm Beach, Florida, United States (planned meeting); Gaza Strip (policy scope)",
+      "affected_population_system": "Gaza ceasefire and diplomatic negotiations: AP reports a planned US-Israeli leadership meeting in the week beginning December 20 with Gaza among the issues expected for discussion. Exact meeting day and formal agenda not confirmed; no change to ceasefire terms or aid access established.",
+      "exact_supporting_passage": "The meeting offers the leaders the chance to discuss Iran, the situation in Gaza and other issues.",
+      "source_type": "Established international wire reporting attributed to US and regional officials speaking anonymously",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T17:41:49-08:00",
+          "2026-12-14T02:45:21.960Z"
+        ],
+        "method": "Targeted English diplomacy queries, AP full article and Al Jazeera full article; prior same-day heartbeat comparison.",
+        "novelty": "The 15:44 heartbeat excluded this prospective meeting because the retrieved coverage did not establish its Gaza connection; AP and Al Jazeera now explicitly connect the planned meeting to Gaza. Newly recovered reporting; publication or revision within the exact hour not established.",
+        "corroborating_source_urls": [
+          "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
+          "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran"
+        ],
+        "limitations": "Al Jazeera draws partly on AP and Reuters, so not wholly independent; Axios corroborates meeting plan but focuses on Iran. Official named readout not retrieved. Prospective meeting is not a completed negotiation or implementation change."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; homepage latest report dated December 10, posted December 11, unchanged. https://www.ochaopt.org/",
+      "who": "Checked first; WHO global conflict hub accessible, no new December Gaza update displayed; EMRO emergency situation report endpoint inaccessible. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "additional_targeted_searches": 12,
+    "additional_search_batches_returned": 3,
+    "prior_heartbeats_screened": 17,
+    "coverage": "Twelve targeted queries in three four-query batches, using English and Arabic for casualties, aid, displacement, shelter, water, food, hospitals, transport, medical evacuations, fuel, crossings, detention and diplomacy. Direct WAFA Arabic/English, Sawa, Safa, AP and Al Jazeera checks. Compared findings from all 17 expected persisted hourly same-day files through 17:44 except missing 12:44, confirmed 404.",
+    "exclusions": "Previously recorded PRCS medical evacuation, Egypt aid convoy, water repair, gas delivery, flooding, casualty reports, US implementation demands, eight-country condemnation excluded as duplicates. Sheikh Radwan serious injury report may overlap previously recorded Al-Saftawi incident; no independent distinct event established. Jordan foreign minister first-call aid appeal did not establish changed access or ceasefire terms. No new verified hospital restoration or closure change; no new confirmed detention/hostage, crossing or humanitarian capacity change. Earlier UNICEF report excluded as stale.",
+    "limitations": "WHO EMRO remains inaccessible. Many search results were stale or repeated; no independently verified humanitarian service change in this window. Exact publication/revision timestamp of AP meeting report unavailable. Missing 12:44 heartbeat remains; historical and production ledgers not independently rescanned. Completion timestamp is pre-commit cutoff.",
+    "production": "Supplementary handoff only; no approvals, publication, schedule or task changes."
+  }
+}

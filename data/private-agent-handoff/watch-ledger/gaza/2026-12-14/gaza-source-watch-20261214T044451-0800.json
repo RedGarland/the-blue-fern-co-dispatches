@@ -1,0 +1,109 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T044451-0800",
+  "scheduled_for": "2026-12-14T04:44:51-08:00",
+  "started_at": "2026-12-14T04:47:33-08:00",
+  "completed_at": "2026-12-14T04:48:38-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T03:41:45-08:00",
+    "end": "2026-12-14T04:48:38-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T034451-0800.json",
+    "basis": "Verified previous persisted completion to current pre-commit cutoff; bounded recall also allows newly discovered earlier reporting."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261214-alaraby-hamad-prosthetics-maintenance-only",
+      "canonical_source_url": "https://www.alaraby.com/news/%D9%83%D9%8A%D9%81-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%AD%D9%85%D8%AF-%D9%86%D9%82%D8%B5-%D8%A7%D9%84%D8%A3%D8%B7%D8%B1%D8%A7%D9%81-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+      "title": "كيف يواجه مستشفى الشيخ حمد نقص الأطراف الاصطناعية في غزة؟",
+      "publisher": "Alaraby TV",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Sheikh Hamad Hospital for Rehabilitation and Prosthetics, Gaza Strip",
+      "affected_population_system": "Prosthetics department head Ahmad al-Absi says no new prostheses are currently available, work is limited to maintaining previously supplied devices, and recycled components and plaster are used. He estimates approximately 700 cases will remain waiting due to shortages. This is not a confirmed change in backlog from the previously reported approximately 1,000, as scope may differ.",
+      "supporting_passage": "أنه لا توجد حاليًا أطراف جديدة وأن العمل يقتصر على محاولة صيانة الأطراف التي جرى توفيرها سابقًا.",
+      "source_type": "Established news broadcaster; direct interview with department head and field correspondent",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Arabic targeted search; full article opened. Dated December 14, no publication clock time visible; newly recovered this run, exact entry into observation window unknown.",
+        "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T064451-0800.json",
+        "novelty": "Specific current maintenance-only prosthetics workflow and recycling detail not present in previous 27 heartbeats. Not proof of new closure, cessation date, or improvement in waiting list.",
+        "limitations": "No independent hospital release or precise date of service restriction recovered."
+      }
+    },
+    {
+      "finding_id": "gaza-20261214-un-news-firas-market-waste-clearance-reopening-plan",
+      "canonical_source_url": "https://europeansting.com/2026/12/14/bringing-war-torn-gazas-historic-firas-market-back-to-life/",
+      "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+      "publisher": "UN News (republished by The European Sting)",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Firas Market, Gaza City",
+      "affected_population_system": "UN News republication reports UNDP crisis bureau head Shoko Noda saying the agency and partners have removed accumulated waste from the historic market. January 2027 reopening is planned, not verified as completed. Former wholesale produce distribution and livelihoods hub reportedly reached around 600,000 people historically; not an estimate of current beneficiaries.",
+      "supporting_passage": "the agency and its partners had already removed all the waste that had accumulated",
+      "source_type": "Attributed UN News republication; named UNDP official",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "English targeted search and full republication text; December 14 publication date but exact publication time and original UN News date unknown.",
+        "novelty": "No Firas Market waste clearance or reopening plan in 27 retrieved prior heartbeats. Newly recovered report, not necessarily new clearance activity during this hour.",
+        "limitations": "Original UN News inaccessible due to robots restrictions; actual reopening and restored food distribution not established; article also describes remaining clearance work, so scope of completion uncertain."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "required_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "result": "Checked first; latest listing report dated December 10, published December 11; opened full report; no fresh hourly update."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/",
+        "result": "Initial WHO-domain search returned older reports and December 3 Health Cluster material, no fresh hourly result."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access failed; persistent gap."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_targeted_searches_attempted": 12,
+    "search_scope": "Six initial and six additional English/Arabic searches across casualty, medical, crossings, aid, WASH, shelter, detention, negotiations, military impact and official humanitarian sources. UN News search blocked by robots; older results prevalent. Direct opens of candidate articles for verification.",
+    "deduplication": "Listed Dec 13 and Dec 14 directories; read all 23 available Dec 13 and all four prior Dec 14 heartbeats. Dec 13 12:44 missing. Earlier dates and production ledgers not scanned.",
+    "exclusions": [
+      {
+        "url": "https://www.aljazeera.net/news/2026/12/14/%D8%BA%D8%B2%D8%A9-138",
+        "reason": "Three Jabalia fatalities appear to repeat Dec 13 incident with conflicting date; already logged. Diplomatic condemnation does not establish changed ceasefire terms or implementation."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177799",
+        "reason": "Previously logged Khan Younis casualty incident."
+      },
+      {
+        "url": "https://www.khaleejtimes.com/world/mena/nowhere-dry-to-sleep-gazas-flooded-tents-are-putting-displaced-families-at-risk",
+        "reason": "Recycles Reuters prior-week figures and earlier reported flooding; no distinct new development established."
+      },
+      {
+        "url": "https://t.me/s/MOHMediaGaza",
+        "reason": "Dec 13 figures already logged; conflicting rolling-period descriptions not resolved."
+      }
+    ],
+    "limitations": "WHO EMRO inaccessible; UN News original blocked; many search results stale; exact publication times unknown for both positive findings; no verified new casualty incident, crossing or ceasefire implementation change. Completion timestamp is pre-commit cutoff.",
+    "production": "Supplementary watch only; no approval, publishing, schedule or task changes."
+  }
+}

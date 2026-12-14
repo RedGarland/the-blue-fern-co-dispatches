@@ -1,0 +1,67 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T004451-0800",
+  "scheduled_for": "2026-12-14T00:44:51-08:00",
+  "started_at": "2026-12-14T00:47:24-08:00",
+  "completed_at": "2026-12-14T08:48:59.491Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-13T23:42:41.331-08:00",
+    "end": "2026-12-14T08:48:59.491Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T234451-0800.json",
+    "basis": "Previous persisted completion through pre-commit cutoff; crosses local midnight."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "required_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; latest situation report dated December 10, published December 11, unchanged."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no December update listed."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Inaccessible; country page also inaccessible, persistent gap."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_targeted_searches_attempted": 12,
+    "search_scope": "Two six-query batches in English and Arabic across all named miss classes; both returned sparse results, per-query success not ascertainable. Direct WAFA English, Safa, Sawa and UNRWA navigation supplemented searches. UNRWA report 240 dated December 4; no newer report listed, body not returned.",
+    "deduplication": "All 23 available December 13 heartbeat files read; 12:44 slot absent in directory listing. Prior-day older than December 13 and production ledgers not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
+        "reason": "AFP-derived recap of Sunday incidents already logged; no separate incident or reconciled new count."
+      },
+      {
+        "url": "https://palsawa.com/local/2026/12/14/%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D8%BA%D8%B2%D8%A9-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A7%D8%B3%D8%AA%D8%BA%D9%84%D8%A7%D9%84-%D8%B4%D8%A7%D8%AD%D9%86%D8%A7%D8%AA",
+        "reason": "December 14 10:25 local (00:25 PST) ministry warning against smuggling via aid trucks; no verified new enforcement action, interruption or change to access. Monitor for concrete implementation."
+      },
+      {
+        "url": "https://safa.ps/post/426469",
+        "reason": "December 14 morning shelling report lacks documented new civilian impact or identified infrastructure damage; prior watch also considered similar reporting."
+      },
+      {
+        "url": "https://safa.ps/post/426157",
+        "reason": "December 10 building-collapse report; outside bounded recall window."
+      },
+      {
+        "url": "https://www.aljazeera.net/politics/2026/12/14/",
+        "reason": "Anniversary retrospective and statements do not establish change in negotiation or implementation."
+      }
+    ],
+    "limitations": "Persistent WHO EMRO outage; search index sparse and UNRWA report body unavailable. No new qualifying developments verified; absence of evidence is not evidence of absence. No independent production or older historical deduplication. Completion timestamp is pre-commit cutoff.",
+    "production": "Supplementary watch only; no approval, publication, scheduling or task changes."
+  }
+}

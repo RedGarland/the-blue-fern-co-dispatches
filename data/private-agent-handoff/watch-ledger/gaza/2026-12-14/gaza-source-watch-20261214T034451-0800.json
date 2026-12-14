@@ -1,0 +1,92 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T034451-0800",
+  "scheduled_for": "2026-12-14T03:44:51-08:00",
+  "started_at": "2026-12-14T03:40:23-08:00",
+  "completed_at": "2026-12-14T03:41:45-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T02:47:07.376-08:00",
+    "end": "2026-12-14T03:41:45-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T024451-0800.json",
+    "basis": "Verified previous persisted completion to current pre-commit cutoff; run started early relative to nominal hourly slot."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261214-sawa-al-dameer-rafah-detainees-followup",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/14/%D8%A7%D9%84%D8%B6%D9%85%D9%8A%D8%B1-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%B9%D8%AA%D9%82%D9%84-%D9%85%D8%B1%D8%A7%D9%81%D9%82%D9%8A-%D9%85%D8%B1%D8%B6%D9%89",
+      "title": "الضمير: الاحتلال يعتقل مرافقي مرضى بمعبر رفح ويرفع معتقلي المعابر بغزة إلى 13",
+      "publisher": "Sawa",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": "2026-12-14T12:55:00+02:00",
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "location": "Rafah land crossing; cumulative figure includes Kerem Shalom crossing, Gaza Strip",
+      "affected_population_system": "Returning medical patient companions and medical travel access. Al Dameer human rights organization identifies the two previously reported detainees as Hassan Muhammad Hassan Muqat, 65, and Hammad Salman Hammad Abu Daher, 48 (transliterations approximate); they were reportedly returning from Egypt after accompanying patients. Organization says 13 Gaza residents have been detained at Rafah and Kerem Shalom since March 22, 2026. Current whereabouts and grounds remain unknown.",
+      "supporting_passage": "وباعتقال مقاط وأبو ضاهر، يرتفع إجمالي عدد المعتقلين من سكان قطاع غزة عند معبري رفح البري وكرم أبو سالم إلى 13 مواطناً منذ 22 مارس 2026",
+      "source_type": "Local news reporting attributed to Gaza Al Dameer human rights organization",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Sawa homepage navigation and full article body, not AI summary; published 02:55 PST on Dec 14 within window.",
+        "prior_finding_id": "gaza-20261213-spa-rafah-two-returnees-detained",
+        "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T214451-0800.json",
+        "novelty": "Newly reported identities, ages, patient companion status, event date, and cumulative crossing detention figure. Same two detainees previously logged; do not count as another incident or two additional detentions. Cumulative 13 includes these two and is not a new incident count.",
+        "limitations": "Original Al Dameer statement not retrieved; attempted al-dameer.org and addameer.org direct access failed, identity of latter organization/site not relied on. No independent confirmation of exact identities, cumulative total, detention grounds or whereabouts."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "required_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first; latest situation report dated Dec 10, published Dec 11, unchanged."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked in initial search and direct page; no December 2026 text match."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access failed; persistent coverage gap."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_targeted_searches_attempted": 12,
+    "search_scope": "Six English fast queries and six Arabic/English slow queries covering all requested categories, prioritizing official humanitarian and established sources. Results largely stale or irrelevant; per-query success not measurable from combined response. Supplemented by direct Safa, Sawa and WAFA homepage navigation and article retrieval.",
+    "deduplication": "Six prior heartbeats individually retrieved and screened (Dec 13 21–23, Dec 14 00–02). A broader batch exceeded tool-call limit and did not return usable summaries. Compared the exact prior detention finding against new Sawa report. Earlier records and production ledgers not independently rescanned; earlier Dec 13 12:44 missing heartbeat not rechecked.",
+    "exclusions": [
+      {
+        "url": "https://safa.ps/post/426409",
+        "reason": "Previously logged Dec 13 evacuation."
+      },
+      {
+        "url": "https://safa.ps/post/426472",
+        "reason": "Previously logged renewed rainfall."
+      },
+      {
+        "url": "https://safa.ps/post/426469",
+        "reason": "No specific new documented civilian harm in report; conflicting unsourced cumulative figures."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177787",
+        "reason": "Previously logged Dec 13 casualty update."
+      },
+      {
+        "url": "https://telegram.me/s/GazaAid24",
+        "reason": "Unverified social channel claims of crossing status; excluded."
+      }
+    ],
+    "limitations": "WHO EMRO inaccessible; direct primary human rights statement inaccessible; search index stale; broader ledger scan exceeded tool-call limit. No new independently verified hospital capacity, humanitarian access, or ceasefire implementation change. Completion time is pre-commit cutoff.",
+    "production": "Supplementary watch only; no approval, publishing, schedule or task changes."
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T144451-0800",
+  "scheduled_for": "2026-12-14T14:44:51-08:00",
+  "started_at": "2026-12-14T14:47:01-08:00",
+  "completed_at": "2026-12-14T14:47:41-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T13:47:30-08:00",
+    "end": "2026-12-14T14:47:41-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T134451-0800.json",
+    "basis": "Previous persisted completion to current precommit cutoff; newly discovered earlier same-day reporting distinguished from events within window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261214-firas-market-area-residential-strike-wafa-177839",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177839",
+      "title": "Two Palestinians, including a girl, killed in Israeli strike on Gaza City home",
+      "publisher": "WAFA",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": null,
+      "event_date": "2026-12-14",
+      "event_timestamp": null,
+      "location": "Firas Market area, Gaza City, Gaza Strip",
+      "affected_population_system": "Residents of a house; WAFA reports two fatalities including a girl and several injuries, with Al-Shifa Medical Complex reporting receipt of casualties. No damage to the market itself established.",
+      "supporting_passage": "Al-Shifa Medical Complex reported that the bodies of the two Palestinians and several injured people were brought to the hospital following the strike.",
+      "source_type": "Established Palestinian news agency citing hospital",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Targeted late-day WAFA search, then direct article retrieval. Article displays 10:59 PM December 14, presumed local time (12:59 PST if Jerusalem time); timezone not explicit, so publication_timestamp null. Newly recovered earlier same-day reporting, not a confirmed event within the hourly window.",
+        "novelty": "Distinct from earlier Al-Qarara tent and Rafah incidents, and from Firas Market cleanup/reopening story in 04:44 heartbeat. All 14 same-day heartbeat files screened. No incident-level match.",
+        "corroborating_urls": [],
+        "limitations": "No independent corroboration or exact injury count. Do not add to aggregate casualty totals; possible overlap with later updates."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "checked",
+        "notes": "Latest listed update December 13, latest situation report December 11; no new hourly release."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "status": "degraded",
+        "notes": "December 14 HeRAMS index confirms prior lead; direct publication and EMRO site inaccessible; full report unavailable."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "Civilian casualties, hospital fuel and ambulances",
+      "Humanitarian aid, crossings, water and sanitation",
+      "Ceasefire, negotiations, hostages, detention",
+      "Medical evacuation and Red Crescent",
+      "Arabic late-day emergency news",
+      "Broad late-day humanitarian and casualty search",
+      "Arabic late-evening casualties and aid",
+      "WAFA",
+      "Safa",
+      "ReliefWeb",
+      "WHO HeRAMS full report recovery",
+      "UN humanitarian briefing, displacement and aid"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 14,
+      "previous_day_heartbeats_read": 0,
+      "notes": "All 14 same-day files parsed. Previous-day and production ledgers not rescanned in this bounded run."
+    },
+    "exclusions": [
+      "Rafah and Al-Qarara incidents, paramedic death, cooking gas and daily aggregate already recorded.",
+      "SPA Jabalia report direct retrieval failed and date/incident overlap with prior-day reporting unresolved.",
+      "OCHA December 13 aid opening statement is older and describes a potential, not confirmed operational change.",
+      "MSF briefing focused on West Bank."
+    ],
+    "limitations": [
+      "WHO EMRO and full HeRAMS assessment inaccessible.",
+      "Search returned older and duplicate results; no new hospital shutdown, crossing, medical fuel delivery or ceasefire implementation verified.",
+      "No independent corroboration for new WAFA report; prior-day and production ledger not rescanned.",
+      "Production, approval, publication and schedule untouched."
+    ]
+  }
+}

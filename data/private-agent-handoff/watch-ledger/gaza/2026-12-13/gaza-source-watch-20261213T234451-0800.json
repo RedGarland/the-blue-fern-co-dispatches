@@ -1,0 +1,67 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T234451-0800",
+  "scheduled_for": "2026-12-13T23:44:51-08:00",
+  "started_at": "2026-12-13T23:41:06-08:00",
+  "completed_at": "2026-12-13T23:42:41.331-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T22:45:20-08:00",
+    "end": "2026-12-13T23:42:41.331-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T224451-0800.json",
+    "basis": "Previous persisted completion to actual pre-commit cutoff; run started before nominal scheduled time."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "required_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; latest situation report December 10, published December 11, unchanged."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no December 2026 update found."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Inaccessible; persistent coverage gap."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_targeted_searches_attempted": 12,
+    "search_scope": "Six fast and six slow targeted queries in English and Arabic covering casualties, displacement, flooding, aid, food/water, infrastructure, hospitals, fuel, ambulances, evacuation, crossings, detention, hostages and diplomacy. Both batches returned results, many stale; individual query success not measurable. Direct Safa, WAFA English/Arabic, UNRWA and Al Jazeera navigation supplemented searches.",
+    "deduplication": "Ten same-day heartbeats (13–22) successfully read and screened, including full prior record. Attempt at broader same-day batch exceeded tool-call limit; earlier records and production ledger not independently rescanned. Prior records report missing 12:44 heartbeat; not independently rechecked.",
+    "exclusions": [
+      {
+        "url": "https://www.kuna.net.kw/en/News?newsId=3342960",
+        "reason": "Jabalia incident already logged at 13:44 and revised at 14:44."
+      },
+      {
+        "url": "https://www.aljazeera.net/news/2026/12/14/%D8%BA%D8%B2%D8%A9-138",
+        "reason": "Jabalia report labels incident Monday but matches prior Sunday report in location and casualty count; no evidence of distinct event. Demolitions lack verified civilian infrastructure target or fresh civilian impact; condemnations do not change ceasefire terms."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177808",
+        "reason": "Weather bulletin repeats already logged renewed rainfall; no new physical impact."
+      },
+      {
+        "url": "https://spa.gov.sa/N2750696",
+        "reason": "Previously recorded detention and strike reporting."
+      },
+      {
+        "url": "https://telegram.me/s/GazaAid24",
+        "reason": "Unverified crossing status social claim excluded."
+      }
+    ],
+    "limitations": "WHO EMRO unavailable; search index sparse and stale, Arabic WAFA initial direct request failed but alternate URL worked. No verified new casualty incident, humanitarian service capacity change, crossing change, or ceasefire implementation change; absence of evidence is not evidence of absence. Earlier same-day and historical/production duplicate coverage incomplete. Completion time measured before commit.",
+    "production": "Supplementary watch only; no approval, publishing, scheduling or task changes."
+  }
+}

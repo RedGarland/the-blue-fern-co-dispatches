@@ -1,0 +1,96 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T064451-0800",
+  "scheduled_for": "2026-12-14T06:44:51-08:00",
+  "started_at": "2026-12-14T06:44:08-08:00",
+  "completed_at": "2026-12-14T14:45:40.808Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T05:45:48-08:00",
+    "end": "2026-12-14T14:45:40.808Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T054451-0800.json",
+    "basis": "Prior persisted cutoff to current pre-commit cutoff; earlier newly recovered reporting labeled."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261214-sawa-civil-defence-rescue-fuel-spares-warning",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/14/%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-%D8%A8%D8%BA%D8%B2%D8%A9-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%B4%D9%84%D9%84-%D8%AA%D8%A7%D9%85",
+      "title": "الدفاع المدني بغزة يحذر من شلل تام لعمليات الإنقاذ جراء أزمة الوقود",
+      "publisher": "Sawa",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": "2026-12-14T16:25:00+02:00",
+      "event_date": "2026-12-14",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Civil Defence rescue and environmental pollution response. Spokesperson Mahmoud Basal says appeals for fuel have not received a response and vehicles and teams urgently need fuel and spare parts. Warns of paralysis if adequate fuel is not admitted; no actual total shutdown established.",
+      "supporting_passage": "مركبات وطواقم الدفاع المدني بحاجة ماسة إلى الوقود وقطع الغيار لتتمكن من الاستجابة لنداءات الاستغاثة",
+      "source_type": "Local reporting of named Civil Defence spokesperson's interview with Al Jazeera",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Sawa homepage then full article, displayed 16:25 local (06:25 PST, assuming Jerusalem local time). Body read, not AI summary.",
+        "novelty": "Specific rescue-system warning and reported unanswered fuel requests, separate from prior named hospital depletion forecasts and winter committee pumping request. No match in nine directly read recent heartbeats.",
+        "limitations": "Original interview and fuel inventories not independently verified. Forecast is not actual service stoppage."
+      }
+    },
+    {
+      "finding_id": "gaza-20261214-wafa-al-karama-sanitation-urinary-health",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/14/%D9%85%D9%87%D8%AF%D8%AF%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D9%81%D8%B4%D9%84-%D8%A7%D9%84%D9%83%D9%84%D9%88%D9%8A-%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9-%D8%B5%D8%AD%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D8%B7%D8%A7%D8%B1%D8%AF",
+      "title": "مهددات بالفشل الكلوي.. معاناة صحية جديدة تطارد نازحات غزة بسبب غياب المرافق الصحية الملائمة",
+      "publisher": "WAFA",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": "2026-12-14T15:01:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Al-Karama displacement camp, northwest Gaza City",
+      "affected_population_system": "Camp representative reports at least 80 displaced families at the camp, with at most 20% having private toilets. Report documents interviews with displaced women reporting urinary tract infections or kidney stones and barriers to safe toilet access, hydration and treatment. No confirmed kidney failure cases or population-level incidence established.",
+      "supporting_passage": "فإن معظم هذه العائلات تستخدم حمامات مشتركة، فيما لا تتجاوز نسبة العائلات التي تمتلك حماما خاصا 20%",
+      "source_type": "Palestinian news agency field reporting with named camp representative and resident interviews",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "WAFA homepage then full article by Reem Sweisi; displayed 15:01 local (05:01 PST assuming Jerusalem time), before window; newly recovered earlier reporting.",
+        "novelty": "Specific camp sanitation coverage and reported urinary health effects, distinct from general sewage flooding warning. No match in nine directly read recent heartbeats.",
+        "limitations": "Interviews and camp estimate not independently audited. No medical records, causal attribution or population-wide incidence verified."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "required_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest situation report dated December 10, published December 11; no new report."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "WHO-domain search checked first; no fresh Gaza report retrieved."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access failed; persistent coverage gap."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_targeted_searches_attempted": 12,
+    "search_scope": "Two sets of six targeted English/Arabic searches spanning priority categories; direct official ministry and local publisher opens and article clicks for verification. Several queries returned sparse or stale results.",
+    "deduplication": "Directly read six December 14 prior heartbeats and three latest December 13 records (nine total). Earlier conversation summaries additionally consulted; older ledgers and production not independently rescanned.",
+    "exclusions": [
+      "Repeated MoH 10 deaths/22 injuries and four-hospital fuel forecast already recorded.",
+      "Jabalia three fatalities reported with conflicting dates and possible duplication; no separate event established.",
+      "Sawa headline-only report of injury near Nasser lacked full details and reliable event timestamp; not promoted.",
+      "Earlier strikes and diplomatic statements without verified new implementation change."
+    ],
+    "limitations": "WHO EMRO inaccessible; sparse current search returns; older historical and production ledgers not fully screened; exact local publication timezone inferred from Palestinian outlet convention. Completion timestamp is pre-commit cutoff.",
+    "production": "Supplementary watch only; no approval, publishing, schedule or task changes."
+  }
+}

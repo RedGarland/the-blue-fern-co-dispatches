@@ -1,0 +1,53 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T124451-0800",
+  "scheduled_for": "2026-12-14T12:44:51-08:00",
+  "started_at": "2026-12-14T12:44:29-08:00",
+  "completed_at": "2026-12-14T20:45:33.506Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T11:41:43.150-08:00",
+    "end": "2026-12-14T20:45:33.506Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T114451-0800.json",
+    "basis": "Prior persisted cutoff through current precommit cutoff; newly recovered earlier same-day reporting explicitly labeled."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261214-aljazeera-type1-diabetes-insulin-access",
+      "canonical_source_url": "https://www.aljazeera.net/news/2026/12/14/4-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D9%85%D9%87%D8%AF%D8%AF%D8%A9-%D8%A8%D8%A7%D9%84%D8%AA%D9%88%D9%82%D9%81-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%BA%D8%B2%D9%8A%D9%8A%D9%86",
+      "title": "4 مستشفيات مهددة بالتوقف.. آلاف الغزيين يواجهون الموت جراء نقص الأدوية والوقود",
+      "publisher": "Al Jazeera Arabic",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Ministry of Health spokesperson Zaher al-Wahidi says restrictions on insulin pens and glucose-testing supplies threaten more than 2,500 people with type 1 diabetes, including about 300 children; urgent need for about 10,000 insulin pens. This is an attributed warning, not a verified count of new injuries or deaths.",
+      "supporting_passage": "يهدد حياة مرضى السكري من النوع الأول الذين يتجاوز عددهم 2500 مريض بينهم نحو 300 طفل",
+      "source_type": "Established news reporting with named official interview",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Recovered through targeted Arabic health searches. Article last updated December 14 20:10 Mecca time (09:10 PST), before observation window; not claimed as new occurrence during this hour.",
+        "novelty": "Specific diabetes supply and affected subgroup detail distinct from same-day recorded hospital fuel warnings; all 12 same-day prior heartbeat finding titles and IDs screened. Earlier day duplicate screening incomplete.",
+        "corroborating_urls": [
+          "https://alquds.com/ar/posts/286757-gaza-hospitals-fuel-crisis-imminent-shutdown",
+          "https://www.youtube.com/watch?v=AynK_rfaSus"
+        ],
+        "limitations": "No independently verified inventory or patient outcome; other reports repeat the same official interview."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA homepage latest update December 13 and situation report December 11; not repeated. WHO global November HeRAMS landing page recovered (December 14, data through November 30), but full report not retrieved and WHO EMRO remains inaccessible. No capacity metrics asserted from HeRAMS.",
+    "12 additional targeted searches. Screened all 12 available same-day prior heartbeats; previous-day retrieval hit tool-call limit, so novelty beyond same-day ledger is not established. Historical and production ledgers not rescanned.",
+    "Civil Defence vehicle counts excluded as earlier reporting already contained similar numbers and current sources disagree on denominator. WAFA casualty reports corroborate already recorded incidents, not new casualties. No new verified hospital closure, crossing change, or ceasefire change.",
+    "Completion timestamp is precommit cutoff. No approval, publication, scheduling or other branch changes."
+  ]
+}

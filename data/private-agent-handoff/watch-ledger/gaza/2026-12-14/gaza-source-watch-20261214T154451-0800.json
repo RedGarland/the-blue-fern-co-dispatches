@@ -1,0 +1,76 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T154451-0800",
+  "scheduled_for": "2026-12-14T15:44:51-08:00",
+  "started_at": "2026-12-14T15:48:32-08:00",
+  "completed_at": "2026-12-14T15:49:06-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T14:47:41-08:00",
+    "end": "2026-12-14T15:49:06-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T144451-0800.json",
+    "basis": "Previous persisted completion to current precommit cutoff; earlier same-day sources screened for distinct material developments."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "checked",
+        "notes": "Latest listed update December 13 (aid opening statement); latest situation report published December 11; neither is new within the window."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "status": "degraded",
+        "notes": "Indexed WHO publication dated December 14 confirms prior HeRAMS lead based on data through November 30. Direct publication and WHO EMRO failed to open; full report not retrieved."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "December 14 late casualty, displacement and aid reporting",
+      "Hospital fuel, ambulances and medical evacuations",
+      "Aid crossings, food, water, shelter, UNICEF/WFP/UNRWA",
+      "Ceasefire, detention, hostages, Reuters/AP",
+      "Arabic evening emergency reporting",
+      "December 15 overnight reports",
+      "UN humanitarian briefing",
+      "Arabic overnight crossings and casualties",
+      "Medical supplies, fuel and local reporting",
+      "ReliefWeb, UN and ICRC",
+      "Arabic water, municipal, civil defence and hospital reporting",
+      "Rafah, detainees and aid via WAFA/Al Jazeera/Anadolu"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 15,
+      "previous_day_heartbeats_read": 0,
+      "notes": "All 15 earlier December 14 heartbeats parsed; December 13 and production ledgers not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177836",
+        "reason": "December 14 evening report repeats previously logged Al-Qarara tent casualty, Rafah incident, paramedic death and daily aggregate; no distinct material change."
+      },
+      {
+        "url": "https://www.arabnews.com/middle-east/un-aid-chief-sees-opening-for-winter-aid-surge-in-gaza-as-new-israeli-government-takes-office-3016468",
+        "reason": "December 14 article recycles December 13 UN relief chief statement on potential aid opening; no confirmed new access change."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "reason": "Published December 11, outside window; prior baseline."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO and full HeRAMS assessment unavailable; WHO index remained accessible via search.",
+      "Targeted search returns predominantly old or duplicate reporting; no newly qualifying development verified in any requested class.",
+      "Previous-day and production ledgers not rescanned; bounded supplementary coverage only.",
+      "Production, approval, publication and schedule untouched."
+    ]
+  }
+}

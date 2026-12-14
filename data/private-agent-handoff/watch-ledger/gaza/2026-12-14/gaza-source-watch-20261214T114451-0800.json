@@ -1,0 +1,75 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T114451-0800",
+  "scheduled_for": "2026-12-14T11:44:51-08:00",
+  "started_at": "2026-12-14T11:40:17-08:00",
+  "completed_at": "2026-12-14T19:41:43.150Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T10:49:36.382-08:00",
+    "end": "2026-12-14T19:41:43.150Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T104451-0800.json",
+    "basis": "Prior persisted precommit cutoff through current precommit cutoff; run began before nominal slot; newly recovered same-day material is labeled."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261214-abu-dhabi-ncag-israeli-security-workshops",
+      "canonical_source_url": "https://www.timesofisrael.com/liveblog_entry/israeli-security-officials-taking-part-in-board-of-peace-talks-on-gaza-in-abu-dhabi-this-week/",
+      "title": "Israeli security officials join Board of Peace talks on Gaza in Abu Dhabi",
+      "publisher": "The Times of Israel",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Abu Dhabi, UAE; Gaza Strip",
+      "affected_population_system": "Gaza civil administration transition, ceasefire implementation and proposed stabilization force. Named Board of Peace adviser Josh Gruenbaum confirms workshops with Palestinian technocratic committee and separate discussions with Israeli security officials; deployment remains a plan, not completed.",
+      "supporting_passage": "include working sessions with the NCAG to advance the civil administrative transition",
+      "source_type": "Established news reporting with direct named official quotation",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "discovery": "Targeted search and full article; corroborated by AFP report and Sawa reporting at 21:20 local on Dec 14 (11:20 PST). Times of Israel liveblog reports 6:06 pm, timezone not explicitly stated; earlier same-day recall for that source.",
+        "novelty": "Workshops and participation distinct from previous police training approval and US demands; no match in 34 prior heartbeats screened.",
+        "corroborating_urls": [
+          "https://www.24newshd.tv/14-Dec-2026/trump-led-board-peace-hold-gaza-talks-israel-abu-dhabi-week-adviser",
+          "https://palsawa.com/israeli-news/2026/12/14/%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%94%D9%88%D9%84%D9%89-%D9%84%D9%82%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%94%D8%A8%D9%88-%D8%B8%D8%A8%D9%8A-%D8%A8%D9%8A%D9%86"
+        ],
+        "limitations": "Original Kan report not retrieved; details of direct joint meeting not independently established; no completed deployment or governance transfer."
+      }
+    },
+    {
+      "finding_id": "gaza-20261214-safa-426469-qarara-tent-fatality-followup",
+      "canonical_source_url": "https://safa.ps/post/426469",
+      "title": "4 شهداء ومصابون في خروقات إسرائيلية متواصلة لاتفاق وقف إطلاق النار بغزة",
+      "publisher": "Safa",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": "2026-12-14T08:01:00+02:00",
+      "event_date": "2026-12-14",
+      "event_timestamp": null,
+      "location": "Al-Mawasi, Al-Qarara, northern Khan Younis, Gaza Strip",
+      "affected_population_system": "Safa correspondent reports at least one person killed and others injured in Israeli shelling of a tent on Al-Irsal Street. Displacement shelter impact; civilian status not independently confirmed. Do not add to aggregate casualty tallies.",
+      "supporting_passage": "في قصف إسرائيلي على خيمة في شارع الإرسال بمواصي بلدة القرارة شمالي مدينة خان يونس",
+      "source_type": "Local news, attributed to correspondent",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Safa homepage and updated article 426469, previously recorded in the 08:44 and 09:44 runs for different incidents. Article original timestamp 08:01 Jerusalem; latest revision time unknown.",
+        "novelty": "Newly recovered detail in revision; earlier same article listed Rafah, Nuseirat and Al-Samer deaths; Dec 13 Al-Qarara tent injury record may overlap location but not stated event date.",
+        "limitations": "No independent corroboration; exact fatality identity, injury count, revision time and relationship to earlier reports unknown."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA latest index Dec 13 statement and Dec 11 situation report; older situation totals not repeated. WHO global search found newly dated Dec 14 November HeRAMS publication (data through Nov 30); landing page direct retrieval failed, full report unavailable, so no operational figures asserted. WHO EMRO inaccessible.",
+    "12 additional targeted searches, plus direct navigation and article retrieval. No new verified hospital shutdown/fuel delivery, general crossing change, or water/food access change. Repeated winter, fuel and casualty reporting excluded. HeRAMS report lead: https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+    "Duplicate screening: all 11 same-day prior heartbeats and all 23 available previous-day heartbeats retrieved; Dec 13 12:44 heartbeat missing. Older historical and primary production ledgers not rescanned. No approval, publication, schedule or other branch changes.",
+    "Completion timestamp is precommit cutoff."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T014451-0800",
+  "scheduled_for": "2026-12-14T01:44:51-08:00",
+  "started_at": "2026-12-14T01:40:44-08:00",
+  "completed_at": "2026-12-14T09:43:32.804Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T00:48:59.491-08:00",
+    "end": "2026-12-14T09:43:32.804Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T004451-0800.json",
+    "basis": "Prior persisted completion through pre-commit cutoff. Newly recovered material from immediately before cutoff is explicitly marked as recall."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-ireland-unrwa-10m-eur",
+      "canonical_source_url": "https://thejournal.lambda-front.jrnl.ie/taoiseach-funding-unrwa-palestine-7257089-Dec2026/",
+      "title": "Taoiseach announces additional €10m funding for UNRWA to aid Palestinian refugees in Gaza",
+      "publisher": "The Journal",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "event_date": "2026-12-13",
+      "location": "Gaza Strip",
+      "affected_population_system": "UNRWA health and emergency education services for Palestine refugees in Gaza",
+      "supporting_passage": "The funding will support UNRWA in providing health and emergency education services to 1.4 million Palestine refugees in Gaza",
+      "source_type": "Established Irish news reporting quoting government officials",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Sawa homepage direct navigation followed by targeted search, newly recovered earlier announcement; not a new event in this hour.",
+        "corroborating_url": "https://palsawa.com/local/2026/12/14/%D8%A3%D9%8A%D8%B1%D9%84%D9%86%D8%AF%D8%A7-%D8%AA%D8%B6%D8%AE-10-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D9%8A%D9%88%D8%B1%D9%88-%D8%A5%D8%B6%D8%A7%D9%81%D9%8A%D8%A9",
+        "corroborating_publication_time": "2026-12-14T10:44:00+02:00",
+        "corroborating_publisher": "Sawa",
+        "details": "Ireland announced an additional €10m on Sunday, on top of €20m core funding already provided in 2026. Sawa quotes PLO refugee affairs official welcoming it. No evidence of disbursement or actual service capacity change; funding commitment only. Primary Irish government release not retrieved; The Journal publication day inferred from index, exact time unknown. Sawa timestamp falls about five minutes before prior cutoff. Screened 23 prior-day records and preceding heartbeat; no match."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "required_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; latest situation report dated Dec 10, published Dec 11, unchanged."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no December 2026 match."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Inaccessible; alternate information resources page also inaccessible."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_targeted_searches_attempted": 12,
+    "search_scope": "Six English/Arabic fast queries and six slow queries for civilian impact, humanitarian services, crossings, detention, diplomacy, aid, health and funding; sparse results, per-query success not ascertainable. Direct WAFA, Safa, Sawa and UNRWA navigation.",
+    "deduplication": "Read all 23 available December 13 hourly files (12:44 slot omitted based on prior confirmed absence), and December 14 00:44 heartbeat. Initial bulk read exceeded per-script tool call limit; succeeded in three smaller batches. No production or earlier historical ledger scan.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177790",
+        "reason": "Dec 13 child casualty already logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177781",
+        "reason": "Dec 13 casualty recap outside window, no new reconciled casualty claim."
+      },
+      {
+        "url": "https://safa.ps/post/426469",
+        "reason": "Previously screened shelling, no documented additional civilian impact."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/13/22-patients-26-companions-evacuated-from-gaza-via-rafah-crossing",
+        "reason": "Previously recorded evacuation."
+      }
+    ],
+    "limitations": "Persistent WHO EMRO access failure; most indexed results stale. Government funding announcement not directly verified on official Irish government site. No operational implementation inferred. No independently verified new hospital, crossing or access changes. Completion is pre-commit cutoff.",
+    "production": "Supplementary watch only; no approvals, publication or scheduling changes."
+  }
+}

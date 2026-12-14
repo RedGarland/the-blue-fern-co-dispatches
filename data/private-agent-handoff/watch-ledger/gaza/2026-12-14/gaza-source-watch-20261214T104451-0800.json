@@ -1,0 +1,71 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T104451-0800",
+  "scheduled_for": "2026-12-14T10:44:51-08:00",
+  "started_at": "2026-12-14T10:48:11-08:00",
+  "completed_at": "2026-12-14T18:49:36.382Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T17:46:57.178Z",
+    "end": "2026-12-14T18:49:36.382Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T094451-0800.json",
+    "basis": "Prior persisted completion to precommit cutoff; earlier same-day reporting explicitly marked recall."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261214-sawa-police-training-egypt-approval",
+      "canonical_source_url": "https://palsawa.com/israeli-news/2026/12/14/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D9%95%D8%B3%D8%B1%D8%A7%D9%8A%D9%94%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89",
+      "title": "بضمانات لعودتهم.. إسرائيل تصادق على تدريب عناصر من شرطة غزة في مصر",
+      "publisher": "Sawa",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": "2026-12-14T20:02:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; Egypt",
+      "affected_population_system": "Reported Israeli government approval for Palestinian police personnel to leave Gaza for training in Egypt and return afterward; Egypt and Board of Peace reportedly expect to sign implementation agreement December 17. A ceasefire implementation/policing development, not evidence of deployment or completed travel.",
+      "supporting_passage": "أن الحكومة الإسرائيلية صادقت رسمياً على خطة تقضي بالسماح بخروج آلاف من عناصر الشرطة الفلسطينية من قطاع غزة إلى مصر",
+      "source_type": "Local news reporting attributed to Haaretz citing informed sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Sawa homepage and full article published 10:02 PST within observation window. December 13 Sawa report on US demands for police training provides context, not a separate finding.",
+        "novelty": "Reported approval rather than prior demand; no match in ten same-day heartbeats.",
+        "limitations": "Original Haaretz article and government decision not retrieved; agreement, passage and training not verified."
+      }
+    },
+    {
+      "finding_id": "gaza-20261214-prcs-rafah-22-patients-26-companions",
+      "canonical_source_url": "https://felesteen.news/post/192184/%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D8%A5%D8%AC%D9%84%D8%A7%D8%A1-22-%D9%85%D8%B1%D9%8A%D8%B6%D8%A7-%D9%88%D8%AC%D8%B1%D9%8A%D8%AD%D8%A7-%D9%8826-%D9%85%D8%B1%D8%A7%D9%81%D9%82%D8%A7-%D9%85%D9%86-%D8%BA%D8%B2%D8%A9-%D9%84%D8%AA%D9%84%D9%82%D9%8A-%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+      "title": "الهلال الأحمر: إجلاء 22 مريضاً وجريحاً و26 مرافقاً من غزة لتلقي العلاج في الخارج",
+      "publisher": "Felesteen Online",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": "2026-12-14T14:58:00+02:00",
+      "event_date": "2026-12-14",
+      "event_timestamp": null,
+      "location": "Gaza Strip, Al-Mawasi PRCS field hospital and Rafah crossing",
+      "affected_population_system": "PRCS reportedly evacuated 22 patients and injured people with 26 companions through Rafah for treatment abroad on Monday morning, coordinated with WHO. Receiving facilities and treatment outcomes not established.",
+      "supporting_passage": "أجلت طواقم الإسعاف التابعة لجمعية الهلال الأحمر الفلسطيني، صباح اليوم الاثنين، 22 مريضاً وجريحاً و26 مرافقاً من قطاع غزة، لتلقي العلاج في الخارج عبر معبر رفح",
+      "source_type": "Local reporting explicitly attributed to Palestine Red Crescent Society",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Arabic targeted query for Rafah medical evacuation; article published 04:58 PST, earlier than observation window; newly recovered same-day event.",
+        "novelty": "No match in ten same-day heartbeats; prior heartbeat notes December 13 evacuation already recorded, distinct date.",
+        "limitations": "Original PRCS statement and independent confirmation not retrieved; does not establish general crossing access or treatment completion."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA index latest Dec 13 relief chief statement and Dec 11 situation report; WHO global sources indexed, WHO EMRO emergency situation reports page inaccessible. Old WHO fuel projections not reused.",
+    "Twelve additional targeted searches, six English and six Arabic/English; direct Safa, Sawa, WAFA navigation. Most returned old or already recorded material. No new hospital shutdown, fuel delivery, civilian strike or general crossing change verified. Nuseirat residential fire excluded because no conflict or systemic humanitarian link established. Repeated casualty and hospital fuel reports excluded.",
+    "Ten same-day heartbeats successfully retrieved across calls; broader previous-day screening attempt exceeded tool-call limit. Older historical and production ledgers not rescanned. Palestinian government full weekly report inaccessible; recycled totals excluded.",
+    "Completion timestamp is precommit cutoff. No approval, publication, schedule or other branch changes."
+  ]
+}

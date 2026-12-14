@@ -1,0 +1,67 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T084451-0800",
+  "scheduled_for": "2026-12-14T08:44:51-08:00",
+  "started_at": "2026-12-14T08:47:08-08:00",
+  "completed_at": "2026-12-14T16:48:47.576Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T15:48:37.213Z",
+    "end": "2026-12-14T16:48:47.576Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T074451-0800.json",
+    "basis": "Prior persisted completion through precommit cutoff; earlier publications labeled recovered, not new hourly incidents."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261214-safa-426552-cooking-gas-entry",
+      "canonical_source_url": "https://safa.ps/post/426552/%D8%AF%D8%AE%D9%88%D9%84-4-%D8%B4%D8%A7%D8%AD%D9%86%D8%A7%D8%AA-%D9%85%D9%86-%D8%BA%D8%A7%D8%B2-%D8%A7%D9%84%D8%B7%D9%87%D9%8A-%D8%A5%D9%84%D9%89-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+      "title": "دخول 4 شاحنات من غاز الطهي إلى قطاع غزة",
+      "publisher": "Safa",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": "2026-12-14T17:22:00+02:00",
+      "event_date": "2026-12-14",
+      "location": "Gaza Strip; crossing unspecified",
+      "affected_population_system": "Gaza General Petroleum Authority reports arrival of four trucks carrying cooking gas; planned distribution to approximately 9,910 beneficiaries on the December 11 allocation list (8 kg category across governorates). Actual distribution and hospital diesel availability not established.",
+      "supporting_passage": "أعلنت الهيئة العامة للبترول في قطاع غزة، يوم الاثنين، عن دخول حمولة أربع شاحنات من غاز الطهي إلى القطاع.",
+      "source_type": "Local news quoting official petroleum authority notice",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Safa homepage direct navigation, full article dated Dec 14 at 17:22 Jerusalem / 07:22 PST; newly recovered earlier reporting; no match in eight same-day and five previous-day records screened.",
+        "limitations": "Original authority notice not independently obtained; no confirmed distribution, crossing location or hospital fuel benefit."
+      }
+    },
+    {
+      "finding_id": "gaza-20261214-safa-426469-rafah-fatality-nuseirat-prior-injury-followup",
+      "canonical_source_url": "https://safa.ps/post/426469/%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%86-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D9%81%D9%8A-%D8%AE%D8%B1%D9%88%D9%82%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%85%D8%AA%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D9%88%D9%82%D9%81-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%A8%D8%BA%D8%B2%D8%A9",
+      "title": "شهيدان ومصابون في خروقات إسرائيلية متواصلة لاتفاق وقف إطلاق النار بغزة",
+      "publisher": "Safa",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": "2026-12-14T08:01:00+02:00",
+      "event_date": "2026-12-14",
+      "location": "Al-Mawasi, Rafah; Nuseirat (location of earlier injury)",
+      "affected_population_system": "Safa correspondent reports a 23-year-old man killed and five injured in the same Rafah area previously recorded as an injury incident; separately reports a healthcare worker dying of injuries from a strike months earlier in Nuseirat. Neither death independently corroborated; do not treat as an additional strike or add to Ministry totals.",
+      "supporting_passage": "استشهد الحكيم همام ناهض عيد متأثرًا بجراحه التي أُصيب بها في قصف إسرائيلي استهدف مخيم النصيرات وسط قطاع غزة قبل أشهر.",
+      "source_type": "Local news correspondent reporting",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Safa homepage labels story updated; body contains new fatality detail relative to prior Sawa injury report. Page displays 08:01 Jerusalem / Dec 13 22:01 PST; update timestamp unknown. Earlier recall, not confirmed occurrence within current hour.",
+        "limitations": "Conflicting totals and timestamp ambiguity; same-area overlap presumed for deduplication; civilian status not independently established; no additive casualty count."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first (direct and targeted search). OCHA December 11 situation report and December 13 relief chief statement available; WHO main site and indexed material accessible, WHO EMRO situation-report page inaccessible.",
+    "12 additional targeted searches executed, supplemented by direct source navigation. OCHA December 13 statement and earlier reports not counted as new. Excluded unsupported dashboard claims, recycled casualty totals, conflicting Jabalia figures, and diplomatic workshop reporting without independently confirmed change in implementation.",
+    "Eight same-day prior heartbeats and five previous-day late-hour records retrieved and screened; older previous-day and production ledgers not rescanned. December 13 12:44 record missing from directory listing.",
+    "No approval, publication or scheduling changes. Completion timestamp is precommit cutoff."
+  ]
+}

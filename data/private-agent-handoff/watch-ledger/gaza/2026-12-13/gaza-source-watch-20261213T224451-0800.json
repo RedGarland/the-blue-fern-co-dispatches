@@ -1,0 +1,73 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T224451-0800",
+  "scheduled_for": "2026-12-13T22:44:51-08:00",
+  "started_at": "2026-12-13T22:44:03-08:00",
+  "completed_at": "2026-12-13T22:45:20-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T21:44:00-08:00",
+    "end": "2026-12-13T22:45:20-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T214451-0800.json",
+    "basis": "Prior persisted completion to measured pre-commit cutoff."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261214-safa-renewed-rain-displacement-sites",
+      "canonical_source_url": "https://safa.ps/post/426472/%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%AC%D9%88%D9%8A-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D9%87%D8%AF%D8%AF-%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%88%D8%B3%D8%B7-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D9%85%D9%86-%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D8%A7%D9%84%D8%A3%D8%B6%D8%B1%D8%A7%D8%B1",
+      "title": "منخفض جوي جديد يهدد خيام النازحين في غزة وسط تحذيرات من تفاقم الأضرار",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": "2026-12-14T08:11:00+02:00",
+      "event_date": "2026-12-14",
+      "event_timestamp": null,
+      "location": "Gaza Strip displacement sites",
+      "affected_population_system": "Safa reports rain returned Monday, renewing flood exposure for displaced people living in previously damaged tents and shelters with inadequate drainage and pumping equipment. This is an observed return of rainfall after earlier warnings; no additional flooded sites, newly displaced people or fresh damage totals are established. Prior committee figures and equipment requests not counted again.",
+      "exact_supporting_passage": "عادت الأمطار للمنطقة الإثنين، بتأثرها بامتداد منخفض جوي مصحوب بأمطار متفاوتة الغزارة وانخفاض على درجات الحرارة",
+      "source_type": "Local established news agency, reporting with Palestinian meteorological department forecast context",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T21:44:00-08:00",
+          "2026-12-13T22:45:20-08:00"
+        ],
+        "method": "Direct Safa homepage navigation after 12 targeted search queries; full article checked. Published 22:11 PST December 13, within window. WAFA homepage independently lists a December 14 weather bulletin, but Gaza-specific additional damage not verified.",
+        "novelty": "Actual renewed rainfall rather than previously recorded Sunday extreme-risk warning and pump request (01:44 heartbeat) or flooding estimate (16:44 heartbeat).",
+        "limitations": "No independently confirmed fresh flood impact, site count, aid delivery or displacement; exact rain onset unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "required_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; latest report dated December 10 and published December 11, unchanged."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible fallback; no December 2026 dated update found."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_targeted_searches_attempted": 12,
+    "search_scope": "Six fast and six slow English/Arabic queries across civilian harm, displacement, infrastructure, aid, food/water, healthcare, medical evacuation, fuel, crossings, detention, hostages and ceasefire. Both batches returned results but individual query attribution unavailable; many stale or duplicate. Direct WAFA Arabic, Safa and UNRWA navigation supplemented searches.",
+    "deduplication": "All 21 available same-day heartbeat finding summaries read (00–11,13–21); 12:44 absent. Full prior 21:44 record checked. Earlier dates and production ledger not rescanned.",
+    "exclusions": "Prior Jabalia and Deir al-Balah incidents, medical evacuation of 22 patients, older health ministry totals and pump requests were already logged. Safa December 14 military activity report lacked documented new civilian impact. December 10 wall collapse story predates window. Condemnations without implementation changes excluded.",
+    "limitations": "WHO EMRO inaccessible; no new hospital capacity or crossing changes verified; some query results stale; no independent confirmation of new physical damage from renewed rainfall. Pre-commit completion cutoff.",
+    "production": "Supplementary handoff only; no approval, publication, schedule or task changes."
+  }
+}

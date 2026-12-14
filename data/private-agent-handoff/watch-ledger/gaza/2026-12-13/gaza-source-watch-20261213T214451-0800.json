@@ -1,0 +1,73 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T214451-0800",
+  "scheduled_for": "2026-12-13T21:44:51-08:00",
+  "started_at": "2026-12-13T21:42:44-08:00",
+  "completed_at": "2026-12-13T21:44:00-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T20:48:47.696-08:00",
+    "end": "2026-12-13T21:44:00-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T204451-0800.json",
+    "basis": "Prior persisted completion to current measured pre-commit cutoff; this execution began before nominal scheduled time; earlier same-day recall separately classified."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-spa-rafah-two-returnees-detained",
+      "canonical_source_url": "https://www.spa.gov.sa/N2750696",
+      "title": "عام / استشهاد فلسطيني وإصابة آخرين في قصف إسرائيلي على قطاع غزة",
+      "publisher": "Saudi Press Agency (SPA)",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Rafah land crossing, southern Gaza Strip",
+      "affected_population_system": "SPA attributes to the General Authority for Crossings and Borders a report that Israeli forces detained two people returning to Gaza through Rafah and took them to an unknown destination. Names, detention grounds, current status and exact event timing unknown; not evidence of a crossing closure.",
+      "exact_supporting_passage": "ذكرت الهيئة العامة للمعابر والحدود باعتقال قوات الاحتلال الإسرائيلي مواطنين اثنين من العائدين إلى قطاع غزة عبر معبر رفح البري، حيث نقلتهما إلى جهة غير معلومة.",
+      "source_type": "Official Saudi news agency relaying named Palestinian crossing authority",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T20:48:47.696-08:00",
+          "2026-12-13T21:44:00-08:00"
+        ],
+        "method": "Targeted Arabic search returned the SPA Arabic report with attribution and date; direct opening returned no readable lines; compared all 20 available same-day heartbeat finding indexes and full 03:44 medical evacuation record.",
+        "novelty": "Newly recovered December 13 reporting, not a verified in-window event; no matching detention finding in screened same-day records.",
+        "limitations": "Search extract only; article body could not be retrieved independently. Original crossing authority statement, independent corroboration, and exact event time not obtained."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "required_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "result": "Accessible; latest listed report dated December 10, published December 11."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible fallback; no new dated relevant update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_targeted_searches_attempted": 12,
+    "search_scope": "Six fast queries returned no tool response; six slow targeted English and Arabic searches returned useful but sparse results in two batches. Coverage across civilian harm, displacement, aid, food/water, healthcare, fuel, crossings, detention, ceasefire, negotiations. Direct Safa, Sawa and Arabic WAFA homepage and selected article navigation supplemented queries.",
+    "deduplication": "20 available same-day heartbeat records screened for findings; expected 12:44 file absent from directory. Full 03:44 and 20:44 records checked. Earlier historical and production ledgers not rescanned.",
+    "exclusions": "KUNA December 14 report repeats Jabalia incident and earlier casualty aggregate; Safa cooking gas and medical evacuation already recorded; Safa scabies account not specifically Gaza-linked; generic diplomatic statements and older OCHA reports excluded.",
+    "limitations": "WHO EMRO and WAFA English homepage inaccessible; SPA article direct open had no readable lines, indexed extract retained. No new event verified to have occurred during the observation window. Six query attempts returned no response; query-level success for other six not independently measured. Completion time is measured pre-commit cutoff.",
+    "production": "Supplementary handoff only; no approval, publication, schedule or task changes."
+  }
+}

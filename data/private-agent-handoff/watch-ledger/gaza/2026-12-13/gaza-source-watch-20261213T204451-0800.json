@@ -1,0 +1,72 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T204451-0800",
+  "scheduled_for": "2026-12-13T20:44:51-08:00",
+  "started_at": "2026-12-13T20:47:30-08:00",
+  "completed_at": "2026-12-14T04:48:47.696Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T19:47:33.251-08:00",
+    "end": "2026-12-14T04:48:47.696Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T194451-0800.json",
+    "basis": "Prior persisted completion to current pre-commit observation cutoff; earlier same-day newly recovered reporting identified separately."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-youm7-rafah-infant-cardiac-evacuation-destination-followup",
+      "canonical_source_url": "https://www.youm7.com/story/2026/12/13/%D9%86%D9%82%D9%84-%D8%B1%D8%B6%D9%8A%D8%B9%D8%A9-%D8%B9%D9%85%D8%B1%D9%87%D8%A7-40-%D9%8A%D9%88%D9%85%D8%A7-%D9%85%D9%86-%D8%BA%D8%B2%D8%A9-%D8%A5%D9%84%D9%89-%D9%85%D8%B5%D8%B1-%D9%84%D9%84%D8%B9%D9%84%D8%A7%D8%AC/7653738",
+      "title": "نقل رضيعة عمرها 40 يوما من غزة إلى مصر للعلاج بمستشفى مجدي يعقوب",
+      "publisher": "Youm7 (Al Youm Al Sabea)",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": "2026-12-13T14:56:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Rafah crossing, southern Gaza Strip to Egypt",
+      "affected_population_system": "A 40-day-old Palestinian infant and her mother reportedly reached Egypt for cardiac care; Rafah crossing supervisor Iyad Nasr reported the successful transfer and planned treatment at Magdi Yacoub children's cardiac hospital. Actual hospital admission/treatment not confirmed. May be part of the previously recorded 22-patient evacuation; do not add to totals.",
+      "exact_supporting_passage": "نجاح نقل الطفلة ووالدتها إلى الأراضي المصرية، موضحا أنها ستتلقى الرعاية الطبية اللازمة في مستشفى الدكتور مجدي يعقوب للقلب للأطفال.",
+      "source_type": "Established Egyptian news outlet reporting named crossing official's statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T19:47:33.251-08:00",
+          "2026-12-14T04:48:47.696Z"
+        ],
+        "method": "Targeted Arabic and English searches surfaced a syndicated report; located and opened original Youm7 article and compared all 19 available same-day heartbeat finding indexes and full 03:44 medical evacuation finding.",
+        "novelty": "Earlier same-day publication at 04:56 PST (Cairo time assumed). Newly recovered arrival and intended receiving facility details not present in prior medical evacuation finding; not evidence of a separate transfer or new crossing policy.",
+        "related_finding_id": "gaza-20261213-wafa-prcs-rafah-medical-evacuation-22-patients",
+        "limitations": "Named official's original statement not independently retrieved; syndicated copy is not independent corroboration. Exact event date/time and linkage to group evacuation unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "required_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; latest situation report dated Dec 10, posted Dec 11."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Inaccessible; material coverage gap."
+      },
+      {
+        "source": "WHO global emergency page",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible fallback; no new relevant update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_scope": "English and Arabic searches across Dec 13–14 Palestine-local dates: humanitarian access, hospital/fuel/medical evacuation, civilian casualties, water/displacement, detention/hostages, crossings, negotiation and military impact; direct WAFA and Safa homepage inspection and linked article checks.",
+    "deduplication": "19 of 20 expected earlier same-day heartbeat files read; 12:44 PST missing (404). Compared titles, URLs and finding IDs, and full related 03:44 evacuation entry. Earlier historical and production ledgers not rescanned.",
+    "excluded": "Previously recorded casualty events and aggregate revisions; older OCHA/WHO reports; Safa Dec 14 UN crossing appeal lacking named official and concrete operational change; older Dec 10 wall-collapse feature; recycled/syndicated copies.",
+    "limitations": "Search results frequently stale or irrelevant. WHO EMRO inaccessible. No verified new in-window development; one bounded same-day recall follow-up. No additional operational change verified. Completion timestamp is pre-commit cutoff; production authoritative."
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T054451-0800",
+  "scheduled_for": "2026-12-14T05:44:51-08:00",
+  "started_at": "2026-12-14T05:44:33-08:00",
+  "completed_at": "2026-12-14T05:45:48-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T04:48:38-08:00",
+    "end": "2026-12-14T05:45:48-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T044451-0800.json",
+    "basis": "Previous persisted cutoff through current pre-commit cutoff; earlier newly recovered reporting explicitly labeled."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261214-moh-7815-hospital-fuel-exhaustion-forecast",
+      "canonical_source_url": "https://t.me/MOHMediaGaza/7815",
+      "title": "خطر التوقف الوشيك للمستشفيات في قطاع غزة جراء النفاد الكامل للوقود",
+      "publisher": "Palestinian Ministry of Health – Gaza",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Al-Aqsa Martyrs Hospital, Nasser Medical Complex, Al-Shifa Medical Complex, Al-Rantisi Hospital, Gaza Strip",
+      "affected_population_system": "Ministry forecasts fuel depletion at Al-Aqsa and Nasser on Wednesday December 16 and Al-Shifa and Al-Rantisi on Thursday December 17, threatening ICU, neonatal care, ventilation, surgery, emergency care and oxygen production. Forecast only; no actual closure verified.",
+      "supporting_passage": "•🚫 مستشفى شهداء الأقصى: ينفد الوقود يوم الأربعاء القادم . •🚫 مجمع ناصر الطبي: ينفد الوقود يوم الأربعاء القادم. •🚫 مجمع الشفاء الطبي ومستشفى الرنتيسي: ينفد الوقود يوم الخميس القادم.",
+      "source_type": "Primary official ministry media office statement on its public channel",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "discovery": "Direct official channel full text at https://t.me/s/MOHMediaGaza; linked message 7815. Dated December 14; displayed clock 13:17 without explicit timezone. Newly retrieved; exact publication timestamp unknown.",
+        "novelty": "Updated named hospital forecast for December 16–17, distinct from December 3 WHO Health Cluster projections. No match in five same-day heartbeats. Confidence high for attribution, not for forecast realization.",
+        "limitations": "Original WHO corroboration for these revised dates unavailable; underlying fuel inventory not independently verified; ministry's less-than-two-days phrasing is approximate and does not align exactly with all named dates."
+      }
+    },
+    {
+      "finding_id": "gaza-20261214-winter-emergency-committee-sewage-inundation",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/14/%D8%B7%D9%88%D8%A7%D8%B1%D8%A6-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1-%D8%A8%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D9%8A%D8%AF%D8%AE%D9%84",
+      "title": "طوارئ الشتاء بغزة: القطاع يدخل مرحلة الخطر القصوى مع غرق خيام النازحين",
+      "publisher": "Sawa",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": "2026-12-14T14:56:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Low-lying displacement sites across Gaza Strip",
+      "affected_population_system": "Winter Emergency Committee reports thousands of worn tents exposed to direct inflow of rainwater mixed with sewage during renewed storm. Renewed request for 80 mobile water pumps, fuel and shelter equipment; request is not evidence of delivery or new displacement count.",
+      "supporting_passage": "وتعرضت آلاف الخيام المهترئة، خاصة المقامة في المناطق المنخفضة، للتدفق المباشر لمياه الأمطار الممزوجة بمياه الصرف الصحي",
+      "source_type": "Local reporting of named emergency committee statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Sawa homepage and article body, not AI summary; publication 04:56 PST, within window. Safa independently publishes same statement at https://safa.ps/post/426529 at 15:04 Jerusalem time.",
+        "novelty": "Reported actual rain/sewage inundation rather than prior warning of renewed flooding risk; same storm, not separate storm or new quantified displacement.",
+        "limitations": "Same underlying committee source; original statement not independently obtained; exact number affected and delivered equipment unverified."
+      }
+    },
+    {
+      "finding_id": "gaza-20261214-moh-7813-daily-casualty-update",
+      "canonical_source_url": "https://t.me/MOHMediaGaza/7813",
+      "title": "التقرير الإحصائي اليومي – 14 ديسمبر 2026",
+      "publisher": "Palestinian Ministry of Health – Gaza",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Ministry reports 10 deaths received by hospitals over preceding 24 hours, eight newly killed and two from prior wounds, plus 22 injuries. Cumulative post-ceasefire deaths 1,783 and injuries 6,432. Civilian status unspecified; do not add to individual incident reports. Cumulative injuries rose by 20 rather than 22 from prior daily report; discrepancy unresolved.",
+      "supporting_passage": "10 (8 شهداء جدد، 2 شهداء متأثرين بإصابتهم) 22 إصابة.",
+      "source_type": "Primary official ministry daily statistical report on public media channel",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "discovery": "Direct official channel full text; linked message 7813; corroborating Safa report https://safa.ps/post/426526 published 04:39 PST, nine minutes before previous cutoff; newly recovered report. Official channel displayed 12:33 without explicit timezone.",
+        "novelty": "New December 14 rolling report, distinct from December 13 report of 10 deaths and 29 injuries. No match in five prior same-day records.",
+        "limitations": "Official reported figures not independently audited; overlapping previously recorded incidents possible; no separate civilian casualty count."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "required_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest report December 10 published December 11, no new report."
+      },
+      {
+        "source": "WHO",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "result": "WHO domain search first; December 3 fuel warning; no fresh report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access failed; persistent gap."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_targeted_searches_attempted": 12,
+    "search_scope": "Two sets of six English/Arabic targeted searches across priority categories; direct opens of local news and official ministry channel for verification. Several queries returned sparse or stale results.",
+    "deduplication": "Read all five prior December 14 heartbeats; attempted December 13 batch but exceeded tool-call limit. Prior run's documented screening and conversation summaries provided additional context; no complete previous-day or production rescan.",
+    "exclusions": [
+      "December 13 strikes recycled in December 14 reporting; no new incident established.",
+      "Diplomatic condemnation without verified ceasefire implementation change.",
+      "Safa morning military activity report without documented new civilian impact."
+    ],
+    "limitations": "WHO EMRO unavailable; previous-day batch exceeded tool-call limit; forecasts are not actual service cessation; no independently verified new crossing, evacuation, or ceasefire change. Completion timestamp is pre-commit cutoff.",
+    "production": "Supplementary watch only; no approval, publishing, schedule or task changes."
+  }
+}

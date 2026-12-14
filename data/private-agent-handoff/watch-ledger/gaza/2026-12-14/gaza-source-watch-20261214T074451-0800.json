@@ -1,0 +1,67 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T074451-0800",
+  "scheduled_for": "2026-12-14T07:44:51-08:00",
+  "started_at": "2026-12-14T07:47:22-08:00",
+  "completed_at": "2026-12-14T15:48:37.213Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T14:45:40.808Z",
+    "end": "2026-12-14T15:48:37.213Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T064451-0800.json",
+    "basis": "Prior persisted completion to precommit cutoff; earlier recall labeled."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261214-sawa-rafah-khan-younis-injuries",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/14/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AC%D8%B1%D8%A7%D8%A1-%D9%82%D8%B5%D9%81-%D9%88%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1",
+      "title": "إصابات جراء قصف وإطلاق نار إسرائيلي في رفح وخان يونس جنوبي قطاع غزة",
+      "publisher": "Sawa",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": "2026-12-14T17:31:00+02:00",
+      "event_date": "2026-12-14",
+      "location": "Al-Mawasi, Rafah; vicinity of Nasser Medical Complex, Khan Younis",
+      "affected_population_system": "Reported injuries in Rafah and a critically injured person near Nasser Medical Complex; no confirmed hospital damage or service interruption; civilian status not independently established.",
+      "supporting_passage": "أُصيب مواطن بجروح حرجة في الرأس إثر إطلاق قوات الاحتلال الإسرائيلي النار في محيط مجمع ناصر الطبي",
+      "source_type": "Local news reporting attributed to medical and local sources",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Sawa homepage and full article body, publication 07:31 PST assuming Jerusalem time; homepage separately reports two injured in Rafah, body does not give exact count.",
+        "limitations": "No independent corroboration; no additive casualty total; possible overlap with other reporting; seven same-day heartbeats screened, prior-day batch exceeded tool limit."
+      }
+    },
+    {
+      "finding_id": "gaza-20261214-erc-333rd-convoy",
+      "canonical_source_url": "https://english.ahram.org.eg/NewsContent/58/1262/585869/War-on-Gaza/War-on-Gaza/Egypt-sends-%2C-tons-of-aid-to-Gaza-in-rd-convoy-ami.aspx",
+      "title": "Egypt sends 2,285 tons of aid to Gaza in 333rd convoy amid worsening winter conditions",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": null,
+      "event_date": "2026-12-14",
+      "location": "Egypt–Gaza humanitarian logistics corridor",
+      "affected_population_system": "Egyptian Red Crescent reports dispatch of 333rd convoy with more than 2,285 tons of supplies, including food, medical and relief materials, 1,969 tents and over 18,120 blankets; entry into Gaza and distribution not independently established.",
+      "supporting_passage": "the ERC also dispatched essential winter supplies, including 1,969 tents, more than 18,120 blankets and 7,850 pieces of winter clothing.",
+      "source_type": "Established reporting quoting Egyptian Red Crescent statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Targeted Egypt aid convoy search; dated Dec 14, exact publication clock unknown; newly recovered.",
+        "limitations": "Original ERC statement not independently retrieved; launch not proof of crossing or receipt. No match in seven same-day heartbeats."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first; OCHA December 11 report and December 13 update listing available; WHO main site reachable; WHO EMRO direct access failed.",
+    "12 additional targeted searches executed, plus direct source navigation. Results mostly older or duplicates. Full Sawa article retrieved; Ahram indexed article provides attributed ERC statement.",
+    "Seven same-day prior heartbeats retrieved and screened. Attempt to retrieve 24 previous-day heartbeats exceeded tool call limit; historical and production ledgers not rescanned.",
+    "Excluded earlier Jabalia reports due to unresolved duplication and diplomatic pressure reporting without independently confirmed implementation change. No approval, publication or schedule changes."
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T164451-0800",
+  "scheduled_for": "2026-12-13T16:44:51-08:00",
+  "started_at": "2026-12-13T16:45:47-08:00",
+  "completed_at": "2026-12-14T00:47:17.356Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T15:45:55-08:00",
+    "end": "2026-12-14T00:47:17.356Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T154451-0800.json",
+    "basis": "Previous persisted cutoff to current pre-commit cutoff; same-day recall distinguished from in-window events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261213-alarabytv-matahin-farmers-civilian-status-followup",
+      "canonical_source_url": "https://www.alaraby.com/news/%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-20-%D8%B4%D9%87%D9%8A%D8%AF%D9%8B%D8%A7-%D9%81%D9%8A-3-%D8%A3%D9%8A%D8%A7%D9%85-%D9%82%D9%8A%D9%88%D8%AF-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+      "title": "أكثر من 20 شهيدًا في 3 أيام.. قيود إسرائيلية تفاقم أزمة المساعدات في غزة",
+      "publisher": "Alaraby TV",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": null,
+      "event_date": "2026-12-13",
+      "event_timestamp": null,
+      "location": "Al-Matahin agricultural area between Deir al-Balah and Khan Younis, Gaza",
+      "affected_population_system": "Correspondent Islam Bader reports three people killed in strikes on agricultural land were farmers, including a father and son and a third relative. This provides potential civilian-status and location detail for previously reported central/southern Gaza casualties. Do not count as a distinct incident or add to previous totals; linkage to Al-Baraka tent and other strikes remains unresolved.",
+      "exact_supporting_passage": "وأضاف أن الشهداء الثلاثة هم مزارعون، بينهم أب وابنه، وشاب ثالث من أقاربهما، مؤكدًا أنهم ليسوا من عناصر المقاومة الفلسطينية.",
+      "source_type": "Established regional broadcaster; correspondent reporting",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T15:45:55-08:00",
+          "2026-12-14T00:47:17.356Z"
+        ],
+        "method": "Opened linked December 13 report from Alaraby TV flood article; compared with 15 persisted same-day heartbeats and OCHA report.",
+        "novelty": "Newly recovered civilian occupation and family relationship detail not present in screened heartbeats; exact publication hour unknown. Not asserted to be a new in-window incident.",
+        "prior_finding_ids": [
+          "gaza-20261213-wafa-177793-deir-al-balah-strikes-followup",
+          "gaza-20261213-alaraby-deir-al-balah-tent-five-injured-followup"
+        ],
+        "limitations": "No independent corroboration of occupation, civilian status, casualty identities, or incident linkage. Speculative motive, unsupported aggregate aid counts and strike sequences excluded."
+      }
+    },
+    {
+      "finding_id": "gaza-20261213-alarabytv-unrwa-flood-affected-estimate",
+      "canonical_source_url": "https://www.alaraby.com/news/%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%81%D9%8A-%D9%85%D9%87%D8%A8-%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%B7%D9%88%D8%A7%D9%82%D9%85-%D8%A7%D9%84%D8%A5%D8%BA%D8%A7%D8%AB%D8%A9-%D8%A8%D9%84%D8%A7-%D8%A5%D9%85%D9%83%D8%A7%D9%86%D8%A7%D8%AA-%D9%83%D8%A7%D9%81%D9%8A%D8%A9",
+      "title": "خيام النازحين في غزة في مهب منخفض جديد.. طواقم الإغاثة بلا إمكانات كافية",
+      "publisher": "Alaraby TV (citing Anadolu interview with UNRWA Gaza affairs director Sean Jones)",
+      "source_date": "2026-12-13",
+      "publication_date": "2026-12-13",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; flood-affected displacement shelters",
+      "affected_population_system": "UNRWA Gaza affairs director Sean Jones reportedly said recent flooding affected more than 228,000 people. He described restrictions on fuel, tents and drainage equipment hampering the response. This is a newly recovered attributed impact estimate; not a count of new displacements or newly affected people during this hour.",
+      "exact_supporting_passage": "وأوضح أن الفيضانات الأخيرة أثّرت في أكثر من 228 ألف شخص، وأن تداعياتها ستستمر بعد انحسار الأمطار.",
+      "source_type": "Established regional broadcaster relaying humanitarian official interview",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "observed_between": [
+          "2026-12-13T15:45:55-08:00",
+          "2026-12-14T00:47:17.356Z"
+        ],
+        "method": "Targeted Arabic shelter/flooding search and full article inspection; compared against 15 same-day heartbeats and OCHA December 10 situation report.",
+        "novelty": "Specific affected-person estimate not present in screened heartbeats; date of underlying interview and measurement not specified. Same-day publication, newly recovered context only.",
+        "prior_finding_ids": [
+          "gaza-20261213-sawa-winter-emergency-pumps-appeal"
+        ],
+        "corroborating_source_urls": [
+          "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+        ],
+        "limitations": "Original Anadolu interview and UNRWA statement not independently retrieved; OCHA corroborates general flooding but not this estimate. Exact count basis and timing unknown. Limited pump entry not counted as new because OCHA already documented earlier entry."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; December 10 situation report published December 11 unchanged; full report read. https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+      "who": "Checked first; EMRO situation reports inaccessible; global conflict hub accessible. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "additional_targeted_searches": 12,
+    "prior_heartbeats_screened": 15,
+    "coverage": "Twelve English/Arabic targeted searches covering civilian harm, displacement, floods, aid, food, water, crossings, health facilities, ambulance/fuel/evacuation, detention/hostages and negotiations; included Palestine-local December 14. Direct Safa, Sawa, WAFA and Alaraby TV navigation supplemented sparse search results.",
+    "exclusions": "Previously recorded child fatality, daily MoH totals, prior strikes, convoy, water repair, evacuation, cooking gas, hospital capacity, emergency closure protest and diplomacy excluded as duplicates; older Dec 9/10 casualty features and opinion excluded; unsupported casualty/aid aggregates and speculative motives withheld; no new pump delivery claimed.",
+    "limitations": "WHO EMRO and WAFA English homepage inaccessible. No original Anadolu interview or independent corroboration of farmers' civilian status retrieved. 12:44 PST heartbeat absent; 15 other expected same-day heartbeats read. Historical/production ledgers not independently rescanned. Completion timestamp is pre-commit cutoff.",
+    "production": "Supplementary handoff only; no publication, approval, schedule or task change."
+  }
+}

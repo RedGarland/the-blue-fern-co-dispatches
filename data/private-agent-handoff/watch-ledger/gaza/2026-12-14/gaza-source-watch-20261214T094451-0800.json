@@ -1,0 +1,73 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T094451-0800",
+  "scheduled_for": "2026-12-14T09:44:51-08:00",
+  "started_at": "2026-12-14T09:45:22-08:00",
+  "completed_at": "2026-12-14T17:46:57.178Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T08:48:47.576-08:00",
+    "end": "2026-12-14T17:46:57.178Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T084451-0800.json",
+    "basis": "Prior persisted completion to precommit cutoff; earlier material explicitly marked recall."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261214-israel-prison-emergency-extension-feb10",
+      "canonical_source_url": "https://palsawa.com/israeli-news/2026/12/14/%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D9%85%D8%AF%D8%AF-%D8%B7%D9%88%D8%A7%D8%B1%D8%A6-%D8%A7%D9%84%D8%B3%D8%AC%D9%88%D9%86",
+      "title": "حكومة آيزنكوت تمدد طوارئ السجون: تكديس الأسرى وحرمانهم من الأسرّة",
+      "publisher": "Sawa",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": "2026-12-14T18:37:00+02:00",
+      "event_date": "2026-12-14",
+      "event_timestamp": null,
+      "location": "Israeli prisons; Gaza-origin detainees among affected population",
+      "affected_population_system": "Israel's cabinet reportedly extended the prison emergency through February 10, 2027, allowing exceptions to minimum cell space, beds and separation requirements. Sawa cites Palestinian rights organizations' figures of 1,458 Gaza-origin prisoners among approximately 9,100 Palestinian prisoners. Not a new detention count; individual effects and scope across military detention sites unverified.",
+      "supporting_passage": "صادقت الحكومة الإسرائيلية، برئاسة غادي آيزنكوت، خلال اجتماعها اليوم الإثنين، بعد أربعة أيام من تنصيبها، على تمديد \"حالة الطوارئ في السجون\" حتى 10 شباط/ فبراير المقبل",
+      "source_type": "Local reporting attributed to Arab 48 review of government decision and annexes; WAFA corroborating reporting based on same source",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Sawa and WAFA homepages and article bodies. Sawa at 08:37 PST before cutoff; WAFA at 09:04 PST within window; one policy finding, not two.",
+        "corroborating_url": "https://www.wafa.ps/news/2026/12/14/%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A8%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89",
+        "novelty": "New reported extension of existing detention policy; no match in 32 prior retrieved heartbeats.",
+        "limitations": "Underlying government decision not retrieved, parliamentary status and actual prison-level effects not independently established. Shared source does not constitute independent corroboration."
+      }
+    },
+    {
+      "finding_id": "gaza-20261214-safa-426469-al-samer-prior-injury-death",
+      "canonical_source_url": "https://safa.ps/post/426469/3-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D9%81%D9%8A-%D8%AE%D8%B1%D9%88%D9%82%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%85%D8%AA%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D9%88%D9%82%D9%81-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%A8%D8%BA%D8%B2%D8%A9",
+      "title": "3 شهداء ومصابون في خروقات إسرائيلية متواصلة لاتفاق وقف إطلاق النار بغزة",
+      "publisher": "Safa",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": "2026-12-14T08:01:00+02:00",
+      "event_date": "2026-12-14",
+      "event_timestamp": null,
+      "location": "Near Al-Samer junction, central Gaza City (earlier injury location)",
+      "affected_population_system": "Safa reports Abdel Salam Marshoud (transliteration approximate) died from injuries sustained in Israeli shelling days earlier. Civilian status not independently confirmed; not a new strike; not additive to ministry casualty totals.",
+      "supporting_passage": "وأشار إلى استشهاد المواطن عبدالسلام مرشود متأثرًا بإصابته جراء قصف إسرائيلي قبل أيام قرب مفترق السامر وسط مدينة غزة.",
+      "source_type": "Local correspondent reporting, updated article",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Safa homepage now labels updated article as three deaths; previous 08:44 heartbeat recorded earlier two-death version. New named fatality detail; page retains original publication timestamp, update time unknown.",
+        "prior_finding_id": "gaza-20261214-safa-426469-rafah-fatality-nuseirat-prior-injury-followup",
+        "novelty": "Distinct named death not found in 32 retrieved records; not counted again for other two previously recorded deaths.",
+        "limitations": "No independent corroboration; exact time of death and original injury date unknown; conflicting aggregate figures excluded."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first. OCHA Dec 11 situation report and Dec 13 relief chief statement reviewed; no new OCHA report identified. WHO global indexed sources available; WHO EMRO emergency situation report page inaccessible. WHO Dec 3 fuel projections stale, not reused.",
+    "12 additional targeted searches (six in each of two batches); direct navigation to Safa, Sawa, WAFA and official Gaza MoH channel. Most search results stale, duplicates or outside Gaza. Dec 13 medical evacuation already recorded; conflicting Safa passenger arithmetic excluded. No new hospital shutdown, crossing change or ceasefire implementation verified.",
+    "Nine same-day and 23 prior-day heartbeats retrieved and screened. Dec 13 12:44 record returned 404. Older historical and production ledgers not rescanned.",
+    "Completion timestamp is precommit cutoff. No approval, publication, schedule or other branch changes."
+  ]
+}

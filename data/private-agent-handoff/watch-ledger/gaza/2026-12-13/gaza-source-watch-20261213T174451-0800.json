@@ -1,0 +1,34 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261213T174451-0800",
+  "scheduled_for": "2026-12-13T17:44:51-08:00",
+  "started_at": "2026-12-13T17:40:58-08:00",
+  "completed_at": "2026-12-13T17:41:49-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-13",
+    "start": "2026-12-13T16:47:17.356-08:00",
+    "end": "2026-12-13T17:41:49-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-13/gaza-source-watch-20261213T164451-0800.json",
+    "basis": "Prior persisted completion to current observed pre-commit cutoff. Runtime began before nominal scheduled time; no future interval claimed."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; latest report dated December 10, published December 11, unchanged. https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+      "who": "Checked first; EMRO situation-report URL inaccessible; WHO global conflict hub and Health Cluster accessible, latest located relevant fuel appeal dated December 3. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "additional_targeted_searches": 12,
+    "additional_searches_returning_response": 4,
+    "additional_searches_failed": 8,
+    "prior_heartbeats_screened": 16,
+    "coverage": "Eight targeted English/Arabic queries submitted as one batch returned no tool response; four fallback targeted queries returned mostly older material. Direct source navigation to Sawa, Safa, Arabic and English WAFA and linked reports covered civilian harm, crossings, aid, health/ambulance, detention, negotiations and displacement. All 16 persisted same-day heartbeat files read and their findings compared.",
+    "exclusions": "Safa December 14 02:30 Jerusalem-time UN crossing appeal (https://safa.ps/post/426461) lacked named official or new confirmed access change and predates current cutoff. WAFA eight-country joint ceasefire statement (https://english.wafa.ps/Pages/Details/177798) and Sawa Hamas anniversary remarks restated commitments without verified negotiation or implementation change. Ofer detainee injuries and Naqab death update lacked established Gaza nexus. PRCS/Interior emergency coordination agreement lacked specific Gaza implementation. Safa December 11–12 casualty stories were older. Earlier same-day incidents, water repair, gas, medical evacuation, convoy, transport, hospital disruption and flood estimate already logged.",
+    "limitations": "WHO EMRO inaccessible; initial eight-query batch failed; remaining search results sparse. Direct WAFA English access restored. Missing 12:44 heartbeat confirmed by directory listing; historical and production ledgers not independently rescanned. No qualifying new finding established; not evidence that no development occurred. Completion timestamp is observed pre-commit cutoff.",
+    "production": "Supplementary handoff only; no publication, approval, schedule or task changes."
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T114451-0800",
+  "scheduled_for": "2026-12-15T11:44:51-08:00",
+  "started_at": "2026-12-15T11:45:49-08:00",
+  "completed_at": "2026-12-15T11:46:38-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T10:42:20-08:00",
+    "end": "2026-12-15T11:46:38-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T104451-0800.json",
+    "basis": "Prior verified durable cutoff to current precommit cutoff."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest news dated December 13; latest situation report published December 11."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first; global page accessible; no new dated Gaza update found."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; ongoing material regional health coverage gap."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_limit": 12,
+    "search_topics": [
+      "casualties/displacement WAFA Safa",
+      "hospital fuel/dialysis/evacuations",
+      "aid/crossings/food/water/shelter UN agencies",
+      "ceasefire/detention/hostages Reuters AP",
+      "Arabic Safa WAFA health/casualties",
+      "UN humanitarian briefings",
+      "Safa Arabic targeted",
+      "WAFA targeted",
+      "hospital fuel emergency",
+      "crossings and displacement",
+      "ceasefire Al Jazeera Reuters",
+      "PRCS UNICEF ICRC medical transport"
+    ],
+    "direct_checks": [
+      "Safa homepage, updates page and linked reports",
+      "WAFA English homepage and detainee article",
+      "WHO global page latest news section"
+    ],
+    "deduplication": "Read all 11 current-day prior heartbeats (00:44 through 10:44); cross-source WAFA casualty reports and Ahram convoy report match previously recorded developments. No earlier-day or production ledger rescan.",
+    "excluded": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177876",
+        "reason": "Apparent corroboration of previously logged Al-Maghazi casualty incident, not a distinct event; do not count twice."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177856",
+        "reason": "Prior daily casualty tally."
+      },
+      {
+        "url": "https://english.ahram.org.eg/NewsContentP/58/585936/War-on-Gaza/Egypt-sends-over-%2C-tonnes-of-aid%2C-%2C-tents-to-Gaza-.aspx",
+        "reason": "Previously logged convoy 334."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "December 12 report predates current observation window; not established as newly published or a new development."
+      },
+      {
+        "url": "https://safa.ps/post/426569",
+        "reason": "December 14 fire; no new follow-up established."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177869",
+        "reason": "New detainees reported from West Bank, no Gaza-specific change verified."
+      }
+    ],
+    "limitations": [
+      "Regional WHO emergency reports inaccessible; full November HeRAMS assessment not retested.",
+      "Targeted searches yielded sparse current-day results; source coverage is bounded, not comprehensive.",
+      "No qualifying new civilian impact, displacement, aid/food/water, medical capacity/transport/fuel, infrastructure, crossing, detention/hostage or ceasefire development verified in this interval."
+    ],
+    "production_untouched": true
+  }
+}

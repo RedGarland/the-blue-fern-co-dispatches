@@ -1,0 +1,90 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T144451-0800",
+  "scheduled_for": "2026-12-15T14:44:51-08:00",
+  "started_at": "2026-12-15T14:42:27-08:00",
+  "completed_at": "2026-12-15T22:43:24.254Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T21:46:20.888Z",
+    "end": "2026-12-15T22:43:24.254Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T134451-0800.json",
+    "basis": "Previous durable cutoff through current precommit cutoff; execution started shortly before scheduled slot."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "result": "Checked first; latest listed situation report published December 11, reporting December 1–7 unless specified; no new report identified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked in initial search batch; global page accessible; December 3 Health Cluster fuel alert retrieved by search, not new. EMRO OPT homepage access failed."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "hospital fuel dialysis evacuation",
+      "civilian casualties displacement",
+      "aid access water food crossings",
+      "ceasefire detention hostages",
+      "Arabic hospital fuel casualties crossings",
+      "WAFA Gaza",
+      "Safa evening health",
+      "Al Jazeera Arabic evening incidents",
+      "UN briefing",
+      "Anadolu and Palestine Chronicle",
+      "Arabic evening injuries collapse water hospitals",
+      "ReliefWeb humanitarian updates"
+    ],
+    "direct_retrieval": [
+      "WHO global situation page",
+      "WHO EMRO OPT homepage (failed)",
+      "Safa homepage and linked updated casualty report and December 10 wall collapse report"
+    ],
+    "duplicate_screening": "15 known current-day heartbeat files fetched and screened (14 conventional slot paths plus one extra 11:44 execution). Prior-day and production ledgers not rescanned.",
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177876",
+        "reason": "Al-Maghazi strike and hospital casualty totals overlap earlier ledger entries; no additive casualty total accepted."
+      },
+      {
+        "url": "https://safa.ps/post/426665",
+        "reason": "Hospital fuel emergency appeal already recorded; other outlets repeat it."
+      },
+      {
+        "url": "https://msdrnews.com/133260/",
+        "reason": "December 14 fuel exhaustion warning superseded by later already-recorded emergency appeals."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177880",
+        "reason": "Diplomatic statements of priorities, not verified ceasefire or crossing change."
+      },
+      {
+        "url": "https://msdrnews.com/133257/",
+        "reason": "Convoy 333 announced December 14, superseded by later convoy 334 already recorded; no verified new receipt."
+      },
+      {
+        "url": "https://safa.ps/post/426157",
+        "reason": "December 10 report outside bounded recall period."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible, unchanged from earlier runs; full HeRAMS assessment not retested.",
+      "Several search results were stale or recycled; no fresh independently traceable qualifying development was identified.",
+      "No new hospital service shutdown, generator fuel delivery, evacuation, crossing, detention, civilian casualty, or ceasefire implementation change verified in this bounded run. Absence of findings does not establish absence of events.",
+      "No new material operational degradation beyond the existing source access limitation."
+    ],
+    "production_authoritative": true,
+    "publication_attempted": false
+  }
+}

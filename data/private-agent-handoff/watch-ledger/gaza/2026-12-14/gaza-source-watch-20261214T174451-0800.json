@@ -1,0 +1,107 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T174451-0800",
+  "scheduled_for": "2026-12-14T17:44:51-08:00",
+  "started_at": "2026-12-14T17:41:05-08:00",
+  "completed_at": "2026-12-15T01:42:18.500Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-15T00:57:43.513Z",
+    "end": "2026-12-15T01:42:18.500Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T164451-0800.json",
+    "basis": "Prior persisted completion to precommit cutoff; bounded same-local-day recall; scheduled slot started early."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261214-alshifa-imaging-equipment-capacity",
+      "canonical_source_url": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza",
+      "title": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Al-Shifa Hospital, Gaza City, Gaza Strip",
+      "affected_population_system": "Diagnostic and critical care capacity: all three CT scanners out of service; MRI beyond repair according to hospital engineer Ahmed Younis. Four of five ultrasound machines refurbished; two basic X-ray machines remain. These are newly recovered current capacity observations, not confirmed new failures this hour.",
+      "supporting_passage": "All three of its CT scanners are currently out of service due to the war",
+      "source_type": "Established reporting; on-site feature with named hospital engineer interview",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Additional targeted Al Jazeera/Anadolu hospital search; full article retrieved. December 14 publication, exact time and measurement date unavailable.",
+        "novelty": "Specific imaging capacity not found in 17 same-day heartbeat finding records; distinct from hospital fuel forecasts. No assertion of change since previous hour.",
+        "limitations": "Independent inventory or historical comparison not retrieved. Previous-day and production ledgers not rescanned."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "status": "checked",
+        "notes": "Latest situation report published Dec 11; Dec 13 relief chief statement previously screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "status": "degraded",
+        "notes": "December 14 publication landing page now opens; confirms 50-page report, data through Nov 30. Download link not exposed; full report not retrieved. EMRO situation report index remains inaccessible."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "Dec 15 casualties WAFA Safa",
+      "Aid crossings hospital evacuation fuel PRCS ICRC MSF",
+      "UNICEF UNRWA WFP water food displacement",
+      "Ceasefire negotiations detention hostages Reuters AP",
+      "Arabic Dec 15 casualties and access",
+      "Arabic Dec 14 water fuel ambulance crossings",
+      "UN humanitarian briefing Dec 14",
+      "ReliefWeb aid health water",
+      "Safa Arabic Dec 15 casualties",
+      "WAFA Arabic Dec 15",
+      "Sawa Arabic Dec 15 fuel crossings",
+      "Al Jazeera Anadolu hospital aid"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 17,
+      "previous_day_heartbeats_read": 0,
+      "notes": "All 17 prior same-day heartbeat files parsed, including latest prior cutoff. Previous-day and production records not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177839",
+        "reason": "Already logged Firas Market strike."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177836",
+        "reason": "Previously logged Rafah, Qarara and Nuseirat reports."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177825",
+        "reason": "Already logged daily aggregate."
+      },
+      {
+        "url": "https://www.un.org/unispal/en/unicef-humanitarian-winter-situation-update-gaza-strip-and-west-bank-12-december-2026",
+        "reason": "December 12 report outside bounded same-day recall; no newly published update established."
+      },
+      {
+        "url": "https://www.kuna.net.kw/en/News?newsId=3342960",
+        "reason": "Earlier Dec 13 incident, not a new occurrence; not established as unrecorded."
+      }
+    ],
+    "limitations": [
+      "Existing WHO regional and report-download access degradation persists, despite landing page now accessible.",
+      "Search results limited mostly to earlier reporting; no independently verified new crossing, evacuation or ceasefire change in window.",
+      "No exhaustive historical or production duplicate screening.",
+      "Production, approvals, publication and scheduling untouched."
+    ]
+  }
+}

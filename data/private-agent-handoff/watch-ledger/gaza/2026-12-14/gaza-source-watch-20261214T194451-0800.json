@@ -1,0 +1,76 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T194451-0800",
+  "scheduled_for": "2026-12-14T19:44:51-08:00",
+  "started_at": "2026-12-14T19:48:38-08:00",
+  "completed_at": "2026-12-14T19:49:11-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T18:42:54.739-08:00",
+    "end": "2026-12-14T19:49:11-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T184451-0800.json",
+    "basis": "Prior durable heartbeat completion to precommit cutoff; bounded same-day recall; December 15 local Gaza publications eligible if within Pacific observation window."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "checked",
+        "notes": "Latest listed update December 13; latest situation report published December 11. No new within-window posting located."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "status": "degraded",
+        "notes": "December 14 HeRAMS landing page retrieved; full report download not exposed as a retrievable link. WHO EMRO emergency situation reports endpoint inaccessible on this run."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "Dec 15 casualties displacement WAFA Safa Anadolu",
+      "Dec 14/15 hospital ambulance fuel medical evacuation PRCS MSF ICRC",
+      "Dec 14/15 aid water food displacement UNRWA UNICEF WFP",
+      "Dec 14/15 crossings detention ceasefire hostage negotiations Reuters AP",
+      "Arabic Dec 15 casualties health fuel",
+      "Arabic Dec 15 aid crossings water displacement",
+      "Dec 15 Gaza latest news",
+      "Arabic WAFA Dec 15",
+      "Arabic Safa Dec 15",
+      "Dec 14 UN briefing aid access",
+      "Dec 14 hospital patients water aid Al Jazeera Anadolu",
+      "Arabic Dec 14/15 Civil Defence hospital crossing"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 19,
+      "previous_day_heartbeats_read": 0,
+      "notes": "All 00:44–18:44 files fetched and finding identifiers/titles screened; production and previous-day ledgers not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://alray.ps/ar/post/287279/",
+        "reason": "December 14 ministry daily casualty aggregate already recorded in 05:44 heartbeat; not a new incident."
+      },
+      {
+        "url": "https://safa.ps/post/426528/",
+        "reason": "December 14 retrospective aggregate and political framing; no distinct new incident established, substantial risk of overlapping previously captured casualty data."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "reason": "Older situation report outside window; not a newly observed development."
+      }
+    ],
+    "limitations": [
+      "Pre-existing WHO EMRO and full HeRAMS report access limitations persist; no additional material operational failure observed.",
+      "Search results sparse for December 15 Gaza local morning; no distinct new traceable development verified across requested categories. This is not evidence of absence.",
+      "Previous-day and production ledgers not rescanned.",
+      "Production, publication, approvals and schedule untouched."
+    ]
+  }
+}

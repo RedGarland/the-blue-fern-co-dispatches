@@ -1,0 +1,136 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T014451-0800",
+  "scheduled_for": "2026-12-15T01:44:51-08:00",
+  "started_at": "2026-12-15T01:43:51-08:00",
+  "completed_at": "2026-12-15T01:45:06.936-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T00:48:46-08:00",
+    "end": "2026-12-15T01:45:06.936-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T004451-0800.json",
+    "basis": "Prior verified durable cutoff through current precommit cutoff."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261215-safa-426624-government-media-office-100-hour-casualty-tally",
+      "canonical_source_url": "https://safa.ps/post/426624",
+      "title": "33 شهيدًا و100 مصاب في غزة بعد مرور 100 ساعة على تولّي آيزنكوت رئاسة الحكومة",
+      "publisher": "Safa",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": "2026-12-15T10:56:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Gaza Government Media Office reports 33 deaths (28 newly killed and five who died of earlier wounds) and 100 injuries over the preceding 100-hour period associated with the change in Israeli government. Reported deaths include five children, two women and one older person. Other civilian status unspecified. This is a new period-specific aggregate and demographic breakdown, NOT 33 new deaths in this hour; overlaps earlier incident and Ministry daily counts and must not be added to them.",
+      "supporting_passage": "وأضاف أن بيانات الشهداء خلال هذه الفترة تُظهر أن من بينهم 5 أطفال، وامرأتين، ومسنًا واحدًا",
+      "source_type": "Local news reporting of attributed government media office statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Safa homepage followed by full article; publication 00:56 PST, after prior cutoff. New 100-hour aggregate and demographic detail absent in previous 25 heartbeat findings.",
+        "novelty": "New aggregate reporting and demographic breakdown, not a newly occurring individual incident.",
+        "limitations": "Original statement not separately retrieved; exact period endpoints, individual identities and independent reconciliation unavailable. Do not add to previous counts.",
+        "corroborating_urls": []
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "checked",
+        "notes": "Homepage latest December 13; situation report dated December 10, published December 11; no new update located."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "degraded",
+        "notes": "Global landing page accessible; targeted WHO search did not return a new Gaza report; EMRO emergency reports endpoint inaccessible. Full HeRAMS assessment not retested this run."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "casualties WAFA Safa",
+      "hospital ambulance evacuation fuel insulin",
+      "aid crossings food water flooding displacement",
+      "ceasefire negotiations hostages detainees",
+      "infrastructure sewage flooding",
+      "UN humanitarian aid",
+      "Arabic Gaza casualties hospitals crossings aid",
+      "Arabic WAFA",
+      "Arabic Safa",
+      "MSF ICRC PRCS UNICEF WFP",
+      "Rafah crossing evacuation aid trucks COGAT",
+      "Al Jazeera Anadolu Middle East Eye civilian impact"
+    ],
+    "direct_retrievals": [
+      "OCHA homepage",
+      "WHO global emergency page and EMRO endpoint",
+      "Safa and WAFA homepages",
+      "Safa 100-hour tally and UNRWA statement",
+      "WAFA MSF briefing and prison emergency article",
+      "IRC 2027 watchlist and November flooding feature"
+    ],
+    "deduplication": {
+      "previous_day_heartbeats_read": 24,
+      "same_day_heartbeats_read": 1,
+      "notes": "All 25 prior heartbeats in this date span fetched successfully; findings compared. Production ledger not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://safa.ps/post/426595",
+        "reason": "Already recorded Al-Amal injuries."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177839",
+        "reason": "Already recorded Firas Market residential strike."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177825",
+        "reason": "Previously recorded daily casualty tally."
+      },
+      {
+        "url": "https://www.newsage.in/gaza-fuel-shortage-hospitals-shutdown-engine-oil-civil-defence/",
+        "reason": "Repeated hospital fuel exhaustion forecast, not verified closure."
+      },
+      {
+        "url": "https://safa.ps/post/426509",
+        "reason": "Previously recorded wall collapse injury."
+      },
+      {
+        "url": "https://safa.ps/post/426625",
+        "reason": "Advocacy statement reacting to potential UNRWA job cuts, no new specific Gaza service closure verified."
+      },
+      {
+        "url": "https://www.rescue.org/10-worst-crises",
+        "reason": "Annual risk outlook, no verified new operational change; underlying metrics not established as newly measured."
+      },
+      {
+        "url": "https://www.rescue.org/article/we-dont-have-dry-place-sleep-gazas-first-winter-storm-photos",
+        "reason": "November 10 retrospective."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177835",
+        "reason": "West Bank briefing outside scope."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177834",
+        "reason": "Previously recorded prison emergency extension."
+      }
+    ],
+    "limitations": [
+      "Persistent WHO EMRO access failure; no fresh WHO publication identified; full HeRAMS not retested.",
+      "Some search results were older or recycled; no verified new hospital closure, medical fuel delivery, evacuation, crossing or ceasefire implementation change.",
+      "Government Media Office aggregate is not independently corroborated and overlaps prior reports.",
+      "Production ledger not rescanned; no production, approval, publication or scheduling changes."
+    ]
+  }
+}

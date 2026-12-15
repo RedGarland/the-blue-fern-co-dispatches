@@ -1,0 +1,94 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T184451-0800",
+  "scheduled_for": "2026-12-14T18:44:51-08:00",
+  "started_at": "2026-12-14T18:42:21-08:00",
+  "completed_at": "2026-12-15T02:42:54.739Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-15T01:42:18.500Z",
+    "end": "2026-12-15T02:42:54.739Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T174451-0800.json",
+    "basis": "Prior persisted completion to precommit cutoff; bounded same-day recall; scheduled slot started early."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261214-qarara-tent-casualty-correction-anadolu",
+      "canonical_source_url": "https://www.aa.com.tr/ar/فلسطين/مقتل-3-فلسطينيين-وإصابة-آخرين-بهجمات-إسرائيلية-على-قطاع-غزة/4158667",
+      "title": "مقتل 3 فلسطينيين وإصابة آخرين بهجمات إسرائيلية على قطاع غزة",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-14",
+      "publication_timestamp": null,
+      "updated_date": "2026-12-15",
+      "event_date": "2026-12-14",
+      "event_timestamp": null,
+      "location": "Al-Qarara, northern Khan Younis, Gaza Strip",
+      "affected_population_system": "Displaced people in a tent; medical source reports seven injuries, one serious, and retracts earlier reported death of one injured person, who is receiving critical care at Nasser Hospital. This challenges the earlier Safa fatality report; identity match and independent confirmation unavailable. Do not add new fatalities or injuries to prior counts.",
+      "supporting_passage": "وكان المصدر قد أفاد بمقتل أحد المصابين، قبل أن يتبين أنه لا يزال يتلقى العلاج في حالة حرجة بقسم العناية المركزة في مستشفى ناصر.",
+      "source_type": "Established wire reporting citing a hospital/medical source",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Arabic Anadolu article retrieved in targeted casualty search, full article opened; dated Dec 14 and updated Dec 15 in publisher date, exact update time unknown.",
+        "novelty": "Material correction to earlier tent casualty reporting in heartbeat gaza-source-watch-20261214T114451-0800; not a new strike. Compared findings in all 18 prior same-day heartbeat files.",
+        "limitations": "Correction applies explicitly to Anadolu medical source's earlier claim; cannot independently establish that Safa reported the same individual. No independent confirmation or exact update timestamp."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "status": "checked",
+        "notes": "Latest located report published Dec 11; no fresh update located."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "status": "degraded",
+        "notes": "Dec 14 landing page retrieved; report download not exposed in extracted links; regional emergency situation reports endpoint returned inaccessible."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "Dec 14/15 casualties WAFA Safa",
+      "Hospital ambulance fuel evacuation PRCS MSF ICRC",
+      "Food water aid displacement UNICEF UNRWA WFP",
+      "Ceasefire detention hostages Reuters AP",
+      "Arabic Dec 15 casualties",
+      "Arabic Dec 14 aid fuel water crossings",
+      "Dec 15 WAFA",
+      "UN briefing and ReliefWeb",
+      "Al Jazeera Anadolu infrastructure health water",
+      "Arabic Safa WAFA Dec 15",
+      "Arabic Dec 15 Rafah fuel hospitals",
+      "Dec 14/15 medical evacuation and aid"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 18,
+      "previous_day_heartbeats_read": 0,
+      "notes": "Read 00:44 through 17:44 same-day files; no production or previous-day rescan."
+    },
+    "exclusions": [
+      {
+        "reason": "Firas Market, Rafah and Nasser vicinity casualties, fuel shortage forecast and ministry aggregate previously recorded; not counted again."
+      },
+      {
+        "reason": "Separate prior-injury death in Anadolu not promoted because possible overlap with earlier reported paramedic death not resolved."
+      }
+    ],
+    "limitations": [
+      "Existing WHO EMRO and full HeRAMS access limitations persist.",
+      "No distinct newly verified crossing, aid access, evacuation, hospital closure or ceasefire change located in this bounded search.",
+      "Exact timing of Anadolu correction unavailable; newly recovered follow-up rather than proven within-hour publication.",
+      "Production, publication, approval and schedule untouched."
+    ]
+  }
+}

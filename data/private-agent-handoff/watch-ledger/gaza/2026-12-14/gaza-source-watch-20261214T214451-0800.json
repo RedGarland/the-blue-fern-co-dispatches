@@ -1,0 +1,105 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T214451-0800",
+  "scheduled_for": "2026-12-14T21:44:51-08:00",
+  "started_at": "2026-12-14T21:42:01-08:00",
+  "completed_at": "2026-12-15T05:43:00.285Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T20:42:11.712-08:00",
+    "end": "2026-12-15T05:43:00.285Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T204451-0800.json",
+    "basis": "Previous persisted precommit cutoff to current precommit cutoff; local publisher dates may be December 15."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261214-safa-426595-al-amal-displacement-tent-injuries",
+      "canonical_source_url": "https://safa.ps/post/426595",
+      "title": "إصابتان في غارة إسرائيلية وقصف وإطلاق نار بمناطق متفرقة من قطاع غزة",
+      "publisher": "Safa (Palestinian Press Agency)",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": "2026-12-15T06:58:00+02:00",
+      "event_date": "2026-12-15",
+      "event_timestamp": null,
+      "location": "Al-Amal neighborhood, northern Khan Younis, Gaza Strip",
+      "affected_population_system": "Displaced civilians; Safa correspondent reports two people injured in an Israeli strike on a displacement tent. No deaths or injury severity confirmed. Exact incident time unknown.",
+      "supporting_passage": "أفاد مراسل وكالة \"صفا\" بإصابة مواطنين اثنين، اليوم الثلاثاء، جراء غارة إسرائيلية استهدفت خيمة للنازحين في حي الأمل شمالي مدينة خان يونس جنوب قطاع غزة.",
+      "source_type": "Local news agency, correspondent reporting",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Safa homepage direct retrieval following 12 targeted searches, then full article. Publisher explicitly states 06:58 Jerusalem time on Dec 15, equivalent to Dec 14 20:58 PST, within the observation window.",
+        "novelty": "Distinct location, publisher date and incident from prior Al-Qarara tent injuries and prior Firas Market incident. All 21 preceding same-day heartbeat finding lists screened.",
+        "limitations": "Single-source report; exact incident time, injury severity and independent corroboration unknown. Do not aggregate with other casualty counts.",
+        "corroborating_urls": []
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "status": "checked",
+        "notes": "Latest located report dated Dec 10 published Dec 11; Dec 13 relief chief statement also returned. No new in-window report verified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "status": "degraded",
+        "notes": "Dec 14 HeRAMS landing page retrieved, reporting cutoff Nov 30. Full 50-page report download not exposed as link; EMRO emergency situation reports endpoint inaccessible."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "Dec 15 casualties hospital aid crossings",
+      "Dec 14 hospital fuel evacuation ambulance",
+      "Dec 15 Arabic Gaza injuries hospital crossings",
+      "UN UNICEF WFP aid water displacement",
+      "ceasefire detention crossings Reuters AP",
+      "WAFA Safa civilian injuries",
+      "Dec 15 Arabic shelling injuries",
+      "Dec 14 Arabic water aid hospital evacuation",
+      "ReliefWeb Gaza",
+      "WHO EMRO Gaza",
+      "UN aid briefing",
+      "ICRC MSF UNRWA"
+    ],
+    "direct_retrievals": [
+      "WHO HeRAMS landing page",
+      "WHO EMRO emergency situation reports",
+      "Safa homepage and article 426595"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 21,
+      "previous_day_heartbeats_read": 0,
+      "notes": "Read hours 00–13 and 14–20 in separate batches after initial batch exceeded call limit. Previous-day and production ledgers not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://www.aa.com.tr/ar/فلسطين/مقتل-3-فلسطينيين-وإصابة-آخرين-بهجمات-إسرائيلية-على-قطاع-غزة/4158667",
+        "reason": "Previously recorded Al-Qarara correction and other overlapping casualties."
+      },
+      {
+        "url": "https://aa.com.tr/en/middle-east/gaza-health-ministry-warns-4-hospitals-face-imminent-shutdown-as-fuel-runs-out/4159077",
+        "reason": "Previously recorded hospital fuel forecast."
+      },
+      {
+        "url": "https://www.youm7.com/story/2026/12/15/استشهاد-فلسطينيين-بينهما-طفلة-وإصابة-آخرين-فى-قصف-للاحتلال-فى/7655778",
+        "reason": "Recycled WAFA Firas Market strike."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO and full November HeRAMS report remain unavailable; useful coverage remains.",
+      "No new hospital shutdown, fuel delivery, crossing or ceasefire implementation change verified.",
+      "No previous-day or production ledger rescan; no independent corroboration of new tent strike.",
+      "Production, publication, approvals and schedule unchanged."
+    ]
+  }
+}

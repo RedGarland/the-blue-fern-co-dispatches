@@ -1,0 +1,133 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T124451-0800",
+  "scheduled_for": "2026-12-15T12:44:51-08:00",
+  "started_at": "2026-12-15T12:48:20-08:00",
+  "completed_at": "2026-12-15T20:49:49.010Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T19:51:28.306Z",
+    "end": "2026-12-15T20:49:49.010Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T114451-0800-started114952.json",
+    "basis": "Previous durable cutoff through current precommit cutoff; retrospective same-local-publication-day or adjacent PST date recall explicitly marked."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "event_date": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261215-alquds-527876-rantisi-pediatric-icu-offline",
+      "canonical_source_url": "https://alquds.com/ar/posts/527876-gaza-health-ministry-appeals-egypt-fuel",
+      "title": "نداء استغاثة من وزارة الصحة في غزة للرئيس المصري بإنقاذ مستشفيات القطاع",
+      "publisher": "Al-Quds",
+      "publication_timestamp": "2026-12-15T19:45:00+02:00",
+      "location": "Al-Rantisi Hospital, Gaza City",
+      "affected_population_system": "Hospital director Ayman al-Zahar reportedly said the main generator failed and the pediatric intensive care unit went out of service; neonatal intensive care, emergency, radiology and laboratory services were threatened. Actual reported service interruption, not a verified entire-hospital closure. Exact failure date and current restoration status not established.",
+      "supporting_passage": "أدى ذلك إلى خروج قسم العناية المركزة للأطفال عن الخدمة.",
+      "source_type": "Established local news reporting attributed to hospital director",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "discovery": "Arabic hospital fuel search, then direct Al-Quds article retrieval; published 09:45 PST, before the observation window, newly recovered.",
+        "novelty": "Distinct specific reported service interruption absent from 13 current-day heartbeats, including prior ministry fuel warning.",
+        "limitations": "Single retrieved account; original hospital statement not retrieved; event time, possible recycled background and restoration unverified. Do not infer failure occurred this hour.",
+        "corroborating_urls": [],
+        "related_finding_ids": [
+          "gaza-20261215-safa-426665-moh-emergency-fuel-appeals"
+        ]
+      }
+    },
+    {
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "event_date": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261215-sawa-prcs-ambulances-out-of-service",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/15/%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF",
+      "title": "الهلال الأحمر يحذر: أزمة الوقود وتعطل 27 سيارة إسعاف يهددان الخدمات الطبية بغزة",
+      "publisher": "Sawa",
+      "publication_timestamp": "2026-12-15T09:48:00+02:00",
+      "location": "Gaza Strip",
+      "affected_population_system": "PRCS health programs director Bashar Murad reportedly stated that more than 27 ambulances are out of service due to spare-parts restrictions, gasoline shortages constrain the remaining fleet, and flooding and road damage increase emergency response times. This is reported fleet status, not 27 new breakdowns during this hour.",
+      "supporting_passage": "كشف مراد عن خروج أكثر من 27 سيارة إسعاف عن الخدمة قسراً، نتيجة منع إدخال قطع الغيار الأساسية",
+      "source_type": "Local news indexed reporting of named PRCS official, second local report indexed",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "discovery": "Arabic PRCS ambulance search returned Sawa full indexed text and Shms headline and excerpt; both direct opens failed. Sawa publication displayed 09:48 local, timezone assumed Jerusalem, 23:48 PST previous day.",
+        "novelty": "Specific fleet capacity not present in 13 current-day heartbeats; same-day local publication recovered retrospectively.",
+        "limitations": "Original PRCS statement and direct article unavailable; two reports may rely on same interview. Previous-day ledger not screened; exact dates of breakdowns unknown.",
+        "corroborating_urls": [
+          "https://shms.ps/post/221037/%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D9%88%D9%82%D9%88%D8%AF-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%BA%D8%B2%D8%A9-%D9%8A%D8%B4%D8%A7%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%86%D9%81%D8%A7%D8%AF-%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%81%D9%82-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D8%AA%D8%B9%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D9%85%D9%88%D9%84%D8%AF%D8%A7%D8%AA"
+        ],
+        "related_finding_ids": [
+          "gaza-20261215-safa-426665-moh-emergency-fuel-appeals"
+        ]
+      }
+    },
+    {
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "event_date": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261215-alquds-527835-egyptian-red-crescent-batch-112-received",
+      "canonical_source_url": "https://alquds.com/ar/posts/527835-egyptian-red-crescent-receives-gaza-wounded-batch",
+      "title": "الهلال الأحمر المصري يستقبل «الدفعة 112» من مصابي غزة للعلاج",
+      "publisher": "Al-Quds",
+      "publication_timestamp": "2026-12-15T18:34:00+02:00",
+      "location": "Rafah crossing, Egypt",
+      "affected_population_system": "Egyptian Red Crescent reportedly announced receipt of its 112th group of wounded Palestinians for treatment in Egypt. No patient count or specific destination facilities given. Arrival-side evidence may concern the same group as earlier departure reports; not additive.",
+      "supporting_passage": "أعلن الهلال الأحمر المصري استقبال الدفعة الـ112 من المصابين الفلسطينيين القادمين من قطاع غزة عبر معبر رفح لتلقي العلاج في مصر.",
+      "source_type": "Established local news reporting attributed to Egyptian Red Crescent",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "discovery": "Direct linked Al-Quds article from hospital fuel story, published 08:34 PST before observation window; newly recovered.",
+        "novelty": "Arrival-side confirmation and batch identifier absent from 13 current-day heartbeats; earlier departure and return figures already logged.",
+        "limitations": "Original Egyptian Red Crescent statement not retrieved; actual crossing time, cohort linkage and patient count unknown. Article retrieval is labeled rewritten summary by search provider.",
+        "corroborating_urls": [],
+        "related_finding_ids": [
+          "gaza-20261215-safa-426650-rafah-medical-evacuation-21-patients",
+          "gaza-20261215-safa-426681-rafah-44-returnees-evacuation-followup"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_first": [
+      "OCHA OPT search and homepage retrieved; latest front-page news December 13 and situation report December 11.",
+      "WHO search attempted first, EMRO direct failed; global emergency page subsequently retrieved; no new hourly item established."
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_classes": [
+      "hospital fuel and dialysis",
+      "Arabic hospital fuel evacuation",
+      "Arabic Safa casualties shelter water aid",
+      "WAFA casualties and crossings",
+      "UN briefing",
+      "ReliefWeb health shelter",
+      "Safa evening update",
+      "Arabic evening fuel and ambulance",
+      "Egyptian Red Crescent arrival",
+      "Reuters AP ceasefire and hostages",
+      "UNICEF WFP UNRWA ICRC aid",
+      "PRCS ambulance fleet"
+    ],
+    "duplicate_screening": "All 13 current-day files retrieved and screened; previous-day and production ledgers not rescanned. Existing casualty totals, hospital fuel appeals, returnees, hypothermia and related records excluded from new event counts.",
+    "limitations": [
+      "WHO EMRO unavailable; full HeRAMS not retrieved.",
+      "Sawa and Shms direct URLs inaccessible; indexed texts remain available. Alghad direct URL inaccessible.",
+      "All three findings are retrospective recoveries; no new event in strict hourly window established. Exact event dates unknown.",
+      "No verified new ceasefire implementation, food/water delivery, hospital fuel receipt or whole-hospital closure within window; not proof of absence."
+    ],
+    "production_authoritative": true,
+    "publication_attempted": false
+  }
+}

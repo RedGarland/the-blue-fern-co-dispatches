@@ -1,0 +1,126 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T074451-0800",
+  "scheduled_for": "2026-12-15T07:44:51-08:00",
+  "started_at": "2026-12-15T07:45:58-08:00",
+  "completed_at": "2026-12-15T07:47:06-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T06:41:15-08:00",
+    "end": "2026-12-15T07:47:06-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T064451-0800.json",
+    "basis": "Prior durable cutoff through current precommit observation cutoff. Newly recovered same-day primary briefing; publication clock time unverified."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261215-unog-3363-who-medical-supply-approval-backlog",
+      "canonical_source_url": "https://www.unognewsroom.org/story/en/3363/un-geneva-press-briefing-15-december-2026",
+      "title": "UN Geneva Press Briefing - 15 December 2026",
+      "publisher": "United Nations Office at Geneva (WHO spokesperson Christian Lindmeier)",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": null,
+      "event_date": "2026-12-15",
+      "event_timestamp": null,
+      "location": "Gaza Strip; briefing in Geneva, Switzerland",
+      "affected_population_system": "Health services relying on imported spare parts, machinery and amputation-related equipment. WHO describes a major backlog for dual-use materials, applications often taking around ten weeks and requiring resubmission after rejection; some medicine deliveries relatively unimpeded. No confirmed change to crossing policy, hospital operating status or speed of aid under new Israeli administration.",
+      "supporting_passage": "WHO was working on applications for delivering such materials, which often took around 10 weeks to process.",
+      "source_type": "Primary official UN press briefing summary reporting WHO spokesperson response",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "discovery": "Anadolu targeted search returned same-day WHO remarks; direct UN Geneva newsroom and briefing summary verified the specific Gaza aid section. Exact publication hour and when delays began unknown; newly recovered evidence, not a new deterioration claimed during this hour.",
+        "novelty": "Quantified approval delays and restart-on-rejection process not present in eight recent heartbeat findings read, distinct from HRW field-access restrictions and earlier fuel warnings.",
+        "limitations": "No shipment-level data, measured change in delays, or new operational policy confirmed; Anadolu is reporting the same briefing, not independent confirmation of actual processing times.",
+        "corroborating_urls": [
+          "https://mobile.aa.com.tr/en/europe/who-hopes-for-steadier-flow-of-humanitarian-aid-into-gaza-as-supply-delays-persist/4159768"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "status": "checked",
+        "notes": "First search; latest listed situation report published December 11, December 13 relief chief statement previously available."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "status": "degraded",
+        "notes": "Second search; HeRAMS landing page retrieved, EMRO endpoint and linked full November PDF inaccessible. WHO remarks independently located in official UN Geneva briefing."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "casualties displacement Safa WAFA",
+      "hospital fuel evacuation ambulance PRCS",
+      "aid food water crossing UN agencies",
+      "ceasefire negotiations hostages detention Reuters AP",
+      "Safa Arabic casualties",
+      "WAFA Arabic casualties",
+      "Al Jazeera latest",
+      "UN humanitarian infrastructure",
+      "Safa Arabic evening aid casualties",
+      "WAFA English aid casualties",
+      "Anadolu hospital ceasefire",
+      "PRCS MSF ICRC hospital crossing humanitarian"
+    ],
+    "direct_retrievals": [
+      "WHO EMRO endpoint",
+      "WHO November HeRAMS publication and PDF link",
+      "Anadolu WHO report",
+      "UN Geneva newsroom and December 15 briefing",
+      "WAFA Arabic Al-Maghazi report"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 7,
+      "previous_day_heartbeats_read": 1,
+      "notes": "Eight most recent verified JSON records screened; initial read argument validation error corrected. Older December 14 and production ledgers not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://www.wafa.ps/news/2026/12/15/شهيد-ومصابون-في-قصف-من-طيران-الاحتلال-على",
+        "reason": "Likely same Al-Maghazi casualty incident logged in previous heartbeat; WAFA reports publication 06:39 PST and clarifies Salah al-Din Street between Al-Maghazi and Al-Zawayda. No additional casualties claimed."
+      },
+      {
+        "url": "https://safa.ps/post/426595",
+        "reason": "Previously logged tent and Al-Thawra injuries."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177856",
+        "reason": "Previously logged ministry aggregate."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "December 12 update previously screened."
+      },
+      {
+        "url": "https://www.muslimnetwork.tv/gaza-health-ministry-warns-4-hospitals-face-shutdown-as-fuel-runs-out/",
+        "reason": "Previously recorded fuel warning; no new closure verified."
+      },
+      {
+        "url": "https://mobil.aa.com.tr/en/middle-east/3-palestinians-killed-in-latest-israeli-attacks-across-gaza/4159231",
+        "reason": "Reports Monday December 14 incidents; no new dated incident within window or established novelty against older ledger."
+      },
+      {
+        "url": "https://akhbarpalestine.com/en/gaza-dashboard/",
+        "reason": "Dashboard entries are older or lack traceable primary sourcing and comparable baseline."
+      }
+    ],
+    "limitations": [
+      "Persistent WHO EMRO and November HeRAMS full PDF access failures; no new access degradation identified.",
+      "Search index included recycled and older reports.",
+      "Historical deduplication limited to eight recent heartbeats; production authoritative.",
+      "No other new hospital closures, medical fuel delivery, evacuation, crossing or ceasefire implementation change verified.",
+      "No production, publication, approval or schedule changes."
+    ]
+  }
+}

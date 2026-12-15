@@ -1,0 +1,84 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T164451-0800",
+  "scheduled_for": "2026-12-14T16:44:51-08:00",
+  "started_at": "2026-12-14T16:57:01-08:00",
+  "completed_at": "2026-12-15T00:57:43.513Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T15:49:06-08:00",
+    "end": "2026-12-15T00:57:43.513Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T154451-0800.json",
+    "basis": "Previous persisted completion to precommit cutoff; bounded same-day recall; dates in source locality can be December 15."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "checked",
+        "notes": "Latest indexed statement December 13; latest situation report published December 11. Neither is new."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "status": "degraded",
+        "notes": "Indexed December 14 HeRAMS publication confirms previously recorded lead through November 30. Direct publication page and WHO EMRO situation report index failed to open; no full report retrieved."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "Aid crossings, hospital fuel, ambulance and evacuation",
+      "Water sanitation displacement flooding UNICEF UNRWA WFP",
+      "Casualties WAFA Reuters AP",
+      "Ceasefire negotiations hostages detention",
+      "MSF ICRC PRCS health aid",
+      "Arabic hospital fuel ambulance crossings",
+      "December 15 WAFA casualties aid",
+      "Arabic December 15 casualties crossings aid",
+      "UN December 14 humanitarian briefing",
+      "Safa Arabic water municipal aid",
+      "Sawa Arabic crossings relief water electricity",
+      "WHO HeRAMS November report PDF"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 16,
+      "previous_day_heartbeats_read": 0,
+      "notes": "All 16 earlier local-date heartbeats parsed. Previous-day and production ledgers not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177839",
+        "reason": "Previously logged Firas Market residential strike."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177825",
+        "reason": "Previously logged daily casualty aggregate."
+      },
+      {
+        "url": "https://safa.ps/post/426532",
+        "reason": "Previously logged hospital fuel warning."
+      },
+      {
+        "url": "https://www.aljazeera.net/news/2026/12/14/4-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D9%85%D9%87%D8%AF%D8%AF%D8%A9-%D8%A8%D8%A7%D9%84%D8%AA%D9%88%D9%82%D9%81-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%BA%D8%B2%D9%8A%D9%8A%D9%86",
+        "reason": "Previously logged hospital fuel, rescue capacity and insulin reporting."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/un-relief-chief-urges-immediate-action-seize-opening-more-aid-gaza",
+        "reason": "December 13 statement, not a new confirmed access change."
+      }
+    ],
+    "limitations": [
+      "Existing WHO access degradation persists; no new material operational degradation identified.",
+      "Additional queries returned mainly old, duplicate or nonqualifying material; no distinct new development verified.",
+      "No exhaustive historical or production duplicate screening; no claim of comprehensive coverage.",
+      "Production, approval, publication and schedule untouched."
+    ]
+  }
+}

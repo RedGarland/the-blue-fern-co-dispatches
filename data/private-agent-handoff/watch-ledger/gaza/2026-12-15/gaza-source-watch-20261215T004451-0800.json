@@ -1,0 +1,118 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T004451-0800",
+  "scheduled_for": "2026-12-15T00:44:51-08:00",
+  "started_at": "2026-12-15T00:47:50-08:00",
+  "completed_at": "2026-12-15T00:48:46-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-14T23:49:27.616-08:00",
+    "end": "2026-12-15T00:48:46-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T234451-0800.json",
+    "basis": "Prior durable cutoff to current precommit cutoff; newly recovered recent reports explicitly identified as outside publication-time window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261215-hrw-yellow-line-humanitarian-operations-reduced",
+      "canonical_source_url": "https://www.hrw.org/news/2026/12/15/gaza-israeli-forces-impede-aid-near-shifting-yellow-line",
+      "title": "Gaza: Israeli Forces Impede Aid Near Shifting ‘Yellow Line’",
+      "publisher": "Human Rights Watch",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": "2026-12-15T00:15:00-05:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip, communities near the Yellow and Orange Lines",
+      "affected_population_system": "Civilians relying on humanitarian assistance; all eight humanitarian organizations interviewed reported suspending or significantly reducing operations in response to insecurity and access constraints. HRW interviewed ten residents and representatives of eight organizations between October and December 2026. No claim that eight organizations ceased all Gaza operations or that restrictions began in this hour.",
+      "supporting_passage": "These conditions have forced all eight organizations to either suspend or significantly reduce their operations and adopt additional safety measures.",
+      "source_type": "Primary NGO research news release with interviews",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "discovery": "Newly recovered HRW report from targeted aid search, opened in full; published December 14 21:15 PST, before prior cutoff, not a newly occurring event. Safa coverage at December 14 23:43 PST also precedes cutoff. Newly discovered report provides distinct operational evidence rather than repeating general access warnings.",
+        "novelty": "No matching report or eight-organization finding in all 24 December 14 watch heartbeats.",
+        "limitations": "Organizations not individually named in cited finding; exact dates and extent of each reduction unknown. No independent confirmation of individual operational changes or production-ledger deduplication.",
+        "corroborating_urls": [
+          "https://safa.ps/post/426615"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "checked",
+        "notes": "Latest homepage update December 13; latest situation report December 11. No new report in observation window."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "degraded",
+        "notes": "Emergency landing page and November HeRAMS publication landing page accessible; full 50-page report has no usable download link in retrieved page; EMRO emergency situation reports endpoint returned internal error."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "casualties WAFA Safa",
+      "hospital ambulance evacuation fuel",
+      "aid crossings food water displacement",
+      "ceasefire hostages detainees",
+      "infrastructure civilian impact",
+      "UN humanitarian aid access",
+      "Arabic casualties hospitals crossings aid",
+      "WAFA Gaza updates",
+      "Safa Gaza updates",
+      "HRW Yellow Line aid",
+      "medical supplies ambulances MSF ICRC PRCS",
+      "crossing evacuation aid trucks"
+    ],
+    "direct_retrievals": [
+      "OCHA homepage",
+      "WHO emergency landing and HeRAMS publication",
+      "WHO EMRO endpoint",
+      "HRW release",
+      "Safa and WAFA homepages",
+      "Safa HRW coverage and two older features"
+    ],
+    "deduplication": {
+      "previous_day_heartbeats_read": 24,
+      "same_day_heartbeats_read": 0,
+      "notes": "All 24 December 14 heartbeats read successfully in smaller batches after oversized batch rejected. First scheduled slot of December 15; no production ledger rescan."
+    },
+    "exclusions": [
+      {
+        "url": "https://www.muslimnetwork.tv/gaza-health-ministry-warns-4-hospitals-face-shutdown-as-fuel-runs-out/",
+        "reason": "Repeats previously logged four-hospital fuel warning; no verified actual closure."
+      },
+      {
+        "url": "https://ua.news/en/dovkolo-svitu/chotiri-likarni-v-gazi-mozhut-zupinitisia-cherez-brak-paliva-anadolu",
+        "reason": "Same warning, attributed to Anadolu."
+      },
+      {
+        "url": "https://safa.ps/post/426157",
+        "reason": "December 10 retrospective feature."
+      },
+      {
+        "url": "https://safa.ps/post/426405",
+        "reason": "December 13 feature on previously reported incident, outside window."
+      },
+      {
+        "url": "https://safa.ps/post/426615",
+        "reason": "Secondary report of HRW finding, linked rather than counted separately."
+      }
+    ],
+    "limitations": [
+      "Persistent WHO EMRO/full HeRAMS access limitation.",
+      "Search results included older/recycled items; no new verified hospital closure, medical fuel delivery, medical evacuation, crossing or ceasefire implementation change.",
+      "HRW report newly recovered, not newly published within hour; exact event dates unknown.",
+      "No production ledger rescan or production changes."
+    ]
+  }
+}

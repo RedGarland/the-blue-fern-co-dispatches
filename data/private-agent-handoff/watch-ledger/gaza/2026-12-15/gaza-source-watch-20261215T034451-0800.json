@@ -1,0 +1,110 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T034451-0800",
+  "scheduled_for": "2026-12-15T03:44:51-08:00",
+  "started_at": "2026-12-15T03:43:02-08:00",
+  "completed_at": "2026-12-15T03:43:39-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T02:47:33-08:00",
+    "end": "2026-12-15T03:43:39-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T024451-0800.json",
+    "basis": "Prior durable cutoff through current observed precommit cutoff."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261215-safa-426639-al-najma-hazard-removal",
+      "canonical_source_url": "https://safa.ps/post/426639",
+      "title": "إزالة عمارة آيلة للسقوط غرب مدينة غزة",
+      "publisher": "Safa",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": "2026-12-15T12:57:00+02:00",
+      "event_date": "2026-12-15",
+      "event_timestamp": null,
+      "location": "Al-Najma building, near Palestine roundabout, western Gaza City",
+      "affected_population_system": "Civilian safety, damaged housing and debris-management response. Gaza Civil Defence announced removal of a severely damaged building at risk of collapse, with the Ministry of Public Works and Housing and Egyptian Committee. Ten families formerly occupied the building according to the November warning; current occupancy, relocation and casualty outcomes not established.",
+      "supporting_passage": "أعلنت طواقم الدفاع المدني في محافظة غزة، يوم الثلاثاء، إزالة عمارة النجمة الآيلة للسقوط بالقرب من دوّار فلسطين غرب مدينة غزة.",
+      "source_type": "Local news agency reporting attributed Civil Defence announcement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Safa homepage and article after 12 targeted searches. Publication 02:57 PST is inside current window.",
+        "novelty": "Specific completed safety intervention, distinct from previous general collapse warnings and flood-related transport hazard; absent from seven latest prior heartbeats read.",
+        "limitations": "Civil Defence announcement relayed by Safa; direct original and independent corroboration not retrieved. December 15 is announcement date, actual removal time unknown. No new displacement or casualties inferred.",
+        "corroborating_urls": []
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "checked",
+        "notes": "First targeted search and direct homepage; newest listed update December 13, situation report December 11."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "degraded",
+        "notes": "First targeted search and global emergency page accessible; EMRO Palestine news endpoint returned inaccessible error. Full HeRAMS assessment not retested."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "casualties/displacement",
+      "hospital/ambulance/fuel/evacuation",
+      "aid/crossings/water/food/infrastructure",
+      "ceasefire/detention/hostages",
+      "WAFA",
+      "Safa Arabic",
+      "UN/UNICEF/WFP",
+      "Anadolu",
+      "Al Jazeera Arabic",
+      "Arabic casualties and hospital/crossing",
+      "Reuters/AP",
+      "Arabic water/aid/medical evacuation/civil defence"
+    ],
+    "direct_retrievals": [
+      "OCHA homepage",
+      "WHO global and EMRO",
+      "Safa homepage and three articles",
+      "WAFA homepage"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 3,
+      "previous_day_heartbeats_read": 4,
+      "notes": "Latest seven prior records read. Older heartbeats and production ledger not rescanned to keep run bounded; candidate published after latest prior cutoff."
+    },
+    "exclusions": [
+      {
+        "url": "https://safa.ps/post/426595",
+        "reason": "Previously recorded tent strike; other details not separately timestamped."
+      },
+      {
+        "url": "https://www.hrw.org/news/2026/12/15/gaza-israeli-forces-impede-aid-near-shifting-yellow-line",
+        "reason": "Already recorded at 00:44."
+      },
+      {
+        "url": "https://www.newsage.in/gaza-fuel-shortage-hospitals-shutdown-engine-oil-civil-defence/",
+        "reason": "Recycled December 14 hospital and rescue vehicle warnings."
+      },
+      {
+        "url": "https://safa.ps/post/426157",
+        "reason": "December 10 retrospective wall-collapse reporting."
+      }
+    ],
+    "limitations": [
+      "Persistent WHO EMRO failure; no new WHO primary update identified.",
+      "Partial historical duplicate screen; production remains authoritative.",
+      "One new infrastructure/safety report; no other qualifying new changes verified.",
+      "No approvals, publication, or schedule changes."
+    ]
+  }
+}

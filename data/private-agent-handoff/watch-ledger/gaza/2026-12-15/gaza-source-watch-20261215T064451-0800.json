@@ -1,0 +1,115 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T064451-0800",
+  "scheduled_for": "2026-12-15T06:44:51-08:00",
+  "started_at": "2026-12-15T06:40:36-08:00",
+  "completed_at": "2026-12-15T06:41:15-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T05:45:47-08:00",
+    "end": "2026-12-15T06:41:15-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T054451-0800.json",
+    "basis": "Prior verified durable cutoff through current observed precommit cutoff; updated reporting newly recovered, revision and incident times unknown."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261215-safa-426595-al-maghazi-fatality-followup",
+      "canonical_source_url": "https://safa.ps/post/426595",
+      "title": "شهيد ومصابون في خروقات إسرائيلية متواصلة لاتفاق وقف إطلاق النار بغزة",
+      "publisher": "Safa",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": "2026-12-15T06:58:00+02:00",
+      "event_date": "2026-12-15",
+      "event_timestamp": null,
+      "location": "Vicinity of entrance to Al-Maghazi refugee camp, central Gaza Strip",
+      "affected_population_system": "One person reportedly killed and others injured in an Israeli airstrike on a group of people; injury count, identities, severity and civilian status not independently verified. Separate from previously logged Khan Younis tent and Al-Thawra Street injuries; not additive to ministry aggregates.",
+      "supporting_passage": "وأفاد مراسل وكالة \"صفا\" باستشهاد مواطن وإصابة آخرين، جراء استهداف طائرات الاحتلال مجموعة مواطنين في محيط مدخل مخيم المغازي وسط قطاع غزة.",
+      "source_type": "Local news agency correspondent report, updated article",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Safa homepage and full article. Earlier 04:44 heartbeat recorded the same article's three injuries but no fatality; current headline and text add distinct Al-Maghazi incident. Original publication time 20:58 PST December 14, revision time not given.",
+        "novelty": "Distinct incident absent from six current-day and two previous-day heartbeats reviewed; newly recovered, not claimed to have happened during this hour.",
+        "limitations": "Single-source correspondent report; exact incident and revision times, injury count and civilian status unverified; no production ledger rescan.",
+        "corroborating_urls": []
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "status": "checked",
+        "notes": "First targeted search; latest listed situation report published December 11, no new report identified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "degraded",
+        "notes": "Second targeted search; global page accessible, EMRO emergency situation reports endpoint inaccessible. November HeRAMS publication landing page accessible, underlying assessment not retrieved; no new metrics verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "casualties displacement",
+      "hospital fuel ambulance medical evacuation",
+      "aid crossing food water infrastructure",
+      "ceasefire detention hostages",
+      "Safa Arabic",
+      "WAFA",
+      "UN humanitarian",
+      "ReliefWeb",
+      "PRCS ICRC MSF UNICEF WFP",
+      "Arabic crossings casualties civil defence fuel",
+      "Anadolu Al Jazeera",
+      "Reuters AP"
+    ],
+    "direct_retrievals": [
+      "WHO global emergency page",
+      "WHO EMRO emergency reports",
+      "WHO November HeRAMS landing page",
+      "Safa homepage and updated article 426595",
+      "WAFA homepage"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 6,
+      "previous_day_heartbeats_read": 2,
+      "notes": "Eight most recent records read; older December 14 records and production ledger not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://www.hrw.org/news/2026/12/15/gaza-israeli-forces-impede-aid-near-shifting-yellow-line",
+        "reason": "Already recorded 00:44 heartbeat."
+      },
+      {
+        "url": "https://safa.ps/post/426650",
+        "reason": "Evacuation cohort previously recorded 05:44."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177856",
+        "reason": "Earlier ministry aggregate already logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177865",
+        "reason": "Cabinet appeal, no confirmed implementation."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "reason": "Previously available December 11 report."
+      }
+    ],
+    "limitations": [
+      "Persistent WHO EMRO access failure and full November HeRAMS assessment not retrieved.",
+      "Partial historical duplicate screening; production authoritative.",
+      "No other new hospital closure, fuel delivery, medical evacuation, crossing or ceasefire implementation change verified.",
+      "No production, publication, approval or schedule changes."
+    ]
+  }
+}

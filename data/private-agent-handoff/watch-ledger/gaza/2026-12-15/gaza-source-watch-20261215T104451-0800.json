@@ -1,0 +1,128 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T104451-0800",
+  "scheduled_for": "2026-12-15T10:44:51-08:00",
+  "started_at": "2026-12-15T10:41:33-08:00",
+  "completed_at": "2026-12-15T10:42:20-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T09:49:30-08:00",
+    "end": "2026-12-15T10:42:20-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T094451-0800.json",
+    "basis": "Previous durable cutoff through current observed precommit cutoff. Scheduled slot slightly later than execution as supplied by runtime. Same-day newly recovered reporting distinguished from new events within window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261215-safa-426660-school-student-safety-incident",
+      "canonical_source_url": "https://safa.ps/post/426660",
+      "title": "\"التربية\": إطلاق النار الإسرائيلي يهدد حياة الطلبة داخل مدارس غزة",
+      "publisher": "Safa",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": "2026-12-15T16:36:00+02:00",
+      "event_date": "2026-12-15",
+      "event_timestamp": null,
+      "location": "Aghsan school point, eastern Gaza City",
+      "affected_population_system": "Education Ministry statement reports gunfire directed toward a school during classes; a bullet penetrated a student's seat without injuring her. Direct documented threat to student safety; no new injury reported.",
+      "supporting_passage": "حيث اخترقت رصاصة المقعد الذي كانت تجلس عليه إحدى الطالبات، ومرت بجانبها دون أن تُصاب بأذى.",
+      "source_type": "Local news agency reproducing an attributed Education Ministry statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Safa latest page and full article; published 06:36 PST before current cutoff, newly recovered this run.",
+        "novelty": "Specific incident absent from ten current-day and four prior-day heartbeat findings reviewed.",
+        "limitations": "Original ministry statement and independent corroboration not separately retrieved; no claim incident occurred this hour.",
+        "corroborating_urls": []
+      }
+    },
+    {
+      "finding_id": "gaza-20261215-aljazeera-conjoined-newborns-urgent-evacuation",
+      "canonical_source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation",
+      "title": "Gaza’s conjoined newborn twins need urgent evacuation",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; hospital not identified in accessible text",
+      "affected_population_system": "Two conjoined newborns require urgent evacuation for surgery unavailable locally; their hospital faces equipment and space shortages. No completed evacuation established.",
+      "supporting_passage": "Newborn conjoined twins in Gaza need urgent evacuation for complex surgery unavailable in the territory.",
+      "source_type": "Established news outlet, dated video news report with accessible text summary",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Targeted search for hospital fuel and healthcare yielded dated Al Jazeera report; direct page opened, text summary verified.",
+        "novelty": "Distinct patient-specific evacuation need absent from 14 reviewed heartbeats; no indication this is part of the earlier 21-patient evacuated cohort.",
+        "limitations": "Publication clock time, onset, hospital identity, original medical statement and destination unknown. Video transcript not retrieved. Newly recovered same-day reporting, not confirmed event within hour.",
+        "corroborating_urls": []
+      }
+    },
+    {
+      "finding_id": "gaza-20261215-safa-426648-nasser-neonatal-hypothermia-capacity",
+      "canonical_source_url": "https://safa.ps/post/426648",
+      "title": "من حضن الأم لأجهزة الإنعاش.. رضع غزة يواجهون الموت بردًا",
+      "publisher": "Safa",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": "2026-12-15T14:30:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Nasser Medical Complex, Khan Younis, Gaza Strip",
+      "affected_population_system": "Head of neonatal units Hatem Zohair reported three severe pediatric hypothermia cases received to date, one fatal, one improved and a 23-day-old infant requiring resuscitation. Report also describes a Ministry of Health/UNICEF winter prevention campaign. This is hospital-level clinical evidence of exposure in displacement shelters, not three new cases or a new death count for the hour.",
+      "supporting_passage": "رئيس أقسام الحضانة بمجمع ناصر الطبي رئيس شبكة حضانات قطاع غزة حاتم ظهير يقول إن المستشفى استقبل حتى الآن 3 حالات لأطفال يعانون انخفاضًا حادًا بحرارة الجسم.",
+      "source_type": "Local news agency original reporting quoting named hospital clinician",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Safa latest page and full original report; publication 04:30 PST before window, newly recovered.",
+        "novelty": "Specific Nasser clinical tally and critical-care requirement absent from 14 reviewed heartbeats; previously reported cold-related deaths may overlap.",
+        "limitations": "Case dates and reporting interval unknown; no independent reconciliation, do not add fatality to previous totals. Campaign timing unverified.",
+        "corroborating_urls": []
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "result": "First search and direct index successful; latest situation report dated December 10, published December 11; no newer report on index."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "First search and global page successful; no new dated item recovered. Direct WHO EMRO emergency reports page inaccessible."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_limit": 12,
+    "search_topics": [
+      "hospital fuel and dialysis",
+      "casualties and displacement",
+      "aid water food crossings",
+      "PRCS evacuation ambulances",
+      "ceasefire negotiations hostages detainees",
+      "UNRWA UNICEF WFP shelter flooding",
+      "Safa Arabic healthcare and casualties",
+      "WAFA Arabic healthcare and strikes",
+      "Civil Defence oil and insulin",
+      "Al Jazeera healthcare and civil defence",
+      "UN Geneva briefing",
+      "WHO EMRO health reports"
+    ],
+    "deduplication": "Read ten current-day heartbeats 00:44–09:44 and four previous-day heartbeats 20:44–23:44; no matching findings. Production and older historical heartbeats not rescanned.",
+    "limitations": [
+      "WHO EMRO emergency situation reports page inaccessible; November HeRAMS full report not retested.",
+      "Publication times of two Safa findings predate observation window; Al Jazeera clock time unknown; all are newly recovered rather than confirmed within-window events.",
+      "No independent source corroboration for selected items. Newsage fuel and rescue vehicle article not promoted because original statement/established reporting not recovered and may repeat earlier warnings.",
+      "No verified new hospital closure, generator fuel delivery, crossing policy, ceasefire implementation or detainee/hostage development recovered."
+    ],
+    "production_untouched": true
+  }
+}

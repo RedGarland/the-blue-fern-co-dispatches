@@ -1,0 +1,112 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T044451-0800",
+  "scheduled_for": "2026-12-15T04:44:51-08:00",
+  "started_at": "2026-12-15T04:43:08-08:00",
+  "completed_at": "2026-12-15T04:43:54-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T03:43:39-08:00",
+    "end": "2026-12-15T04:43:54-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T034451-0800.json",
+    "basis": "Previous durable cutoff through current observed precommit cutoff; newly recovered earlier developments allowed when distinct."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261215-safa-426595-al-thawra-street-injury-followup",
+      "canonical_source_url": "https://safa.ps/post/426595",
+      "title": "مصابون بنيران الاحتلال ونسف منازل في مناطق بالقطاع",
+      "publisher": "Safa",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": "2026-12-15T06:58:00+02:00",
+      "event_date": "2026-12-15",
+      "event_timestamp": null,
+      "location": "Al-Thawra Street, Gaza City, Gaza Strip",
+      "affected_population_system": "One person reported injured by Israeli military gunfire on Al-Thawra Street; updated article reports three injuries overall, including two previously recorded in Al-Amal neighborhood, Khan Younis. Identity, severity and civilian status not independently confirmed; no new death reported. Do not add the three-person total to prior figures.",
+      "supporting_passage": "وأشار إلى إصابة مواطن برصاص جيش الاحتلال في شارع الثورة بمدينة غزة.",
+      "source_type": "Local news agency correspondent reporting, updated article",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Safa homepage linked to updated article 426595. Earlier indexed version of same article (title reporting two injuries) does not contain Al-Thawra injury; current version reports three and explicitly identifies separate injury. Original displayed publication time unchanged; revision and event time unknown, not claimed to have occurred this hour.",
+        "novelty": "Distinct additional injury not present in eight latest prior heartbeat findings, including original 21:44 PST two-person tent strike record.",
+        "limitations": "Single-source report; original publication timestamp is not revision timestamp. Cannot reconcile with ministry aggregate or verify civilian status independently.",
+        "corroborating_urls": []
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "status": "checked",
+        "notes": "First search; latest situation report listed December 11, reporting December 1–7."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "status": "degraded",
+        "notes": "Second search; global HeRAMS December 14 landing page accessible, underlying 50-page report not linked in retrieved text; EMRO direct endpoint inaccessible."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "civilian casualties/displacement",
+      "hospital/fuel/ambulance/evacuation",
+      "humanitarian aid/water/food/crossings",
+      "flooding/infrastructure",
+      "ceasefire/hostages/detainees",
+      "Arabic casualty/health/civil defence",
+      "ReliefWeb",
+      "WAFA",
+      "broader casualty/hospital/aid",
+      "Safa Arabic",
+      "Anadolu/WAFA/Al Jazeera",
+      "medical evacuation/crossing/fuel/UN"
+    ],
+    "direct_retrievals": [
+      "WHO EMRO",
+      "WHO HeRAMS landing page",
+      "Safa homepage and updated casualty article",
+      "WAFA homepage",
+      "Safa neonatal story"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 4,
+      "previous_day_heartbeats_read": 4,
+      "notes": "Both dates directory-listed; eight latest heartbeat contents reviewed; older 20 prior-day records and production ledger not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177856",
+        "reason": "Already recorded in 02:44 PST heartbeat."
+      },
+      {
+        "url": "https://safa.ps/post/426594",
+        "reason": "Already recorded in December 14 20:44 PST heartbeat."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground",
+        "reason": "Retrospective reporting and existing fuel warnings; no distinct verified new development."
+      },
+      {
+        "url": "https://safa.ps/post/426405",
+        "reason": "Earlier neonatal survival story, not a verified new medical status update."
+      }
+    ],
+    "limitations": [
+      "Persistent WHO EMRO access failure; full November HeRAMS assessment not retrieved.",
+      "Partial historical deduplication; production remains authoritative.",
+      "Search results predominantly stale or recycled, particularly English-language results; direct publisher retrieval recovered one updated casualty report.",
+      "No newly verified hospital closures, fuel deliveries, medical evacuations, crossing or ceasefire changes.",
+      "No approvals, publication or schedule changes."
+    ]
+  }
+}

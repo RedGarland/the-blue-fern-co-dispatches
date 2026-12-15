@@ -1,0 +1,86 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T114451-0800-started114952",
+  "scheduled_for": "2026-12-15T11:44:51-08:00",
+  "started_at": "2026-12-15T11:49:52-08:00",
+  "completed_at": "2026-12-15T19:51:28.306Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T10:42:20-08:00",
+    "end": "2026-12-15T19:51:28.306Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T104451-0800.json",
+    "basis": "Previous hourly slot cutoff through current precommit cutoff. Another execution already recorded the same scheduled slot through 11:46:38 PST with zero findings; this independent execution recovered a publication at 11:41 PST missed by that execution. Both heartbeats preserved."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261215-safa-426681-rafah-44-returnees-evacuation-followup",
+      "canonical_source_url": "https://safa.ps/post/426681/%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-47-%D9%85%D8%B1%D9%8A%D8%B6-%D8%A7-%D9%85%D8%B9-%D9%85%D8%B1%D8%A7%D9%81%D9%82%D9%8A%D9%87%D9%85-%D8%B9%D8%A8%D8%B1-%D9%85%D8%B9%D8%A8%D8%B1-%D8%B1%D9%81%D8%AD-%D9%88%D8%B9%D9%88%D8%AF%D8%A9-44-%D8%A2%D8%AE%D8%B1%D9%8A%D9%86",
+      "title": "مغادرة 47 مريضًا مع مرافقيهم عبر معبر رفح وعودة 44 آخرين",
+      "publisher": "Safa",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": "2026-12-15T21:41:00+02:00",
+      "event_date": "2026-12-15",
+      "event_timestamp": null,
+      "location": "Rafah crossing, southern Gaza Strip",
+      "affected_population_system": "Gaza crossings and borders authority reports 44 citizens returned to Gaza. It repeats the earlier 21 patients and 23 companions and references three other evacuations; headline and body are internally inconsistent about total departures. Only the 44 returns are promoted as newly reported; no additive departure or patient total inferred. WHO reportedly coordinated medical movement.",
+      "supporting_passage": "لافتة إلى عودة 44 مواطنًا إلى القطاع.",
+      "source_type": "Local news agency reporting attributed crossing authority announcement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Safa homepage and full linked article, published 11:41 PST within hourly window; newly recovered after the other same-slot zero-finding execution.",
+        "novelty": "Returnee count absent from eleven preceding current-day heartbeats, four late previous-day heartbeats and existing same-slot heartbeat. Earlier 21 patients plus 23 companions already recorded in 05:44 heartbeat.",
+        "limitations": "Departure totals and three other evacuations ambiguous; independent WHO or crossing authority original statement not retrieved; returnees' medical status unknown.",
+        "corroborating_urls": [],
+        "related_finding_ids": [
+          "gaza-20261215-safa-426650-rafah-medical-evacuation-21-patients"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "First search and homepage successful; latest homepage update Dec 13 and latest situation report Dec 10 published Dec 11."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "First search and global page successful; no new dated Gaza item recovered. EMRO OPT direct access failed."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_limit": 12,
+    "search_topics": [
+      "hospital fuel dialysis evacuation",
+      "casualties civil defence",
+      "aid water food displacement crossing",
+      "ceasefire negotiations detainees hostages",
+      "Safa Arabic healthcare casualties",
+      "WAFA Arabic healthcare strikes",
+      "hospital fuel civil defence ambulance engine oil",
+      "UN UNICEF UNRWA humanitarian aid",
+      "Al Jazeera Reuters AP strikes aid",
+      "Arabic evening incidents fuel aid",
+      "PRCS ambulance evacuation crossing",
+      "water sewage flooding displacement"
+    ],
+    "deduplication": "Eleven earlier current-day heartbeats and four preceding-day heartbeats read successfully; additionally verified existing same-slot no-findings heartbeat. No production or older historical rescan.",
+    "limitations": [
+      "WHO EMRO inaccessible; full HeRAMS assessment not retested.",
+      "Earlier Safa evacuation short URL and Muslim Network full article direct retrieval failed; earlier evacuation evidence available in prior ledger.",
+      "WAFA central Gaza strike overlaps earlier Al-Maghazi incident; HRW report and conjoined twins already recorded; hospital fuel warnings not promoted as new closures or deliveries; uncorroborated armed-group casualty claim excluded.",
+      "No verified new hospital shutdown, generator fuel delivery, separate additional evacuation cohort, ceasefire implementation or detainee/hostage change recovered.",
+      "Initial create-only request at conventional scheduled-slot path returned HTTP 422 because an existing heartbeat recorded a separate earlier execution; fetched and preserved that record. This execution uses stable start-time suffix to avoid overwriting or creating multiple records for itself."
+    ],
+    "production_untouched": true
+  }
+}

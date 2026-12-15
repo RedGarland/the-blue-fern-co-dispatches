@@ -1,0 +1,112 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T054451-0800",
+  "scheduled_for": "2026-12-15T05:44:51-08:00",
+  "started_at": "2026-12-15T05:44:59-08:00",
+  "completed_at": "2026-12-15T05:45:47-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T04:43:54-08:00",
+    "end": "2026-12-15T05:45:47-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T044451-0800.json",
+    "basis": "Previous durable cutoff through current precommit observation cutoff."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261215-safa-426650-rafah-medical-evacuation-21-patients",
+      "canonical_source_url": "https://safa.ps/post/426650",
+      "title": "44 مريضًا ومرافقًا يغادرون غزة عبر معبر رفح",
+      "publisher": "Safa",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": "2026-12-15T14:46:00+02:00",
+      "event_date": "2026-12-15",
+      "event_timestamp": null,
+      "location": "Rafah land crossing, southern Gaza Strip",
+      "affected_population_system": "Medical evacuation: 21 patients and 23 companions (44 travelers total) reportedly departed Gaza for treatment outside the Strip, coordinated with WHO, according to the Palestinian Red Crescent Society as quoted by Safa. Destination facility, diagnoses and subsequent arrival not verified.",
+      "supporting_passage": "وأفاد الهلال الأحمر الفلسطيني بمغادرة 44 مسافرًا، بينهم 21 مريضًا و23 مرافقًا قطاع غزة عبر معبر رفح لتلقي العلاج خارج القطاع، وذلك بالتنسيق مع منظمة الصحة العالمية.",
+      "source_type": "Local news agency report attributed to Palestinian Red Crescent Society",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Safa homepage link recovered after 12 targeted searches; article dated 14:46 Jerusalem (04:46 PST), inside observation window.",
+        "novelty": "Distinct dated evacuation cohort; no match in eight recent heartbeat contents (five current-day and three previous-day).",
+        "limitations": "PRCS and WHO original confirmation not independently retrieved; no inference of crossing policy change or arrival. Exact departure time unknown.",
+        "corroborating_urls": []
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "status": "checked",
+        "notes": "Latest listed situation report dated December 10 and published December 11; covers December 1–7, not new."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "degraded",
+        "notes": "Global page accessible; EMRO endpoint inaccessible; November HeRAMS landing page accessible but direct PDF retrieval failed."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "casualties and displacement",
+      "hospital ambulance fuel medical evacuation crossing",
+      "UN aid food water shelter flooding crossings",
+      "ceasefire negotiations hostages detainees",
+      "Safa Arabic injuries health",
+      "WAFA",
+      "ReliefWeb",
+      "UN",
+      "Anadolu",
+      "Al Jazeera",
+      "Arabic civil defence crossings fuel",
+      "PRCS UNRWA MSF ICRC"
+    ],
+    "direct_retrievals": [
+      "WHO EMRO",
+      "WHO global emergency page",
+      "Safa homepage and article 426650",
+      "WAFA homepage",
+      "WHO November HeRAMS landing page and download"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 5,
+      "previous_day_heartbeats_read": 3,
+      "notes": "Eight latest records screened; older December 14 records and production ledger not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177856",
+        "reason": "Previously recorded ministry tally."
+      },
+      {
+        "url": "https://safa.ps/post/426509",
+        "reason": "Previously recorded December 14 wall-collapse injury."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground",
+        "reason": "Previously screened retrospective and existing fuel warnings."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177865",
+        "reason": "Cabinet appeal for aid and liaison activation; no confirmed new implementation."
+      }
+    ],
+    "limitations": [
+      "Persistent WHO EMRO and full November HeRAMS retrieval failure.",
+      "Partial historical deduplication; production remains authoritative.",
+      "Search results dominated by stale and recycled material; direct publisher retrieval yielded medical evacuation finding.",
+      "No additional verified hospital closures, fuel delivery or ceasefire implementation changes.",
+      "No approvals, publication or schedule changes."
+    ]
+  }
+}

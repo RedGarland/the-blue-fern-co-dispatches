@@ -1,0 +1,159 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T084451-0800",
+  "scheduled_for": "2026-12-15T08:44:51-08:00",
+  "started_at": "2026-12-15T08:40:55-08:00",
+  "completed_at": "2026-12-15T08:41:47-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T07:47:06-08:00",
+    "end": "2026-12-15T08:41:47-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T074451-0800.json",
+    "basis": "Prior durable cutoff to current precommit observation cutoff; newly recovered same-day reporting explicitly distinguished from new events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261215-safa-426666-al-zarqa-remains-recovery",
+      "canonical_source_url": "https://safa.ps/post/426666",
+      "title": "الدفاع المدني ينتشل جثامين 12 شهيدًا من تحت أنقاض منزل شمالي مدينة غزة",
+      "publisher": "Safa",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": "2026-12-15T18:10:00+02:00",
+      "event_date": "2026-12-15",
+      "event_timestamp": null,
+      "location": "Al-Zarqa area, northern Gaza City, Arafat family house",
+      "affected_population_system": "Civil Defence reported recovering bodies and remains of 12 people from a destroyed house. This is recovery of remains, not 12 newly killed people; original deaths, identities, civilian status and inclusion in prior totals unknown.",
+      "supporting_passage": "تمكنت طواقم الدفاع المدني في محافظة غزة، يوم الثلاثاء، من انتشال جثامين ورفات 12 شهيدًا من تحت أنقاض منزل مدمر شمالي مدينة غزة.",
+      "source_type": "Local news agency relaying Civil Defence statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Safa homepage and full article; publication 08:10 PST within window.",
+        "novelty": "No corresponding recovery in eight same-day prior heartbeats.",
+        "limitations": "Original Civil Defence statement not separately retrieved; no independent verification or additive casualty count.",
+        "corroborating_urls": []
+      }
+    },
+    {
+      "finding_id": "gaza-20261215-safa-426665-moh-emergency-fuel-appeals",
+      "canonical_source_url": "https://safa.ps/post/426665",
+      "title": "\"الصحة بغزة\" توجه نداءات استغاثة لإنقاذ المنظومة الصحية من التوقف التام",
+      "publisher": "Safa",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": "2026-12-15T17:20:00+02:00",
+      "event_date": "2026-12-15",
+      "event_timestamp": null,
+      "location": "Gaza Strip hospitals",
+      "affected_population_system": "Ministry of Health issued two emergency appeals to Egyptian and Qatari leaders, warning remaining generator fuel could run out within hours and more than 1,000 kidney failure patients could be endangered if dialysis stops. ICU, neonatal care, surgery, emergency care and cold chain also at risk. No actual shutdown established.",
+      "supporting_passage": "محذّرةً من نفاد آخر كميات الوقود اللازمة لتشغيل مولدات المستشفيات خلال ساعات معدودة.",
+      "source_type": "Local news agency reporting two attributed Ministry of Health statements",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Safa homepage and full article; publication 07:20 PST before prior cutoff, newly recovered this run.",
+        "novelty": "New named emergency appeals and hours-scale warning, distinct from prior general hospital fuel warnings and WHO import backlog. Not a claim of verified new closure.",
+        "limitations": "Original statements not separately retrieved; current fuel stocks and forecast not independently verified.",
+        "corroborating_urls": []
+      }
+    },
+    {
+      "finding_id": "gaza-20261215-erc-334-aid-convoy-dispatched",
+      "canonical_source_url": "https://english.ahram.org.eg/NewsContent/58/1262/585936/War-on-Gaza/War-on-Gaza/Egypt-sends-over-%2C-tonnes-of-aid%2C-%2C-tents-to-Gaza-.aspx",
+      "title": "Egypt sends over 2,113 tonnes of aid, 2,280 tents to Gaza in 334th convoy as new storm hits",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": null,
+      "event_date": "2026-12-15",
+      "event_timestamp": null,
+      "location": "Egypt to Gaza aid corridor; destination inside Gaza not confirmed",
+      "affected_population_system": "Egyptian Red Crescent reportedly dispatched convoy 334 carrying over 2,113 tonnes of supplies, including 518 tonnes petroleum products, and over 2,280 tents. Intended beneficiaries include displaced families, bakeries and health facilities. Dispatch does not establish border entry, fuel delivery to hospitals or receipt by beneficiaries.",
+      "supporting_passage": "It also carried 518 tonnes of petroleum products.",
+      "source_type": "Established news outlet reporting attributed Egyptian Red Crescent statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Targeted search returned full dated Ahram article; direct URL open failed. Publication clock time unknown; early Tuesday dispatch predates or overlaps earlier watches and is newly recovered, not necessarily within the hour.",
+        "novelty": "Convoy number 334 and shipment figures absent from eight same-day heartbeat findings; distinct from convoy 333.",
+        "limitations": "Direct article access failed; indexed text available. Original ERC statement and actual entry/distribution not verified; do not count as confirmed Gaza fuel receipt.",
+        "corroborating_urls": []
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "checked",
+        "notes": "First targeted search, direct homepage. Latest update December 13 and latest situation report published December 11; no new update."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "degraded",
+        "notes": "Second targeted search; global emergency page and November HeRAMS landing page accessible, regional EMRO endpoint and full HeRAMS PDF inaccessible."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "aid crossings medical evacuation hospital fuel",
+      "casualties displacement Reuters AP WAFA Safa",
+      "UNRWA UNICEF WFP water food shelter",
+      "ceasefire negotiations hostages detention",
+      "Arabic casualties hospitals evacuation",
+      "Arabic aid water fuel Rafah",
+      "Egyptian Red Crescent convoy 334",
+      "Safa Arabic",
+      "WAFA English",
+      "UN News humanitarian",
+      "ReliefWeb health access",
+      "Reuters Al Jazeera hospital flooding ceasefire aid"
+    ],
+    "direct_retrievals": [
+      "OCHA homepage",
+      "WHO EMRO and global emergency page",
+      "WHO November HeRAMS landing page and PDF attempt",
+      "Safa homepage and three articles",
+      "WAFA homepage and Al-Maghazi article",
+      "Ahram indexed article and direct retrieval attempt"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 8,
+      "previous_day_heartbeats_read": 0,
+      "notes": "All eight current-date prior heartbeat contents screened; older December 14 and production ledgers not rescanned. Earlier records noted generic fuel warnings; specific two appeals retained as follow-up."
+    },
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177876",
+        "reason": "Same Al-Maghazi fatality logged 06:44; no new casualty evidence beyond prior report."
+      },
+      {
+        "url": "https://safa.ps/post/426595",
+        "reason": "Previously recorded incidents."
+      },
+      {
+        "url": "https://safa.ps/post/426620",
+        "reason": "Historical anniversary retrospective."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "reason": "Previously available December 11 report."
+      }
+    ],
+    "limitations": [
+      "Persistent WHO EMRO and full HeRAMS PDF access failures; UN News domain blocked by robots.txt.",
+      "Ahram direct retrieval failed; full indexed article available. No primary ERC statement verified.",
+      "Older historical and production duplicate checks not repeated; production authoritative.",
+      "No new confirmed hospital shutdown, fuel receipt, crossing policy change, evacuation cohort or ceasefire implementation change.",
+      "No production, publication, approval or schedule changes."
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T024451-0800",
+  "scheduled_for": "2026-12-15T02:44:51-08:00",
+  "started_at": "2026-12-15T02:46:41-08:00",
+  "completed_at": "2026-12-15T02:47:33-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T01:45:06.936-08:00",
+    "end": "2026-12-15T02:47:33-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T014451-0800.json",
+    "basis": "Prior durable cutoff through current precommit cutoff."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261215-safa-426630-moh-daily-casualty-update",
+      "canonical_source_url": "https://safa.ps/post/426630",
+      "title": "الصحة بغزة: شهيدان و11 مصابًا وصلوا مستشفياتها خلال 24 ساعة",
+      "publisher": "Safa",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": "2026-12-15T11:38:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Gaza Ministry of Health daily statistical report: two deceased people and 11 injured people received at hospitals; since ceasefire totals 1,785 deaths and 6,443 injuries. Civilian status and incident dates not specified. Not additive to earlier event or 100-hour aggregate counts.",
+      "supporting_passage": "أعلنت وزارة الصحة في غزة، يوم الثلاثاء، وصول شهيدين و11 مصابًا إلى مستشفياتها في القطاع خلال الـ24 ساعة الماضية.",
+      "source_type": "Local news agency reporting attributed Ministry of Health daily statistics",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Safa homepage and article; publication 01:38 PST precedes previous cutoff by seven minutes, newly recovered. WAFA article published 02:32 PST within current window confirms numerical totals.",
+        "novelty": "Updated daily aggregate compared with prior 1,783 deaths and 6,432 injuries; distinct reporting update, not separate incident or new count for this hour.",
+        "limitations": "Safa says 24 hours, WAFA says 48 hours. Exact reporting interval unresolved; primary ministry bulletin not directly retrieved, civilian status unspecified, overlapping counts not additive.",
+        "corroborating_urls": [
+          "https://english.wafa.ps/Pages/Details/177856"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "checked",
+        "notes": "Checked first via targeted search; homepage subsequently confirmed latest update December 13; situation report published December 11."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "degraded",
+        "notes": "Checked first alongside OCHA via targeted search; global emergency page accessible, EMRO Palestine news endpoint inaccessible; full HeRAMS not retested."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "casualties and displacement",
+      "hospital fuel and evacuation",
+      "humanitarian aid food water crossing",
+      "ceasefire hostages detention",
+      "flooding and infrastructure",
+      "WAFA",
+      "Arabic casualties and hospitals",
+      "Arabic crossings fuel and aid",
+      "Safa",
+      "Al Jazeera Arabic",
+      "Anadolu",
+      "general latest humanitarian developments"
+    ],
+    "direct_retrievals": [
+      "OCHA homepage",
+      "WHO global and EMRO",
+      "Safa homepage and two articles",
+      "WAFA homepage and daily casualty article",
+      "Al Araby report"
+    ],
+    "deduplication": {
+      "previous_day_heartbeats_read": 6,
+      "same_day_heartbeats_read": 2,
+      "notes": "Listed both dates (26 prior files). Attempt to fetch all 26 exceeded tool-call cap; successfully read latest eight individually. Prior verified heartbeat summaries report broader screening. Production ledger not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://www.hrw.org/news/2026/12/15/gaza-israeli-forces-impede-aid-near-shifting-yellow-line",
+        "reason": "Already recorded in 00:44 heartbeat."
+      },
+      {
+        "url": "https://safa.ps/post/426595",
+        "reason": "Updated article includes already recorded Al-Amal tent strike; additional details lack separate update timestamp and complete duplicate screening; not promoted."
+      },
+      {
+        "url": "https://www.alaraby.com/news/استهداف-خيام-النازحين-في-خانيونس-دعوات-لإدخال-مساعدات-إلى-غزة",
+        "reason": "Overlapping incident coverage and HRW; other demolition and injury details lack adequate time and novelty verification."
+      }
+    ],
+    "limitations": [
+      "Persistent WHO EMRO access failure.",
+      "Full 26-file duplicate screen exceeded connector tool-call limit; latest eight verified, production ledger not rescanned.",
+      "Daily casualty reporting interval conflicts across sources; no additive count asserted.",
+      "No other qualifying change verified; search results were largely stale or overlapping. No production, publication, approval or schedule changes."
+    ]
+  }
+}

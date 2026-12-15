@@ -1,0 +1,102 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T204451-0800",
+  "scheduled_for": "2026-12-14T20:44:51-08:00",
+  "started_at": "2026-12-14T20:41:11-08:00",
+  "completed_at": "2026-12-15T04:42:11.712Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T19:49:11-08:00",
+    "end": "2026-12-15T04:42:11.712Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T194451-0800.json",
+    "basis": "Prior durable heartbeat completion to precommit cutoff; bounded recall of earlier same-day reporting, including Dec 15 Jerusalem local publications."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261214-safa-426594-jamil-wadi-flood-transport-hazard",
+      "canonical_source_url": "https://safa.ps/post/426594",
+      "title": "الحكم المحلي تطالب بإدخال مضخات شفط المياه إلى قطاع غزة بشكل عاجل",
+      "publisher": "Safa",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": "2026-12-15T05:26:00+02:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Jamil Wadi area, northwest Khan Younis, Gaza Strip",
+      "affected_population_system": "Gaza Ministry of Local Government reports a passenger-carrying vehicle trailer overturned in accumulated floodwater; passenger outcomes unknown. Ministry requests high-capacity drainage pumps, fuel and spare parts to protect roads, camps and shelters. No delivery or new displacement count established.",
+      "supporting_passage": "حادثة انقلاب مجرور مركبة كان على متنه ركاب داخل بركة مياه متجمعة في منطقة جميل وادي",
+      "source_type": "Local news reporting a named ministry statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Safa homepage followed by full article retrieval; published December 15 at 05:26 Jerusalem time, equivalent to December 14 19:26 PST, before prior cutoff. Newly recovered earlier same-day report, not a confirmed event during current hour.",
+        "novelty": "Specific vehicle-trailer incident not present in 20 same-day heartbeat findings; earlier 05:44 run recorded flooding and pump requests, not this incident. Same underlying flood emergency; no additive casualty count.",
+        "limitations": "Original ministry statement and independent corroboration not retrieved. Event time, injuries, vehicle type beyond trailer and actual equipment delivery unknown. Previous-day duplicate screening attempted but exceeded tool-call limit."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "checked",
+        "notes": "Latest update December 13 and situation report published December 11; no new posting within window."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "status": "degraded",
+        "notes": "December 14 HeRAMS landing page accessible; download not exposed as retrievable link; WHO EMRO emergency situation reports endpoint inaccessible."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "Dec 14/15 casualties displacement WAFA",
+      "hospital ambulance fuel evacuation",
+      "aid crossing food water UN",
+      "ceasefire negotiations detention Reuters AP",
+      "flooding infrastructure displacement",
+      "PRCS hospital",
+      "Dec 15 Palestinian news",
+      "Dec 14 casualty aid hospital",
+      "WAFA Dec 15",
+      "Anadolu Dec 15",
+      "Al Jazeera Dec 14",
+      "Dec 14 humanitarian relief"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 20,
+      "previous_day_heartbeats_read": 0,
+      "notes": "All 00:44–19:44 same-day heartbeats fetched and findings screened. Previous-day batch exceeded tool-call limit; production ledger not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://safa.ps/post/426469",
+        "reason": "Updated five-fatality aggregate contains already logged Firas Market, Rafah, Al-Samer and Nuseirat incidents and Al-Qarara injury correction."
+      },
+      {
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/15/gazans-say-nothing-has-stopped-the-killing-under-new-israeli-government/",
+        "reason": "Retrospective aggregate and previously reported incidents; overlap uncertain, no separate new incident verified."
+      },
+      {
+        "url": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza",
+        "reason": "Already recorded same-day hospital capacity article."
+      },
+      {
+        "url": "https://safa.ps/post/426157",
+        "reason": "Older December 10 report."
+      }
+    ],
+    "limitations": [
+      "WHO access limitations persist; previous-day deduplication unavailable due to tool-call limit.",
+      "No new hospital shutdown, fuel delivery, crossing or ceasefire implementation change verified.",
+      "Production, publication, approvals and schedule untouched."
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T154451-0800",
+  "scheduled_for": "2026-12-15T15:44:51-08:00",
+  "started_at": "2026-12-15T15:43:10-08:00",
+  "completed_at": "2026-12-15T23:43:59.937Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T22:43:24.254Z",
+    "end": "2026-12-15T23:43:59.937Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T144451-0800.json",
+    "basis": "Prior durable cutoff through this precommit cutoff."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "result": "Checked first in initial search batch. Latest situation report listed as published December 11, reporting December 1–7 unless specified; no later report identified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked in initial search batch; global situation page retrieved; December 3 Health Cluster fuel alert is not new. EMRO OPT direct open returned no usable content."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel, evacuation, ambulance and generator",
+      "Civilian casualties and displacement",
+      "Aid, water, food, crossings, UNICEF, WFP, UNRWA",
+      "Ceasefire, negotiations, hostages and detainees",
+      "Arabic evening health, casualties and crossings",
+      "Safa evening updates",
+      "WAFA English",
+      "Al Jazeera Arabic evening updates",
+      "Late Gaza reporting including Reuters, AP, Anadolu and UN",
+      "Arabic December 16 overnight developments",
+      "Displacement, flood, shelter, Civil Defence",
+      "ICRC, PRCS, ReliefWeb and UN News"
+    ],
+    "duplicate_screening": "16 known current-day heartbeat files fetched and screened (15 conventional slots plus one alternate 11:44 run). Previous-day and production ledgers were not rescanned.",
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177876",
+        "reason": "Al-Maghazi casualty incident and reported hospital totals overlap previous entries; no additive count accepted."
+      },
+      {
+        "url": "https://safa.ps/post/426665",
+        "reason": "Previously recorded fuel emergency appeal."
+      },
+      {
+        "url": "https://sabanews.info/ar/news3860053.htm",
+        "reason": "Previously recorded ambulance outage and fuel warning; no separately verified new operational change."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177880",
+        "reason": "Statements of policy priorities, not verified implementation change."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "December 12 situation report predates observation window; no evidence of a new revision."
+      },
+      {
+        "url": "https://www.aljazeera.net/news/2026/12/15/%D8%B5%D9%88%D8%B1-%D8%AD%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D8%AA%D8%B8%D9%87%D8%B1-%D8%A5%D9%84%D9%82%D8%A7%D8%A1-%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA",
+        "reason": "Displayed last update December 15 00:38 Mecca time (December 14 Pacific time), outside current observation window; no new revision confirmed."
+      },
+      {
+        "url": "https://www.reuters.com/business/environment/rainstorm-kills-three-including-child-gaza-floods-wash-away-tents-displaced-2026-12-10/",
+        "reason": "December 10 storm reporting; later archive videos cover same period."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO direct retrieval returned no usable content; existing access limitation remains. Full HeRAMS assessment not retested.",
+      "No new qualifying time-bounded change verified across searched topics; no findings does not establish absence of events.",
+      "No additional material operational degradation identified. Prior-day and production ledgers not rescanned."
+    ],
+    "production_authoritative": true,
+    "publication_attempted": false
+  }
+}

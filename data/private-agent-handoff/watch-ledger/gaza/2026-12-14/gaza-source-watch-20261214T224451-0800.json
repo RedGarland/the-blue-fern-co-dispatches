@@ -1,0 +1,101 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T224451-0800",
+  "scheduled_for": "2026-12-14T22:44:51-08:00",
+  "started_at": "2026-12-14T22:47:30-08:00",
+  "completed_at": "2026-12-15T06:48:24.178Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-15T05:43:00.285Z",
+    "end": "2026-12-15T06:48:24.178Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T214451-0800.json",
+    "basis": "Prior persisted precommit cutoff to current precommit cutoff; dates screened in publisher local time as well."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "checked",
+        "notes": "Latest homepage items Dec 13 relief chief statement and Dec 10 situation report published Dec 11; no in-window update identified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "status": "degraded",
+        "notes": "Dec 14 HeRAMS landing page accessible; data cutoff Nov 30; download not exposed as a usable link. EMRO emergency situation reports URL inaccessible."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "Dec 15 casualties hospital aid crossings",
+      "Dec 15 hospital fuel ambulance evacuation",
+      "Arabic Dec 15 injuries hospital crossings",
+      "Arabic Dec 15 water aid displacement flooding fuel",
+      "Dec 15 ceasefire negotiations hostages detention Reuters AP",
+      "UN UNICEF WFP UNRWA aid water food displacement",
+      "Dec 15 WAFA Safa Anadolu casualties",
+      "Arabic Dec 15 casualty reporting",
+      "Dec 15 Al Jazeera hospital fuel aid crossings",
+      "ReliefWeb ICRC MSF humanitarian update",
+      "Dec 14 MSF health briefing",
+      "Dec 15 local sources medical evacuation aid hospital"
+    ],
+    "direct_retrievals": [
+      "OCHA OPT homepage",
+      "WHO HeRAMS landing page and download link inspection",
+      "WHO EMRO emergency situation reports",
+      "Safa homepage",
+      "WAFA English homepage and MSF briefing",
+      "Anadolu mobile article (indexed excerpt available, direct retrieval failed)"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 22,
+      "previous_day_heartbeats_read": 0,
+      "notes": "All hours 00–21 successfully read; screened finding IDs and descriptions. Previous-day and production ledgers not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://mobile.aa.com.tr/en/middle-east/3-palestinians-killed-in-latest-israeli-attacks-across-gaza/4159231",
+        "reason": "Indexed summary repeats Firas Market and Al-Mawasi Rafah incidents; conflicting age and identity detail not independently reconciled; direct article unavailable. Not counted as new incident."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177839",
+        "reason": "Previously recorded Firas Market incident."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177832",
+        "reason": "Previously recorded Rafah strike and prior-injury paramedic death."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/14/gaza-health-ministry-warns-hospitals-face-shutdown-within-48-hours-over-fuel-crisis",
+        "reason": "Previously recorded hospital fuel forecast; no verified closure."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177835",
+        "reason": "MSF briefing concerns West Bank rather than Gaza."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-48",
+        "reason": "December 2025 report, not current."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261214-irish-pm-calls-for-greater-humanitarian-efforts-to-ease-misery-of-children-in-gaza/",
+        "reason": "Appeal without new operational development."
+      }
+    ],
+    "limitations": [
+      "Persistent WHO EMRO and HeRAMS full report retrieval limitations; useful coverage remains.",
+      "Search index returned many stale results despite date constraints; direct publisher homepages checked as fallback.",
+      "No verified new hospital closure, fuel delivery, medical evacuation, crossing or ceasefire implementation change in window.",
+      "Previous-day and production ledgers not rescanned.",
+      "No production, publication, approvals or schedule changes."
+    ]
+  }
+}

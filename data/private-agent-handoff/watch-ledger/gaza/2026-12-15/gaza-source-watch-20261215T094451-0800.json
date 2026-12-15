@@ -1,0 +1,117 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T094451-0800",
+  "scheduled_for": "2026-12-15T09:44:51-08:00",
+  "started_at": "2026-12-15T09:48:33-08:00",
+  "completed_at": "2026-12-15T09:49:30-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T08:41:47-08:00",
+    "end": "2026-12-15T09:49:30-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T084451-0800.json",
+    "basis": "Previous durable cutoff through current precommit observation cutoff."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261215-safa-426670-cooking-gas-entry",
+      "canonical_source_url": "https://safa.ps/post/426670/%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84-%D8%AF%D8%AE%D9%88%D9%84-5-5-%D8%B4%D8%A7%D8%AD%D9%86%D8%A7%D8%AA-%D8%BA%D8%A7%D8%B2-%D9%84%D8%BA%D8%B2%D8%A9",
+      "title": "هيئة البترول: دخول 5.5 شاحنات غاز لغزة",
+      "publisher": "Safa",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": "2026-12-15T18:47:00+02:00",
+      "event_date": "2026-12-15",
+      "event_timestamp": null,
+      "location": "Gaza Strip, all governorates; crossing not specified",
+      "affected_population_system": "Cooking fuel and household food preparation: Gaza General Petroleum and Gas Authority confirmed entry of 5.5 truckloads of cooking gas, intended for distribution to 13,251 listed beneficiaries under the unified 8 kg refill category. Actual distribution or receipt is not verified; not hospital generator fuel.",
+      "supporting_passage": "أكدت الهيئة العامة للبترول والغاز بغزة، مساء يوم الثلاثاء، دخول 5.5 شاحنات غاز طهي لتوزيعها على المواطنين بالقطاع.",
+      "source_type": "Local news agency report quoting Gaza General Petroleum and Gas Authority announcement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Direct Safa homepage and full article 426670, published 08:47 PST within current window after 12 additional targeted search queries.",
+        "novelty": "New dated entry of cooking gas; absent from all nine prior current-day heartbeat findings. Distinct from Egyptian Red Crescent convoy dispatch and hospital fuel warnings.",
+        "limitations": "Original authority statement not separately retrieved; no independently verified delivery to beneficiaries, crossing identity or total gas tonnage. No implication of hospital fuel replenishment.",
+        "corroborating_urls": []
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "checked",
+        "notes": "First search; homepage confirms December 13 news item and December 11 situation report; no newer report."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "degraded",
+        "notes": "Second search; global emergency page and Health Cluster results accessible; EMRO emergency situation reports endpoint returned inaccessible."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "hospital fuel aid evacuation",
+      "casualties displacement flooding water",
+      "ceasefire negotiations crossings detainees hostages",
+      "UN News UN Geneva UNRWA",
+      "ICRC PRCS MSF",
+      "WAFA Safa",
+      "Arabic strikes injuries fuel hospitals",
+      "Reuters AP Al Jazeera",
+      "COGAT WFP UNICEF aid fuel crossings",
+      "medical evacuation civil defence insulin",
+      "ceasefire negotiations detainees",
+      "water food displacement infrastructure"
+    ],
+    "direct_retrievals": [
+      "OCHA homepage",
+      "WHO EMRO emergency situation reports and WHO global emergency page",
+      "Safa homepage and articles 426670 and 426595",
+      "WAFA homepage",
+      "Newsage hospital article",
+      "Middle East Monitor Sisi article"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 9,
+      "previous_day_heartbeats_read": 0,
+      "notes": "All nine current-date prior heartbeat contents screened. Previous-day and production ledgers not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://safa.ps/post/426595",
+        "reason": "Previously logged casualty incidents; no new increment identified."
+      },
+      {
+        "url": "https://www.hrw.org/news/2026/12/15/gaza-israeli-forces-impede-aid-near-shifting-yellow-line",
+        "reason": "Already logged."
+      },
+      {
+        "url": "https://www.newsage.in/gaza-fuel-shortage-hospitals-shutdown-engine-oil-civil-defence/",
+        "reason": "Secondary recap of Monday warnings and older UN reporting; source provenance and incremental novelty insufficient; not counted as fresh shutdown or new operational change."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261215-sisi-calls-for-full-implementation-of-trumps-gaza-plan-swift-reconstruction/",
+        "reason": "Diplomatic reiteration, no verified ceasefire implementation or negotiation change."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "reason": "Older December 11 publication."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; November HeRAMS full assessment not retested.",
+      "UN News blocked by robots.txt.",
+      "No new confirmed hospital shutdown, hospital fuel delivery, medical evacuation cohort, crossing policy change or ceasefire implementation change verified.",
+      "Prior-day and production deduplication not repeated; production remains authoritative.",
+      "No production, publication, approval or schedule changes."
+    ]
+  }
+}

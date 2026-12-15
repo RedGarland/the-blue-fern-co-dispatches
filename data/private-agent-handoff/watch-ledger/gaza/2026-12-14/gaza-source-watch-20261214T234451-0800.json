@@ -1,0 +1,101 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261214T234451-0800",
+  "scheduled_for": "2026-12-14T23:44:51-08:00",
+  "started_at": "2026-12-14T23:47:56-08:00",
+  "completed_at": "2026-12-15T07:49:27.616Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-14",
+    "start": "2026-12-14T22:48:24.178-08:00",
+    "end": "2026-12-15T07:49:27.616Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-14/gaza-source-watch-20261214T224451-0800.json",
+    "basis": "Previous durable precommit cutoff to current precommit cutoff; publisher local dates include December 15."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "checked",
+        "notes": "Latest listed update December 13; situation report published December 11. No new update within window."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "status": "degraded",
+        "notes": "December 14 landing page retrieved; data through November 30; full report download not exposed as a usable link. WHO EMRO emergency situation reports endpoint inaccessible."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "Dec 15 hospital fuel closure evacuation ambulance",
+      "Dec 15 casualties displacement WAFA Safa",
+      "Dec 15 aid trucks water food crossing UN UNICEF WFP",
+      "Dec 15 ceasefire negotiations hostages detention Reuters AP",
+      "Arabic Dec 15 casualties hospital fuel",
+      "Arabic Dec 15 water aid crossings evacuation displacement",
+      "Dec 15 Palestinian news hospital casualties",
+      "Dec 15 UN relief aid evacuation",
+      "Arabic Dec 15 Safa WAFA casualties",
+      "Dec 15 Anadolu Al Jazeera hospital fuel",
+      "Dec 15 Rafah crossing detention ceasefire",
+      "Dec 15 flooding water infrastructure UNRWA ICRC MSF"
+    ],
+    "direct_retrievals": [
+      "OCHA OPT updates",
+      "WHO HeRAMS landing page and EMRO endpoint",
+      "Safa, WAFA English, Sawa and Anadolu homepages",
+      "Safa updated Al-Amal article and older features",
+      "WAFA Nablus detainee death",
+      "Sawa Al-Amal article and Abu Dhabi talks"
+    ],
+    "deduplication": {
+      "same_day_heartbeats_read": 23,
+      "previous_day_heartbeats_read": 0,
+      "notes": "All hours 00–22 read in successful batches after initial oversized batch failed. Previous-day and production ledgers not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://safa.ps/post/426595",
+        "reason": "Updated headline but same two Al-Amal tent injuries previously recorded; no verified additional casualties or dated update."
+      },
+      {
+        "url": "https://palsawa.com/local/2026/12/15/غزة-مصابان-في-خانيونس-وسط-غارات",
+        "reason": "Overlapping Al-Amal injuries and military activity; reports residential demolitions east of Al-Masdar but no additional verified damage count, occupancy, or distinct in-window change. Published 08:21 Jerusalem before prior cutoff."
+      },
+      {
+        "url": "https://www.anews.com.tr/middle-east/2026/12/15/gaza-health-ministry-warns-4-hospitals-face-imminent-shutdown-as-fuel-runs-out",
+        "reason": "Republication of previously recorded four-hospital fuel depletion forecast; no actual closure."
+      },
+      {
+        "url": "https://palsawa.com/israeli-news/2026/12/14/للمرة-الأولى-لقاء-في-أبو-ظبي-بين",
+        "reason": "Earlier reporting on already logged Abu Dhabi talks; direct joint meeting claim attributed secondhand to Israeli broadcaster, not independently verified as a distinct implementation change."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177842",
+        "reason": "Detainee death in Nablus, West Bank, not Gaza."
+      },
+      {
+        "url": "https://www.un.org/unispal/en/unicef-humanitarian-winter-situation-update-gaza-strip-and-west-bank-12-december-2026",
+        "reason": "December 12 report, outside current bounded window; not treated as newly dated development. Prior-day coverage not established."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-48",
+        "reason": "December 2025, not current."
+      }
+    ],
+    "limitations": [
+      "Persistent WHO EMRO and full November HeRAMS access limitations; useful coverage remains.",
+      "Search index returned older and recycled results; direct publisher checks supplemented search.",
+      "No new verified hospital closure, medical fuel delivery, evacuation, crossing or ceasefire implementation change within current window.",
+      "No previous-day or production ledger rescan. Older UNICEF update not promoted as new; this is a bounded watch, not exhaustive recall.",
+      "No production, publication, approvals or schedule changes."
+    ]
+  }
+}

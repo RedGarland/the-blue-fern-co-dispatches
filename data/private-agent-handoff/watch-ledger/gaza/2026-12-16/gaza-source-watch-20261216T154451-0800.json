@@ -1,0 +1,91 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T154451-0800",
+  "scheduled_for": "2026-12-16T15:44:51-08:00",
+  "started_at": "2026-12-16T15:42:13-08:00",
+  "completed_at": "2026-12-16T23:43:37.031Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T14:41:09.513-08:00",
+    "end": "2026-12-16T23:43:37.031Z",
+    "method": "Previous verified research completion through this run's research completion; bounded newly discovered dated reporting with one-to-two-day search lookback, not exhaustive event census."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first; updates index latest December 13 statement and December 10 situation report published December 11; no newer dated operational report found."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first by WHO domain search; emergency overview accessible, no new dated operational release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed, continuing known limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel, ambulance, evacuation and Al-Aqsa",
+      "Casualties and shelling WAFA Reuters AP",
+      "UN aid, crossings, displacement, food and water",
+      "Ceasefire, hostages and detention",
+      "Flood, sewage, water, electricity infrastructure",
+      "Crossings, COGAT and medical evacuation",
+      "Date-filtered hospital and aid",
+      "Arabic hospital fuel ambulance and water",
+      "Anadolu, WAFA and Al Jazeera",
+      "UN, ReliefWeb, UNRWA and MSF",
+      "Reuters, AFP and AP ceasefire and humanitarian developments",
+      "Arabic casualties, crossing, displacement and civil defence"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 15,
+      "previous_day_heartbeats_screened": 12,
+      "production_ledger_rescanned": false,
+      "method": "Fetched and parsed all 15 standard December 16 files and 12 standard December 15 files (12:44–23:44 slots); compared findings and relevant exclusions."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177893",
+        "reason": "Previously recorded Nuseirat strike."
+      },
+      {
+        "url": "https://news.antiwar.com/2026/12/16/israeli-attacks-in-gaza-kill-one-palestinian-as-idf-continues-constant-ceasefire-violations/",
+        "reason": "Repeats Nuseirat strike, northern gunfire injuries and daily ministry casualty aggregate; commentary excluded."
+      },
+      {
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict",
+        "reason": "Liberia stabilization force consideration already recorded."
+      },
+      {
+        "url": "https://www.unognewsroom.org/story/en/3363/un-geneva-press-briefing-15-december-2026/9981",
+        "reason": "December 15 WHO equipment approval backlog briefing already logged according to prior December 15 16:44 heartbeat exclusions."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "December 12 UNICEF winter situation assessment already screened in earlier December 16 runs; indexed copy did not establish newly occurring change; not rescanned in full."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible. Several searches returned stale or unrelated material; bounded search does not establish absence of developments.",
+      "Historical production records, earlier December 15 heartbeats, full UNICEF report and full HeRAMS assessment not rescanned.",
+      "No additional material degradation established."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

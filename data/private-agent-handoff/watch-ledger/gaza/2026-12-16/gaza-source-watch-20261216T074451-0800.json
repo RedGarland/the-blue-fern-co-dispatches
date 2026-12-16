@@ -1,0 +1,91 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T074451-0800",
+  "scheduled_for": "2026-12-16T07:44:51-08:00",
+  "started_at": "2026-12-16T07:44:12-08:00",
+  "completed_at": "2026-12-16T15:45:11.925Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T06:44:59.080-08:00",
+    "end": "2026-12-16T07:44:57.387-08:00",
+    "method": "Previous heartbeat completion to this run's research completion; search lookback 1–2 days for recall, with dates and duplication screened."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first; latest listed update December 13; situation report dated December 10 published December 11; no fresh item."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Checked first alongside OCHA; no fresh Gaza-specific report; older December 3 Health Cluster fuel alert surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access failed; existing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel, dialysis, ambulance and medical evacuation",
+      "WAFA civilian casualties",
+      "UN humanitarian aid, food, water, displacement",
+      "Rafah crossings and COGAT",
+      "Ceasefire, negotiations, hostages and detainees",
+      "PRCS and civil defence",
+      "Arabic hospital shutdown, fuel, ambulance and medical evacuation",
+      "Arabic casualties, strikes and displacement",
+      "Arabic crossings, aid, water and civil defence",
+      "UN, UNICEF and ReliefWeb humanitarian aid",
+      "MSF, ICRC and MAP",
+      "Anadolu and Al Jazeera aid, ceasefire and crossings"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 7,
+      "previous_day_heartbeats_screened": 24,
+      "production_ledger_rescanned": false,
+      "method": "Read prior hourly JSON records, compared findings and relevant exclusions. First 24-file batch exceeded call cap after 18 files; remaining six fetched separately."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.middleeastmonitor.com/20261216-gaza-health-ministry-warns-nearly-700-patients-at-risk-as-dialysis-supplies-run-low/",
+        "reason": "Repeats dialysis consumable warning logged December 16 03:44."
+      },
+      {
+        "url": "https://www.newsage.in/gaza-fuel-shortage-hospitals-shutdown-engine-oil-civil-defence/",
+        "reason": "Repeats hospital fuel warnings; no confirmed shutdown."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-15-december-2026/",
+        "reason": "Weekly crossings bulletin already logged December 15 19:44."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "reason": "Older known report."
+      },
+      {
+        "url": "https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city",
+        "reason": "November 28 statement; not newly issued."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; full HeRAMS assessment not retested.",
+      "Fresh indexed reporting sparse; no distinct new operational changes verified.",
+      "Historical production records and nonstandard prior-day heartbeat not rescanned. Search cannot establish absence of developments."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T094451-0800",
+  "scheduled_for": "2026-12-16T09:44:51-08:00",
+  "started_at": "2026-12-16T09:41:38-08:00",
+  "completed_at": "2026-12-16T09:42:44-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T08:45:21.505-08:00",
+    "end": "2026-12-16T09:42:44-08:00",
+    "method": "Prior verified heartbeat completion through current research completion; date-bounded recall of newly recovered evidence, not necessarily new events in the hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261216-al-aqsa-outpatient-elective-surgery-suspension-notice",
+      "canonical_source_url": "https://www.shorouknews.com/news/view.aspx?cdate=16122026&id=5fca4da7-a34f-493e-a008-c58b6171ba1d",
+      "title": "نقص الوقود يغلق عيادات مستشفى شهداء الأقصى وسط قطاع غزة",
+      "publisher": "Al-Shorouk",
+      "source_date": "2026-12-16",
+      "publication_date": "2026-12-16",
+      "publication_timestamp": null,
+      "event_date": "2026-12-16",
+      "location": "Al-Aqsa Martyrs Hospital, Deir al-Balah, Gaza Strip",
+      "affected_population_system": "Hospital administration reportedly issued notice on December 16 suspending outpatient clinics and canceling scheduled surgery effective December 17 owing to insufficient diesel for generators; emergency surgery to continue. This is a specific announced reduction in service, not a verified whole-hospital closure. Anadolu footage description reports suspension already in effect, but timing conflicts with the explicit effective date of the reported hospital notice.",
+      "supporting_passage": "وقالت إدارة المستشفى، في تنويه، اليوم الأربعاء، إن القرار يسري غدًا الخميس 17 ديسمبر، نتيجة عدم توفر وقود السولار، وفق وكالة سند.",
+      "source_type": "Established regional news reporting a dated hospital administration notice via Sanad; additional wire footage description and local news reporting",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "query": "Gaza Al Aqsa Martyrs hospital suspended outpatient scheduled surgery fuel December 16 2026 Anadolu; Arabic targeted search for clinic and surgery cessation",
+        "retrieval": "Full dated Al-Shorouk and Al-Resalah articles retrieved; substantive Anadolu footage description indexed on Reuters Connect but direct retrieval failed.",
+        "corroborating_urls": [
+          "https://alresalah.news/p/318232",
+          "https://www.reutersconnect.com/item/gaza-hospitals-struggle-to-maintain-lifesaving-care-as-fuel-runs-low/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIxNjQzMzc3MjMx"
+        ],
+        "novelty": "Specific announced cancellation and effective date absent from 34 earlier December 15–16 heartbeat findings. Earlier fuel depletion warnings are not counted again. Publication displayed 13:56 on December 16, probably Cairo local time, predating hourly window; newly recovered.",
+        "limitations": "Original hospital notice not directly retrieved. High confidence in announcement, not in actual implementation or exact onset. Reuters Connect explicitly does not independently verify Anadolu material."
+      }
+    },
+    {
+      "finding_id": "gaza-20261216-moh-daqran-medical-evacuation-backlog-mortality",
+      "canonical_source_url": "https://www.addustour.com/articles/1611142-%D8%B5%D8%AD%D8%A9-%D8%BA%D8%B2%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D8%A3%D9%84%D9%81%D9%8A-%D9%85%D8%B1%D9%8A%D8%B6-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1-%D9%88%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%AA%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3",
+      "title": "صحة غزة: وفاة أكثر من ألفي مريض جراء الحصار ومستشفيات تتوقف الخميس",
+      "publisher": "Ad-Dustour",
+      "source_date": "2026-12-16",
+      "publication_date": "2026-12-16",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Gaza Health Ministry spokesperson Khalil al-Daqran told Anadolu that more than 21,000 sick and injured people need treatment outside Gaza and attributed more than 2,000 deaths among patients to delayed evacuation. Historical cumulative claim with no verified counting interval; not new deaths in the hourly window. OCHA December 10 report cites WHO estimate of about 20,000 needing evacuation; definitions and reporting dates may differ.",
+      "supporting_passage": "لدينا في قطاع غزة أكثر من 21 ألف مريض ومصاب بحاجة للعلاج خارج القطاع",
+      "source_type": "Established regional newspaper reproducing attributed Anadolu interview with named official",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "غزة 16 ديسمبر 2026 مستشفى شهداء الأقصى توقف العيادات العمليات الوقود",
+        "retrieval": "Full dated Ad-Dustour article retrieved. OCHA December 10 situation report accessed for comparison. Original Anadolu interview not directly retrieved.",
+        "novelty": "Distinct attributed updated evacuation-backlog and cumulative mortality claim absent from 34 prior heartbeat findings. Publication time displayed 19:43 December 16, timezone not explicit; likely Jordan time, just before window. Newly recovered evidence, not newly occurring deaths.",
+        "limitations": "No independent verification of death count, period, denominator or causal attribution. Article quotes 783 dialysis patients, inconsistent with earlier 683 official warning; that discrepancy is not promoted as a new finding. No additive casualty inference.",
+        "context_urls": [
+          "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; direct homepage and updates index available, latest December 13 and December 10 situation report published December 11."
+      },
+      {
+        "source": "WHO",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "result": "Checked first via WHO domain query; December 3 Health Cluster appeal retrieved; no new Gaza-specific dated WHO result."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct access failed; continuing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "hospital fuel, dialysis, medical evacuation, ambulance",
+      "aid, water, food, displacement, flood",
+      "civilian casualties",
+      "crossings, detention, hostages",
+      "ceasefire, negotiations, military operations",
+      "MSF, ICRC health",
+      "Al-Aqsa outpatient and scheduled surgery suspension",
+      "Arabic hospital suspension",
+      "WAFA humanitarian and crossings",
+      "Anadolu hospital fuel",
+      "UN humanitarian aid",
+      "Arabic crossing, shelter, water, detainees"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 9,
+      "previous_day_heartbeats_screened": 25,
+      "production_ledger_rescanned": false,
+      "method": "Read all 34 listed earlier heartbeat files and compared findings. A tool-call batch limit interrupted first attempt, resolved in a subsequent smaller batch."
+    },
+    "excluded_candidates": [
+      {
+        "reason": "Previously recorded dialysis consumable shortage, conjoined twin deaths, residential strike, northern injuries and neonatal capacity; duplicates."
+      },
+      {
+        "url": "https://www.newsage.in/gaza-winter-aid-idf-unicef-shelter-crisis/",
+        "reason": "Recycled December 12 UNICEF assessment and previously reported drainage measures; other IDF claims lack original dated statement and independent verification."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; no newer WHO report identified. Full HeRAMS and production ledger not rescanned.",
+      "Anadolu Reuters Connect item direct retrieval failed, and original hospital notice and original evacuation interview not retrieved. Exact publication and event timestamps remain uncertain.",
+      "No independently verified full hospital closure, fuel delivery, additional medical evacuation or ceasefire change; bounded search does not prove absence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

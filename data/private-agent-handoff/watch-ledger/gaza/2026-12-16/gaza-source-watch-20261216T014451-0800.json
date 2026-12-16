@@ -1,0 +1,89 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T014451-0800",
+  "scheduled_for": "2026-12-16T01:44:51-08:00",
+  "started_at": "2026-12-16T01:49:20-08:00",
+  "completed_at": "2026-12-16T09:50:21.743Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T00:43:40.257-08:00",
+    "end": "2026-12-16T09:50:21.743Z",
+    "basis": "Previous verified heartbeat completion to current search completion; bounded newly recovered reporting including earlier events."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; homepage latest news dated December 13; latest situation report published December 11, covering December 1–7."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first via targeted search; WHO emergency overview and December 3 Health Cluster fuel alert surfaced; no fresh Gaza-specific report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct access failed; known persistent limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel, ambulance, shutdown, medical evacuation",
+      "Civilian casualties, WAFA and Anadolu",
+      "UN humanitarian aid, water, food, flooding and displacement",
+      "Rafah crossings, aid trucks and fuel",
+      "Ceasefire, negotiations, hostages and detainees",
+      "Arabic healthcare and casualty search",
+      "December 16 hospital, strike and aid",
+      "December 15 Nasser and Al Aqsa hospital fuel",
+      "December 16 civilian injury and flooding",
+      "MSF, ICRC, MAP and PRCS operations",
+      "Arabic strikes, injuries, crossings and assistance",
+      "ReliefWeb and UN humanitarian aid"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 1,
+      "current_day_heartbeats_listed": 1,
+      "previous_day_heartbeats_screened": 12,
+      "previous_day_heartbeats_listed": 25,
+      "method": "Read previous heartbeat and December 15 hourly files 12:44 through 23:44; compared event semantics and URLs. Remaining prior-day files and production ledger not rescanned.",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.arabnews.pk/middle-east/gaza-baby-rescued-from-dead-mothers-womb-taken-off-ventilator-as-hospital-faces-fuel-crisis-3010102",
+        "reason": "Same clinical update and fuel warning recorded in 00:44 heartbeat; syndicated copy is not independent evidence."
+      },
+      {
+        "url": "https://refugeesps.net/post/38202/",
+        "reason": "Previously screened report; repeats casualty incidents, remains recovery, fuel and WHO equipment approval backlog. Overnight military activity lacks distinct documented civilian impact."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "reason": "December 11 publication; no new revision surfaced."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+        "reason": "Older reporting; outside recall window."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO direct access still unavailable; full HeRAMS assessment not retested.",
+      "Sparse results from both targeted batches; individual search hit counts not exposed. No new shutdown, fuel delivery or evacuation verified.",
+      "Only 12 of 25 prior-day heartbeats reread; no production ledger comparison."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

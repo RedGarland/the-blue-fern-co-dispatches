@@ -1,0 +1,97 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T054451-0800",
+  "scheduled_for": "2026-12-16T05:44:51-08:00",
+  "started_at": "2026-12-16T05:44:55-08:00",
+  "completed_at": "2026-12-16T13:46:12.072Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T04:44:23.249-08:00",
+    "end": "2026-12-16T13:46:12.072Z",
+    "basis": "Previous heartbeat search completion through current bounded review; includes recall of earlier reports only when distinctly new and traceable."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first; latest listed news December 13; latest situation report published December 11."
+      },
+      {
+        "source": "WHO",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "result": "Checked first via WHO-domain search; December 3 Health Cluster alert, no fresh Gaza-specific primary report surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access failed; persistent known limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel, dialysis, ambulance",
+      "Civilian casualties and strikes",
+      "Rafah and evacuation",
+      "Food, water, displacement and shelter",
+      "Ceasefire, detainees, hostages",
+      "Humanitarian health organizations",
+      "Arabic hospital fuel and shutdown",
+      "Arabic casualties and displacement",
+      "Arabic crossing, aid and evacuation",
+      "UNICEF and COGAT aid",
+      "Ceasefire negotiations and crossings",
+      "PRCS and MSF transport and healthcare"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 5,
+      "previous_day_heartbeats_screened": 24,
+      "method": "Fetched all five earlier December 16 hourly JSONs and December 15 hourly JSONs 00:44–23:44. Compared URLs and event semantics. Earlier extra prior-day file and production ledger not rescanned.",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://t.me/s/MOHMediaGaza",
+        "reason": "December 16 dialysis warning, casualty totals and fuel video teaser already screened; no newly documented facility-specific service interruption."
+      },
+      {
+        "url": "https://www.shorouknews.com/news/view.aspx?cdate=16122026&id=d8e39f23-e116-44ed-ab21-4228cfdde3b4",
+        "reason": "Nuseirat strike duplicate."
+      },
+      {
+        "url": "https://www.newsage.in/gaza-winter-aid-idf-unicef-shelter-crisis/",
+        "reason": "11 sewage pumps previously logged; UNICEF update December 12. Cumulative IDF tent, truck and facility claims lack independently retrieved original dated statement or established change in capacity; do not count as newly verified."
+      },
+      {
+        "url": "https://www.newsage.in/gaza-fuel-shortage-hospitals-shutdown-engine-oil-civil-defence/",
+        "reason": "December 15 secondary reporting repeats four-hospital warning; rescue vehicle figures lack verified original statement/date and established novelty against historical production. No actual new shutdown confirmed."
+      },
+      {
+        "url": "https://english.almanar.com.lb/article/163652/",
+        "reason": "Direct retrieval failed; aggregator summary repeats known fuel warning."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "December 12 update, no new revision surfaced."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO still inaccessible; full HeRAMS assessment not retested.",
+      "Sparse fresh results; no distinct qualifying new event verified.",
+      "One GitHub batch exceeded per-execution call limit; remaining six hourly files successfully fetched separately.",
+      "Extra historical heartbeat and production ledger not rescanned; novelty is bounded.",
+      "No new confirmed hospital shutdown, hospital fuel delivery, evacuation, or ceasefire change."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

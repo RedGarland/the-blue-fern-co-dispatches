@@ -1,0 +1,90 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T114451-0800",
+  "scheduled_for": "2026-12-16T11:44:51-08:00",
+  "started_at": "2026-12-16T11:45:59-08:00",
+  "completed_at": "2026-12-16T11:47:10-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T10:42:36-08:00",
+    "end": "2026-12-16T11:47:10-08:00",
+    "method": "Prior heartbeat's verified completion through current research completion; newly recovered dated evidence screened for substantive novelty, not assumed to occur during window."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first by domain search; indexed updates list latest item December 13 and December 10 report published December 11. No newer result found."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first by domain search; general emergency page accessible in index, December 3 Health Cluster warning also indexed; no newer Gaza-specific dated result."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; continuing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "hospital fuel, Al-Aqsa and medical evacuation",
+      "WAFA casualties",
+      "UN aid, crossings, displacement, water and food",
+      "Reuters/AP ceasefire, negotiations, hostages",
+      "ambulances, dialysis and medical supplies",
+      "UNRWA, UNICEF, WFP, ICRC and MSF",
+      "WAFA date-filtered injuries and crossings",
+      "Anadolu date-filtered health and casualties",
+      "Al Jazeera latest",
+      "Arabic hospital, crossing, casualties and fuel",
+      "aid, water, sewage, shelters, COGAT and UN",
+      "ceasefire, detention and humanitarian news"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 11,
+      "previous_day_heartbeats_screened": 24,
+      "production_ledger_rescanned": false,
+      "method": "Read 35 standard hourly files on watch branch for December 15–16. Initial batch call limit interrupted reads after 20 files; remaining 14 obtained separately and preceding run read directly. Nonstandard prior files not rescanned."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.aa.com.tr/ar/الدول-العربية/صحة-غزة-وفاة-أكثر-من-ألفي-مريض-جراء-الحصار-ومستشفيات-تتوقف-الخميس-/4161745",
+        "reason": "Full Arabic Anadolu interview now accessible; same interview already recorded at 09:44 for evacuation backlog. It specifies projected Al-Shifa fuel exhaustion Thursday December 17 (not observed cessation) and cites 783 dialysis patients, inconsistent with the separate ministry notice of 683 already recorded. Preserve discrepancy here rather than treat as verified revised count or new shutdown."
+      },
+      {
+        "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line",
+        "reason": "New feature on continuing restricted recovery of remains; specific rubble removal figures from December 4 Euro-Med report and September UN assessment, with no new dated operational change established. One-excavator claim lacks dated primary evidence. Not counted as a new development."
+      },
+      {
+        "url": "https://alresalah.news/p/318201",
+        "reason": "December 16 morning local report of injury in Halawa displacement camp appears to overlap earlier logged northern Gaza injury; age characterization differs and no independent evidence establishes separate incident. Other reported demolitions lack sufficient independently traceable civilian impact."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/conjoined-palestinian-twins-die-in-gaza-after-israeli-restrictions-prevent-medical-evacuation/4161084",
+        "reason": "Additional reporting of previously recorded deaths; not a new incident."
+      },
+      {
+        "reason": "Other retrieved reports repeated dialysis shortage, neonatal capacity, 100-hour casualty aggregate, hospital fuel warnings, ministry appeals and existing gunfire casualties. Opinion, unrelated West Bank/Syria reporting and historical results excluded."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; full HeRAMS and historical production ledger not rescanned.",
+      "Several searches returned stale or irrelevant material. No new actual hospital service cessation, fuel delivery, evacuation, crossing policy or ceasefire change verified; bounded search is not proof of absence.",
+      "No exact new in-window event or publication time established; conflicting dialysis patient figures remain unresolved."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

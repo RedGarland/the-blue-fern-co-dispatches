@@ -1,0 +1,76 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T204451-0800",
+  "scheduled_for": "2026-12-15T20:44:51-08:00",
+  "started_at": "2026-12-15T20:41:29-08:00",
+  "completed_at": "2026-12-16T04:41:59Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-16T03:41:44.267Z",
+    "end": "2026-12-16T04:41:59Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T194451-0800.json",
+    "basis": "Prior heartbeat completion through current precommit cutoff; earlier events considered only if substantively new traceable reporting."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "result": "Official index and December 11 publication of December 10 situation report returned; no newer update surfaced."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "WHO global search returned no new Gaza item; direct EMRO situation report index inaccessible again."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA civilian casualties displacement",
+      "Hospital fuel ambulance evacuation PRCS",
+      "UNICEF WFP UNRWA aid water food",
+      "Reuters AP ceasefire negotiations hostages detention",
+      "Arabic December 16 casualties hospital",
+      "Flooding shelter infrastructure",
+      "December 16 latest news",
+      "WAFA Al Jazeera Anadolu hospital strikes",
+      "MSF ICRC UN humanitarian update",
+      "Rafah crossing fuel COGAT",
+      "Arabic December 15 hospital fuel crossings injuries",
+      "Ceasefire detention military civilian impact"
+    ],
+    "direct_source_checks": [
+      "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html"
+    ],
+    "duplicate_screening": "Listed current-day heartbeat directory; fetched and parsed the 19:44, 18:44 and 17:44 heartbeat files. NCF candidate explicitly duplicates the immediately preceding heartbeat. Older recap and previously published OCHA report excluded on timing; no distinct novel candidates to screen. Other earlier heartbeat contents, previous-day and production ledgers not rescanned.",
+    "excluded_candidates": [
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-15-december-2026/",
+        "reason": "Weekly crossings data captured by immediately preceding heartbeat."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground",
+        "reason": "Weekly recap of December 9–14 incidents and Monday fuel warnings; no distinct new event or verified new operational update in this window."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "reason": "December 11 publication, no newly dated update."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO direct access remains unavailable; full HeRAMS assessment not retested.",
+      "Both additional search batches returned sparse results, chiefly prior reporting; no event or new publication timestamp verified in the window.",
+      "Only three most recent heartbeat contents reread; previous-day and production ledgers not rescanned.",
+      "No new material degradation relative to preceding watch identified."
+    ],
+    "production_authoritative": true,
+    "publication_attempted": false
+  }
+}

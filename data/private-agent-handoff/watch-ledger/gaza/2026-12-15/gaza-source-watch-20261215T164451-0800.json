@@ -1,0 +1,90 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T164451-0800",
+  "scheduled_for": "2026-12-15T16:44:51-08:00",
+  "started_at": "2026-12-15T16:41:03-08:00",
+  "completed_at": "2026-12-16T00:41:55.807Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T23:43:59.937Z",
+    "end": "2026-12-16T00:41:55.807Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T154451-0800.json",
+    "basis": "Prior verified durable cutoff through current precommit cutoff; execution started before scheduled slot."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "result": "Initial search batch checked OCHA first; latest situation report listed December 11, covering December 1–7; no newer report identified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Initial search batch checked WHO; global situation page retrieved. Direct EMRO emergency situation reports page inaccessible; December 3 Health Cluster alert already known."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel, generators, ambulances, evacuation and Rafah",
+      "Civilian casualties and displacement",
+      "Aid, water, food, crossings, UN, UNICEF, WFP and UNRWA",
+      "Ceasefire, negotiations, detention and hostages",
+      "Arabic December 16 overnight casualties and health",
+      "Arabic December 15 evening healthcare, displacement, water",
+      "Safa December 16",
+      "WAFA December 15–16",
+      "Late reporting including Al Jazeera, Anadolu and Reuters",
+      "ICRC, PRCS and UN medical evacuation",
+      "Arabic overnight aid, crossings, water, food and detention",
+      "December 16 ceasefire, aid and hospital updates"
+    ],
+    "direct_source_checks": [
+      "https://safa.ps/",
+      "https://english.wafa.ps/",
+      "https://www.unognewsroom.org/",
+      "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html"
+    ],
+    "duplicate_screening": "All 17 listed current-day heartbeats fetched and screened, including both 11:44 slot records. Previous-day and production ledgers not rescanned.",
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177876",
+        "reason": "Previously logged Al-Maghazi incident and casualty aggregate."
+      },
+      {
+        "url": "https://safa.ps/post/426665",
+        "reason": "Previously logged emergency fuel appeals."
+      },
+      {
+        "url": "https://safa.ps/post/426595",
+        "reason": "Previously logged casualty incidents; no verified new revision."
+      },
+      {
+        "url": "https://www.alghad.tv/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%BA%D8%AF/news/%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D8%B3%D8%AA%D8%BA%D8%A7%D8%AB%D8%A9-%D9%85%D9%86-%D8%B5%D8%AD%D8%A9-%D8%BA%D8%B2%D8%A9-%D9%84%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A3%D9%86%D9%82%D8%B0%D9%88%D8%A7-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9",
+        "reason": "Repeats fuel appeal and Al-Rantisi pediatric ICU outage already recorded; no new service status."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "December 12 report, outside window and already screened."
+      },
+      {
+        "url": "https://www.unognewsroom.org/story/en/3363/un-geneva-press-briefing-15-december-2026",
+        "reason": "Previously logged WHO equipment approvals briefing."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO access failure persists; full HeRAMS assessment not retested.",
+      "No new qualifying development verified in bounded searches; absence of findings does not establish absence of events.",
+      "Prior-day and production ledgers not rescanned. No new material operational degradation."
+    ],
+    "production_authoritative": true,
+    "publication_attempted": false
+  }
+}

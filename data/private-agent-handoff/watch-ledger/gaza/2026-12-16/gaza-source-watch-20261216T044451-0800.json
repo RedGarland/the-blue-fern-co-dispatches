@@ -1,0 +1,167 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T044451-0800",
+  "scheduled_for": "2026-12-16T04:44:51-08:00",
+  "started_at": "2026-12-16T04:42:57-08:00",
+  "completed_at": "2026-12-16T12:44:23.249Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T11:43:42.615Z",
+    "end": "2026-12-16T12:44:23.249Z",
+    "basis": "Previous verified heartbeat completion through current bounded search completion; newly recovered reporting may describe earlier events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261216-sawa-al-shifa-conjoined-twins-deaths",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/16/%D9%88%D9%81%D8%A7%D8%A9-%D8%AA%D9%88%D8%A3%D9%85-%D8%B3%D9%8A%D8%A7%D9%85%D9%8A-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D8%A8%D8%B9%D8%AF-4-%D8%A3%D9%8A%D8%A7%D9%85",
+      "title": "وفاة توأم سيامي في غزة بعد 4 أيام من ولادتهما إثر نقص الإمكانات الطبية وصعوبة الإجلاء",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-16",
+      "publication_date": "2026-12-16",
+      "publication_timestamp": null,
+      "event_date": "2026-12-16",
+      "location": "Al-Shifa Medical Complex, Gaza City",
+      "affected_population_system": "Two conjoined newborns reportedly died four days after birth; report attributes deaths to limited specialized medical resources and difficulty evacuating for treatment. Causal attribution not independently verified.",
+      "supporting_passage": "توفي توأم سيامي، اليوم الأربعاء، بعد أربعة أيام من ولادتهما في مجمع الشفاء الطبي بمدينة غزة، جراء نقص الإمكانات الطبية اللازمة وصعوبة إجلائهما لتلقي العلاج خارج القطاع.",
+      "source_type": "Local news agency citing unspecified field and medical information",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "غزة 16 ديسمبر 2026 وزارة الصحة مستشفى الوقود شهيد إصابات اليوم (related link from retrieved Sawa daily casualty article)",
+        "retrieval": "Full dated article retrieved; displayed 10:12 AM, timezone unspecified.",
+        "novelty": "December 15 10:44 heartbeat recorded urgent evacuation need but not deaths. Earlier event newly recovered, not confirmed within hourly window.",
+        "limitations": "No named clinician, hospital statement, or independent confirmation of death or causation obtained."
+      }
+    },
+    {
+      "finding_id": "gaza-20261216-moh-daily-casualties-1-28",
+      "canonical_source_url": "https://t.me/MOHMediaGaza/7831",
+      "title": "Gaza Ministry of Health daily statistical report — 16 December 2026",
+      "publisher": "Palestinian Ministry of Health — Gaza",
+      "source_date": "2026-12-16",
+      "publication_date": "2026-12-16",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Ministry reports one newly deceased person and 28 injured people received at hospitals over preceding 24 hours; since ceasefire totals 1,786 deaths and 6,471 injuries. Civilian status and individual incident dates unspecified; may overlap already logged Nuseirat strike.",
+      "supporting_passage": "1 شهيد جدد.\n28 إصابة.",
+      "source_type": "Official health ministry daily statistical statement, corroborated by local news reporting",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "query": "غزة 16 ديسمبر 2026 وزارة الصحة مستشفى الوقود شهيد إصابات اليوم",
+        "retrieval": "Dated full statement visible in official ministry public feed, individual post link resolved to Telegram embed. Sawa full article reports same numbers.",
+        "corroborating_urls": [
+          "https://t.me/s/MOHMediaGaza",
+          "https://palsawa.com/local/2026/12/16/%D8%B5%D8%AD%D8%A9-%D8%BA%D8%B2%D8%A9-%D8%B4%D9%87%D9%8A%D8%AF-%D9%8828-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-24"
+        ],
+        "novelty": "New daily aggregate after December 15 daily report of two deceased and 11 injured; not additive to incident figures.",
+        "limitations": "Exact timestamps and underlying individual cases not verified; confidence in official reporting, not independent casualty audit."
+      }
+    },
+    {
+      "finding_id": "gaza-20261215-safa-426681-rafah-returnees",
+      "canonical_source_url": "https://safa.ps/post/426681/%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-47-%D9%85%D8%B1%D9%8A%D8%B6-%D8%A7-%D9%85%D8%B9-%D9%85%D8%B1%D8%A7%D9%81%D9%82%D9%8A%D9%87%D9%85-%D8%B9%D8%A8%D8%B1-%D9%85%D8%B9%D8%A8%D8%B1-%D8%B1%D9%81%D8%AD-%D9%88%D8%B9%D9%88%D8%AF%D8%A9-44-%D8%A2%D8%AE%D8%B1%D9%8A%D9%86",
+      "title": "مغادرة 47 مريضًا مع مرافقيهم عبر معبر رفح وعودة 44 آخرين",
+      "publisher": "Safa",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": "2026-12-15T21:41:00+02:00",
+      "event_date": "2026-12-15",
+      "location": "Rafah crossing, southern Gaza",
+      "affected_population_system": "Crossings and Borders Authority reportedly confirmed 44 people returned to Gaza on December 15. Report repeats previously logged departure of 21 patients and 23 companions; mentions three other evacuees but wording is internally ambiguous. Do not treat headline 47 as patient count or add departures.",
+      "supporting_passage": "لافتة إلى عودة 44 مواطنًا إلى القطاع.",
+      "source_type": "Local news agency reporting official Gaza crossings authority statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "غزة 16 ديسمبر 2026 معبر رفح إجلاء مرضى مساعدات مياه نازحين",
+        "retrieval": "Full Safa article retrieved, timestamp explicitly Jerusalem time.",
+        "novelty": "Return movement absent from December 15 05:44 heartbeat's departure report and other screened findings; older publication newly recovered.",
+        "limitations": "No independent confirmation, ambiguous departure totals; 44 returnees are not necessarily medical patients. Publication predates hourly window."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "result": "Checked first; December 11 publication remains latest relevant report surfaced."
+      },
+      {
+        "source": "WHO",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "result": "Checked first via WHO-domain search; December 3 Health Cluster alert, no newer relevant report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct open failed; existing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel ambulance evacuation",
+      "Civilian casualties displacement",
+      "Humanitarian food water shelter",
+      "Crossings aid fuel",
+      "Ceasefire detention hostages",
+      "Arabic hospitals and casualties",
+      "Arabic exact-date health and casualties",
+      "WAFA hospitals and medical supplies",
+      "Humanitarian organizations evacuation and aid",
+      "Arabic Rafah evacuation and aid",
+      "Ceasefire negotiations and crossings",
+      "Civilian infrastructure and UN relief"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 4,
+      "previous_day_heartbeats_screened": 24,
+      "method": "Read all four preceding December 16 hourly heartbeats and 24 December 15 hourly heartbeats; compared event semantics and URLs.",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "December 12 report repeatedly screened, no new revision."
+      },
+      {
+        "url": "https://www.arabnews.com/middle-east/gaza-baby-rescued-from-dead-mothers-womb-taken-off-ventilator-as-hospital-faces-fuel-crisis-3016615",
+        "reason": "Previously logged clinical follow-up."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-15-december-2026/",
+        "reason": "Previously logged weekly crossing figures."
+      },
+      {
+        "url": "https://www.shorouknews.com/news/view.aspx?cdate=16122026&id=d8e39f23-e116-44ed-ab21-4228cfdde3b4",
+        "reason": "Previously logged Nuseirat strike."
+      },
+      {
+        "url": "https://t.me/s/MOHMediaGaza",
+        "reason": "Dialysis shortage duplicate; later fuel-impact video teaser lacks verifiable facility-specific details."
+      },
+      {
+        "url": "https://telemetr.io/ar/channels/2340770815-mohamadsy2001/posts",
+        "reason": "Unofficial social aggregator; no verified primary bulletin retrieved."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; full HeRAMS assessment not retested.",
+      "Search results sparse; no exact in-window event timing confirmed. Related article and source links opened within same bounded discovery.",
+      "One extra previous-day heartbeat, full historical and production ledgers not rescanned.",
+      "No confirmed new hospital shutdown, hospital fuel delivery or ceasefire change."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

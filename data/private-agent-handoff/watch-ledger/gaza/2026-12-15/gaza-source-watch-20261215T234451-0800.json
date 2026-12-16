@@ -1,0 +1,116 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T234451-0800",
+  "scheduled_for": "2026-12-15T23:44:51-08:00",
+  "started_at": "2026-12-15T23:49:36-08:00",
+  "completed_at": "2026-12-15T23:50:21-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T22:49:54-08:00",
+    "end": "2026-12-15T23:50:21-08:00",
+    "basis": "Previous heartbeat completion through current search completion; bounded recall of newly recovered reporting as well as in-window developments."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261215-spa-n2755566-dialysis-november-service-volume",
+      "canonical_source_url": "https://www.spa.gov.sa/en/N2755566",
+      "title": "KSrelief-Supported Dialysis Center in Gaza Strip Serves 228 Individuals in November",
+      "publisher": "Saudi Press Agency",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_date_range": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "location": "Gaza Strip; precise facility location not provided",
+      "affected_population_system": "Renal care: 228 individuals served in November, including 125 patients receiving 756 scheduled and 11 emergency dialysis sessions; 103 received nephrology consultations and examinations. Historical functioning-capacity evidence, not confirmation of continued operation during current fuel crisis.",
+      "supporting_passage": "125 patients who underwent 756 scheduled dialysis sessions and 11 emergency sessions",
+      "source_type": "Official state news agency reporting KSrelief-supported humanitarian healthcare project",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 15, 2026 hospital Gaza aid patients",
+        "retrieval": "Indexed article text supplied dateline and figures; direct article open returned no readable lines. Independent verification unavailable.",
+        "novelty": "Distinct facility-level service-volume evidence not present in any of the 24 preceding same-day heartbeat files. Newly recovered retrospective reporting; exact publication time unknown.",
+        "limitations": "November reporting period predates the observation window. No December operating status, trend comparison, fuel delivery or change in capacity established."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "result": "First search batch returned December 11 publication covering December 1–7; no newer situation report surfaced."
+      },
+      {
+        "source": "WHO",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "result": "First search batch returned December 3 Health Cluster fuel alert and WHO global page; no new Gaza-specific primary item surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct retrieval inaccessible; persistent known limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital ambulance fuel medical evacuation PRCS",
+      "Civilian casualties displacement WAFA Reuters AP",
+      "UN UNICEF WFP aid water shelter flooding",
+      "Crossings Rafah COGAT",
+      "Ceasefire negotiations hostages detainees",
+      "Arabic hospital fuel health ministry",
+      "December 16 casualties humanitarian",
+      "December 15 hospital aid patients",
+      "Arabic December 16 strikes injuries hospitals",
+      "Arabic December 15 aid water displacement",
+      "UN humanitarian",
+      "Anadolu WAFA Al Jazeera"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 24,
+      "current_day_heartbeats_listed": 24,
+      "method": "Fetched directory and parsed every prior same-day heartbeat, including the extra 11:44 record; compared findings semantically and by URL.",
+      "prior_day_and_production_ledgers_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.pakistantoday.com.pk/2026/12/16/gaza-death-toll-rises-to-74905-as-israeli-attacks-continue-despite-ceasefire",
+        "reason": "Republished December 15 casualty aggregate already logged at 02:44."
+      },
+      {
+        "url": "https://refugeesps.net/post/38202/",
+        "reason": "Earlier casualty and WHO backlog recap already recorded; new military activity lacks distinct documented civilian impact."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-15-december-2026/",
+        "reason": "Crossing figures already logged at 19:44."
+      },
+      {
+        "url": "https://www.newsage.in/gaza-winter-aid-idf-unicef-shelter-crisis/",
+        "reason": "Repeated earlier winter supply/flood reports without newly verified operational change."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO direct access remains unavailable; full HeRAMS assessment not retested.",
+      "Fresh search results sparse and often older or recycled.",
+      "SPA article direct open had no readable lines; indexed text retained with medium confidence.",
+      "No independent confirmation of current dialysis center operating status.",
+      "Previous-day and production ledgers not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

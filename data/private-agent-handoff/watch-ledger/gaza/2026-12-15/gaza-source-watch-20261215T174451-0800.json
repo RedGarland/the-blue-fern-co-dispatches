@@ -1,0 +1,109 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T174451-0800",
+  "scheduled_for": "2026-12-15T17:44:51-08:00",
+  "started_at": "2026-12-15T17:45:06-08:00",
+  "completed_at": "2026-12-16T01:46:20.232Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-16T00:41:55.807Z",
+    "end": "2026-12-16T01:46:20.232Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T164451-0800.json",
+    "basis": "Prior verified heartbeat cutoff to current precommit cutoff; bounded recall includes newly recovered earlier reporting explicitly distinguished from in-window events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261215-palestine-stadium-tent-strike-injuries",
+      "canonical_source_url": "https://alqudsnews.net/post/231686/%D8%B4%D9%87%D9%8A%D8%AF-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D9%81%D9%8A-%D8%AE%D8%B1%D9%88%D9%82%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
+      "title": "شهيد ومصابون في خروقات \"إسرائيلية\" لـ \"هدنة غزة\"",
+      "publisher": "Al-Quds News Agency",
+      "source_date": "2026-12-16",
+      "publication_date": "2026-12-16",
+      "publication_timestamp": null,
+      "event_date": "2026-12-15",
+      "location": "Near Palestine Stadium, western Gaza City, Gaza Strip",
+      "affected_population_system": "People in or near a tent; patients transferred to Al-Shifa Medical Complex",
+      "exact_supporting_passage": "نُقل على إثرها 4 مصابين إلى مجمع الشفاء الطبي، بينهم مصاب بجروح خطيرة.",
+      "source_type": "local_news_reporting",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Recovered during targeted overnight Arabic reporting search; Al-Quds dated December 16 00:02 local (timezone not explicitly stated); Arab48 live report at 17:00 local December 15 confirms injuries in vicinity of Palestine Stadium. Both publications precede the current hourly cutoff if local Jerusalem time. Newly recovered, not a new hourly event.",
+        "novelty": "Specific location and injury/transfer detail absent from all 18 fetched current-day heartbeat findings. Distinct reported location from Al-Amal, Al-Thawra and Al-Maghazi incidents.",
+        "limitations": "Four injuries and one serious injury reported only by Al-Quds; Arab48 confirms injuries but not count or transfers. Civilian status, identities, independent original medical statement and overlap with other aggregates unknown. Do not add to aggregate counts. Previous-day and production ledgers not rescanned.",
+        "corroborating_urls": [
+          "https://www.arab48.com/%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%B9%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-2023/2026/12/15/%D9%82%D8%B5%D9%81-%D9%88%D9%86%D8%B3%D9%81-%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D9%88%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9"
+        ]
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "result": "First search batch; latest listed report published December 11, covering December 1–7. No newer report identified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "First search batch checked WHO; global page retrieved; December 3 Health Cluster fuel alert older; EMRO direct report page inaccessible."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "additional_targeted_searches_with_returned_batch": 6,
+    "search_topics": [
+      "Overnight casualties and displacement",
+      "Hospital generator fuel dialysis ambulance evacuation",
+      "Humanitarian aid water food crossing UN agencies",
+      "Ceasefire negotiations detention hostages",
+      "Arabic overnight casualties",
+      "Arabic overnight health and crossings",
+      "Safa December 16",
+      "WAFA December 16",
+      "Al Jazeera December 15",
+      "Anadolu December 15",
+      "ICRC PRCS UN humanitarian updates",
+      "Arabic evening humanitarian updates"
+    ],
+    "direct_source_checks": [
+      "https://safa.ps/",
+      "https://english.wafa.ps/",
+      "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    ],
+    "duplicate_screening": "Fetched all 18 known preceding current-day heartbeat paths (17 scheduled slots 00–16 plus extra 11:44 execution), parsed findings and compared candidate locations and sources. No previous-day or production ledger rescan.",
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177876",
+        "reason": "Previously recorded central Gaza strike and casualty aggregate."
+      },
+      {
+        "url": "https://safa.ps/post/426595",
+        "reason": "Previously logged Al-Amal, Al-Thawra and Al-Maghazi incidents."
+      },
+      {
+        "url": "https://alqudsnews.net/post/231686/%D8%B4%D9%87%D9%8A%D8%AF-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D9%81%D9%8A-%D8%AE%D8%B1%D9%88%D9%82%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
+        "reason": "Other incident claims not retained without sufficient distinct corroboration; neonatal death previously logged, casualty figures not additive."
+      },
+      {
+        "url": "https://www.arab48.com/%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%B9%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-2023/2026/12/15/%D9%82%D8%B5%D9%81-%D9%88%D9%86%D8%B3%D9%81-%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D9%88%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+        "reason": "Previously logged sanitation update, remains recovery, WHO equipment approval delays and other repeats excluded; no new civilian impact confirmed for overnight gunfire."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO access failure persists; full HeRAMS report not retested.",
+      "Second six-query targeted search batch returned no tool response. No additional search attempts made beyond 12; direct source checks and article retrieval retained useful coverage.",
+      "Prior-day and production ledgers not rescanned.",
+      "Newly recovered earlier event, not confirmed to have occurred within the hourly observation window."
+    ],
+    "production_authoritative": true,
+    "publication_attempted": false
+  }
+}

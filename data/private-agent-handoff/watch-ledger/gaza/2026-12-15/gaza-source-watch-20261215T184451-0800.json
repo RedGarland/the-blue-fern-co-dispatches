@@ -1,0 +1,91 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T184451-0800",
+  "scheduled_for": "2026-12-15T18:44:51-08:00",
+  "started_at": "2026-12-15T18:49:17-08:00",
+  "completed_at": "2026-12-16T02:50:14.801Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-16T01:46:20.232Z",
+    "end": "2026-12-16T02:50:14.801Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T174451-0800.json",
+    "basis": "Prior heartbeat completion through current precommit cutoff; newly recovered earlier items considered only when distinct, timely and operationally meaningful."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "result": "First search batch; official index directly confirmed latest report published December 11, covering December 1–7; no newer report."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "First search batch; global emergency page accessible and December 3 Health Cluster alert retrieved as background; EMRO situation report page inaccessible on direct retry."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Overnight Gaza civilian casualties and displacement",
+      "Hospital generator fuel ambulance dialysis",
+      "Aid crossings water food and UN agencies",
+      "Ceasefire negotiations hostages detention",
+      "Arabic health and Rafah updates",
+      "Arabic casualties and displacement",
+      "Safa December 16",
+      "WAFA December 16",
+      "Al Jazeera December 15",
+      "Anadolu December 15",
+      "ICRC PRCS UN humanitarian updates",
+      "Arabic food water aid health displacement"
+    ],
+    "direct_source_checks": [
+      "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "https://safa.ps/",
+      "https://english.wafa.ps/",
+      "https://www.ochaopt.org/publications/humanitarian-situation-update"
+    ],
+    "duplicate_screening": "Fetched and parsed 19 preceding current-day heartbeats (18 scheduled slots and one extra 11:44 execution). Compared source titles, canonical URLs and reported incidents. Prior-day and production ledgers not rescanned.",
+    "excluded_candidates": [
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/15/hours-before-collapse-gaza-appeals-to-sisi-qatar-s-emir-for-hospital-fuel",
+        "reason": "Duplicate December 15 fuel appeal; no delivery or shutdown confirmed."
+      },
+      {
+        "url": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza",
+        "reason": "December 14 feature describes ongoing maintenance and diagnostic capacity; no dated new change in current window, prior-day coverage not verified."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground",
+        "reason": "Weekly recap; repeated casualty incidents, fuel warnings and weather impacts."
+      },
+      {
+        "url": "https://felesteen.news/post/192266/",
+        "reason": "Previously recorded Maghazi, Al-Amal and Al-Thawra incidents."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177852",
+        "reason": "Detention death in Nablus, West Bank, outside scope."
+      },
+      {
+        "url": "https://safa.ps/video/3363/",
+        "reason": "December 12 individual treatment appeal, not a new evacuation or capacity change."
+      }
+    ],
+    "limitations": [
+      "Existing WHO EMRO access failure persists; full HeRAMS report not retested.",
+      "Targeted searches returned sparse and mostly older results; no current-window qualifying changes verified. Absence of evidence is not evidence of absence.",
+      "Prior-day and production ledgers not rescanned."
+    ],
+    "production_authoritative": true,
+    "publication_attempted": false
+  }
+}

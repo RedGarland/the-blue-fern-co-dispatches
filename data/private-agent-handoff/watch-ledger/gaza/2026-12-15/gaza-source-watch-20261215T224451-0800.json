@@ -1,0 +1,110 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T224451-0800",
+  "scheduled_for": "2026-12-15T22:44:51-08:00",
+  "started_at": "2026-12-15T22:48:51-08:00",
+  "completed_at": "2026-12-15T22:49:54-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T21:49:34-08:00",
+    "end": "2026-12-15T22:49:54-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T214451-0800.json",
+    "basis": "Prior recorded cutoff to current precommit cutoff; bounded recall of earlier dated reporting for distinct developments."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261215-bernama-2648433-gpm-flood-relief-distribution",
+      "canonical_source_url": "https://web26.bernama.com/en/news.php?id=2648433",
+      "title": "GPM Distributes Blankets, Tent Groundsheets To Flood-Hit Families In Gaza",
+      "publisher": "Bernama",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "event_date": null,
+      "location": "Gaza Strip; specific distribution sites not reported",
+      "affected_population_system": "Flood-affected families; shelter, food and clean water relief",
+      "supporting_passage": "GPM Malaysia chief executive officer Ahmad Fahmi Mohd Samsudin in a statement today said the organisation’s team, led by Dr Tareq Altamas, was on the ground distributing the supplies.",
+      "source_type": "Established news agency reporting named humanitarian organization statement",
+      "classification": "new",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza humanitarian aid Malaysia December 16 2026 UNRWA disbursement",
+        "retrieval": "Full article opened and verified; published 15 December at 18:48 Malaysia local time, before observation window.",
+        "summary": "GPM Malaysia reported ongoing distribution of blankets and tent groundsheets to flood-affected Gaza families and continuing food and clean water provision. Its CEO said local price increases limit purchase volumes and that no significant access change had been observed since December 10.",
+        "novelty": "Distinct organization-level ongoing relief activity not present in the 23 same-day heartbeat findings; not a confirmed new event this hour.",
+        "limitations": "Exact delivery dates, locations, recipient counts and volumes unavailable; no independent verification of NGO statement."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "primary_checks_first": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Accessible; latest listed update December 13; latest situation report published December 11."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "WHO search retrieved emergency overview and December 3 Health Cluster fuel publication; no new dated item in search results."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; persistent known limitation."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_limit": 12,
+    "search_groups": [
+      "Civilian casualties, strikes, displacement and established reporting",
+      "Hospital, generator, fuel, ambulance, evacuation and health ministry",
+      "Aid, crossings, food, water and humanitarian agencies",
+      "Ceasefire, negotiations, detainees and civilian impact",
+      "Arabic December 16 civilian harm and civil defense",
+      "Arabic December 16 hospitals, fuel and crossings",
+      "Arabic December 16 aid, water, food and ceasefire",
+      "December 16 UN, MSF, PRCS health",
+      "WAFA December 16",
+      "Malaysian aid and UNRWA disbursement",
+      "ReliefWeb health and aid",
+      "Arabic current reporting WAFA and Safa"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 23,
+      "current_day_heartbeats_listed": 23,
+      "method": "Read latest prior record, then fetched all remaining same-day heartbeats and compared finding IDs, titles, URLs and substantive event descriptions.",
+      "prior_days_and_production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177876",
+        "reason": "Central Gaza fatality and casualty update previously recorded."
+      },
+      {
+        "url": "https://refugeesps.net/post/38202/",
+        "reason": "Mostly previously recorded events and WHO approval backlog; newer military activity lacks distinct documented civilian harm in article."
+      },
+      {
+        "url": "https://gazanews.live/day/2026-12-16",
+        "reason": "Aggregator direct retrieval failed; conjoined twins previously recorded; market fire not sufficiently sourced."
+      },
+      {
+        "url": "https://www.bernama.com/en/general/news.php?id=2648340",
+        "reason": "Broader Palestine funding allocation including Jordan and UNRWA; no verified new Gaza-specific receipt or access change; contextual only."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO direct access failure persists.",
+      "Fresh reporting sparse; full HeRAMS assessment not retested.",
+      "Prior-day and production ledgers not rescanned.",
+      "One aggregator could not be opened; unsupported claims excluded."
+    ],
+    "material_new_degradation": false,
+    "publication_or_approval_attempted": false
+  }
+}

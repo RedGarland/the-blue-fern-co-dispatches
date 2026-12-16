@@ -1,0 +1,113 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T194451-0800",
+  "scheduled_for": "2026-12-15T19:44:51-08:00",
+  "started_at": "2026-12-15T19:40:25-08:00",
+  "completed_at": "2026-12-16T03:41:44.267Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-16T02:50:14.801Z",
+    "end": "2026-12-16T03:41:44.267Z",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T184451-0800.json",
+    "basis": "Prior heartbeat completion through current precommit cutoff; distinct newly recovered operational reporting may refer to an earlier event period."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261215-ncf-crossings-authority-weekly-20261204-20261210",
+      "canonical_source_url": "https://www.nextcenturyfoundation.org/gaza-information-index-15-december-2026/",
+      "title": "Gaza Information Index 15 December 2026",
+      "publisher": "Next Century Foundation",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "event_date_range": {
+        "start": "2026-12-04",
+        "end": "2026-12-10"
+      },
+      "location": "Gaza Strip; Kerem Shalom and Rafah crossings",
+      "affected_population_system": "Civilian aid, commercial supplies, fuel and medical evacuation access. The report reproduces Gaza Crossings and Borders Authority weekly bulletin figures: 910 total trucks versus 1,152 the preceding week, including 238 aid trucks versus 277 and 51 fuel tankers versus 61. Rafah passenger crossing open one day; 25 patients and 35 companions departed for Egypt. The figures do not establish end-user distribution, reasons for the decline or hospital-specific fuel allocations.",
+      "supporting_passage": "total truck volume fell 21% from last week’s 1,152 to 910",
+      "source_type": "Civil-society monitoring report reproducing a named Gaza-side authority's weekly bulletin; factual data section only",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "discovery": "Targeted Rafah/aid crossing search returned December 15 NCF report; directly opened full page and verified publication date and reporting period. No exact publication time available.",
+        "novelty": "Distinct weekly bulletin data absent from 20 preceding current-day heartbeat findings; newly recovered reporting, not an event occurring during this hour. OCHA logistics totals use a different reporting period and scope and should not be combined.",
+        "limitations": "Single Gaza-side authority data channel, original bulletin not independently retrieved; no independent verification, production and prior-day ledgers not rescanned. Exclude editorial and casualty aggregation portions of the NCF article.",
+        "corroborating_urls": []
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "result": "First search batch surfaced official index and December 11 publication (December 10 situation report covering December 1–7); no newer report surfaced."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "First search batch returned WHO global page and indexed December 3 Health Cluster fuel alert; no new Gaza WHO item. EMRO situation report direct retrieval failed."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Civilian casualties WAFA Reuters AP",
+      "Hospital generator ambulance fuel evacuation",
+      "UN UNICEF WFP UNRWA aid water shelter flooding",
+      "Rafah crossing aid trucks COGAT",
+      "Ceasefire negotiation detention hostage",
+      "Arabic Gaza casualties hospitals crossings aid",
+      "WAFA December 16",
+      "PRCS hospital fuel December 15",
+      "UN Reuters AP aid water flooding",
+      "Safa Arabic December 16",
+      "WAFA Arabic December 16",
+      "Arabic urgent casualties and hospital fuel"
+    ],
+    "direct_source_checks": [
+      "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "https://www.nextcenturyfoundation.org/gaza-information-index-15-december-2026/"
+    ],
+    "duplicate_screening": "All 20 current-day preceding heartbeat JSON files fetched and parsed in bounded batches; compared findings and canonical URLs. Initial oversized batch exceeded connector call limit; recovered by sequential smaller batches. Prior-day and production ledgers not rescanned.",
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177876",
+        "reason": "Previously recorded central Gaza Maghazi-area incident and daily casualty totals."
+      },
+      {
+        "url": "https://alquds.com/en/posts/527902-distress-call-from-the-gaza-ministry-of-health-to-the-egyptian-president-to-save",
+        "reason": "Previously captured fuel appeal; no newly verified service change."
+      },
+      {
+        "url": "https://www.saba.ye/en/news3860120.htm",
+        "reason": "Repeated Red Crescent fuel warning."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "December 12 report outside current observation date; not verified novel against prior-day/production records."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=5Oic-vjM10s",
+        "reason": "December 15 archival upload of December 10 footage; recycled."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; full HeRAMS assessment not retested.",
+      "Results predominantly older or already captured; no fresh event timestamp verified in observation window.",
+      "NCF weekly bulletin is dated earlier than current observation window; publication dated December 15, exact time unavailable.",
+      "Prior-day and production ledgers not rescanned."
+    ],
+    "production_authoritative": true,
+    "publication_attempted": false
+  }
+}

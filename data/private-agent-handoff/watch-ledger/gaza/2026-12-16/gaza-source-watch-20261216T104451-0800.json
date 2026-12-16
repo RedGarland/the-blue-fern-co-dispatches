@@ -1,0 +1,101 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T104451-0800",
+  "scheduled_for": "2026-12-16T10:44:51-08:00",
+  "started_at": "2026-12-16T10:41:50-08:00",
+  "completed_at": "2026-12-16T10:42:36-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T09:42:44-08:00",
+    "end": "2026-12-16T10:42:36-08:00",
+    "method": "Prior verified search completion through current bounded research completion; newly recovered dated evidence may precede this interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261216-ap-liberia-isf-consideration",
+      "canonical_source_url": "https://apnews.com/article/liberia-gaza-international-stabilization-force-02ed198c8e7651b10a1623c40435618b",
+      "title": "Liberia considers joining stabilization force for Gaza after delegation visits Israel",
+      "publisher": "Associated Press",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-16",
+      "publication_timestamp": null,
+      "event_date": "2026-12-11",
+      "location": "Gaza Strip (proposed mission); Israel (delegation visit)",
+      "affected_population_system": "Ceasefire implementation and proposed international stabilization force; Liberian defense ministry spokesperson Oscar Flomo Mulbah said on December 15 that a delegation visited Israel on December 11 to assess possible participation and discuss humanitarian assistance coordination. Liberia is considering participation, not committed; no actual deployment or ceasefire terms change established.",
+      "supporting_passage": "the delegation discussed possible contributions to the force, as well as how to coordinate humanitarian assistance in Gaza.",
+      "source_type": "Established wire reporting, direct interview with named government spokesperson",
+      "classification": "new",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "query": "Gaza December 16 2026 after:2026-12-15 Gaza latest news hospital ceasefire Palestinian (within targeted search batch; exact result-to-query attribution unavailable)",
+        "retrieval": "Full AP article retrieved after search; publication date from current dated index; official interview on Tuesday December 15 reported in article.",
+        "novelty": "No Liberia participation finding among 34 standard hourly heartbeats from December 15–16 screened in this run. Newly recovered concrete diplomatic development; not an in-window event or deployment.",
+        "limitations": "No independent Liberian government release or firm troop pledge retrieved. Exact publication time unavailable."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first via domain search and direct updates index. Latest listed December 13; December 10 situation report published December 11. No in-window update found."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first via domain search; general emergency page indexed, no new dated Gaza-specific update returned."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "hospital fuel, shutdown, ambulance, evacuation, dialysis",
+      "civilian casualties, displacement, strikes",
+      "aid, food, water, crossings",
+      "ceasefire, negotiations, detention, hostages",
+      "health ministry, PRCS",
+      "infrastructure, sewage, flood shelter",
+      "Arabic news across humanitarian topics",
+      "WAFA",
+      "Anadolu",
+      "UN",
+      "Al-Quds",
+      "date-filtered Gaza news and ceasefire"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 10,
+      "previous_day_heartbeats_screened": 24,
+      "production_ledger_rescanned": false,
+      "method": "Fetched and parsed all standard hourly paths for Dec 15 and earlier Dec 16; batch call ceiling interrupted one read batch, remaining four successfully fetched separately. Nonstandard prior-day files not screened."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.reutersconnect.com/item/gaza-hospitals-struggle-to-maintain-lifesaving-care-as-fuel-runs-low/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIxNjQzMzc3MjMx",
+        "reason": "Direct text now accessible but already preserved as corroboration in 09:44 heartbeat. Anadolu script describes outpatient/elective surgery cessation already in effect and ICU/emergency surgery/dialysis still operating; earlier dated hospital notice says effective Dec 17. Timing conflict unresolved; not counted as new shutdown. Reuters Connect is distributor, not independent verification."
+      },
+      {
+        "reason": "WAFA twin deaths, Nuseirat strike, northern injuries, MoH casualty aggregate, earlier remains recovery, fuel and dialysis shortages already recorded. Dashboard indexed Dec 16 snippets conflict with opened Dec 11 page; excluded. Egyptian workers claim not independently substantiated in retrieved sources."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; full HeRAMS and production records not rescanned.",
+      "Several broad searches returned stale material; no new independently verified hospital shutdown, fuel delivery, medical evacuation or change to ceasefire terms. Exact event and publication times within interval not established.",
+      "One nonstandard previous-day heartbeat may remain outside bounded deduplication."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

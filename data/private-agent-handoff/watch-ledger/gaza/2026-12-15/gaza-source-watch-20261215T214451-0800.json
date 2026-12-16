@@ -1,0 +1,81 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261215T214451-0800",
+  "scheduled_for": "2026-12-15T21:44:51-08:00",
+  "started_at": "2026-12-15T21:48:31-08:00",
+  "completed_at": "2026-12-15T21:49:34-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-15",
+    "start": "2026-12-15T20:41:59-08:00",
+    "end": "2026-12-15T21:49:34-08:00",
+    "prior_heartbeat_path": "data/private-agent-handoff/watch-ledger/gaza/2026-12-15/gaza-source-watch-20261215T204451-0800.json",
+    "basis": "Previous heartbeat recorded cutoff through current precommit observation cutoff; earlier reporting screened for distinct substantive developments."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "primary_checks_first": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; latest listed news December 13; situation report published December 11."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "result": "Accessible; December 14 publication based on data through November 30, previously identified; full 50-page assessment not retested."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct retrieval failed; continuing known limitation."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_limit": 12,
+    "search_groups": [
+      "Gaza civilian casualties, displacement, flood and civil defense",
+      "Hospital generator, ambulance, fuel and medical evacuation",
+      "Aid, crossings, food, water, sanitation and UN agencies",
+      "Ceasefire, negotiations, hostages and detainees",
+      "WAFA and Arabic latest incident reporting",
+      "Arabic hospital, fuel and crossing reporting",
+      "Humanitarian UN, ICRC, MSF and UNRWA",
+      "Safa and Quds civil defense and displacement",
+      "ReliefWeb, MSF and PRCS medical access",
+      "Anadolu, Al Jazeera and Times of Israel crossings, detainees and negotiations",
+      "Arabic December 16 crossing, aid and displacement"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 22,
+      "current_day_heartbeats_listed": 22,
+      "method": "Read every existing same-day heartbeat and screened finding titles and canonical URLs; compared candidate reporting semantically to prior findings.",
+      "prior_days_and_production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground",
+        "reason": "Weekly recap of earlier incidents and fuel warnings; no distinct newly verified operational change."
+      },
+      {
+        "url": "https://www.nationofchange.org/2026/12/15/report-from-gaza-as-winter-storms-bring-death-displacement-israel-continues-to-block-crucial-aid/",
+        "reason": "Republished Democracy Now interview, retrospective weather and casualty material; no newly verified discrete event."
+      },
+      {
+        "url": "https://www.alkhaleej.ae/2026-12-16/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/%D8%BA%D8%B2%D8%A9-%D8%AA%D8%B3%D8%AC%D9%84-33-%D9%82%D8%AA%D9%8A%D9%84%D8%A7-%D9%88100-%D9%85%D8%B5%D8%A7%D8%A8-%D8%A8%D8%A3%D9%88%D9%84-100-%D8%B3%D8%A7%D8%B9%D8%A9-%D9%84%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
+        "reason": "Casualty aggregate already recorded at 01:44 run; secondary reports of policing arrangements not independently verified as an implemented ceasefire or humanitarian access change."
+      }
+    ],
+    "limitations": [
+      "Existing WHO EMRO access failure persists; other WHO and OCHA coverage available.",
+      "Sparse fresh reporting; no inference that absence of discovered events means absence of events.",
+      "Full HeRAMS assessment not retested; prior-day and production ledgers not rescanned."
+    ],
+    "material_new_degradation": false,
+    "publication_or_approval_attempted": false
+  }
+}

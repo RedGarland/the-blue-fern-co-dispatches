@@ -1,0 +1,95 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T144451-0800",
+  "scheduled_for": "2026-12-16T14:44:51-08:00",
+  "started_at": "2026-12-16T14:40:01-08:00",
+  "completed_at": "2026-12-16T14:41:09.513-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T13:44:33-08:00",
+    "end": "2026-12-16T14:41:09.513-08:00",
+    "method": "Previous verified heartbeat completion through current research completion; bounded recall of newly discovered dated reporting, not an exhaustive event census."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first via domain search; indexed updates list latest December 13 statement and December 10 situation report published December 11; no new dated update surfaced."
+      },
+      {
+        "source": "WHO",
+        "url": "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza",
+        "result": "Checked first via WHO domain search; December 3 Health Cluster fuel warning indexed; no newer Gaza-specific operational release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; continuing known limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel, Al-Aqsa, ambulance and evacuation",
+      "Civilian casualties and strikes",
+      "Aid trucks, Rafah crossing and medical evacuation",
+      "Water, sewage, food, cooking gas, displacement and flooding",
+      "Ceasefire, negotiations, hostages and detention",
+      "UN humanitarian aid, UNRWA, UNICEF and WFP",
+      "Arabic hospital, fuel, crossing and rescue",
+      "WAFA casualties and aid",
+      "Anadolu health and ceasefire",
+      "MSF, ICRC and PRCS",
+      "Arabic water, sanitation, aid, displacement and gas",
+      "Date-filtered detention, crossing and humanitarian developments"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 14,
+      "previous_day_heartbeats_screened": 0,
+      "production_ledger_rescanned": false,
+      "method": "Fetched and parsed all 14 existing standard December 16 files on ops/watch-ledger; previous runs document wider December 15 deduplication; no fresh prior-day rescan."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.trtworld.com/article/cc131f85d2c0",
+        "reason": "Additional reporting of conjoined twin deaths already recorded at 04:44; not a new incident."
+      },
+      {
+        "url": "https://m.aa.com.tr/en/middle-east/israeli-strikes-gunfire-kill-1-palestinian-injure-2-others-in-gaza/4161289",
+        "reason": "Previously logged Nuseirat fatality and northern gunfire injuries; no distinct new incident."
+      },
+      {
+        "url": "https://petra.gov.jo/en/news/israeli-drone-strike-strike-kills-palestinian-injures-others-in-central-gaza",
+        "reason": "Repeats WAFA Nuseirat strike previously logged at 03:44."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261216-gaza-health-ministry-warns-nearly-700-patients-at-risk-as-dialysis-supplies-run-low/",
+        "reason": "Previously logged dialysis warning; no independently established service suspension."
+      },
+      {
+        "url": "https://dailybeirut.com/en/world/in-call-with-herzog-pope-expresses-concern-over-settler-violence/",
+        "reason": "Reported diplomatic expression of concern; no concrete ceasefire, negotiation or humanitarian operational change established."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-15-december-2026/",
+        "reason": "Previously screened compilation; not new original reporting."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; historical production records and full HeRAMS assessment not rescanned.",
+      "Several targeted searches returned stale or unrelated material; no new qualifying in-window development verified. Bounded coverage is not proof of absence.",
+      "Previously recorded hospital service implementation timing and dialysis patient counts remain unresolved."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

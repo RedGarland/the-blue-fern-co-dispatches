@@ -1,0 +1,108 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T064451-0800",
+  "scheduled_for": "2026-12-16T06:44:51-08:00",
+  "started_at": "2026-12-16T06:43:37-08:00",
+  "completed_at": "2026-12-16T14:44:59.080Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T05:46:12.072-08:00",
+    "end": "2026-12-16T14:44:59.080Z",
+    "basis": "Prior verified heartbeat completion through current bounded search; newly recovered reporting may concern earlier developments."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261216-cogat-866-flood-sites-clearance",
+      "canonical_source_url": "https://www.jns.org/news/israel-news/cogat-more-than-87-of-the-flood-sites-in-gaza-have-been-cleared",
+      "title": "COGAT: More than 87% of the flood sites in Gaza have been cleared",
+      "publisher": "Jewish News Syndicate (JNS)",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-16",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Flood-affected sites, displaced households and drainage infrastructure. COGAT reportedly said more than 87% of 866 flood-affected locations had been cleared of floodwater and approximately 1,300 response operations took place over the preceding two weeks. These are attributed cumulative operational claims, not independent confirmation that sites are safe, habitable or permanently cleared.",
+      "supporting_passage": "More than 87% of the 866 locations in Gaza affected by flooding have been cleared of floodwater",
+      "source_type": "News report attributing operational statistics to Israeli Defense Ministry COGAT; linked dated official account statement not directly accessible",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 16 2026 COGAT aid crossings fuel hospital (within 12-query batch; individual result attribution unavailable)",
+        "retrieval": "Full dated JNS article retrieved, with official COGAT post dated December 15 embedded; direct post retrieval failed.",
+        "primary_source_url": "https://x.com/cogatonline/status/2132883399119655265",
+        "novelty": "Distinct quantitative clearance report absent from 30 reread hourly heartbeats on December 15–16. Prior December 15 13:44 heartbeat already recorded 11 sewage pumps and Sheikh Radwan repair equipment; those are excluded as duplicates. Exact timing within window unknown.",
+        "limitations": "No independent UN corroboration or site-level verification; denominator is not necessarily comparable with OCHA displacement-site counts. No inference of permanent recovery or health service improvement."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest listed update December 13, situation report published December 11."
+      },
+      {
+        "source": "WHO",
+        "url": "https://healthcluster.who.int/publications/m/item/fuel-a-funding-crisis-threatening-lifesaving-care-in-gaza",
+        "result": "WHO domain search first; December 3 Health Cluster fuel alert surfaced, no fresh Gaza-specific report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct access failed; persistent known limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel, dialysis, ambulance, evacuation",
+      "Civilian casualties and displacement",
+      "Aid, food, water, shelter, flooding",
+      "Rafah medical evacuation and returnees",
+      "Ceasefire, negotiations, hostages and detainees",
+      "MSF, ICRC, PRCS and MAP",
+      "Arabic hospital fuel, ambulance and shutdown",
+      "Arabic casualties, strikes and displacement",
+      "Arabic Rafah, medical evacuation and aid",
+      "UN, WFP and UNICEF aid",
+      "COGAT crossings and fuel",
+      "Arabic civil defence and wastewater response"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 6,
+      "previous_day_heartbeats_screened": 24,
+      "method": "Fetched six prior December 16 hourly JSON files and 24 December 15 hourly JSON files; compared finding IDs, claims and prior exclusions. Extra nonstandard prior-day heartbeat and historical production records not rescanned.",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "reason": "Older situation report already known; not newly issued."
+      },
+      {
+        "url": "https://www.jns.org/news/israel-news/cogat-more-than-87-of-the-flood-sites-in-gaza-have-been-cleared",
+        "reason": "Excluded previously logged 11 sewage pumps, cumulative tent/truck totals, nonspecific medical facility counts and fuel coordination claims that do not demonstrate actual change in health service capacity."
+      },
+      {
+        "url": "https://www.youm7.com/story/2026/12/15/%D9%84%D9%85-%D8%AA%D8%B9%D8%AF-%D8%AE%D9%8A%D8%A7%D9%85%D9%87%D9%85-%D8%AA%D9%82%D9%88%D9%89-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B7%D8%B1-%D8%BA%D8%B2%D8%A9-%D8%AA%D8%BA%D8%B1%D9%82-%D8%A8%D8%A7%D9%84%D9%85%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%A1/7655438",
+        "reason": "Repeats winter emergency committee demand for 80 pumps; no new operational change or demonstrable novelty."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO access still unavailable; full HeRAMS assessment not retested.",
+      "Official COGAT social post could not be retrieved directly; dated news report remains available. No independent confirmation of claimed clearance results.",
+      "Sparse fresh search results; no distinct new hospital shutdown, delivery of hospital fuel, medical evacuation or ceasefire change verified.",
+      "Historical production records and extra nonstandard heartbeat not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T134451-0800",
+  "scheduled_for": "2026-12-16T13:44:51-08:00",
+  "started_at": "2026-12-16T13:43:44-08:00",
+  "completed_at": "2026-12-16T13:44:33-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T12:42:49-08:00",
+    "end": "2026-12-16T13:44:33-08:00",
+    "method": "Previous verified heartbeat completion through current research completion. Newly recovered dated evidence distinguished from events actually occurring within window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261216-petroleum-authority-three-cooking-gas-trucks",
+      "canonical_source_url": "https://shehabnews.net/en/post?id=173310&slug=three-gas-trucks-enter-gaza-distributed-to-6387-beneficiaries",
+      "title": "Three Gas Trucks Enter Gaza, Distributed to 6,387 Beneficiaries",
+      "publisher": "Shehab News Agency",
+      "source_date": "2026-12-16",
+      "publication_date": "2026-12-16",
+      "publication_timestamp": "2026-12-16T20:02:00+02:00",
+      "event_date": "2026-12-16",
+      "location": "Gaza Strip, all governorates; crossing unspecified",
+      "affected_population_system": "Gaza General Petroleum Authority reportedly announced entry of three cooking gas trucks and planned distribution to about 6,387 listed beneficiaries in the 8 kg refill category. Relevant to household cooking and food access. Actual distribution is not established; this is not diesel for hospitals.",
+      "supporting_passage": "The General Petroleum Authority in the Gaza Strip announced on Wednesday that a shipment of three cooking gas trucks had entered the enclave.",
+      "source_type": "Local news reporting attributed official authority statement; original statement not retrieved",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 16 2026 civil defence rescue sewage water displacement shelter; related news link from Shehab shelter report",
+        "retrieval": "Full dated article retrieved by following related current-news link; article body distinguishes planned distribution from headline wording.",
+        "novelty": "Not present in 13 prior December 16 heartbeats screened. Published 20:02 Jerusalem time (10:02 PST), before observation window; newly recovered, not a verified in-window event.",
+        "limitations": "Single attributed source, no independent confirmation of arrival or completed distribution; exact entry time and crossing unknown. Date label 11/12 for eligibility list left uninterpreted."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Searched first, then direct updates page confirmed latest December 13 relief chief statement and December 10 report published December 11; no newer release surfaced."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first, global emergency page retrieved; no new dated Gaza operational update surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed, as did regional Palestine news page; continuing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel, Al-Aqsa, ambulance, evacuation",
+      "WAFA casualties, displacement, crossings, detention",
+      "UN aid, food, water, shelter, UNICEF, WFP, UNRWA",
+      "Reuters/AP ceasefire, negotiations, hostages, stabilization force",
+      "MSF/ICRC medical supplies and hospitals",
+      "COGAT aid crossings, floods, fuel",
+      "Arabic hospital fuel ambulance casualties crossings",
+      "WAFA domain dated casualties and aid",
+      "Anadolu domain dated health aid ceasefire",
+      "Al Jazeera/Middle East Eye humanitarian developments",
+      "Civil defence, rescue, sewage, water, shelter",
+      "Detention, hostages, negotiations, crossings"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 13,
+      "previous_day_heartbeats_screened": 0,
+      "production_ledger_rescanned": false,
+      "method": "Fetched and parsed 00:44 through 12:44 standard December 16 files. Prior notes document wider historical dedupe; no fresh prior-day reread."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.arabnews.com/middle-east/gaza-baby-rescued-from-dead-mothers-womb-taken-off-ventilator-as-hospital-faces-fuel-crisis-3016615",
+        "reason": "Clinical follow-up already recorded at 00:44."
+      },
+      {
+        "url": "https://shehabnews.net/en/post?id=173257&slug=gaza-centre-ban-on-caravans-and-rescue-equipment-deepens-displaced-families-suffering",
+        "reason": "New advocacy statement describes ongoing restrictions without distinct new operational change or new quantified evidence."
+      },
+      {
+        "url": "https://shehabnews.net/en/post?id=169725&slug=gaza-health-ministry-five-killed-and-eight-injured-in-past-24-hours",
+        "reason": "Actual article date November 19; stale despite current sidebar."
+      },
+      {
+        "url": "https://shehabnews.net/en/post?id=170045&slug=gaza-records-highest-monthly-birth-toll-since-start-of-2026",
+        "reason": "November 22 report; stale."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177904",
+        "reason": "General self-determination resolution, no specific Gaza ceasefire or humanitarian operational change established."
+      },
+      {
+        "reason": "Earlier dialysis warning, conjoined twins, northern gunfire injuries, Nuseirat strike, Al-Aqsa service suspension announcement and conflicting implementation date, Liberia stabilization force consideration, weekly crossings bulletin and neonatal clinical update all previously recorded."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; full HeRAMS and historical production records not rescanned.",
+      "Search result dates and current sidebar links can mislead; dated article text used to screen historical material.",
+      "No new verified hospital shutdown, hospital diesel delivery or medical evacuation. Existing Al-Aqsa implementation and dialysis count discrepancies remain unresolved.",
+      "New gas finding is single-source attributed reporting and predates observation window; exact entry timing and actual distribution unverified."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

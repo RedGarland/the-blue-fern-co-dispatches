@@ -1,0 +1,142 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T034451-0800",
+  "scheduled_for": "2026-12-16T03:44:51-08:00",
+  "started_at": "2026-12-16T03:42:31-08:00",
+  "completed_at": "2026-12-16T11:43:42.615Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T10:44:34.067Z",
+    "end": "2026-12-16T11:43:42.615Z",
+    "basis": "Previous verified heartbeat completion through current bounded search completion; includes newly recovered reporting, not necessarily newly occurring events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261216-moh-dialysis-citric-acid-683-patients",
+      "canonical_source_url": "https://www.aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%B5%D8%AD%D8%A9-%D8%BA%D8%B2%D8%A9-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AE%D8%B7%D8%B1-%D8%AA%D9%88%D9%82%D9%81-%D8%BA%D8%B3%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D9%84%D9%89-%D9%84%D9%80683-%D9%85%D8%B1%D9%8A%D8%B6%D8%A7-/4160979",
+      "title": "صحة غزة تحذر من خطر توقف غسيل الكلى لـ683 مريضا",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-16",
+      "publication_date": "2026-12-16",
+      "publication_timestamp": null,
+      "event_date": "2026-12-16",
+      "location": "Gaza Strip",
+      "affected_population_system": "683 patients with kidney failure; Gaza Health Ministry says central warehouses have exhausted citric acid solution used in dialysis equipment operation and disinfection, with remaining hospital stocks sufficient for only 14 days. Risk of disruption, not confirmed cessation.",
+      "supporting_passage": "مخزون محلول \"Citric Acid\" المستخدم في غسيل الكلى لا يكفي سوى 14 يوماً، وفق الوزارة",
+      "source_type": "Established news agency reporting dated official health ministry statement; corroborated by ministry channel and other reporting",
+      "classification": "new",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "query": "غزة 16 ديسمبر 2026 683 مرضى غسيل الكلى وزارة الصحة الوقود",
+        "retrieval": "Arabic indexed source text and dated official statement on ministry's public channel; corroborating reports from Al-Shorouk and Al-Quds.",
+        "corroborating_urls": [
+          "https://t.me/s/mohmediagaza",
+          "https://www.shorouknews.com/mobile/news/view.aspx?cdate=16122026&id=019327ec-5900-4d05-af3c-011245dc2137",
+          "https://alquds.com/ar/posts/528194-gaza-health-ministry-warns-kidney-dialysis-shortage"
+        ],
+        "novelty": "Specific consumable depletion warning is distinct from earlier fuel risks and November dialysis activity. Newly recovered; exact warning/publication time not verified within window.",
+        "limitations": "High confidence in issuance of warning, not independent stock audit or confirmation of service suspension. Official channel URL is a feed, not a stable individual post link."
+      }
+    },
+    {
+      "finding_id": "gaza-20261216-wafa-nuseirat-residential-strike",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177893",
+      "title": "Palestinian killed, several others injured in Israeli strike on apartment in central Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-16",
+      "publication_date": "2026-12-16",
+      "publication_timestamp": null,
+      "event_date": "2026-12-16",
+      "location": "Nuseirat refugee camp, central Gaza Strip",
+      "affected_population_system": "Residential apartment struck; one person reported killed and several injured, including one critically injured. Civilian/combatant status and exact number of injured not established.",
+      "supporting_passage": "Local sources reported that the strike killed one Palestinian and wounded several others, including one who sustained critical injuries.",
+      "source_type": "Official Palestinian news agency citing local sources; corroborating local news reports",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "غزة 16 ديسمبر 2026 النصيرات شقة سكنية النادي الأهلي شهيد إصابة وفا",
+        "retrieval": "Indexed dated WAFA article, corroborating An-Najah and Sawa reports.",
+        "corroborating_urls": [
+          "https://nn.najah.edu/news/Palestine/2026/12/16/577824/",
+          "https://palsawa.com/local/2026/12/16/%D8%B4%D9%87%D9%8A%D8%AF-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A8%D8%B1%D8%B5%D8%A7%D8%B5-%D9%88%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A"
+        ],
+        "novelty": "Distinct residential strike absent from four reread recent heartbeats. WAFA displayed 12:52 PM on Dec 16, likely within observation window if Gaza local time; timezone not explicit. Earlier local report may predate window by minutes.",
+        "limitations": "Reports may share local sources; civilian status not verified, no independent confirmation of casualty figures. Do not infer civilian status from residential location."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first; latest listed update Dec 13, situation report published Dec 11; no newer relevant update surfaced."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Checked first via WHO-domain targeted search; no fresh Gaza-specific primary report surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/pse/palestine-news/index.html",
+        "result": "Direct access failed; continuing known limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel, ambulances and medical evacuation",
+      "Civilian casualties and displacement",
+      "Aid crossings, food, water and flooding",
+      "Ceasefire, negotiations, detainees and hostages",
+      "Arabic hospital fuel and casualties",
+      "Humanitarian health agencies",
+      "English exact-date hospital and casualty search",
+      "English exact-date evacuation and crossings search",
+      "Arabic exact-date hospital and casualties",
+      "Arabic Nuseirat strike corroboration",
+      "Arabic dialysis shortage corroboration",
+      "English Nuseirat and dialysis corroboration"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 3,
+      "previous_day_heartbeats_screened": 1,
+      "method": "Read prior 02:44, 01:44, 00:44 and prior-day 23:44 heartbeats; compare findings and exclusions against candidates and earlier run summaries.",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "reason": "Older reporting, no new revision."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+        "reason": "Older reporting."
+      },
+      {
+        "url": "https://alray.ps/ar/post/287279/",
+        "reason": "December 14 casualty aggregate outside recall window."
+      },
+      {
+        "url": "https://www.fatehgaza.com/ar/post/78307/100-%D8%B3%D8%A7%D8%B9%D8%A9-%D9%85%D9%86-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%AF%D8%A7%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D9%85%D9%86-%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA",
+        "reason": "Dec 15 aggregate, no verified distinct new incident; potential overlap with prior casualty reports."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; full HeRAMS assessment not retested.",
+      "First six additional searches returned sparse relevant results; slow follow-up searches recovered two qualifying developments.",
+      "Full historical and production ledgers not rescanned; novelty established only against bounded recent ledger and summaries.",
+      "No new confirmed hospital shutdown, fuel delivery, medical evacuation or ceasefire implementation change."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

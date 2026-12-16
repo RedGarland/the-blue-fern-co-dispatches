@@ -1,0 +1,95 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T124451-0800",
+  "scheduled_for": "2026-12-16T12:44:51-08:00",
+  "started_at": "2026-12-16T12:42:11-08:00",
+  "completed_at": "2026-12-16T12:42:49-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T11:47:10-08:00",
+    "end": "2026-12-16T12:42:49-08:00",
+    "method": "Prior verified heartbeat completion through current research completion; scheduled timestamp identifies nominal hourly slot, actual execution started early. Screen newly recovered dated evidence without assuming in-window event time."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first by domain search; direct updates page confirms latest December 13 relief chief update and December 10 situation report published December 11. No newer release surfaced."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first by targeted search; direct global emergency page accessible; no new Gaza-specific dated operational update surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; continuing access limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel, evacuation, ambulance and Al-Aqsa",
+      "WAFA casualties, crossings and detention",
+      "UN aid, water, food, displacement, UNICEF, WFP and UNRWA",
+      "Reuters/AP ceasefire, negotiations and hostages",
+      "MSF/ICRC health and medical supplies",
+      "COGAT crossing, fuel and floods",
+      "Arabic hospital, fuel, casualties and Rafah",
+      "WAFA casualties domain",
+      "Anadolu health and aid domain",
+      "Al Jazeera/Middle East Eye humanitarian developments",
+      "Civil defense rescue vehicles, sewage and shelter",
+      "Detention, ceasefire talks and crossings"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 10,
+      "previous_day_heartbeats_screened": 0,
+      "production_ledger_rescanned": false,
+      "method": "Directly fetched and parsed ten standard 02:44–11:44 heartbeat files from ops/watch-ledger; prior run records wider December 15–16 dedupe. No candidate requiring further historical retrieval surfaced."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177893",
+        "reason": "Residential strike already recorded at 03:44."
+      },
+      {
+        "url": "https://aa.com.tr/en/middle-east/conjoined-palestinian-twins-die-in-gaza-after-israeli-restrictions-prevent-medical-evacuation/4161084",
+        "reason": "Deaths already recorded at 04:44; additional reporting does not establish distinct event."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261216-gaza-health-ministry-warns-nearly-700-patients-at-risk-as-dialysis-supplies-run-low/",
+        "reason": "Dialysis warning previously recorded at 03:44."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-15-december-2026/",
+        "reason": "December 4–10 crossing bulletin already logged December 15 per verified prior heartbeat."
+      },
+      {
+        "url": "https://newscord.org/article/fuel-shortages-threaten-al-shifa-generators-as-four-gaza-hospitals-face-shutdown--Story_20261216_AlShifaMedicalCompleceaac166",
+        "reason": "Secondary comparison repeats existing hospital fuel warnings, not proof of newly implemented service cessation."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "reason": "Older report previously screened; no revision established."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; historical production, December 15 and earliest December 16 heartbeat files and full HeRAMS assessment not rescanned.",
+      "Search returns sparse and duplicative; no distinct new in-window event or verified publication timing established. Absence of new results is not evidence of absence.",
+      "Prior discrepancies over dialysis patient count and implementation date of Al-Aqsa service suspension not resolved."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

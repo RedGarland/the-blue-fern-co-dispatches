@@ -1,0 +1,157 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T084451-0800",
+  "scheduled_for": "2026-12-16T08:44:51-08:00",
+  "started_at": "2026-12-16T08:43:40-08:00",
+  "completed_at": "2026-12-16T16:45:21.505Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T07:45:11.925-08:00",
+    "end": "2026-12-16T16:45:21.505Z",
+    "method": "Prior heartbeat completion to current research completion; one-to-two-day indexed recall; findings are newly recovered, not necessarily newly occurring within the hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261216-alquds-hijazi-clinic-reopened",
+      "canonical_source_url": "https://alquds.com/en/posts/528354-hijazi-medical-clinic-returns-to-operation-from-the-rubble-of-war-in-northern",
+      "title": "Hijazi Medical Clinic returns to operation from the rubble of war in northern Gaza",
+      "publisher": "Al-Quds",
+      "source_date": "2026-12-16",
+      "publication_date": "2026-12-16",
+      "publication_timestamp": "2026-12-16T16:57:00+02:00",
+      "event_date": null,
+      "location": "Northern Gaza, serving communities near Beit Lahia and Beit Hanoun",
+      "affected_population_system": "Displaced people and residents lacking local primary care. Reconstructed clinic reportedly resumes service with about ten rooms including laboratory, vaccination, pharmacy, pediatrics and chronic disease care. Exact reopening date and patient throughput unknown.",
+      "supporting_passage": "the Hijazi Medical Clinic has returned to providing its services in the northern regions of the Gaza Strip.",
+      "source_type": "Local established reporting; article describes media team's observation of reconstruction and names funder and ministry supervision",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 16 hospital fuel and functioning capacity; targeted Hijazi clinic follow-up",
+        "retrieval": "Full Al-Quds article retrieved via related article link; Pmedia indexed text corroborates but may derive from same reporting; direct Pmedia open failed.",
+        "novelty": "Not present in findings of 33 prior heartbeats reviewed; reported 06:57 PST before window and newly recovered now.",
+        "corroborating_urls": [
+          "https://pmedia.ps/2026/12/16/hijazi-medical-clinic-resumes-services-from-war-ruins-in-northern-gaza/?lang=en"
+        ],
+        "limitations": "No independent ministry confirmation, opening date, staffing or service throughput verified."
+      }
+    },
+    {
+      "finding_id": "gaza-20261216-alquds-al-shifa-neonatal-capacity-40-beds",
+      "canonical_source_url": "https://alquds.com/en/posts/528357-al-shifa-hospital-director-warns-of-critical-department-shutdowns-due-to-fuel",
+      "title": "Al-Shifa Hospital Director warns of critical department shutdowns due to fuel and supply shortages",
+      "publisher": "Al-Quds",
+      "source_date": "2026-12-16",
+      "publication_date": "2026-12-16",
+      "publication_timestamp": "2026-12-16T14:56:00+02:00",
+      "event_date": null,
+      "location": "Northern Gaza Strip; Al-Shifa Medical Complex director reporting regional capacity",
+      "affected_population_system": "Director Mohammed Abu Selmiya reports northern Gaza neonatal incubator beds have declined from 110 to 40 and occupancy exceeds 150% in some areas. Staff sometimes share incubators among premature infants; ICU, incubator and blood bank services at risk from fuel and supply depletion, not confirmed closed. New capacity figures rather than repeat fuel/dialysis warning or conjoined twins deaths.",
+      "supporting_passage": "the number of beds has decreased from one hundred and ten to only forty beds.",
+      "source_type": "Established local news report attributing clinical capacity figures to named hospital director",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 16 2026 today hospital fuel dialysis strike Rafah latest Palestine news",
+        "retrieval": "Full dated article retrieved; director's original statement not directly accessed.",
+        "novelty": "Distinct neonatal capacity and occupancy detail absent from 33 prior heartbeat findings; report published 04:56 PST, newly recovered this hour.",
+        "limitations": "Baseline date, facility breakdown, current staffed beds and independent verification unavailable; do not infer new shutdown."
+      }
+    },
+    {
+      "finding_id": "gaza-20261216-anadolu-jabalia-gaza-city-gunfire-injuries",
+      "canonical_source_url": "https://m.aa.com.tr/en/middle-east/israeli-strikes-gunfire-kill-1-palestinian-injure-2-others-in-gaza/4161289",
+      "title": "Israeli strikes, gunfire kill 1 Palestinian, injure 2 others in Gaza",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-16",
+      "publication_date": "2026-12-16",
+      "publication_timestamp": null,
+      "event_date": "2026-12-16",
+      "location": "Halawa displacement camp, Jabalia; eastern Gaza City",
+      "affected_population_system": "Medical source reports two gunfire injuries in northern Gaza, including a woman in Halawa displacement camp and a young man in eastern Gaza City. Civilian status not independently verified. Excludes the already logged Nuseirat death, and injuries may be included in ministry aggregate; not additive.",
+      "supporting_passage": "In northern Gaza, two Palestinians, including a woman, were wounded by Israeli army gunfire in Gaza City and Jabalia, a medical source said.",
+      "source_type": "Established wire reporting attributed to medical source; indexed article text only",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 16 2026 Palestinian news casualties crossing ceasefire detainees today",
+        "retrieval": "Indexed substantive article text available; direct article open failed.",
+        "novelty": "Specific northern Gaza injury incidents absent from 33 reviewed heartbeat findings; earlier Nuseirat fatality and ministry aggregate excluded from new counts.",
+        "limitations": "Exact timing, injury severity, identities and independent corroboration unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first; root direct access failed but updates list retrieved; latest December 13, situation report published December 11."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first; WHO global emergency page indexed; no new dated Gaza-specific report found."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access failed; existing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "hospital fuel and ambulance capacity",
+      "civilian casualties and strikes",
+      "UN aid food water access",
+      "Rafah crossing and evacuation",
+      "flood shelter infrastructure",
+      "ceasefire negotiations hostages detainees",
+      "healthcare and latest Gaza reporting",
+      "humanitarian relief and displacement",
+      "casualties crossings detainees",
+      "Hijazi clinic reopening",
+      "Al-Shifa fuel and capacity",
+      "Egyptian workers temporary housing approval"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 8,
+      "previous_day_heartbeats_screened": 25,
+      "production_ledger_rescanned": false,
+      "method": "Compared findings across all listed prior December 15–16 watch heartbeat files, including nonstandard December 15 file."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.middleeastmonitor.com/20261216-gaza-health-ministry-warns-nearly-700-patients-at-risk-as-dialysis-supplies-run-low/",
+        "reason": "Duplicate dialysis warning."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-15-december-2026/",
+        "reason": "Duplicate weekly crossing bulletin."
+      },
+      {
+        "url": "https://www.un.org/unispal/en/unicef-humanitarian-winter-situation-update-gaza-strip-and-west-bank-12-december-2026",
+        "reason": "December 14 publication of December 12 assessment; historical rather than new within this run; not a fresh update."
+      },
+      {
+        "url": "https://alquds.com/en/posts/528355-israeli-approval-for-egyptian-crews-to-enter-and-begin-construction-of-the",
+        "reason": "Reported approval attributed to unnamed informed sources; no official confirmation or verified entry/construction. Held out under strict source threshold."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO direct access failed; full HeRAMS assessment not rescanned.",
+      "Pmedia and Anadolu direct article retrieval failed; Pmedia clinic reporting corroborated by full Al-Quds article; Anadolu retained on substantive indexed text with caveat.",
+      "Historical production records not rescanned; dedupe limited to 33 hourly heartbeats. Search does not prove absence of other developments."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

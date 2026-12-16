@@ -1,0 +1,108 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T004451-0800",
+  "scheduled_for": "2026-12-16T00:44:51-08:00",
+  "started_at": "2026-12-16T00:42:31-08:00",
+  "completed_at": "2026-12-16T00:43:40.257-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-15T23:50:21-08:00",
+    "end": "2026-12-16T00:43:40.257-08:00",
+    "basis": "Previous verified heartbeat completion through current search completion; bounded newly recovered reporting including earlier events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261216-map-nasser-newborn-off-ventilator",
+      "canonical_source_url": "https://www.arabnews.com/middle-east/gaza-baby-rescued-from-dead-mothers-womb-taken-off-ventilator-as-hospital-faces-fuel-crisis-3016615",
+      "title": "Gaza baby rescued from dead mother’s womb taken off ventilator as hospital faces fuel crisis",
+      "publisher": "Arab News",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": null,
+      "event_date": "2026-12-15",
+      "location": "Nasser Hospital, Khan Younis, Gaza Strip",
+      "affected_population_system": "Newborn injured in earlier Israeli airstrike, now off ventilator but still seriously ill in neonatal intensive care. MAP clinician reports possible kidney involvement. Not evidence of a fuel-related withdrawal of ventilation or hospital shutdown.",
+      "supporting_passage": "Thankfully, he has been taken off the ventilator. However, he has injuries to his back, which are likely affecting his kidneys",
+      "source_type": "Established news reporting quoting Medical Aid for Palestinians clinician",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 15 2026 hospital ambulance fuel Gaza Palestinian health ministry latest (second targeted batch; exact query attribution not exposed)",
+        "retrieval": "Full article opened; Pakistan edition repeats same reporting, not independent corroboration.",
+        "novelty": "Distinct clinical follow-up absent from all 25 December 15 heartbeat findings; newly recovered rather than confirmed in-window event. Article reports clinician statement Tuesday December 15; displayed publication time zone unspecified.",
+        "limitations": "Original MAP statement not retrieved within search budget. Earlier injury and general fuel warning not counted as new incidents. No confirmed new shutdown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "result": "Checked first; latest surfaced report published December 11, covering December 1–7."
+      },
+      {
+        "source": "WHO",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "result": "Checked first; December 3 alert surfaced, no fresh Gaza-specific WHO report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct open inaccessible, known persistent limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital, fuel, ambulance, dialysis, evacuation",
+      "Civilian casualties and displacement",
+      "UN aid, food, water, shelter and flooding",
+      "Crossings and fuel trucks",
+      "Ceasefire, negotiations, hostages and detention",
+      "Arabic health and civilian casualties",
+      "Latest December 16 developments",
+      "December 15 hospital and fuel reports",
+      "Arabic December 16 operations and relief",
+      "UN humanitarian sources",
+      "WAFA, Anadolu, Al Jazeera",
+      "Water infrastructure, food and medical evacuation"
+    ],
+    "dedupe": {
+      "previous_day_heartbeats_screened": 25,
+      "previous_day_heartbeats_listed": 25,
+      "current_day_directory_check": "404; no existing directory found before first write",
+      "method": "Read all December 15 heartbeat findings and compared event semantics and URLs. Last heartbeat read twice; counted once.",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-15-december-2026/",
+        "reason": "Already logged crossing and patient movement figures."
+      },
+      {
+        "url": "https://refugeesps.net/post/38202/",
+        "reason": "Older casualty recap and military activity without distinct documented civilian impact; prior heartbeat excluded same report."
+      },
+      {
+        "url": "https://www.arabnews.pk/middle-east/gaza-baby-rescued-from-dead-mothers-womb-taken-off-ventilator-as-hospital-faces-fuel-crisis-3010102",
+        "reason": "Same article syndicated in Pakistan edition; not an independent finding."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO direct access remains unavailable; full HeRAMS assessment not retested.",
+      "Fresh results sparse; no exact in-window event time verified.",
+      "Original MAP statement not retrieved within 12-search cap; report is attributed secondary evidence.",
+      "Production ledger not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

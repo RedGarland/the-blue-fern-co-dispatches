@@ -1,0 +1,159 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T114451-0800",
+  "scheduled_for": "2026-12-17T11:44:51-08:00",
+  "started_at": "2026-12-17T11:40:51-08:00",
+  "completed_at": "2026-12-17T19:43:03.274Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T10:42:12-08:00",
+    "end": "2026-12-17T19:43:03.274Z",
+    "method": "Previous recorded completion to current research completion; bounded recall of previously missed dated reporting; publication and event periods separate."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261217-pwa-unicef-november-water-trucking-south-wadi",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/17/%D8%B3%D9%84%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D9%88%D8%A7%D9%84%D9%8A%D9%88%D9%86%D9%8A%D8%B3%D9%81-%D8%AA%D9%88%D9%81%D8%B1%D8%A7%D9%86-%D9%86%D8%AD%D9%88-51-%D8%A3%D9%84%D9%81-%D9%85%D8%AA%D8%B1",
+      "title": "سلطة المياه واليونيسف توفران نحو 51 ألف متر مكعب من المياه جنوب وادي غزة الشهر الماضي",
+      "publisher": "WAFA",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": "2026-12-17T16:36:00+02:00",
+      "event_date": null,
+      "event_period": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "location": "South of Wadi Gaza; Khan Younis, Deir al-Balah, Al-Zawaida, Nuseirat",
+      "affected_population_system": "Water access for residents and displaced people. WAFA reports Palestinian Water Authority and UNICEF supplied 51,931 cubic meters by tanker in November: Khan Younis 34,922; Deir al-Balah 10,842; Al-Zawaida 3,555; Nuseirat 2,612. No unique beneficiary count or current daily volume established.",
+      "supporting_passage": "وفرت سلطة المياه، بالشراكة مع منظمة الأمم المتحدة للطفولة (اليونيسف)، 51,931 مترا مكعبا من المياه بواسطة الصهاريج للمناطق الواقعة جنوب وادي غزة",
+      "source_type": "Official Palestinian news agency reporting named humanitarian and water authorities",
+      "classification": "new",
+      "confidence": "medium-high for attributed retrospective distribution; original authority/UNICEF release not independently retrieved",
+      "bounded_discovery_context": "Full Arabic WAFA article found through same-day homepage during bounded recall. Published 06:36 PST before observation window; new reporting of November aggregate, not a new delivery today. No matching figure in 21 directly screened Dec 16–17 heartbeats. Four stated allocations sum to the reported total."
+    },
+    {
+      "finding_id": "gaza-20261217-nasser-internal-medicine-corridor-flooding",
+      "canonical_source_url": "https://www.wafa.ps/video/2026/12/17/%D9%85%D9%8A%D8%A7%D9%87-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%AA%D8%BA%D9%85%D8%B1-%D8%A3%D8%B1%D8%B6%D9%8A%D8%A7%D8%AA-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D9%86%D8%A7%D8%B5%D8%B1-%D8%A8%D8%AE%D8%A7%D9%86-13221",
+      "title": "مياه الأمطار تغمر أرضيات مستشفى ناصر بخان يونس",
+      "publisher": "WAFA",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": "2026-12-17T12:45:00+02:00",
+      "event_date": null,
+      "location": "Nasser Medical Complex, Khan Younis, southern Gaza",
+      "affected_population_system": "Internal medicine department floors and corridors reportedly inundated by rainwater. Department-specific physical impact beyond earlier report of flooded tent-based facilities; service interruption, damage severity and patient consequences not established.",
+      "supporting_passage": "مياه الأمطار تغمر أرضيات وممرات قسم الباطني في مجمع ناصر الطبي بخان يونس جنوب قطاع غزة",
+      "source_type": "Official Palestinian news agency video report; textual caption retrieved, video not played",
+      "classification": "follow-up",
+      "confidence": "medium; caption explicit, underlying footage not inspected",
+      "bounded_discovery_context": "WAFA Arabic homepage linked dated video page with precise caption. Published 02:45 PST, before window; newly recovered specific department-level flooding, not another confirmed closure. Prior 09:44 heartbeat reported tent-based medical facilities unable to receive patients."
+    },
+    {
+      "finding_id": "gaza-20261217-al-mawasi-khan-younis-road-collapse-rain",
+      "canonical_source_url": "https://www.wafa.ps/video/2026/12/17/%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%AA%D8%AA%D8%B3%D8%A8%D8%A8-%D8%A8%D8%BA%D8%B1%D9%82-%D8%AE%D9%8A%D8%A7%D9%85-%D9%88%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%B7%D8%B1%D9%82-%D9%81%D9%8A-%D8%AE%D8%A7%D9%86-13222",
+      "title": "الأمطار تتسبب بغرق خيام وانهيار طرق في خان يونس",
+      "publisher": "WAFA",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": "2026-12-17T13:58:00+02:00",
+      "event_date": null,
+      "location": "Al-Mawasi, Khan Younis, southern Gaza",
+      "affected_population_system": "Road infrastructure and displaced communities. WAFA reports rain caused roads to collapse in Al-Mawasi alongside flooding of displacement tents. Number of roads, duration, repair status, actual ambulance or aid access disruption unknown. Tent flooding itself already recorded.",
+      "supporting_passage": "مياه الأمطار تتسبب بغرق خيام النازحين وانهيار طرق في مواصي خان يونس جنوب غزة",
+      "source_type": "Official Palestinian news agency video report; textual caption retrieved, video not played",
+      "classification": "follow-up",
+      "confidence": "medium; caption explicit, underlying footage not inspected",
+      "bounded_discovery_context": "WAFA Arabic homepage linked dated video report. Published 03:58 PST, prior to window; specific road collapse location not present in the 21 directly screened findings. No inference of a new evacuation blockage or count."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first, official homepage checked. Latest operational report surfaced published Dec 11; prior Dec 17 needs plan already logged."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Searched first; Dec 3 Health Cluster warning and indexed Dec 14 WHO multimedia evacuation caption surfaced; latter did not reproduce on direct retrieval."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible, existing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel, Rafah medical evacuation",
+      "Aid food water kitchens crossings WFP UNICEF UNRWA",
+      "Civilian casualties strikes ceasefire negotiations hostages detainees",
+      "MSF PRCS hospitals ambulances flooding",
+      "Displacement floods municipal infrastructure ICRC",
+      "Arabic Al-Aqsa fuel and Rafah medical evacuations",
+      "Date-specific Rafah aid trucks patient transfers",
+      "Date-specific WAFA civilian casualties",
+      "Arabic casualties food aid kitchens",
+      "UN relief health cluster logistics crossings",
+      "Qatar UNOPS fuel delivery and Al-Aqsa",
+      "Jordan WHO pediatric medical evacuation"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 21,
+      "method": "11 Dec 17 slots 00–10 and 10 Dec 16 slots 14–23; earlier broad dedupe notes incorporated; no production ledger rescan.",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://aa.com.tr/en/middle-east/gaza-s-flooded-displacement-sites-rise-to-206-officials-seek-100-000-mobile-homes/4162680",
+        "reason": "206 sites, emergency response and municipal capacity already logged; apparent alternate headline at same article ID."
+      },
+      {
+        "url": "https://www.icrcnewsroom.org/story/en/1262/gaza-displaced-families-face-flooding-and-risk-of-disease-in-fourth-winter-in-tents",
+        "reason": "Already logged."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies",
+        "reason": "Previously logged."
+      },
+      {
+        "url": "https://www.wafa.ps/news/2026/12/17/العدس-والأرز-بديلا-عن-الغاز-والحطب-ابتكار",
+        "reason": "Named household testimonies illustrate ongoing cooking fuel shortages; no sufficiently distinct timing/change established to count as new development."
+      }
+    ],
+    "unresolved_leads": [
+      {
+        "url": "https://palinfo.com/news/2026/12/17/1126599/",
+        "reason": "Reported female fatality in northern Gaza attributed to Al-Shifa; named Jabalia death may be same incident. Direct medical or established reporting not retrieved; no count added."
+      },
+      {
+        "url": "https://refugeesps.net/post/38216/",
+        "reason": "Reported Nuseirat residential strike and Jabalia child injury rely on unnamed local sources; possible overlap with previously recorded Dec 16 incident, no corroboration."
+      },
+      {
+        "url": "https://multimedia.who.int/asset-management?FR_=1&H=1215&W=2560&WS=AssetManagement",
+        "reason": "Indexed WHO captions describe Dec 14 pediatric evacuation to Jordan, but direct page returned empty gallery. No stable individual asset or exact patient count recovered."
+      },
+      "Actual Rafah transfers, Qatar fuel grant delivery, Al-Aqsa emergency surgery/critical admissions and public kitchen closures not newly verified."
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; closed Al Jazeera liveblog entries unavailable; WHO multimedia index caption not reproduced on direct retrieval.",
+      "Accepted WAFA reports predate hourly observation window and represent newly recovered evidence; water figures concern November.",
+      "Video captions read, underlying footage not inspected; PWA/UNICEF original release not retrieved.",
+      "Historical production and complete UNICEF, UNOSAT and HeRAMS assessments not rescanned.",
+      "Completed_at denotes research completion immediately before persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

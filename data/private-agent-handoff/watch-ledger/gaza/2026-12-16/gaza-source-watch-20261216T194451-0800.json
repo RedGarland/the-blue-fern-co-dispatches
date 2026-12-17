@@ -1,0 +1,110 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T194451-0800",
+  "scheduled_for": "2026-12-16T19:44:51-08:00",
+  "started_at": "2026-12-16T19:44:53-08:00",
+  "completed_at": "2026-12-16T19:46:04-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T18:43:35.214-08:00",
+    "end": "2026-12-16T19:46:04-08:00",
+    "method": "Previous heartbeat completion through research completion; bounded recall includes earlier events and source-local dates."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261216-who-musani-oxygen-capacity-halved",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/who-chief-warns-gaza-fuel-shortages-are-leaving-health-facilities-without-power/4162070",
+      "title": "WHO chief warns Gaza fuel shortages are leaving health facilities without power",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-16",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": null,
+      "event_date": "2026-12-16",
+      "location": "Gaza Strip (briefing in Geneva)",
+      "affected_population_system": "WHO humanitarian and disaster management director Altaf Musani reported 50% reduction in oxygen capability at an unspecified number of health facilities due to fuel shortages; scheduled operations and mass-casualty management also affected. WHO Director-General Tedros reported some facilities operating without lighting. Neither the number of affected facilities nor a Gaza-wide reduction is established; no patient death or complete hospital closure inferred.",
+      "supporting_passage": "Oxygen capability in a number of those facilities has been reduced by 50%",
+      "source_type": "Established news agency reporting named WHO officials at ACANU press briefing",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": {
+        "query": "Gaza after:2026-12-15 site:aa.com.tr Gaza December 16 2026 hospital aid ceasefire (part of final six targeted searches; exact query attribution not available from grouped results)",
+        "retrieval": "Full Anadolu article opened; named WHO officials and Wednesday briefing explicitly identified.",
+        "novelty": "Specific 50% oxygen capability reduction not found in 43 standard hourly heartbeat records from December 15–16; materially distinct from earlier fuel shortage warnings and Al-Aqsa service suspension notice.",
+        "limitations": "Original WHO briefing transcript not obtained. Source displays December 17 publication date; Wednesday briefing implies December 16. Publication timestamp and exact time of briefing unknown. Newly discovered report, not necessarily an in-window event. Confidence high in attributed statement, not independently measured capacity."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first by targeted domain search; updates index latest December 13, situation report dated December 10 published December 11."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first by WHO domain search; emergency page opened, December 3 health cluster fuel alert surfaced. New briefing recovered via Anadolu."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; known limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "hospital fuel dialysis ambulance evacuation",
+      "civilian strikes WAFA Reuters AP Al Jazeera",
+      "flood displacement UNOSAT Hilal hospital PRCS",
+      "aid crossing food water WFP UNICEF UNRWA",
+      "ceasefire negotiations hostages detention stabilization force",
+      "infrastructure electricity sewage water",
+      "Al-Aqsa hospital fuel evacuation after December 15",
+      "Arabic hospital fuel casualties displacement",
+      "WAFA casualties aid crossings",
+      "Anadolu hospital aid ceasefire",
+      "UNOSAT flooding after December 15",
+      "PRCS MSF ICRC ambulance evacuation"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 19,
+      "previous_day_heartbeats_screened": 24,
+      "production_ledger_rescanned": false,
+      "method": "Fetched standard hourly heartbeat files December 16 00–18 and December 15 00–23; compared underlying claims. Prior nonstandard file not rescanned."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://aa.com.tr/en/middle-east/israeli-strikes-gunfire-kill-1-palestinian-injure-2-others-in-gaza/4161289",
+        "reason": "Previously recorded December 16 Nuseirat and northern Gaza incidents."
+      },
+      {
+        "url": "https://www.reutersconnect.com/item/gaza-hospitals-struggle-to-maintain-lifesaving-care-as-fuel-runs-low/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIxNDMzNzcyMzE",
+        "reason": "Previously screened; conflicts with announced December 17 suspension effective date; no newly verified implementation timing."
+      },
+      {
+        "url": "https://reliefweb.int/map/occupied-palestinian-territory/preliminary-satellite-derived-flood-impact-assessment-gaza-strip-occupied-palestinian-territory-report-issued-15-dec-2026-based-data-11-dec-2026",
+        "reason": "Previously noted UNOSAT lead; linked PDF retrieval failed again; no substantive new figures verified."
+      },
+      {
+        "url": "https://t.me/s/MOHMediaGaza",
+        "reason": "December 16 casualty aggregate previously logged. Linked video not retrieved; no new facility-specific finding inferred."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO and UNOSAT PDF inaccessible; primary WHO briefing transcript not retrieved.",
+      "Search results include stale years despite recency/date filters; no other traceable new developments verified. Historical production records, nonstandard prior heartbeat, full HeRAMS and UNICEF assessments not rescanned.",
+      "Source date is local to publisher; exact publication time not verified."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

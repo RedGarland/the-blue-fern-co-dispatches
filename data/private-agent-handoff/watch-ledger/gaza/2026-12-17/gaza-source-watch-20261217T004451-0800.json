@@ -1,0 +1,119 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T004451-0800",
+  "scheduled_for": "2026-12-17T00:44:51-08:00",
+  "started_at": "2026-12-17T00:41:03-08:00",
+  "completed_at": "2026-12-17T08:42:45.022Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-16T23:49:15.493-08:00",
+    "end": "2026-12-17T08:42:45.022Z",
+    "method": "Prior verified completion to current research completion; bounded recent discovery, including previously unresolved high-value leads. Source-local dates distinguished from observation dates."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261216-safa-hilal-mercy-indonesia-flooding",
+      "canonical_source_url": "https://safa.ps/post/426793/",
+      "title": "أمطار غزيرة وسيول تغرق عشرات مخيمات النازحين ومستشفى ميدانيًا في قطاع غزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-16",
+      "publication_date": "2026-12-16",
+      "publication_timestamp": "2026-12-16T23:12:00+02:00",
+      "event_date": "2026-12-16",
+      "location": "Al-Mawasi, Khan Younis, southern Gaza Strip",
+      "affected_population_system": "Hilal Field Hospital, Mercy Indonesia Medical Center, patients and healthcare infrastructure",
+      "supporting_passage": "كما أفاد بغرق مستشفى الهلال الميداني ومخيمات للنازحين بالقرب منه، ومركز ميرسي إندونيسيا الطبي في مواصي خان يونس.",
+      "source_type": "Local news agency; attributed on-the-ground correspondent report",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": "Newly retrieved full dated Safa report explicitly attributes flooding at both named medical facilities to its own correspondent. Prior 23:44 heartbeat recorded general camp flooding and retained the named facilities as an unresolved lead based on Palestinian Information Center alone. The latter report has very similar wording and may be derivative; not treated as independent confirmation. This finding is limited to reported physical flooding, not a verified interruption, closure, damage severity or patient impact. Publication at 13:12 PST Dec 16 predates this observation window; newly recovered evidence rather than a newly occurring event.",
+      "related_source_urls": [
+        "https://palinfo.com/news/2026/12/17/1126554/"
+      ]
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Domain searched first and homepage opened; newest listed item dated Dec 13; latest situation report published Dec 11. No newer operational release verified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Domain searched first; WHO emergency overview and Dec 3 Health Cluster release returned; no new dated operational release verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; existing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital flooding and fuel",
+      "Civilian casualties WAFA Reuters AP",
+      "Aid crossings food water",
+      "Displacement and UNOSAT",
+      "Ceasefire negotiations hostages detainees",
+      "Medical evacuation ambulance PRCS",
+      "Date-filtered hospital flooding",
+      "Date-filtered casualties WAFA",
+      "Date-filtered humanitarian agencies aid and crossings",
+      "Arabic hospital flooding fuel casualties",
+      "Date-filtered ceasefire detention military civilian impact",
+      "UNOSAT Dec 15 assessment"
+    ],
+    "dedupe": {
+      "previous_day_heartbeats_screened": 24,
+      "current_day_heartbeats_screened": 0,
+      "production_ledger_rescanned": false,
+      "method": "Listed Dec 16 directory; retrieved all 24 standard heartbeat files, compared findings and prior unresolved lead. Older Dec 15 files not rescanned."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177893",
+        "reason": "Already recorded Nuseirat strike."
+      },
+      {
+        "url": "https://mobil.aa.com.tr/en/middle-east/israeli-strikes-gunfire-kill-1-palestinian-injure-2-others-in-gaza/4161289",
+        "reason": "Northern injury incidents and central strike already recorded."
+      },
+      {
+        "url": "https://www.reutersconnect.com/item/gaza-hospitals-struggle-to-maintain-lifesaving-care-as-fuel-runs-low/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIxNjQzMzc3MjMx",
+        "reason": "Previously retrieved Anadolu asset, not independently verified by Reuters; no new implementation timing."
+      },
+      {
+        "url": "https://www.un.org/unispal/en/unicef-humanitarian-winter-situation-update-gaza-strip-and-west-bank-12-december-2026",
+        "reason": "Dec 12 winter assessment, outside hourly window and earlier reporting context; not a fresh development. Historical dedupe not exhaustive."
+      }
+    ],
+    "unresolved_leads": [
+      {
+        "url": "https://unosat.org/products/4277",
+        "reason": "Secondary index repeats Dec 15 assessment metadata only; original quantitative findings not recovered."
+      },
+      {
+        "url": "https://safa.ps/post/426793/",
+        "reason": "Medical facility operator confirmation, flooding severity, patient impacts and changes in service capacity remain unknown."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; some searches surfaced off-date material.",
+      "Historical production records, Dec 15 heartbeats and full HeRAMS and UNOSAT assessments not rescanned.",
+      "Exact flooding onset and service impact not verified; Safa and Palestinian Information Center reports may share a source.",
+      "Run began before nominal scheduled slot, as indicated by supplied runtime timestamp; scheduled_for kept at nominal hourly slot. Completion timestamp recorded at research completion before commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T174451-0800",
+  "scheduled_for": "2026-12-16T17:44:51-08:00",
+  "started_at": "2026-12-16T17:48:04-08:00",
+  "completed_at": "2026-12-17T01:49:11.623Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T16:46:47-08:00",
+    "end": "2026-12-17T01:49:11.623Z",
+    "method": "Prior verified completion through current research completion; date-bounded 1–3 day search lookback, not exhaustive event census."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Searched first; latest indexed update December 13, situation report published December 11; no newer operational release found."
+      },
+      {
+        "source": "WHO",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "result": "Searched first; December 3 Health Cluster fuel appeal retrieved; no new dated operational release found."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; unchanged limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Casualties WAFA Anadolu Reuters",
+      "Hilal field hospital flood",
+      "Al-Aqsa hospital fuel suspension evacuation ambulance",
+      "Aid crossings food water UN WFP UNICEF",
+      "Ceasefire negotiations hostages detention",
+      "Displacement infrastructure shelter UNRWA",
+      "Arabic Hilal field hospital flood",
+      "Arabic casualties hospital fuel crossings",
+      "WAFA dated aid hospital",
+      "Anadolu dated aid hospital ceasefire",
+      "ReliefWeb UN ICRC MSF humanitarian",
+      "Arabic civil defence evacuation water aid crossings detainees"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 17,
+      "previous_day_heartbeats_screened": 0,
+      "production_ledger_rescanned": false,
+      "method": "Fetched and parsed 17 standard Dec 16 heartbeats, 00:44–16:44; compared findings and exclusions."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.reutersconnect.com/item/gaza-hospitals-struggle-to-maintain-lifesaving-care-as-fuel-runs-low/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIxNjQzMzc3MjMx",
+        "reason": "Previously recorded Anadolu reporting; conflicting Al-Aqsa actual suspension vs Dec 17 announced effective date remains unresolved; Reuters Connect not independent verification."
+      },
+      {
+        "url": "https://pmedia.ps/2026/12/16/gaza-health-ministry-warns-of-imminent-hospital-shutdowns-and-over-two-thousand-patient-deaths-due-to-blockade/?lang=en",
+        "reason": "Repeats evacuation backlog and fuel warnings recorded 09:44."
+      },
+      {
+        "url": "https://m.aa.com.tr/en/middle-east/israeli-strikes-gunfire-kill-1-palestinian-injure-2-others-in-gaza/4161289",
+        "reason": "Previously recorded Nuseirat fatality and northern injuries."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261216-gaza-health-ministry-warns-nearly-700-patients-at-risk-as-dialysis-supplies-run-low/",
+        "reason": "Previously recorded dialysis shortage."
+      },
+      {
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/first-death-newborn-infant-hypothermia-reported-nasser-hospital-gaza",
+        "reason": "Older dated report, no fresh update established."
+      },
+      {
+        "reason": "Prior Hilal field hospital and camp flooding leads specifically searched in Arabic and English; no traceable dated primary or established report confirming new impact surfaced."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible.",
+      "Several targeted searches returned stale or unrelated items; no qualifying new development established, not proof of absence.",
+      "Earlier December 15 heartbeat contents, production ledger and full HeRAMS and UNICEF assessments not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

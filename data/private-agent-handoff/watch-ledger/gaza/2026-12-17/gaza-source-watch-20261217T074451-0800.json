@@ -1,0 +1,134 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T074451-0800",
+  "scheduled_for": "2026-12-17T07:44:51-08:00",
+  "started_at": "2026-12-17T07:49:17-08:00",
+  "completed_at": "2026-12-17T15:51:09.416Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T06:42:22-08:00",
+    "end": "2026-12-17T15:51:09.416Z",
+    "method": "Prior verified research completion to current research completion; bounded recall includes earlier dated newly recovered reporting."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261217-youm7-rafah-ambulance-and-aid-staging",
+      "canonical_source_url": "https://www.youm7.com/story/2026/12/17/%D8%A5%D9%83%D8%B3%D8%AA%D8%B1%D8%A7-%D9%86%D9%8A%D9%88%D8%B2-%D8%A7%D8%B5%D8%B7%D9%81%D8%A7%D9%81-%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D9%83%D8%A8%D9%8A%D8%B1%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D8%A7%D8%AD%D9%86%D8%A7%D8%AA-%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D8%B9%D8%A8%D8%B1-%D8%B1%D9%81%D8%AD/7659157",
+      "title": "إكسترا نيوز: اصطفاف أعداد كبيرة من الشاحنات أمام معبر رفح البرى",
+      "publisher": "Youm7 (reporting Extra News correspondent at Rafah)",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": "2026-12-17T15:30:00+02:00",
+      "event_date": "2026-12-17",
+      "location": "Egyptian side of Rafah land crossing, North Sinai",
+      "affected_population_system": "Medical evacuation and aid logistics: correspondent reported Egyptian ambulances arriving from Al-Arish to prepare for transfer of injured patients to Egypt; food and winter relief trucks observed queued at Rafah. Actual crossing, admission, patient and truck counts, and delivery into Gaza not verified.",
+      "supporting_passage": "وصول سيارات إسعاف مصرية من مدينة العريش إلى معبر رفح البري",
+      "source_type": "Established Egyptian news outlet relaying named television correspondent's on-site report",
+      "classification": "new",
+      "confidence": "medium for reported staging; no official or independent confirmation of actual transfer or aid entry",
+      "bounded_discovery_context": "Recovered full article from Arabic targeted search; body timestamp 15:30 Egypt local (05:30 PST), before window; page header 15:46. The on-site reporter describes staging and preparations rather than completed movement. Distinct from prior cooking gas or truck composition findings. Compared 13 directly retrieved recent heartbeats and earlier run's broader dedupe notes; historical production not rescanned."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "result": "Searched first; latest situation report returned dated Dec 10 published Dec 11; 2027 plan previously recorded."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "result": "Searched first; Dec 14 HeRAMS and Dec 3 fuel alert returned; no fresh operational release verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access failed; existing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital generator fuel oxygen evacuation Al-Aqsa MSF",
+      "Casualties WAFA Reuters AP ceasefire strikes",
+      "Aid crossing food kitchens water WFP UNICEF UNRWA",
+      "Floods displacement infrastructure ICRC MSF",
+      "Hostages detention negotiations crossings Reuters AP",
+      "UN humanitarian update aid access OCHA",
+      "Date-specific aid crossing hospital ceasefire",
+      "Arabic hospital fuel aid crossing casualties",
+      "Anadolu latest casualties and aid",
+      "WAFA date-specific latest hospital aid casualties",
+      "Egyptian workers public kitchens closures",
+      "Al Jazeera latest Gaza storms hospitals aid"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 13,
+      "previous_run_reported_heartbeats_screened": 10,
+      "earlier_run_reported_heartbeats_screened": 54,
+      "method": "Read seven Dec 17 and six Dec 16 heartbeats; used previous broad review notes as supplementary context.",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177910",
+        "reason": "Canonical article recovered in full, resolving prior retrieval lead; same two deaths and ten injuries previously recorded, as explicitly documented in 04:44 heartbeat. Cumulative total 74,908 is not a distinct incident."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177906",
+        "reason": "Previously recorded hospital and camp flooding."
+      },
+      {
+        "url": "https://aa.com.tr/en/middle-east/gaza-s-flooded-displacement-sites-rise-to-206-officials-seek-100-000-mobile-homes/4162680",
+        "reason": "Previously recorded 206 sites and response figures."
+      },
+      {
+        "url": "https://www.icrcnewsroom.org/story/en/1262/gaza-displaced-families-face-flooding-and-risk-of-disease-in-fourth-winter-in-tents",
+        "reason": "Previously recorded sanitation response."
+      },
+      {
+        "url": "https://pmedia.ps/2026/12/17/power-generator-shutdown-threatens-oxygen-and-medicine-supplies-at-palestine-health-complex-in-gaza/?lang=en",
+        "reason": "Same generator failure already logged; secondary description of outage does not independently establish actual oxygen output or patient impact."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery",
+        "reason": "Newly published interview-based retrospective: confiscations in July 2025 and May 2026; no new dated crossing incident established in current window. Not accepted as new event."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "Previously screened Dec 12 report."
+      }
+    ],
+    "unresolved_leads": [
+      {
+        "url": "https://www.youm7.com/story/2026/12/17/%D8%A5%D9%83%D8%B3%D8%AA%D8%B1%D8%A7-%D9%86%D9%8A%D9%88%D8%B2-%D8%A7%D8%B5%D8%B7%D9%81%D8%A7%D9%81-%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D9%83%D8%A8%D9%8A%D8%B1%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D8%A7%D8%AD%D9%86%D8%A7%D8%AA-%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D8%B9%D8%A8%D8%B1-%D8%B1%D9%81%D8%AD/7659157",
+        "reason": "Same Extra News correspondent at Rafah reports Al-Aqsa Hospital has stopped surgeries and receiving critical cases due to fuel exhaustion; no hospital attribution or direct facility confirmation. Earlier hospital announcement retained emergency surgery, so reported scope conflicts. Treat as lead, not confirmed implementation."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade",
+        "reason": "Indexed correspondent reports at least 18 storm deaths; underlying attribution and interval remain unclear; not a confirmed increase over Al-Mezan figure."
+      },
+      {
+        "url": "https://alquds.com/en/posts/528355-israeli-approval-for-egyptian-crews-to-enter-and-begin-construction-of-the",
+        "reason": "No official confirmation of construction worker entry."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; search results often stale or off-date.",
+      "No completed medical evacuation or aid crossing verified. Rafah correspondent report predates hourly window and is newly recovered.",
+      "Al-Aqsa suspension scope and onset, public kitchen closures and UNOSAT underlying assessment remain unresolved.",
+      "Historical production and full HeRAMS/UNICEF/UNOSAT assessments not rescanned.",
+      "Research completion recorded immediately before persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

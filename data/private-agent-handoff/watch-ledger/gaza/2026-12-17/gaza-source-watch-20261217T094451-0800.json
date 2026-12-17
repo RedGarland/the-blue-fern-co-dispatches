@@ -1,0 +1,137 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T094451-0800",
+  "scheduled_for": "2026-12-17T09:44:51-08:00",
+  "started_at": "2026-12-17T09:44:36-08:00",
+  "completed_at": "2026-12-17T17:46:30.781Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T08:41:50.772-08:00",
+    "end": "2026-12-17T17:46:30.781Z",
+    "method": "Previous recorded research completion to this research completion; date-bounded supplementary recall includes newly recovered earlier reports, not necessarily events during window."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.youm7.com/story/2026/12/17/%D8%A7%D9%84%D8%A5%D8%BA%D8%A7%D8%AB%D8%A9-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D9%81%D9%89-%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%81%D9%89-%D8%BA%D8%B2%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%A7%D8%B1%D9%81/7659027",
+      "title": "الإغاثة الطبية فى غزة: المنظومة الصحية فى غزة على مشارف الانهيار الكامل",
+      "publisher": "Youm7, reporting a Cairo News telephone interview with Dr. Bassam Zaqout, director of the Palestinian Medical Relief Society in Gaza",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": "2026-12-17T14:06:00+02:00",
+      "event_date": null,
+      "source_type": "Established Egyptian reporting quoting a named humanitarian healthcare official",
+      "confidence": "medium; named sector official, no direct facility statement or independent corroboration retrieved",
+      "finding_id": "gaza-20261217-youm7-zaqout-al-aqsa-service-reduction",
+      "location": "Al-Aqsa Martyrs Hospital, Deir al-Balah, central Gaza",
+      "affected_population_system": "Hospital patients and healthcare services. Zaqout says Al-Aqsa has begun reducing services. Exact service scope, start time, emergency surgery and critical admissions status remain unverified. He also reports the previously logged Palestine Medical Complex generator had not returned to operation; not counted separately.",
+      "supporting_passage": "مستشفى شهداء الأقصى بدأ تقليص خدماته",
+      "classification": "follow-up",
+      "bounded_discovery_context": "Full original article retrieved from date-specific Arabic hospital search. Published 04:06 PST, before observation window; newly recovered evidence of implementation of some reductions, distinct from earlier planned outpatient and elective surgery suspension and unconfirmed claim of all surgeries/critical admissions halted. No direct facility confirmation."
+    },
+    {
+      "canonical_source_url": "https://www.youm7.com/story/2026/12/17/%D8%A7%D9%84%D8%A5%D8%BA%D8%A7%D8%AB%D8%A9-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D9%81%D9%89-%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%81%D9%89-%D8%BA%D8%B2%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%A7%D8%B1%D9%81/7659027",
+      "title": "الإغاثة الطبية فى غزة: المنظومة الصحية فى غزة على مشارف الانهيار الكامل",
+      "publisher": "Youm7, reporting a Cairo News telephone interview with Dr. Bassam Zaqout, director of the Palestinian Medical Relief Society in Gaza",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": "2026-12-17T14:06:00+02:00",
+      "event_date": null,
+      "source_type": "Established Egyptian reporting quoting a named humanitarian healthcare official",
+      "confidence": "medium; named sector official, no direct facility statement or independent corroboration retrieved",
+      "finding_id": "gaza-20261217-youm7-zaqout-nasser-tent-hospital-flood-disruption",
+      "location": "Nasser Medical Complex, Khan Younis, southern Gaza",
+      "affected_population_system": "Patients relying on field medical facilities constructed in hospital courtyards. Zaqout reports flooding in field facilities including within Nasser complex, and that courtyard tent/canvas facilities could no longer receive patients. No count of affected facilities or patients, duration, or main hospital closure verified.",
+      "supporting_passage": "المستشفيات التي أُنشئت في ساحات المستشفى باستخدام الشوادر والخيام لم تعد قادرة على استقبال المرضى.",
+      "classification": "new",
+      "bounded_discovery_context": "Same named official interview, full article retrieved; reports heavy rain since previous evening. Exact onset unknown. Published 04:06 PST, before this window; newly recovered, distinct from prior Hilal, Mercy Indonesia and MSF Al-Zawaida flooding entries. Compared 19 recent ledger files and prior review notes."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first, official homepage and December 10 situation report checked; latest operational situation report surfaced was published December 11 and already screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Searched first; WHO briefing reported by Anadolu about fuel and oxygen capacity was already logged. No new primary operational release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct access failed, existing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Al-Aqsa fuel and Rafah evacuation",
+      "Civilian casualties, military strikes, ceasefire, displacement",
+      "UN UNICEF WFP food, water, kitchens, aid access",
+      "MSF PRCS ambulance/hospital fuel",
+      "Conjoined twins medical evacuation",
+      "Arabic Rafah actual patient transfers and aid",
+      "Reuters AP Anadolu detention hostages negotiations strikes",
+      "Municipal emergency capacity and kitchens",
+      "Arabic Al-Aqsa actual service stoppage",
+      "UN relief and water, food, ICRC UNRWA",
+      "WAFA Anadolu latest casualties",
+      "UNICEF WHO medical evacuation statement"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 19,
+      "method": "All nine earlier Dec 17 slots and ten Dec 16 slots 14:44–23:44; prior broader 54-file review and documented exclusions used as supplementary context.",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies",
+        "reason": "Twin deaths already logged according to Dec 16 21:44 heartbeat."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177910",
+        "reason": "Previously logged daily casualty report."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177906",
+        "reason": "Previously logged flooding at other medical facilities."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/who-chief-warns-gaza-fuel-shortages-are-leaving-health-facilities-without-power/4162070",
+        "reason": "Previously logged WHO fuel/oxygen briefing."
+      }
+    ],
+    "unresolved_leads": [
+      {
+        "topic": "Gaza City mayor emergency service capacity",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade",
+        "reason": "Indexed mayor remarks estimate emergency services at 15–20% of needed capacity; direct closed liveblog did not expose entry, no second source retrieved, not accepted."
+      },
+      {
+        "topic": "Al-Aqsa emergency surgery/critical admission scope",
+        "reason": "Some service reduction now attributed to named relief official; full scope and onset still unverified."
+      },
+      {
+        "topic": "Rafah completed transfers, public kitchens, UNOSAT",
+        "reason": "No sufficiently verified new update recovered."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; some search results off-date and liveblog entries not exposed on direct retrieval.",
+      "Both findings rely on same named interview, not independent corroboration; publication predates window.",
+      "Historical production and full UNICEF, HeRAMS, UNOSAT assessments not rescanned.",
+      "Research completion recorded immediately before persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

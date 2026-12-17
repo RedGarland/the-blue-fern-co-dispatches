@@ -1,0 +1,70 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T134451-0800",
+  "scheduled_for": "2026-12-17T13:44:51-08:00",
+  "started_at": "2026-12-17T13:47:18-08:00",
+  "completed_at": "2026-12-17T21:48:37.582Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T12:44:39.297-08:00",
+    "end": "2026-12-17T21:48:37.582Z",
+    "method": "Previous recorded research completion through this research completion; recent supplementary recall, with earlier reports excluded if duplicate, stale or insufficiently substantiated."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": {
+      "ocha_opt": "Checked first via targeted search; direct publication index retrieved. Latest listed statement December 13 and situation report published December 11; December 17 response plan already recorded.",
+      "who": "Checked first via targeted search; WHO Health Cluster December 3 fuel warning accessible. WHO EMRO direct situation-report page inaccessible; continuing degradation."
+    },
+    "additional_targeted_searches": 12,
+    "search_classes": [
+      "WAFA casualties, hospitals, crossings",
+      "Reuters/AP ceasefire and civilian impact",
+      "UNICEF/UNRWA/WFP food and water",
+      "MSF/ICRC/PRCS health and transport",
+      "Rafah and COGAT medical evacuations",
+      "detention, hostages, negotiations and military civilian impact",
+      "Shifa and Rantisi fuel and evacuation",
+      "WAFA aid, food, water and displacement",
+      "Arabic health and crossing queries",
+      "Arabic civilian casualties and aid queries",
+      "winter shelter and public kitchens",
+      "OCHA/UN humanitarian and evacuation updates"
+    ],
+    "deduplication": "All 13 December 17 prior heartbeat files and first 12 December 16 files directly screened; attempted second December 16 batch exceeded connector per-script call limit. Prior run reports broader historical screening, but not independently repeated. Production records not rescanned.",
+    "excluded": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177910",
+        "reason": "December 17 daily casualties, same 2 deaths and 10 injuries already recorded in 02:44 run."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177906",
+        "reason": "Previously recorded field hospital flooding."
+      },
+      {
+        "url": "https://telegram.me/s/MOHMediaGaza?after=7815",
+        "reason": "Official ministry generator statement already recorded in 02:44 run."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "December 12 report outside recent recall interval; no verified new change within observation window."
+      },
+      {
+        "url": "https://www.un.org/unispal/en/un-relief-chief-urges-immediate-action-seize-opening-more-aid-gaza",
+        "reason": "December 13 statement of possible increase in aid, not confirmed delivery or new operational change."
+      },
+      {
+        "url": "https://msdrnews.com/133257/",
+        "reason": "December 14 Egyptian convoy launch reported December 15; no new arrival or delivery confirmation; not admitted."
+      }
+    ],
+    "unresolved": "No verified new Shifa or Rantisi service shutdown or fresh Rafah patient transfer confirmation. Full HeRAMS/UNOSAT historical assessments not rescanned.",
+    "material_new_degradation": false,
+    "production": "No production, schedule, approval or publication changes."
+  }
+}

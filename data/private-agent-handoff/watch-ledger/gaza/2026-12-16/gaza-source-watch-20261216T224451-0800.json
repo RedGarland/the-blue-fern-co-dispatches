@@ -1,0 +1,99 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T224451-0800",
+  "scheduled_for": "2026-12-16T22:44:51-08:00",
+  "started_at": "2026-12-16T22:43:52-08:00",
+  "completed_at": "2026-12-17T06:45:35.222Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-17T05:45:22Z",
+    "end": "2026-12-17T06:45:35.222Z",
+    "method": "Previous recorded research window end through this run's research completion; bounded recent discovery with date validation and semantic deduplication."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Homepage and domain search first; latest listed release Dec 13; Dec 10 situation report published Dec 11. No newer release verified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "result": "WHO domain search first; Dec 3 Health Cluster fuel warning and older information; Dec 13 HeRAMS November landing page also surfaced later. No fresh operational update verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; persistent source access limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Dec 16–17 casualties strikes Reuters AP WAFA Al Jazeera",
+      "Hospital fuel dialysis ambulance evacuation WHO PRCS",
+      "Flooding displacement shelters UNICEF UNRWA UNOSAT",
+      "Aid water food crossings OCHA WFP",
+      "Ceasefire negotiations hostages detention Rafah",
+      "Arabic hospital fuel casualties aid",
+      "Date-filtered hospital fuel dialysis",
+      "Date-filtered strikes and civilian impacts",
+      "Arabic Al-Aqsa fuel follow-up",
+      "UNOSAT flood assessment",
+      "WAFA Arabic date-filtered coverage",
+      "Date-filtered aid crossing evacuation"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 22,
+      "previous_day_heartbeats_screened": 0,
+      "production_ledger_rescanned": false,
+      "method": "Read findings from all 22 standard Dec 16 heartbeats on ops/watch-ledger in two batches, plus prior run coverage notes. Earlier oversized batch exceeded tool-call limit; successfully replaced with bounded batches."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.reutersconnect.com/item/gaza-hospitals-struggle-to-maintain-lifesaving-care-as-fuel-runs-low/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIxNjQzMzc3MjMx",
+        "reason": "Full Anadolu video description now retrieved; dated Dec 16 and already cited in 09:44 heartbeat. Reports suspension in effect but Al-Shorouk's reported hospital notice says effective Dec 17. No independently verified onset or new implementation. Reuters Connect explicitly disclaims verification."
+      },
+      {
+        "url": "https://www.shorouknews.com/news/view.aspx?cdate=16122026&id=5fca4da7-a34f-493e-a008-c58b6171ba1d",
+        "reason": "Duplicate of Dec 16 hospital outpatient and scheduled surgery suspension announcement, effective Dec 17."
+      },
+      {
+        "url": "https://www.wafa.ps/news/2026/12/16/%D8%B4%D9%87%D9%8A%D8%AF-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%B4%D9%82%D8%A9-%D8%B3%D9%83%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AE%D9%8A%D9%85",
+        "reason": "Duplicate residential strike in Nuseirat."
+      },
+      {
+        "url": "https://t.me/s/MOHMediaGaza",
+        "reason": "Dec 16 casualty aggregate and general fuel warning already recorded."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "Dec 12 assessment previously screened; no revision or actual delivery of postponed tents verified."
+      }
+    ],
+    "unresolved_leads": [
+      {
+        "url": "https://unosat.org/products/4277",
+        "reason": "Previously identified flood assessment not recovered in bounded search; no new quantitative findings accepted."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible.",
+      "Many fast search results were off-date despite recent-date constraints; second batch with date-filtered searches yielded useful but mainly previously recorded reports.",
+      "No new qualifying finding identified; not an exhaustive event census.",
+      "Historical production ledger, Dec 15 heartbeat files and full HeRAMS/UNICEF assessments not rescanned.",
+      "Al-Aqsa actual suspension onset, dialysis count discrepancies and emergency hospital fuel deliveries remain unresolved."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

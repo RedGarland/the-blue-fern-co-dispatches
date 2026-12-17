@@ -1,0 +1,115 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T064451-0800",
+  "scheduled_for": "2026-12-17T06:44:51-08:00",
+  "started_at": "2026-12-17T06:41:12-08:00",
+  "completed_at": "2026-12-17T06:42:22-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T05:49:14.715-08:00",
+    "end": "2026-12-17T06:42:22-08:00",
+    "method": "Previous verified research completion to current research completion; bounded recall also checks earlier dated developments not previously recorded."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "result": "Searched first; latest situation report returned dated Dec 10, published Dec 11. No new operational update verified; 2027 HNRP previously recorded."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Searched first; no fresh official operational update verified. Dec 3 Health Cluster fuel warning and Nov HeRAMS overview surfaced; WHO press briefing reported by Anadolu already recorded."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/pse/palestine-news/index.html",
+        "result": "Direct access failed; existing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Latest civilian casualties and humanitarian aid",
+      "Al-Aqsa fuel generators and medical evacuation",
+      "Aid food kitchens water crossings Egyptian workers",
+      "UN UNRWA UNICEF humanitarian updates",
+      "MSF ICRC ReliefWeb flooding hospitals",
+      "Reuters AP ceasefire negotiations detention hostages",
+      "WAFA Anadolu Al Jazeera latest casualties",
+      "Hospital flooding fuel ministry",
+      "Egyptian workers kitchen closures",
+      "UN OCHA humanitarian updates",
+      "WAFA indexed updated cumulative casualty count",
+      "Latest health ministry casualty count crossings"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 10,
+      "previous_run_reported_heartbeats_screened": 54,
+      "method": "Read previous heartbeat and nine additional Dec 16–17 files, compared findings and exclusion notes; used prior run's documented exclusions as supplementary context, not a fresh full historical scan.",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177906",
+        "reason": "Previously recorded field hospital flooding and MSF service interruption."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/who-chief-warns-gaza-fuel-shortages-are-leaving-health-facilities-without-power/4162070",
+        "reason": "Prior WHO oxygen reduction and darkness claims explicitly identified as duplicates in earlier heartbeats."
+      },
+      {
+        "url": "https://alray.ps/ar/post/287327/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9--%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%AE%D8%B7%D9%8A%D8%B1%D8%A9-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%85%D9%88%D9%84%D8%AF-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A-%D8%A8%D9%85%D8%AC%D9%85%D8%B9-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86",
+        "reason": "Previously recorded Palestine Health Complex generator stoppage."
+      },
+      {
+        "url": "https://mobil.aa.com.tr/en/middle-east/israeli-strikes-gunfire-kill-1-palestinian-injure-2-others-in-gaza/4161289",
+        "reason": "Previously recorded Dec 16 incidents."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "Previously screened Dec 12 assessment; no new revision verified."
+      },
+      {
+        "url": "https://www.dailysabah.com/world/mid-east/gaza-pleads-for-aid-after-heavy-rains-deluge-dozens-of-camps",
+        "reason": "No distinct new claim established beyond previously recorded renewed flooding."
+      },
+      {
+        "url": "https://www.anews.com.tr/middle-east/2026/12/17/hamas-says-gaza-families-drowning-in-tents-expose-lack-of-progress-on-peace-plan",
+        "reason": "Statement urging action; no verified negotiation or ceasefire change."
+      }
+    ],
+    "unresolved_leads": [
+      {
+        "url": "https://english.wafa.ps/?action=detail&id=12466",
+        "reason": "Search index displayed Dec 17 11:59 local headline with cumulative death toll 74,908. Direct retrieval returned stale April 27 page; canonical article, incremental reporting interval, civilian status and overlap not verified. No finding accepted."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade",
+        "reason": "Previously noted 18 weather deaths in indexed correspondent entry; direct live page now closed and entries not exposed; attribution and reporting interval remain unresolved."
+      },
+      {
+        "url": "https://alquds.com/en/posts/528355-israeli-approval-for-egyptian-crews-to-enter-and-begin-construction-of-the",
+        "reason": "No fresh official confirmation of worker entry found within bounded searches."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; search retrieval frequently returned older material.",
+      "WAFA indexed updated casualty headline could not be verified against article body; Al Jazeera direct live page did not expose entries.",
+      "No fresh complete historical production/ledger, UNOSAT, UNICEF or HeRAMS assessment scan.",
+      "Al-Aqsa actual suspension onset and public kitchen closure scope remain unresolved.",
+      "Research completed before persistence; actual run began before nominal scheduled timestamp."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

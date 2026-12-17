@@ -1,0 +1,140 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T234451-0800",
+  "scheduled_for": "2026-12-16T23:44:51-08:00",
+  "started_at": "2026-12-16T23:47:20-08:00",
+  "completed_at": "2026-12-17T07:49:15.493Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T22:45:35.222-08:00",
+    "end": "2026-12-17T07:49:15.493Z",
+    "method": "Previous verified completion to current research completion; bounded recent discovery with semantic deduplication. Publication and event dates in source-local timezone retained separately; precise event times unknown unless verified."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261217-anadolu-renewed-displacement-camp-flooding",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/heavy-rains-flood-displaced-palestinians-tents-across-gaza/4162150",
+      "title": "Heavy rains flood displaced Palestinians’ tents across Gaza",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": null,
+      "event_date": "2026-12-17",
+      "location": "Gaza Strip, multiple displacement camps",
+      "affected_population_system": "Displaced Palestinians; temporary shelter and household belongings",
+      "supporting_passage": "Heavy rains flooded tents sheltering displaced Palestinians in dozens of camps across the Gaza Strip on Thursday, an Anadolu correspondent reported.",
+      "source_type": "established news agency; on-the-ground correspondent",
+      "classification": "follow-up",
+      "confidence": "medium-high",
+      "bounded_discovery_context": "New dated Thursday report of renewed flooding, rather than the Dec 16 video or prior storm statistics. Publication and event times unavailable, so occurrence within the exact hourly window is not established. Separate Arabic reporting describes flooding in Al-Mawasi and other areas; named medical facility impacts are not independently confirmed.",
+      "related_source_urls": [
+        "https://palinfo.com/news/2026/12/17/1126554/"
+      ]
+    },
+    {
+      "finding_id": "gaza-20261217-hrw-yellow-line-civilian-child-risk-ambulance-access",
+      "canonical_source_url": "https://www.hrw.org/news/2026/12/17/gaza-israeli-forces-kill-wound-children",
+      "title": "Gaza: Israeli Forces Kill, Wound Children",
+      "publisher": "Human Rights Watch",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": "2026-12-17T00:00:00-05:00",
+      "event_date": null,
+      "location": "Gaza Strip, near Yellow Line including al-Maghazi and Rafah",
+      "affected_population_system": "Palestinian civilians including children; emergency medical response and humanitarian access",
+      "supporting_passage": "Human Rights Watch interviewed ten Palestinians living near the Yellow Line across Gaza, including relatives of two children killed near the line",
+      "source_type": "primary human rights investigation based on interviews, plus attributed secondary evidence",
+      "classification": "new",
+      "confidence": "high for publication and research method; medium for interview-based allegations and ambulance capacity estimate",
+      "bounded_discovery_context": "Newly recovered report published 21:00 PST Dec 16, before this hourly window, absent from prior current-day heartbeat findings. Interviews conducted October–December 2026; no claim of new casualty events during this hour. HRW reports persistent civilian risk around the Yellow Line and cites a northern Gaza paramedic estimating nearly 80% of ambulance capacity destroyed; scope and current independent verification unavailable. HRW could not determine source of fatal stray bullet in the Rafah case. Report includes Israeli military's previously reported statement that civilians are not targeted solely for approaching the line and rules require warnings. Record research evidence, not advocacy recommendations or a new casualty aggregate.",
+      "related_source_urls": [
+        "https://reliefweb.int/report/occupied-palestinian-territory/gaza-israeli-forces-kill-wound-children-enar"
+      ]
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Domain searched first; updates listing latest release Dec 13, Dec 10 situation report published Dec 11; no fresh operational release verified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "result": "Domain searched first; Dec 3 Health Cluster release and WHO main page surfaced, no fresh dated operational release verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; existing access limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Dec 16–17 casualties WAFA Reuters",
+      "Hospital fuel Al Aqsa dialysis evacuations ambulance",
+      "Aid crossings food water WFP UNICEF UNRWA",
+      "Flooding displacement UNOSAT",
+      "Ceasefire negotiations hostage detention",
+      "Arabic hospital fuel casualties aid",
+      "Date-filtered WAFA casualties rain hospital aid",
+      "Date-filtered hospital fuel PRCS",
+      "Date-filtered flooding Anadolu",
+      "Date-filtered Rafah crossings evacuation",
+      "Date-filtered ceasefire detainees",
+      "Arabic date-filtered regional outlets"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 23,
+      "previous_day_heartbeats_screened": 0,
+      "production_ledger_rescanned": false,
+      "method": "Read all 23 prior standard Dec 16 heartbeat findings, plus latest three notes; initial batch reached tool-call cap after first 20; remaining three retrieved separately. Compared source and event semantics."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177893",
+        "reason": "Previously recorded Nuseirat strike."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261216-gaza-health-ministry-warns-nearly-700-patients-at-risk-as-dialysis-supplies-run-low/",
+        "reason": "Previously recorded dialysis supply warning."
+      },
+      {
+        "url": "https://www.reutersconnect.com/item/gaza-hospitals-struggle-to-maintain-lifesaving-care-as-fuel-runs-low/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIxNjQzMzc3MjMx",
+        "reason": "Previously screened Anadolu material; exact Al-Aqsa implementation time remains unresolved."
+      },
+      {
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents",
+        "reason": "Earlier date and overlapping flood context; not counted separately."
+      }
+    ],
+    "unresolved_leads": [
+      {
+        "url": "https://palinfo.com/news/2026/12/17/1126554/",
+        "reason": "Arabic report names Hilal Field Hospital and Mercy Indonesia medical center as affected by renewed floodwaters; Anadolu independently reports camp flooding but does not substantiate medical facility flooding. Operational disruption, independent confirmation and precise timing unavailable; retain as lead, not separate finding."
+      },
+      {
+        "url": "https://unosat.org/products/4277",
+        "reason": "Previously identified Dec 15 assessment not retrieved or analyzed on this run."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible.",
+      "Some search results off-date or irrelevant despite filters.",
+      "December 15 heartbeats, historical production records and full HeRAMS, UNICEF and UNOSAT assessments not rescanned.",
+      "Precise event/publication times of renewed flooding unavailable; HRW report predates hourly window and is newly recovered research, not new incident.",
+      "Al-Aqsa actual suspension onset, dialysis count discrepancies and emergency hospital fuel deliveries remain unresolved."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

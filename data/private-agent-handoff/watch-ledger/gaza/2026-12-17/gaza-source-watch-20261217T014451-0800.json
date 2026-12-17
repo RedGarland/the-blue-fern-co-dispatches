@@ -1,0 +1,119 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T014451-0800",
+  "scheduled_for": "2026-12-17T01:44:51-08:00",
+  "started_at": "2026-12-17T01:46:32-08:00",
+  "completed_at": "2026-12-17T09:47:39.430Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T00:42:45.022-08:00",
+    "end": "2026-12-17T01:47:39.430-08:00",
+    "method": "Prior verified research completion through current research completion; date-filtered supplementary discovery; publication dates separated from event dates."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261217-ocha-2027-humanitarian-needs-response-plan",
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-needs-and-response-plan-2027",
+      "title": "Humanitarian Needs And Response Plan 2027",
+      "publisher": "OCHA OPT",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip (within occupied Palestinian territory response plan)",
+      "affected_population_system": "New annual humanitarian needs and response plan estimates all 2.12 million Gaza residents require humanitarian assistance in 2027, with US$4.04 billion in Gaza requirements of US$4.6 billion across OPT. Crisis overview reports 47% of health service points functioning, mostly partially, and more than three quarters of population reliant on trucked drinking water. These are assessment baselines, not newly occurring service losses or confirmed funding.",
+      "supporting_passage": "The 2027 HNRP targets approximately 3 million people across the Occupied Palestinian Territory, including the entire population of the Gaza Strip.",
+      "source_type": "Primary official UN humanitarian planning and needs assessment",
+      "classification": "new",
+      "confidence": "high for publication and stated estimates; underlying measurement dates vary",
+      "bounded_discovery_context": "OCHA updates listing now shows December 17 plan above December 13 release; prior 00:44 heartbeat stated newest item was Dec 13. Opened official landing page and 69-page linked PDF; verified printed pages 2, 5 and 6 against page screenshots. New publication and funding requirement, not evidence that conditions changed during this hour. No precise publication timestamp or new incident date. Compared against 25 previous standard hourly heartbeats (Dec 16 and Dec 17 00:44); no matching plan finding. Full sector-by-sector report not reviewed.",
+      "related_source_urls": [
+        "https://www.ochaopt.org/sites/default/files/2027-OPT-HNRP.pdf"
+      ]
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Searched first; updates index and newly posted Dec 17 HNRP landing page and PDF retrieved."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first; official emergency page accessible, Dec 3 Health Cluster fuel alert returned; no new dated operational release verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; existing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel, Al Aqsa, dialysis, evacuations, ambulance",
+      "Civilian casualties WAFA Reuters AP",
+      "Aid crossings food water WFP UNICEF UNRWA",
+      "Flooding displacement UNOSAT",
+      "Ceasefire negotiations detainees hostages",
+      "Arabic hospital fuel casualties crossings evacuation",
+      "Thursday casualties WAFA Anadolu",
+      "Hospital fuel PRCS MSF ICRC and suspension",
+      "Aid crossing water food HNRP",
+      "Ceasefire detention",
+      "UNOSAT Dec 15 flooding assessment",
+      "Arabic Thursday Al Aqsa fuel and casualties"
+    ],
+    "dedupe": {
+      "previous_day_heartbeats_screened": 24,
+      "current_day_heartbeats_screened": 1,
+      "production_ledger_rescanned": false,
+      "method": "Read all 24 standard Dec 16 files and 00:44 Dec 17 file; compared finding titles, source URLs and underlying claims."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.shorouknews.com/news/view.aspx?cdate=16122026&id=5fca4da7-a34f-493e-a008-c58b6171ba1d",
+        "reason": "Previously recorded Al Aqsa planned service reduction; no independent confirmation of effective implementation."
+      },
+      {
+        "url": "https://h.aa.com.tr/en/middle-east/israeli-strikes-gunfire-kill-1-palestinian-injure-2-others-in-gaza/4161289",
+        "reason": "Previously recorded civilian impact incidents."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "Dec 12 report outside window and previously surfaced; no new release."
+      },
+      {
+        "url": "https://t.me/s/MOHMediaGaza",
+        "reason": "Dec 16 aggregate previously recorded; no new dated report verified."
+      }
+    ],
+    "unresolved_leads": [
+      {
+        "url": "https://unosat.org/products/4277",
+        "reason": "Dec 15 flood assessment substantive findings not recovered."
+      },
+      {
+        "url": "https://www.reutersconnect.com/item/gaza-hospitals-struggle-to-maintain-lifesaving-care-as-fuel-runs-low/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIxNjQzMzc3MjMx",
+        "reason": "Previously screened Anadolu video; actual Al Aqsa suspension timing unresolved."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; search results frequently stale or sparse despite date filters.",
+      "Historical production records, Dec 15 and older heartbeats, full HeRAMS/UNICEF/UNOSAT assessments and remaining HNRP sector pages not rescanned.",
+      "Initial GitHub read argument typo corrected successfully; no loss of requested prior heartbeat coverage.",
+      "Research completion timestamp recorded before persistence; exact HNRP publication time unknown."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

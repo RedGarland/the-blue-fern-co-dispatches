@@ -1,0 +1,104 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T214451-0800",
+  "scheduled_for": "2026-12-16T21:44:51-08:00",
+  "started_at": "2026-12-16T21:44:06-08:00",
+  "completed_at": "2026-12-17T05:45:22Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-17T04:49:40.259Z",
+    "end": "2026-12-17T05:45:22Z",
+    "method": "Previous verified research completion to current research completion; bounded 2–3 day discovery horizon with semantic deduplication, not exhaustive event census."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Domain search and homepage checked first; latest indexed release December 13; December 10 situation report published December 11; no new release verified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Domain search first; indexed emergency overview and December 3 Health Cluster fuel alert surfaced; no newer dated WHO operational release verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/pse/palestine-news/",
+        "result": "Direct retrieval failed; known ongoing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Gaza Dec 16–17 casualties and strikes WAFA Reuters AP",
+      "Flood UNOSAT displacement water UN",
+      "Hospital fuel dialysis ambulance evacuation Arabic and English",
+      "Aid crossings food water WFP UNICEF UNRWA ICRC",
+      "Ceasefire negotiations hostages detention",
+      "Arabic casualties hospital fuel crossing",
+      "WAFA latest casualties",
+      "Anadolu latest hospital fuel",
+      "Al Jazeera latest hospital fuel crossings",
+      "UNOSAT December 15 assessment",
+      "UN News Gaza fuel aid hospitals",
+      "Palestine Red Crescent healthcare emergency"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 21,
+      "previous_day_heartbeats_screened": 0,
+      "production_ledger_rescanned": false,
+      "method": "All 21 prior standard December 16 heartbeat files read from ops/watch-ledger; prior findings and relevant exclusions compared."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies",
+        "reason": "Full article recovered; twin deaths and neonatal occupancy already logged at 04:44 and 08:44 slots. Other neonatal statistics are retrospective context, not established new development."
+      },
+      {
+        "url": "https://t.me/s/MOHMediaGaza",
+        "reason": "December 16 daily casualty total, dialysis warning and general facility fuel warning previously logged; no new dated operational change in accessible channel content."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/gaza-health-ministry-warns-4-hospitals-face-imminent-shutdown-as-fuel-runs-out/4159077",
+        "reason": "December 14 warnings and earlier capacity restrictions already recorded; no verified implementation update."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/gaza-health-ministry-warns-nearly-700-patients-at-risk-as-dialysis-supplies-run-low/4161285",
+        "reason": "Duplicate of 683 patient citric acid warning."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261216-gazas-humanitarian-situation-deteriorating-despite-israeli-claims-of-winter-aid-deliveries-media-office/",
+        "reason": "Overlaps previously logged Gaza media office and aid access claims."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "December 12 assessment previously screened; no revision established."
+      }
+    ],
+    "unresolved_leads": [
+      {
+        "url": "https://unosat.org/products/4277",
+        "alternate_url": "https://reliefweb.int/map/occupied-palestinian-territory/preliminary-satellite-derived-flood-impact-assessment-gaza-strip-occupied-palestinian-territory-report-issued-15-dec-2026-based-data-11-dec-2026",
+        "reason": "Previously identified December 15 assessment (data as of Dec 11; ReliefWeb posted Dec 16). Original page requires JavaScript; direct ReliefWeb PDF inaccessible. No quantitative assessment findings verified."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible.",
+      "UN News domain blocked by robots.txt on targeted query; alternative OCHA, WHO, UNICEF and news reporting remained available.",
+      "Fresh results sparse and many returned results off-date despite filters. No new qualifying finding established; absence of findings not evidence of absence.",
+      "Historical production records, December 15 heartbeats and full HeRAMS/UNICEF assessments not rescanned.",
+      "Al-Aqsa service suspension timing and conflicting dialysis patient totals remain unresolved."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

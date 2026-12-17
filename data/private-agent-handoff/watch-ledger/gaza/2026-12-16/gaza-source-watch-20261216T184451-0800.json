@@ -1,0 +1,118 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T184451-0800",
+  "scheduled_for": "2026-12-16T18:44:51-08:00",
+  "started_at": "2026-12-16T18:41:43-08:00",
+  "completed_at": "2026-12-16T18:43:35.214-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T17:49:11.623-08:00",
+    "end": "2026-12-16T18:43:35.214-08:00",
+    "method": "Previous verified heartbeat completion through current research completion; bounded recall of earlier dated reporting, not necessarily in-window events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261216-anadolu-hamad-commercial-truck-mix-aid-access",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/gazas-humanitarian-situation-deteriorating-despite-israeli-claims-of-winter-aid-deliveries-media-office/4161731",
+      "title": "Gaza's humanitarian situation deteriorating despite Israeli claims of winter aid deliveries: Media office",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-16",
+      "publication_timestamp": null,
+      "event_date": "2026-12-15",
+      "location": "Gaza Strip",
+      "affected_population_system": "Humanitarian aid access and displaced households. Palestinian Social Development and Relief Minister Samah Hamad told Voice of Palestine radio that a slight increase in truck entries compared with October and November consisted mainly of commercial goods, with no tangible improvement in humanitarian aid deliveries. This is an attributed assessment of delivery composition, not a measured new truck count, proof of no aid entry, or independent validation. Gaza Government Media Office separately disputed Israeli claims of improvement on December 16; not counted as a separate development.",
+      "supporting_passage": "a slight increase in the number of trucks entering Gaza compared with October and November largely involved commercial goods",
+      "source_type": "Established news agency reporting named Palestinian minister's statement to official radio",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 16 2026 latest humanitarian crossing flood aid UN news Gaza December 17",
+        "retrieval": "Full dated Anadolu article opened, paragraph attributed to named minister and Voice of Palestine radio. Original radio interview not retrieved.",
+        "novelty": "Distinct qualitative assessment of commercial versus humanitarian delivery mix compared with October and November, not contained in 43 screened prior heartbeat findings. Follows previously logged weekly crossing bulletin and COGAT clearance claims; does not add truck counts or claim a new policy. Newly recovered reporting of earlier December 15 statement, not verified in-window event.",
+        "limitations": "No independent quantitative breakdown or direct interview transcript retrieved. COGAT's 87% flood clearance claim previously logged; overlapping shelter damage and casualty counts excluded."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first; direct updates index latest December 13; situation report dated December 10 published December 11."
+      },
+      {
+        "source": "WHO",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "result": "Checked first by WHO domain search; December 3 Health Cluster alert, no newer dated Gaza report identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; persistent known limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "hospital fuel, Al-Aqsa, flooding, casualties",
+      "UN aid, crossings, food, water, displacement",
+      "ceasefire, hostages, detention, stabilization force",
+      "Arabic hospital fuel, casualties, Hilal field hospital",
+      "WAFA casualties, aid, medical evacuation",
+      "PRCS, ICRC, MSF ambulance and evacuation",
+      "December 17 hospital fuel evacuation",
+      "PRCS ambulance fleet",
+      "Arabic December 17 displacement and strikes",
+      "December 16–17 humanitarian crossings and floods",
+      "UNOSAT satellite flood impact assessment",
+      "PRCS 27 ambulances verification"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 18,
+      "previous_day_heartbeats_screened": 25,
+      "production_ledger_rescanned": false,
+      "method": "Fetched and parsed all listed December 15–16 heartbeat files, including nonstandard December 15 run; compared findings by underlying claim and relevant exclusions."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies",
+        "reason": "Previously recorded newborn deaths."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/15/red-crescent-warns-fuel-crisis-27-disabled-ambulances-threaten-gaza-medical-services",
+        "reason": "PRCS ambulance fleet claim already recorded December 15 at 12:44."
+      },
+      {
+        "url": "https://reliefweb.int/map/occupied-palestinian-territory/preliminary-satellite-derived-flood-impact-assessment-gaza-strip-occupied-palestinian-territory-report-issued-15-dec-2026-based-data-11-dec-2026",
+        "reason": "UNOSAT assessment issued December 15, posted December 16, based on December 11 data. Original product page https://unosat.org/products/4277 requires JavaScript; linked PDF retrieval failed. No specific satellite-derived impact figures verified; retained as lead only."
+      },
+      {
+        "url": "https://www.shorouknews.com/news/view.aspx?cdate=16122026&id=5fca4da7-a34f-493e-a008-c58b6171ba1d",
+        "reason": "Previously recorded Al-Aqsa announced suspension effective December 17; actual implementation still unverified."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "Previously screened December 12 winter assessment; no newer revision established."
+      },
+      {
+        "reason": "Daily ministry aggregate, dialysis warning, conjoined twins, COGAT clearance and prior crossing bulletin are duplicates. No traceable new Hilal field hospital impact or other new service suspension verified."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; full HeRAMS and historical production records not rescanned.",
+      "UNOSAT original page and PDF unavailable for substantive inspection; no findings inferred from report title.",
+      "Original minister radio interview not retrieved; aid composition claim attributed and not independently quantified.",
+      "Search results sparse and some stale; no confirmed new actual hospital shutdown, hospital fuel delivery, evacuation, or ceasefire change. Not exhaustive."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

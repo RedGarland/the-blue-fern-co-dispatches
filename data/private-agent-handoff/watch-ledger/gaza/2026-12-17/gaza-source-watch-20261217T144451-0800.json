@@ -1,0 +1,136 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T144451-0800",
+  "scheduled_for": "2026-12-17T14:44:51-08:00",
+  "started_at": "2026-12-17T14:48:59-08:00",
+  "completed_at": "2026-12-17T22:50:34Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T13:48:37.582-08:00",
+    "end": "2026-12-17T22:50:34Z",
+    "method": "Previous recorded completion through current research completion; supplementary recall of recent newly recovered reports with explicit date caveats."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261217-prcs-al-mawasi-hospital-reopens",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/un-urges-israel-s-new-government-to-allow-more-aid-into-flood-hit-gaza/4163271",
+      "title": "UN urges Israel’s new government to allow more aid into flood-hit Gaza",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "event_date": "2026-12-17",
+      "location": "Al-Mawasi, Khan Younis, Gaza",
+      "affected_population_system": "Palestine Red Crescent Society field hospital: UN spokesperson Stéphane Dujarric reported brief suspension due to flooding and resumption after pumping water out. Exact suspension/reopening times and full capacity unknown; distinct from MSF Al-Zawaida hospital.",
+      "supporting_passage": "briefly suspended operations at its field hospital in Al-Mawasi because of flooding but resumed services after pumping out the water",
+      "source_type": "Established news agency reporting named UN spokesperson's briefing",
+      "classification": "follow-up",
+      "confidence": "high for attributed UN statement; direct PRCS confirmation not retrieved",
+      "bounded_discovery_context": "Targeted established-reporting search, full article retrieved. Publisher date December 18 (local date), Thursday briefing resolves to December 17; exact publication time unknown; December 18 already underway in Türkiye during PST watch. New operational status relative to previously logged flooding."
+    },
+    {
+      "finding_id": "gaza-20261217-shifa-dialysis-citric-acid-insulin-shortage",
+      "canonical_source_url": "https://alray.ps/ar/post/287345/%D8%A3%D8%A8%D9%88-%D8%B3%D9%84%D9%85%D9%8A%D8%A9-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D9%86%D9%82%D8%B5-%D8%AD%D8%A7%D8%AF-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AF-%D8%BA%D8%B3%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D9%84%D9%89-%D9%88%D8%A3%D9%82%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D9%88%D9%84%D9%8A%D9%86-%D8%A8%D8%BA%D8%B2%D8%A9",
+      "title": "أبو سلمية يحذّر من نقص حاد في مواد غسيل الكلى وأقلام الإنسولين بغزة",
+      "publisher": "Al-Rai Palestinian News Agency",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": null,
+      "event_date": "2026-12-17",
+      "location": "Al-Shifa Medical Complex, Gaza City; Gaza Strip",
+      "affected_population_system": "Named Al-Shifa director Mohammed Abu Salmiya reported exhaustion of citric acid solution needed for dialysis; about 250 patients depend on dialysis at Al-Shifa and 600 across Gaza. More than 2,000 patients require insulin pens amid serious shortages. Actual missed sessions, insulin interruption and deaths not established.",
+      "supporting_passage": "نفاد محلول (Citric Acid) اللازم لعمليات غسيل الكلى",
+      "source_type": "Government-affiliated news agency, direct attributed interview with hospital director",
+      "classification": "new",
+      "confidence": "medium-high for attributed shortage; independent verification and patient outcomes unavailable",
+      "bounded_discovery_context": "Linked from Al-Rai daily ceasefire report via its government news navigation; direct article retrieved. Page clock format ambiguous (09:24 body, 21:24 news list); no ISO timestamp asserted. Newly recovered, not necessarily first published in observation window."
+    },
+    {
+      "finding_id": "gaza-20261217-social-development-63-sites-7291-families-storm",
+      "canonical_source_url": "https://alray.ps/ar/post/287346/%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9--%D8%AA%D8%B6%D8%B1%D8%B1-63-%D9%85%D8%B1%D9%83%D8%B2%D9%8B%D8%A7-%D9%88%D9%85%D9%88%D9%82%D8%B9%D9%8B%D8%A7-%D8%AA%D8%B6%D9%85-7-291-%D8%A3%D8%B3%D8%B1%D8%A9-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6",
+      "title": "\"التنمية\": تضرر 63 مركزًا وموقعًا تضم 7,291 أسرة جراء المنخفض",
+      "publisher": "Al-Rai Palestinian News Agency",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": null,
+      "event_date": "2026-12-17",
+      "location": "Khan Younis, Rafah and central Gaza governorates",
+      "affected_population_system": "Gaza Ministry of Social Development initial damage assessment: 63 sites and 7,291 affected families, including 7,151 in sites and 140 outside. Inside-site needs: 10,531 tarpaulins, 2,097 tents, 15,857 blankets and 15,945 mattresses. Assessment ongoing. Overlaps broader previous flood counts; not additive.",
+      "supporting_passage": "تضرر 63 مركزًا وموقعًا، و7,291 أسرة جراء المنخفض الجوي؛ بواقع 7,151 أسرة داخل المراكز والمواقع و140 أسرة خارجها.",
+      "source_type": "Government-affiliated news agency reporting ministry assessment",
+      "classification": "follow-up",
+      "confidence": "medium for attributed preliminary assessment; no independent corroboration",
+      "bounded_discovery_context": "Direct linked government news article retrieved from Al-Rai navigation. Specific assessed sites and relief requirements not present in today's screened ledger. Publication time ambiguous (09:48 body, 21:48 list); event date stated. Not additive to earlier storm figures."
+    },
+    {
+      "finding_id": "gaza-20261217-education-flood-damage-schools",
+      "canonical_source_url": "https://alray.ps/ar/post/287336/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85--%D8%BA%D8%B1%D9%82-%D9%88%D8%AA%D8%B6%D8%B1%D8%B1-%D9%85%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+      "title": "\"التعليم\": غرق وتضرر مئات المدارس والخيام التعليمية في غزة",
+      "publisher": "Al-Rai Palestinian News Agency",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": null,
+      "event_date": "2026-12-17",
+      "location": "Gaza Strip, including coastal schools",
+      "affected_population_system": "Education infrastructure and children: Gaza education ministry reported hundreds of schools and learning tents flooded or damaged in current storm. Classroom equipment and tents damaged; exact count, attendance and closure duration unknown.",
+      "supporting_passage": "تعرض مئات المدارس والخيام التعليمية في قطاع غزة للغرق والضرر نتيجة المنخفض الجوي الحالي الذي يضرب القطاع.",
+      "source_type": "Government-affiliated news agency reporting ministry statement",
+      "classification": "new",
+      "confidence": "medium for attributed report; independent corroboration unavailable",
+      "bounded_discovery_context": "Direct linked government news article recovered from Al-Rai daily report. Distinct education infrastructure impacts rather than earlier displacement or field hospital flooding; report predates hourly window, newly recovered."
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": {
+      "ocha_opt": "Checked first via targeted search; publication index retrieved, latest listed December 13 statement and December 11 situation report.",
+      "who": "Checked first via targeted search; no new directly relevant WHO report retrieved; WHO EMRO situation report page inaccessible."
+    },
+    "additional_targeted_searches": 12,
+    "search_classes": [
+      "Shifa/Rantisi fuel and services",
+      "WAFA casualties",
+      "UNICEF/UNRWA/WFP food water displacement",
+      "MSF/ICRC/PRCS health transport",
+      "Rafah crossings evacuation COGAT",
+      "Reuters/AP ceasefire detention hostages",
+      "Arabic health",
+      "Arabic casualties aid crossings",
+      "WAFA/Anadolu flooding health",
+      "UN/OCHA crossings",
+      "food water shelter infrastructure",
+      "ceasefire civilian impact detention"
+    ],
+    "linked_followups": "Direct source pages and five linked Al-Rai articles inspected; no additional search queries.",
+    "deduplication": "All 14 prior December 17 heartbeats retrieved and screened. December 16 directory request returned empty content; historical production records and full historical assessments not rescanned. Today's findings distinct from prior ledger and previous run summaries; cross-day duplicate risk remains.",
+    "excluded": [
+      {
+        "url": "https://www.icrcnewsroom.org/story/en/1262/gaza-displaced-families-face-flooding-and-risk-of-disease-in-fourth-winter-in-tents",
+        "reason": "Already logged in 03:44 run."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177906",
+        "reason": "Previously recorded hospital flooding."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "Older assessment previously excluded; not fresh."
+      },
+      {
+        "url": "https://alray.ps/ar/post/287337/",
+        "reason": "December 16 daily monitoring figures, including claimed closed Rafah crossing and truck totals; methodology and independent confirmation unavailable; potential overlap with daily casualty update."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-50",
+        "reason": "2025 report, not current."
+      }
+    ],
+    "unresolved": "Al-Shifa and Al-Rantisi actual service shutdown, actual Egyptian patient transfers, and Al-Aqsa emergency surgery status remain unconfirmed. PRCS full restored capacity unknown.",
+    "material_new_degradation": false,
+    "production": "No changes to production, approvals, publication or scheduling."
+  }
+}

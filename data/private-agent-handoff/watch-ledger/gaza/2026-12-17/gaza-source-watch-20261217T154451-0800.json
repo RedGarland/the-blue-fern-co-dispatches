@@ -1,0 +1,92 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T154451-0800",
+  "scheduled_for": "2026-12-17T15:44:51-08:00",
+  "started_at": "2026-12-17T15:43:41-08:00",
+  "completed_at": "2026-12-17T15:45:17-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T14:50:34-08:00",
+    "end": "2026-12-17T15:45:17-08:00",
+    "method": "Previous recorded completion through current research completion; recent supplementary recall, not necessarily first publication in this interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261217-board-of-peace-egypt-police-training-mou",
+      "canonical_source_url": "https://msdrnews.com/133458/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%BA%D8%B2%D8%A9-%D9%8A%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7-%D9%85%D8%B9-%D9%85%D8%B5%D8%B1-%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%82%D9%88%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+      "title": "مجلس السلام واللجنة الوطنية لإدارة غزة يوقعان اتفاقاً مع مصر لتدريب قوة الشرطة الجديدة",
+      "publisher": "Masdar News",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": null,
+      "event_date": "2026-12-17",
+      "location": "Cairo, Egypt; Gaza Strip",
+      "affected_population_system": "Ceasefire implementation and Palestinian civilian policing. Masdar reports that the Board of Peace and National Committee for the Administration of Gaza signed a memorandum with Egypt for training recruits to a new civilian police force. Report cites a dated Board statement and named officials. Training commencement, movement permissions, deployment and actual security impact unverified.",
+      "supporting_passage": "وقّع مجلس السلام واللجنة الوطنية لإدارة غزة، الخميس، مذكرة تفاهم مع الحكومة المصرية لتدريب المنتسبين الجدد إلى جهاز الشرطة المدنية الجديد",
+      "source_type": "Palestinian news outlet reporting attributed official statement",
+      "classification": "new",
+      "confidence": "medium; full attributed report retrieved, original statement and independent corroboration not retrieved",
+      "bounded_discovery_context": "Followed related link from Arabic humanitarian convoy report; full article dated December 17 at 8:19 PM, timezone not explicit. Newly recovered, likely predates hourly window. Distinct from all screened December 17 findings. Report attributes a projected initial 400 recruits and January training start to NYT, not independently retrieved; not asserted as confirmed."
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": {
+      "ocha_opt": "Searched first; direct homepage latest December 13 statement and December 11 situation report. Search index additionally showed December 17 annual plan, already logged at 01:44.",
+      "who": "Searched first; no fresh relevant WHO report retrieved; direct WHO EMRO situation report page inaccessible."
+    },
+    "additional_targeted_searches": 12,
+    "search_classes": [
+      "OCHA annual plan",
+      "WHO EMRO",
+      "aid crossing evacuation",
+      "hospital fuel/dialysis",
+      "casualties",
+      "UN flooding briefing",
+      "ceasefire/detention",
+      "UNICEF/WFP/UNRWA",
+      "AP Israeli aid policy",
+      "PRCS/MSF/ICRC",
+      "Arabic healthcare/crossings",
+      "OCHA humanitarian appeal"
+    ],
+    "deduplication": "All 15 prior December 17 heartbeats and 12 December 16 afternoon/evening heartbeats retrieved and screened. Historical production records and earlier cross-day records not rescanned.",
+    "excluded": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177910",
+        "reason": "Daily casualty report already logged at 02:44."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-needs-and-response-plan-2027",
+        "reason": "Already logged at 01:44."
+      },
+      {
+        "url": "https://whdh.com/news/israels-new-government-is-reversing-some-netanyahu-policies-hoping-to-ease-its-isolation/",
+        "reason": "No new concrete Gaza aid policy implementation verified; rhetoric and previously reported incidents."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177913",
+        "reason": "West Bank, outside Gaza scope."
+      },
+      {
+        "url": "https://msdrnews.com/133257/",
+        "reason": "December 14 convoy announcement; actual entry unverified, older coverage and cross-day duplicate risk."
+      },
+      {
+        "url": "https://msdrnews.com/133461/",
+        "reason": "Prison policy review pledge not implemented; Gaza-specific detainee impact not established."
+      },
+      {
+        "url": "https://qudsnen.com/share/68774",
+        "reason": "Direct page returned only headline; storm figures overlap previous reporting."
+      }
+    ],
+    "unresolved": "WHO EMRO access; primary Board statement; actual Al-Shifa/Al-Rantisi shutdown and Rafah patient transfers; no full historical production scan.",
+    "material_new_degradation": false,
+    "production": "No changes to production, approvals, publication or scheduling."
+  }
+}

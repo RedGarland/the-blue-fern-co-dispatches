@@ -1,0 +1,109 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T084451-0800",
+  "scheduled_for": "2026-12-17T08:44:51-08:00",
+  "started_at": "2026-12-17T08:40:33-08:00",
+  "completed_at": "2026-12-17T16:41:50.772Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T07:51:09.416-08:00",
+    "end": "2026-12-17T16:41:50.772Z",
+    "method": "Previous verified research completion to current research completion; bounded date-filtered supplementary recall. Earlier publication dates not treated as new event times."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first and opened official homepage; latest situation report returned December 10, published December 11. No distinct new operational release verified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Searched first; December 3 Health Cluster warning and December 14 HeRAMS release returned; no new operational release verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct access failed; existing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel, Al-Aqsa surgery, Rafah evacuation",
+      "Aid, water, food, kitchens, crossings",
+      "Civilian casualties, military strikes, ceasefire, hostages",
+      "Displacement, flooding, MSF, ICRC, UNRWA, UNICEF",
+      "UN News humanitarian updates",
+      "MSF hospital flooding",
+      "Date-specific hospital, aid, casualties, WAFA, Anadolu, Reuters",
+      "Arabic Al-Aqsa fuel, surgery, Rafah crossing and aid",
+      "WFP, UNRWA, food, water and kitchens",
+      "Reuters/AP ceasefire, detention, hostages and strikes",
+      "Date-specific Al Jazeera, Anadolu, WAFA flooding and casualties",
+      "OCHA, Health Cluster, ReliefWeb, medical evacuation and hospitals"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 12,
+      "method": "Read all eight earlier December 17 heartbeat files and four preceding December 16 files; compared titles, URLs and earlier exclusion notes, supplemented by previous run's documented review. No fresh full historical production scan.",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.youm7.com/story/2026/12/17/إكسترا-نيوز-اصطفاف-أعداد-كبيرة-من-الشاحنات-أمام-معبر-رفح/7659157",
+        "reason": "Previously recorded Egyptian correspondent report on queued aid and ambulance preparations; no newly verified patient transfer or aid delivery."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177906",
+        "reason": "Previously logged displacement camp and field hospital flooding, including MSF disruption."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177910",
+        "reason": "Previously logged two deaths and ten injuries; cumulative total previously screened and not distinct."
+      },
+      {
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "reason": "December 14 release previously screened, data through November 30."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "reason": "Older report previously screened."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "December 12 assessment previously screened; search returned UN-hosted copy, no new revision established."
+      }
+    ],
+    "unresolved_leads": [
+      {
+        "topic": "Al-Aqsa Hospital",
+        "reason": "No direct confirmation of reported surgery and critical admission suspension or implementation timing recovered."
+      },
+      {
+        "topic": "Actual Rafah medical transfers and aid deliveries",
+        "reason": "Preparations previously logged, execution not confirmed."
+      },
+      {
+        "topic": "Public kitchen closures, Egyptian construction worker entry, UNOSAT assessment",
+        "reason": "No new sufficiently traceable confirmation recovered."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; UN News blocked by robots.txt, both limitations recorded in previous runs.",
+      "Fresh search results sparse and frequently off-date despite recency filters. No qualifying new finding established; not evidence of absence.",
+      "Historical production ledger and complete HeRAMS, UNICEF and UNOSAT assessments not rescanned.",
+      "Research completion recorded just before persistence; run started before nominal scheduled timestamp."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

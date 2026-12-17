@@ -1,0 +1,136 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T054451-0800",
+  "scheduled_for": "2026-12-17T05:44:51-08:00",
+  "started_at": "2026-12-17T05:46:46-08:00",
+  "completed_at": "2026-12-17T13:49:14.715Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T04:49:14-08:00",
+    "end": "2026-12-17T13:49:14.715Z",
+    "method": "Prior verified research completion to current research completion; bounded recall of dated earlier reporting, not a claim that events occurred during the hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261217-alquds-al-mezan-winter-weather-14-deaths",
+      "canonical_source_url": "https://alquds.com/en/posts/528697-a-low-pressure-system-floods-displacement-camps-in-gaza-recording-14-deaths-in-a",
+      "title": "A low-pressure system floods displacement camps in Gaza, recording 14 deaths in a month",
+      "publisher": "Al-Quds",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": "2026-12-17T09:32:00+02:00",
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Al-Mezan Center for Human Rights reportedly recorded 14 weather-related deaths over one month, including a child; seven were older people with pneumonia or acute respiratory disease, according to the attributed report. Individual dates, exact reporting interval, and primary statement not retrieved.",
+      "supporting_passage": "The Al-Mezan Center for Human Rights recorded 14 deaths in the Strip within one month due to the direct and indirect repercussions of the low-pressure system.",
+      "source_type": "Established Palestinian newspaper reporting attributed to named human rights monitoring organization",
+      "classification": "follow-up",
+      "confidence": "medium for the attributed count; original dataset and time interval not independently verified",
+      "bounded_discovery_context": "Recovered via a related article link during bounded December 17 search. Published 23:32 PST December 16, before the hourly window. No matching finding among 54 screened Dec 15–17 heartbeat files. OCHA's Dec 11 report gave a separate Ministry of Health count of 13 as of Dec 8; Al Jazeera's Dec 17 indexed correspondent report gave 18 without an explicit source or period. These totals cannot be added or treated as a confirmed increase; underlying definitions and time windows may differ.",
+      "related_source_urls": [
+        "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade"
+      ]
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Domain searched first; homepage and publications list latest Dec 13, Dec 10 situation report published Dec 11. No newly verified operational release; prior HNRP already logged."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Domain searched first; emergency overview and Dec 3 Health Cluster alert returned, Dec 13 HeRAMS November overview also found; no new official operational update verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct access failed, existing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Casualties ceasefire negotiations crossings aid Reuters AP Al Jazeera",
+      "Hospital fuel Al-Aqsa medical evacuation ambulance WHO MSF",
+      "Flood displacement shelter water sanitation UNRWA UNICEF ICRC",
+      "WFP food aid access crossings",
+      "WAFA Anadolu casualties flooding",
+      "Detention hostages ceasefire Rafah",
+      "Date-filtered hospitals fuel neonatal ambulance",
+      "Date-filtered WAFA Anadolu strikes",
+      "Arabic hospital fuel crossing aid injuries",
+      "Egyptian workers Emirati housing approval",
+      "Date-filtered UN aid water evacuation food ceasefire detention",
+      "UNOSAT flood assessment product 4277"
+    ],
+    "dedupe": {
+      "dec15_heartbeats_screened": 25,
+      "dec16_heartbeats_screened": 24,
+      "dec17_heartbeats_screened": 5,
+      "total_heartbeats_screened": 54,
+      "production_ledger_rescanned": false,
+      "method": "Read findings from all listed Dec 15–17 heartbeat files through previous hourly run, including Dec 15 nonstandard extra file. Initial oversized Dec 16–17 read hit tool-call cap after 20; remaining nine retrieved separately. Compared URLs, claim content and dates."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177906",
+        "reason": "Previously recorded MSF Al-Zawaida service halt and other hospital flooding."
+      },
+      {
+        "url": "https://www.icrcnewsroom.org/story/en/1262/gaza-displaced-families-face-flooding-and-risk-of-disease-in-fourth-winter-in-tents",
+        "reason": "Previously logged ICRC sanitation intervention."
+      },
+      {
+        "url": "https://www.kanannews.net/post/65871/",
+        "reason": "Previously recorded planned Al-Aqsa suspension; no confirmed onset."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "Dec 12 assessment previously screened; no new revision."
+      },
+      {
+        "url": "https://mobil.aa.com.tr/en/middle-east/israeli-strikes-gunfire-kill-1-palestinian-injure-2-others-in-gaza/4161289",
+        "reason": "Duplicate Dec 16 incidents."
+      }
+    ],
+    "unresolved_leads": [
+      {
+        "url": "https://alquds.com/en/posts/528355-israeli-approval-for-egyptian-crews-to-enter-and-begin-construction-of-the",
+        "reason": "Full report newly recovered, citing unnamed informed sources on entry approval for 225 Egyptian workers for temporary shelter project intended for 8,000 families. No official confirmation or entry verified; retain as lead, not finding."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade",
+        "reason": "Indexed correspondent entry reported at least 18 weather deaths; original attribution and reporting interval not specified, and full live entry not recovered. Do not treat as confirmed increase or add to Al-Mezan count."
+      },
+      {
+        "url": "https://unosat.org/products/4277",
+        "reason": "Direct access failed; mirror landing page found at https://humara.org/report/3aa36efc-827d-450a-b93d-5b2f36f6aab8 but no readable report content."
+      },
+      {
+        "url": "https://alquds.com/en/posts/528697-a-low-pressure-system-floods-displacement-camps-in-gaza-recording-14-deaths-in-a",
+        "reason": "Also attributes public kitchen closures to Gaza mayor; precise timing, scope and original remarks not verified; retained as lead."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; UNOSAT underlying assessment not recovered.",
+      "Many search results stale or off-date; no exhaustive event census.",
+      "Al-Mezan original statement not independently retrieved; weather death totals from different sources are not directly comparable.",
+      "Historical production records, pre-Dec 15 heartbeats and complete HeRAMS/UNICEF assessments not rescanned.",
+      "Al-Aqsa actual suspension onset remains unresolved.",
+      "Research completion recorded immediately before persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

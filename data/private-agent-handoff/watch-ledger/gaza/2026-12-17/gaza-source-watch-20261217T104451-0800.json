@@ -1,0 +1,121 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T104451-0800",
+  "scheduled_for": "2026-12-17T10:44:51-08:00",
+  "started_at": "2026-12-17T10:41:06-08:00",
+  "completed_at": "2026-12-17T10:42:12-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T09:46:30.781-08:00",
+    "end": "2026-12-17T10:42:12-08:00",
+    "method": "Prior recorded research completion to current research completion; bounded supplementary recall of recent dated reporting, not an assertion that publication or event fell within the hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261217-qatar-mofa-unops-2-7m-liter-fuel-grant",
+      "canonical_source_url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/17/qatar-provides-2.7-million-liters-of-fuel-grant-to-support-humanitarian-services-and-health-sector-in-gaza",
+      "title": "Qatar Provides 2.7 Million Liters of Fuel Grant to Support Humanitarian Services and Health Sector in Gaza",
+      "publisher": "Qatar Ministry of Foreign Affairs",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Hospitals, health centers, humanitarian organizations and other fuel-dependent essential services. Qatar reports a grant for approximately 2.7 million liters of fuel in cooperation with UNOPS. Actual crossing, delivery dates, facility allocations and restoration of suspended services not established.",
+      "supporting_passage": "has provided a grant to supply approximately 2.7 million liters of fuel to the Gaza Strip",
+      "source_type": "Primary official donor government announcement",
+      "classification": "new",
+      "confidence": "high for announced grant; delivery and operational effect unverified",
+      "bounded_discovery_context": "December 17 date-specific humanitarian/fuel search; full official announcement retrieved. No matching grant in 20 directly screened Dec 16–17 heartbeats. Precise publication time unavailable; newly recovered dated announcement, not proven within observation hour."
+    },
+    {
+      "finding_id": "gaza-20261217-anadolu-government-media-office-cumulative-storm-impact-municipal-capacity",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/-gaza-storms-kill-at-least-18-palestinians-affect-over-500-000-displaced-people-officials/4162680",
+      "title": "Gaza storms kill at least 18 Palestinians, affect over 500,000 displaced people: Officials",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Government Media Office attributes at least 18 deaths to storms and collapse of previously damaged buildings, reports over 120,000 families directly affected since November 7, more than 160,000 tents flooded or damaged, 77 building/wall collapse cases, over 700 locations inaccessible to specialist teams and less than 10% response to over 10,000 distress calls. Union of Gaza Strip Municipalities coordinator Husni Muhanna reports municipal operations at no more than 20% capacity; union warns over 4,700 buildings at risk of collapse. No independent validation of these estimates. Counts overlap with prior storm reports and are not additive.",
+      "supporting_passage": "Muhanna said municipalities were operating at no more than 20% of their capacity",
+      "source_type": "Established reporting quoting named municipal coordinator and attributed local government figures",
+      "classification": "follow-up",
+      "confidence": "medium for attributed figures and direct interview; primary Government Media Office dataset and independent corroboration unavailable",
+      "bounded_discovery_context": "Full dated Anadolu article retrieved. Distinct cumulative damage and rescue response estimates, and named source for municipal capacity, not present in 20 directly screened heartbeats; 206 sites, 802 calls and 125 missions already logged and not counted again. Earlier 14-death Al-Mezan estimate differs in source and scope; no confirmed incremental death count inferred. Publication clock and individual incident dates unknown."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first; homepage and Dec 10 report surfaced, previously screened. Dec 17 needs plan already logged."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Searched first; no new Gaza operational release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; existing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel and Rafah evacuation",
+      "Civilian casualties and WAFA",
+      "Aid food water kitchens crossings displacement",
+      "Ceasefire negotiations hostages detainees Reuters AP",
+      "MSF ICRC UNICEF UNRWA WFP hospital floods",
+      "Arabic hospital fuel crossing casualties",
+      "Date-specific hospital fuel aid",
+      "UN humanitarian crossings update",
+      "Al Jazeera Anadolu Middle East Eye latest casualties",
+      "ReliefWeb humanitarian health",
+      "Arabic hospital fuel relief",
+      "Rafah evacuation ceasefire Egypt"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 20,
+      "method": "Ten Dec 17 00–09 slots and ten Dec 16 14–23 slots, plus preceding run's documented exclusions and earlier broader screening notes.",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.hrw.org/news/2026/12/17/gaza-israeli-forces-kill-wound-children",
+        "reason": "Already logged in Dec 16 23:44 heartbeat."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "reason": "Previously screened report, published Dec 11."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/-gaza-storms-kill-at-least-18-palestinians-affect-over-500-000-displaced-people-officials/4162680",
+        "reason": "Previously recorded 206 sites, 802 calls and 125 missions excluded from new finding."
+      }
+    ],
+    "unresolved_leads": [
+      "Fuel grant actual delivery and facility allocation; Al-Aqsa emergency surgery and critical admissions; completed Rafah patient transfers; public kitchen closures."
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; some search results stale or off-date.",
+      "No precise publication time for either finding; not confirmed within hourly observation window.",
+      "Historical production records and full UNICEF, UNOSAT and HeRAMS assessments not rescanned.",
+      "Completed_at marks research completion immediately before persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

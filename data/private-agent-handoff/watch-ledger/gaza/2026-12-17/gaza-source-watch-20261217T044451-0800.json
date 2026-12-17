@@ -1,0 +1,121 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T044451-0800",
+  "scheduled_for": "2026-12-17T04:44:51-08:00",
+  "started_at": "2026-12-17T04:48:10-08:00",
+  "completed_at": "2026-12-17T04:49:14-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T03:47:45.722-08:00",
+    "end": "2026-12-17T04:49:14-08:00",
+    "method": "Prior verified completion through current research completion; includes newly recovered reporting rather than implying event or publication occurred in the hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261217-wafa-msf-al-zawaida-field-hospital-flood-service-halt",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177906",
+      "title": "Heavy rain floods displacement camps and field Hospitals across Gaza",
+      "publisher": "Palestine News and Information Agency (WAFA)",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": "2026-12-17T09:17:00+02:00",
+      "event_date": null,
+      "location": "Al-Zawaida, central Gaza Strip",
+      "affected_population_system": "Belgian Médecins Sans Frontières field hospital and patients relying on its services. WAFA reports flood-related interruption of operations and halt of medical services. Duration, service scope, patient numbers, exact event date, and current reopening status unknown.",
+      "supporting_passage": "disrupting operations and halting medical services provided to residents",
+      "source_type": "Established Palestinian official news agency reporting; facility operator confirmation not retrieved",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": "Retrieved full WAFA article, dated 17 December 09:17 local (16 December 23:17 PST). New facility-specific service interruption absent from 28 prior standard Dec 16–17 heartbeat findings. Earlier Hilal/PRCS and Mercy Indonesia facility flooding and camp flooding already logged and excluded as duplicate. No inference of full or ongoing closure beyond reported halt; primary MSF confirmation unavailable."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; homepage latest listed Dec 13, situation report Dec 11; no fresh operational release verified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "result": "Checked first; Dec 3 Health Cluster alert returned, no fresh operational release verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct access failed; pre-existing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel generator Al Aqsa medical evacuation",
+      "Casualties WAFA Reuters AP",
+      "Flood displaced camps water sewage UNRWA UNICEF",
+      "Crossings aid trucks food WFP",
+      "Ceasefire negotiations hostages detention",
+      "UN humanitarian briefing fuel",
+      "Date-specific hospital aid flooding",
+      "Date-specific WAFA casualties crossings",
+      "PRCS MSF ICRC ambulance",
+      "Ceasefire talks Al Jazeera Anadolu",
+      "Arabic hospital fuel casualties crossings",
+      "UNOSAT flood assessment ReliefWeb"
+    ],
+    "dedupe": {
+      "previous_day_heartbeats_screened": 24,
+      "current_day_heartbeats_screened": 4,
+      "production_ledger_rescanned": false,
+      "method": "Read all 28 standard Dec 16–17 preceding heartbeat findings. Initial retrieval hit tool call limit after 16 files; remaining 12 successfully retrieved separately."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177910",
+        "reason": "Same 2 deaths and 10 injuries as already recorded Dec 17 daily MoH report."
+      },
+      {
+        "url": "https://www.kanannews.net/post/65871/",
+        "reason": "Al-Aqsa outpatient/elective surgery suspension announcement already recorded Dec 16; not proof of implementation."
+      },
+      {
+        "url": "https://palsawa.com/en/world/gaza",
+        "reason": "Cooking gas trucks already recorded; cold death headline not sufficiently sourced in retrieved category listing."
+      },
+      {
+        "url": "https://www.kanannews.net/post/65865/",
+        "reason": "Dec 15 strike report, older and not independently established as a new nonduplicate incident; not accepted."
+      }
+    ],
+    "unresolved_leads": [
+      {
+        "url": "https://www.kanannews.net/post/65877/",
+        "reason": "Headline on approval for Egyptian technicians/workers to enter Gaza; linked article inaccessible, no underlying evidence retrieved."
+      },
+      {
+        "url": "https://unosat.org/products/4277",
+        "reason": "Underlying assessment not recovered."
+      },
+      {
+        "url": "https://www.kanannews.net/post/65871/",
+        "reason": "Actual implementation of Al-Aqsa suspension not verified."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible.",
+      "Fresh results sparse; some search results returned older material.",
+      "No operator confirmation of MSF hospital service halt; report predates observation window.",
+      "Historical production records, Dec 15 and older heartbeats and full UNOSAT/HeRAMS/UNICEF assessments not rescanned.",
+      "Completion timestamp recorded at research completion before persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

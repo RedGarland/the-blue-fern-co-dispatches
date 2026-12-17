@@ -1,0 +1,121 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T034451-0800",
+  "scheduled_for": "2026-12-17T03:44:51-08:00",
+  "started_at": "2026-12-17T03:45:56-08:00",
+  "completed_at": "2026-12-17T11:47:45.722Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T02:43:48-08:00",
+    "end": "2026-12-17T11:47:45.722Z",
+    "method": "Prior verified completion through current research completion; supplementary newly recovered reporting, not inferred hourly event timing."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261217-icrc-winter-sanitation-response-eight-trucks",
+      "canonical_source_url": "https://www.icrcnewsroom.org/story/en/1262/gaza-displaced-families-face-flooding-and-risk-of-disease-in-fourth-winter-in-tents",
+      "title": "Gaza: Displaced families face flooding and risk of disease in fourth winter in tents",
+      "publisher": "International Committee of the Red Cross",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Displaced households and Coastal Municipalities Water Utility (CMWU). ICRC reports eight sewage vacuum trucks and portable suction pumps provided to CMWU, sandbag assistance intended to protect shelters of more than 20,000 people, and enhanced canvas shelters for hundreds of families. Dates of delivery, deployment and realized coverage unknown.",
+      "supporting_passage": "Eight sewage vacuum trucks were provided to the CMWU, which will operate them to remove wastewater from where people live",
+      "source_type": "Primary humanitarian organization operational report",
+      "classification": "follow-up",
+      "confidence": "high for ICRC's reported own assistance; unknown deployment timing and achieved coverage",
+      "bounded_discovery_context": "December 17 dated ICRC newsroom article and transcript retrieved in full. Distinct quantified response details absent from findings in all 27 prior standard Dec 16–17 heartbeats; not a new flood incident. Publication time, delivery dates, and whether trucks were already deployed are unknown. No inference that disease outbreak has occurred or that 20,000 people have already been reached."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first; homepage latest listed Dec 13 and situation report published Dec 11. No fresh operational release verified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+        "result": "Searched first; older Health Cluster fuel alert returned, no new operational release verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; existing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Casualties WAFA Anadolu Reuters",
+      "Hospital fuel, Al-Aqsa, ambulance, medical evacuation PRCS MSF",
+      "Aid crossing Rafah food water UNRWA WFP UNICEF",
+      "Flood displacement UNOSAT IOM shelters",
+      "Ceasefire negotiations hostages detainees",
+      "Arabic hospital fuel evacuation casualties",
+      "Date-filtered WAFA casualties",
+      "Date-filtered Anadolu hospital casualties",
+      "Date-filtered ReliefWeb aid water crossings",
+      "Date-filtered Arabic hospital fuel crossing casualties",
+      "Date-filtered ceasefire detention",
+      "Date-filtered ICRC flood sanitation cold deaths"
+    ],
+    "dedupe": {
+      "previous_day_heartbeats_screened": 24,
+      "current_day_heartbeats_screened": 3,
+      "production_ledger_rescanned": false,
+      "method": "Read all standard Dec 16–17 preceding heartbeat findings in bounded batches; initial oversized attempt exceeded tool call cap, recovered successfully."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177893",
+        "reason": "Previously recorded Nuseirat strike."
+      },
+      {
+        "url": "https://shms.ps/post/221086/",
+        "reason": "Previously logged planned service suspension; no implementation confirmation."
+      },
+      {
+        "url": "https://www.aa.com.tr/ar/الدول-العربية/صحة-غزة-وفاة-أكثر-من-ألفي-مريض-جراء-الحصار-ومستشفيات-تتوقف-الخميس-/4161745",
+        "reason": "Previously recorded evacuation cumulative claims and conflicting dialysis estimates."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "Older Dec 12 assessment; not new hourly reporting."
+      },
+      {
+        "url": "https://qudsnen.com/share/68775",
+        "reason": "Only headline retrieved; attribution, dates and underlying evidence unavailable."
+      }
+    ],
+    "unresolved_leads": [
+      {
+        "url": "https://unosat.org/products/4277",
+        "reason": "Underlying assessment not retrieved on this run."
+      },
+      {
+        "url": "https://shms.ps/post/221086/",
+        "reason": "Actual implementation of Al-Aqsa suspension remains unverified."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible.",
+      "Fresh results sparse and some off-date despite date filters.",
+      "Historical production records, Dec 15 and older heartbeats, and full UNOSAT/HeRAMS/UNICEF assessments not rescanned.",
+      "ICRC publication date verified; actual delivery and deployment dates unknown.",
+      "Completion timestamp recorded at research completion before persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

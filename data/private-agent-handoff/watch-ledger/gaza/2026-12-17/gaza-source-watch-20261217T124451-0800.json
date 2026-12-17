@@ -1,0 +1,111 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T124451-0800",
+  "scheduled_for": "2026-12-17T12:44:51-08:00",
+  "started_at": "2026-12-17T12:40:56-08:00",
+  "completed_at": "2026-12-17T20:44:39.297Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T11:43:03.274-08:00",
+    "end": "2026-12-17T20:44:39.297Z",
+    "method": "Previous recorded completion through current research completion, with bounded recall of newly recovered dated reports."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261217-petra-jordanian-field-hospitals-10-truck-medical-delivery",
+      "canonical_source_url": "https://petra.gov.jo/en/news/medical-10-truck-supply-convoy-sent-for-jordanian-field-hospitals-in-gaza",
+      "title": "Medical 10-truck supply convoy sent for Jordanian field hospitals in Gaza",
+      "publisher": "Jordan News Agency (Petra)",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": "2026-12-17T14:16:07",
+      "event_date": "2026-12-16",
+      "location": "Jordanian field hospitals in northern and southern Gaza",
+      "affected_population_system": "Medical supply access; 10 trucks reportedly arrived with skin-disease and chronic-illness treatments, surgical instruments and consumables. Both facilities reportedly continued operating around the clock. Patient counts and exact allocations unknown.",
+      "supporting_passage": "a convoy of 10 trucks carrying medical supplies arrived Wednesday at the Jordanian field hospitals in the northern and southern Gaza Strip.",
+      "source_type": "Official Jordanian news agency reporting a statement from the hospital force commander",
+      "classification": "new",
+      "confidence": "high for attributed delivery; independent receipt documentation and patient-level effects not established",
+      "bounded_discovery_context": "Targeted Jordan medical evacuation/WHO/fuel search returned dated article; full page retrieved. Published before hourly window; new to screened watch records. Wednesday resolves to December 16; timestamp shown without timezone."
+    },
+    {
+      "finding_id": "gaza-20261215-petra-jordan-medical-corridor-40th-group-38-children",
+      "canonical_source_url": "https://petra.gov.jo/en/news/jordan-evacuates-40th-group-of-gaza-pediatric-patients-under-medical-corridor",
+      "title": "Jordan Evacuates 40th Group of Gaza Pediatric Patients Under Medical Corridor",
+      "publisher": "Jordan News Agency (Petra)",
+      "source_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "publication_timestamp": "2026-12-15T08:02:20",
+      "event_date": "2026-12-14",
+      "location": "Gaza Strip to Jordan",
+      "affected_population_system": "38 sick children and 38 accompanying relatives reportedly evacuated by Jordan Armed Forces, coordinated with Ministry of Health and WHO; 40th group under Jordan Medical Corridor. Treatment outcomes and individual diagnoses unknown.",
+      "supporting_passage": "evacuated 38 sick children and 38 accompanying relatives from the Gaza Strip on Monday",
+      "source_type": "Official Jordanian news agency reporting military-led humanitarian operation",
+      "classification": "follow-up",
+      "confidence": "high for attributed transfer and count; independent WHO confirmation not retrieved",
+      "bounded_discovery_context": "Newly recovered dated report resolves the prior heartbeat's unresolved December 14 pediatric evacuation lead. Initial indexed URL failed; equivalent canonical full article retrieved. Monday resolves to December 14. Older than observation window; no matching transfer found in 63 prior heartbeat findings; separate from reported Rafah transfers."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first and homepage checked. Dec 11 situation report and Dec 13 statement surfaced; indexed Dec 17 needs plan already logged."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Searched first; existing Dec 3 cluster warning and WHO emergency overview; no new dated direct report retrieved."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; existing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel and Rafah medical evacuation",
+      "Aid crossings food water WFP UNICEF UNRWA",
+      "Civilian casualties strikes ceasefire negotiations detention",
+      "MSF PRCS hospital ambulance flooding",
+      "Displacement flooding infrastructure ICRC IOM",
+      "Arabic Al-Aqsa fuel and Rafah",
+      "Arabic date-specific casualties hospital aid",
+      "Arabic Rafah patient transfers aid trucks",
+      "Date-specific WAFA Anadolu Al Jazeera",
+      "UN humanitarian briefing and crossings",
+      "Arabic kitchens water hospital fuel displacement",
+      "Jordan medical evacuation WHO and Qatar UNOPS fuel"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 63,
+      "method": "All Dec 15 and Dec 16 slots, Dec 17 slots 00–11, Dec 14 slots 21–23. Initial oversized retrieval failed and was recovered in batches.",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      "ICRC winter sanitation response, Qatar fuel grant, Anadolu storm assessment, WHO oxygen capacity and WAFA field hospital flooding already logged.",
+      "Egypt convoy 333 dated Dec 14/15 older and subsequent convoy 334 already recorded; not included as new."
+    ],
+    "unresolved_leads": [
+      "Actual Rafah patient transfers in current window, Qatar grant delivery and Al-Aqsa emergency surgery/critical admissions not newly verified."
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible. Full production records and complete UNICEF, HeRAMS and UNOSAT assessments not rescanned.",
+      "Both accepted reports predate the observation window; earlier evacuation included as resolution of previously recorded unresolved lead, not an evacuation today.",
+      "Both reports from same official news agency; independent corroboration and beneficiary outcomes unavailable.",
+      "Completed_at denotes research completion immediately before persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

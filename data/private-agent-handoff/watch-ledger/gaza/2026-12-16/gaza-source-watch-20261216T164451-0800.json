@@ -1,0 +1,99 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T164451-0800",
+  "scheduled_for": "2026-12-16T16:44:51-08:00",
+  "started_at": "2026-12-16T16:45:43-08:00",
+  "completed_at": "2026-12-16T16:46:47-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T23:43:37.031Z",
+    "end": "2026-12-16T16:46:47-08:00",
+    "method": "Prior verified research completion to current research completion; 1–2 day search lookback for missed dated reporting, not exhaustive event census."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first; latest indexed statement December 13; December 10 situation report published December 11, no newer dated report surfaced."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first; accessible indexed emergency overview, no new dated operational release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; continuing known limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel, ambulance, evacuation",
+      "Casualties and shelling",
+      "UN aid, water, food, displacement, crossings",
+      "Ceasefire, negotiations, detention, hostages",
+      "Floods, sewage, electricity, water infrastructure",
+      "COGAT crossings, medical evacuation, fuel",
+      "Date-filtered hospital and aid",
+      "Arabic hospital, fuel, ambulance, water, injuries",
+      "WAFA, Anadolu, Al Jazeera casualties and displacement",
+      "UN, UNICEF, WFP, MSF, ICRC",
+      "Reuters, AP, AFP ceasefire and crossings",
+      "Arabic civil defence, displacement, aid, crossings"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 16,
+      "previous_day_heartbeats_screened": 0,
+      "production_ledger_rescanned": false,
+      "method": "Read standard December 16 00:44–15:44 heartbeat files; prior-day coverage inferred only from their documented checks."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies",
+        "reason": "Named clinician confirmation of previously recorded deaths; same event logged 04:44, not a separate development."
+      },
+      {
+        "url": "https://m.aa.com.tr/en/middle-east/israeli-strikes-gunfire-kill-1-palestinian-injure-2-others-in-gaza/4161289",
+        "reason": "Previously recorded Nuseirat strike and northern injuries."
+      },
+      {
+        "url": "https://www.reutersconnect.com/item/gaza-hospitals-struggle-to-maintain-lifesaving-care-as-fuel-runs-low/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIxNjQzMzc3MjMx",
+        "reason": "Anadolu footage already considered; reported actual suspension conflicts with Dec 17 effective date in earlier notice, not newly verified."
+      },
+      {
+        "url": "https://www.jns.org/news/israel-news/cogat-more-than-87-of-the-flood-sites-in-gaza-have-been-cleared",
+        "reason": "Flood clearance already recorded 06:44; cumulative aid and facility claims previously excluded."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "December 12 assessment repeatedly screened, no newer revision established; full report not rescanned."
+      },
+      {
+        "url": "https://akhbarpalestine.com/en/gaza-dashboard/",
+        "reason": "Unattributed dynamic dashboard: indexed December 16 house collapse, Egyptian worker entry approval and demolition claims lack independently traceable support. Opened dashboard also alleges new flood impacts at displaced camps and field hospitals on December 17 local time, including Hilal field hospital at 02:18. Timezone unverified and later entries may be outside observation window even if Gaza local time; no underlying primary source or verified service impact obtained within exhausted search budget. Treat as unverified leads only, not qualifying findings."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261216-gaza-health-ministry-warns-nearly-700-patients-at-risk-as-dialysis-supplies-run-low/",
+        "reason": "Duplicate dialysis warning."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible, as in prior run.",
+      "Search results frequently stale or unrelated; historical production records, December 15 heartbeat contents and full UNICEF/HeRAMS reports not rescanned.",
+      "Unattributed flood leads require primary or established reporting confirmation; no qualifying new development established within search cap."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

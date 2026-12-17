@@ -1,0 +1,149 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T024451-0800",
+  "scheduled_for": "2026-12-17T02:44:51-08:00",
+  "started_at": "2026-12-17T02:42:37-08:00",
+  "completed_at": "2026-12-17T02:43:48-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T01:47:39.430-08:00",
+    "end": "2026-12-17T02:43:48-08:00",
+    "method": "Previous verified completion through current research completion; supplementary newly recovered reporting permitted, with source-local publication dates and event dates distinguished."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261217-moh-palestine-health-complex-generator-stopped",
+      "canonical_source_url": "https://alray.ps/ar/post/287327/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9--%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%AE%D8%B7%D9%8A%D8%B1%D8%A9-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%85%D9%88%D9%84%D8%AF-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A-%D8%A8%D9%85%D8%AC%D9%85%D8%B9-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86",
+      "title": "\"الصحة\": تداعيات خطيرة جراء توقف المولد الرئيسي بمجمع فلسطين",
+      "publisher": "Palestinian Al-Ray Agency",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": "2026-12-17T10:26:00+02:00",
+      "event_date": null,
+      "location": "Palestine Health Complex, Gaza Strip; precise locality not stated",
+      "affected_population_system": "Gaza Ministry of Health reports main generator stopped for lack of fuel and oil. Generator supplies central oxygen station and central medicine stores, including refrigerators for medicines and vaccines. Actual oxygen interruption, spoilage, duration and patient impact unverified.",
+      "supporting_passage": "توقف المولد الكهربائي الرئيسي في مجمع فلسطين الصحي؛ نتيجة عدم توفر الزيوت ووقود التشغيل",
+      "source_type": "Local government-affiliated news agency reporting attributed Gaza Ministry of Health urgent statement",
+      "classification": "new",
+      "confidence": "medium; attributed official statement, original not separately retrieved",
+      "bounded_discovery_context": "Arabic targeted search returned Dec 17 casualty report; followed linked same-day generator report. Specific reported equipment failure distinct from prior WHO general oxygen warning and Al-Aqsa planned reductions. Publication 00:26 PST predates observation window; newly recovered evidence. Exact failure time unknown."
+    },
+    {
+      "finding_id": "gaza-20261217-winter-emergency-committee-206-sites",
+      "canonical_source_url": "https://alray.ps/ar/post/287326/%D8%B7%D9%88%D8%A7%D8%B1%D8%A6-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1--%D8%AA%D8%B6%D8%B1%D8%B1-206-%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D9%88%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A9-%D8%A8%D8%A5%D8%AF%D8%AE%D8%A7%D9%84-%D8%A7%D9%84%D9%83%D8%B1%D9%81%D8%A7%D9%86%D8%A7%D8%AA",
+      "title": "\"طوارئ الشتاء\": تضرر 206 مواقع ومطالبة بإدخال الكرفانات",
+      "publisher": "Palestinian Al-Ray Agency",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": "2026-12-17T10:20:00+02:00",
+      "event_date": null,
+      "location": "Gaza Strip, multiple governorates; Deir al-Balah separately reported",
+      "affected_population_system": "Winter Emergency Committee reports 206 sites affected by rainwater and sewage flooding overnight Dec 16–17, intervention at roughly half; Civil Defense handled 802 distress calls and 125 field response missions (precise interval not separately specified). Separate mayor statement reported 180 displacement camps flooded in Deir al-Balah; counts may overlap, not additive. No verified household total.",
+      "supporting_passage": "أظهرت تضرر 206 مواقع في مختلف محافظات القطاع، تركزت أضرارها في الغرق بمياه الأمطار وطفح الصرف الصحي",
+      "source_type": "Local government-affiliated news agency reporting attributed emergency committee statement and mayor remarks",
+      "classification": "follow-up",
+      "confidence": "medium; attributed local authority figures, not independently verified",
+      "bounded_discovery_context": "Linked report supplies new quantitative operational detail beyond prior general renewed flooding and named medical facilities. Published 00:20 PST, before window, newly recovered evidence. Related mayor report published 01:37 PST; attributed to Al Jazeera remarks, original interview not retrieved. Do not add counts to earlier OCHA/COGAT totals or to one another.",
+      "related_source_urls": [
+        "https://alray.ps/ar/post/287330/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A8%D9%84%D8%AF%D9%8A%D8%A9-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%A8%D9%84%D8%AD-%D8%BA%D8%B1%D9%82-180-%D9%85%D8%AE%D9%8A%D9%85%D8%A7-%D9%84%D9%84%D9%86%D8%B2%D9%88%D8%AD-%D9%88%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A%D8%A7%D8%AA-%D8%B9%D8%A7%D8%AC%D8%B2%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6"
+      ]
+    },
+    {
+      "finding_id": "gaza-20261217-moh-daily-casualties-2-10",
+      "canonical_source_url": "https://alray.ps/ar/post/287325/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%86-%D9%8810-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-24-%D8%B3%D8%A7%D8%B9%D8%A9",
+      "title": "\"الصحة\" شهيدان و10 إصابات خلال 24 ساعة",
+      "publisher": "Palestinian Al-Ray Agency",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": "2026-12-17T10:07:00+02:00",
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Gaza Ministry of Health daily report: hospitals received two deceased people (one newly killed, one died of earlier injuries) and ten injured over preceding 24 hours. Civilian status, individual timing and incident overlap unknown.",
+      "supporting_passage": "وصول شهيدين (أحدهما شهيد جديد والآخر متأثر بجراحه) و10 إصابات إلى مستشفيات القطاع خلال الساعات الـ24 الماضية",
+      "source_type": "Local government-affiliated news agency reporting attributed Ministry of Health statistical release",
+      "classification": "follow-up",
+      "confidence": "medium for attributed daily figures; no independent verification of individual incidents",
+      "bounded_discovery_context": "Arabic targeted search surfaced dated statistical release, distinct from Dec 16 daily release. Published 00:07 PST before this window, newly recovered reporting. Do not add to individual incident reports or infer civilian status."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Searched first, homepage and updates opened; Dec 13 latest listed, Dec 11 situation report. Index did not show previously logged HNRP in this retrieval; no newer operational release verified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Searched first; December 3 health cluster alert and older material returned; no fresh official operational release verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; existing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Casualties WAFA Reuters AP",
+      "Hospital fuel evacuation Al-Aqsa",
+      "Flooding water displacement UNRWA UNICEF IOM",
+      "Crossings aid food WFP",
+      "Ceasefire hostages detention",
+      "UNOSAT flood damage",
+      "Date-filtered Thursday casualties",
+      "Date-filtered Al-Aqsa dialysis fuel evacuation",
+      "Arabic Thursday casualties fuel crossing",
+      "Date-filtered UN aid water food",
+      "Date-filtered ceasefire detention",
+      "UNOSAT product 4277"
+    ],
+    "dedupe": {
+      "previous_day_heartbeats_screened": 24,
+      "current_day_heartbeats_screened": 2,
+      "production_ledger_rescanned": false,
+      "method": "Read findings from all 24 standard Dec 16 and two earlier Dec 17 heartbeats; compared claims and source dates."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://shms.ps/post/221086/",
+        "reason": "Previously logged Dec 16 notice of Al-Aqsa outpatient/elective suspension; actual effective timing still unresolved."
+      },
+      {
+        "url": "https://m.aa.com.tr/en/middle-east/who-chief-warns-gaza-fuel-shortages-are-leaving-health-facilities-without-power/4162070",
+        "reason": "Prior WHO oxygen capacity claim."
+      },
+      {
+        "url": "https://mobil.aa.com.tr/en/middle-east/israeli-strikes-gunfire-kill-1-palestinian-injure-2-others-in-gaza/4161289",
+        "reason": "Previously logged Dec 16 incidents."
+      }
+    ],
+    "unresolved_leads": [
+      {
+        "url": "https://unosat.org/products/4277",
+        "reason": "Direct access failed; underlying flood assessment not recovered."
+      },
+      {
+        "url": "https://www.reutersconnect.com/item/gaza-hospitals-struggle-to-maintain-lifesaving-care-as-fuel-runs-low/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIxNjQzMzc3MjMx",
+        "reason": "Previously logged Anadolu asset, conflicting effective timing at Al-Aqsa."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO and UNOSAT inaccessible; several search results stale despite date filters.",
+      "All three findings derived from one local government-affiliated outlet with named authority attribution; original statements and independent corroboration not retrieved. Published before hourly window; newly recovered rather than new events confirmed within window.",
+      "Historical production records, Dec 15 and older heartbeats, and full HeRAMS/UNICEF/UNOSAT assessments not rescanned.",
+      "Research completion recorded before persistence. Run started before nominal scheduled slot per supplied runtime."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

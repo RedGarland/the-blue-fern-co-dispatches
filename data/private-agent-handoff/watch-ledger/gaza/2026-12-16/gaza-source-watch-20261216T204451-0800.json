@@ -1,0 +1,96 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261216T204451-0800",
+  "scheduled_for": "2026-12-16T20:44:51-08:00",
+  "started_at": "2026-12-16T20:48:21-08:00",
+  "completed_at": "2026-12-17T04:49:40.259Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-16",
+    "start": "2026-12-16T19:46:04-08:00",
+    "end": "2026-12-17T04:49:40.259Z",
+    "method": "Previous verified research completion through this run's research completion; bounded recent source discovery (1–3 days) and semantic deduplication, not exhaustive event census."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "result": "Domain searched first; December 10 report published December 11 surfaced; no new dated report verified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Domain searched first alongside OCHA; emergency overview and December 3 Health Cluster alert surfaced; no new update verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct retrieval failed, consistent with existing access limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "hospital fuel dialysis and Al-Aqsa",
+      "civilian casualties and WAFA",
+      "displacement flooding UNOSAT and Hilal",
+      "aid food water crossings medical evacuation",
+      "ceasefire negotiations hostages detainees",
+      "UN UNICEF WFP UNRWA",
+      "latest WAFA hospital and fuel",
+      "Arabic hospital fuel and casualties",
+      "WHO fuel and humanitarian news",
+      "UNOSAT flood assessment",
+      "Rafah evacuation and aid",
+      "ceasefire detainees negotiations"
+    ],
+    "dedupe": {
+      "current_day_heartbeats_screened": 20,
+      "previous_day_heartbeats_screened": 0,
+      "production_ledger_rescanned": false,
+      "method": "Read all 20 prior standard December 16 heartbeats from branch; compared findings and relevant exclusions; December 15 history not independently rescanned."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/who-chief-warns-gaza-fuel-shortages-are-leaving-health-facilities-without-power/4162070",
+        "reason": "Oxygen capacity and darkness claims logged at 19:44 slot."
+      },
+      {
+        "url": "https://mobil.aa.com.tr/en/middle-east/israeli-strikes-gunfire-kill-1-palestinian-injure-2-others-in-gaza/4161289",
+        "reason": "Nuseirat and northern Gaza incidents previously logged."
+      },
+      {
+        "url": "https://t.me/s/MOHMediaGaza",
+        "reason": "December 16 casualty aggregate and general fuel warning already covered; no new verified facility-level detail."
+      },
+      {
+        "url": "https://www.reutersconnect.com/item/gaza-hospitals-struggle-to-maintain-lifesaving-care-as-fuel-runs-low/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIxNjQzMzc3MjMx",
+        "reason": "Previously screened report describes service suspensions as already in effect; explicit December 17 effective date in hospital announcement remains unresolved, no new implementation confirmation."
+      },
+      {
+        "url": "https://www.shorouknews.com/news/view.aspx?cdate=16122026&id=5fca4da7-a34f-493e-a008-c58b6171ba1d",
+        "reason": "Repeats December 16 hospital notice with December 17 effective date."
+      },
+      {
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "reason": "Previously screened December 12 assessment; no new revision verified."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible, unchanged.",
+      "Fresh results sparse; search engine returned older and off-date material despite recency filters. No new traceable development established; absence of findings is not evidence of absence.",
+      "UNOSAT assessment not recovered by targeted search; original WHO briefing transcript, full HeRAMS and UNICEF assessments and historical production records not rescanned.",
+      "Al-Aqsa implementation timing unresolved; prior dialysis count discrepancy unresolved."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

@@ -466,6 +466,25 @@ def test_recovered_condition_moves_open_to_recovered(monkeypatch, tmp_path: Path
     assert any(incident.state == "RECOVERED" for incident in second.incidents)
 
 
+def test_disabling_care_check_does_not_recover_open_incident(monkeypatch, tmp_path: Path) -> None:
+    repo = tmp_path / "repo"
+    runner = tmp_path / "runner"
+    _export(repo, "care-line", "2026-09-20")
+    failed = _status(dispatch="care-line", state="FAILED", next_action="INVESTIGATE_COLLECTION")
+    _patch_status(monkeypatch, failed, _plan(failed, action="INVESTIGATE_COLLECTION", disposition="PLAN_AVAILABLE"))
+    first = _run(repo, runner, "care-line")
+    assert first.incidents[0].state == "OPEN"
+    incident_dir = repo / "ops/operator/incidents"
+    before = _snapshot(incident_dir)
+    assert len(before) == 1
+
+    _export(repo, "gaza", "2026-09-20")
+    _patch_status(monkeypatch, _status(dispatch="gaza"))
+    second = _run(repo, runner, "gaza")
+    assert not second.incidents
+    assert _snapshot(incident_dir) == before
+
+
 def test_runner_files_remain_unchanged(monkeypatch, tmp_path: Path) -> None:
     repo = tmp_path / "repo"
     runner = tmp_path / "runner"

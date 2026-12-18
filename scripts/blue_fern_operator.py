@@ -2083,6 +2083,11 @@ def check_operator(
         )
 
     for key, existing in sorted(open_incidents.items()):
+        configured = config.dispatches.get(str(existing.get("dispatch") or ""))
+        if configured is not None and not configured.enabled:
+            # A skipped desk wasn't observed. Preserve its open incident on disk
+            # without reporting an unverified recovery or emitting a recovery alert.
+            continue
         if key not in current_keys:
             recovered = _recovered_incident(existing, checked_at, ["condition no longer present"])
             incidents.append(recovered)

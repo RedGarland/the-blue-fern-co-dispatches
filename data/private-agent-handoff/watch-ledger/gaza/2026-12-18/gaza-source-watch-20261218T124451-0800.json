@@ -1,0 +1,94 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T124451-0800",
+  "scheduled_for": "2026-12-18T12:44:51-08:00",
+  "started_at": "2026-12-18T12:41:30-08:00",
+  "completed_at": "2026-12-18T20:42:51.669Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T11:44:13.559-08:00",
+    "end": "2026-12-18T20:42:51.669Z",
+    "method": "Prior heartbeat research completion through current research completion; bounded same-day recall permitted; previously screened retrospective details not promoted without distinct new development."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Checked first; December 18 publication previously extensively screened; no distinct new change established."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Checked alongside OCHA using targeted Gaza search; no fresh relevant primary update retrieved."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; continuing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "UN humanitarian access and crossings",
+      "healthcare fuel ambulances and evacuation",
+      "ceasefire negotiations hostages detention",
+      "fourth infant death and displacement",
+      "water food infrastructure",
+      "WAFA latest evening reporting",
+      "Anadolu latest casualties and aid",
+      "UNRWA situation report",
+      "UN humanitarian briefing crossings",
+      "WFP market monitor food and fuel",
+      "detention release and medical treatment"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 12,
+      "dec18": 12,
+      "dec17": 0,
+      "previous_conversation_summaries_also_used": true,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177933",
+        "reason": "Shujaiya strike, death from earlier injuries and two shooting injuries already logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177925",
+        "reason": "Raja Abu Hatab death already logged."
+      },
+      {
+        "url": "https://www.siasat.com/gazas-youngest-victims-two-more-babies-die-amid-freezing-cold-3603762/",
+        "reason": "Fourth infant death remains uncorroborated; article does not establish an independently traceable attribution for Karam Al-Mughrabi."
+      },
+      {
+        "url": "https://wsau.com/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government/",
+        "reason": "Reuters medical and shelter restrictions already recorded."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Previously extensively screened, including food, fuel, shelter, malnutrition, disease, flood response and convoy delays."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; continuing known degradation.",
+      "Several targeted searches returned stale or overlapping results; no new UNRWA or UN briefing retrieved.",
+      "December 17 heartbeats and production records not directly rescanned.",
+      "Research completion timestamp precedes heartbeat commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

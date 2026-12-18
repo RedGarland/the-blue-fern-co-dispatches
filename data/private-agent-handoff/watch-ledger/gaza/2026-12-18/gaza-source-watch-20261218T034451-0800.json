@@ -1,0 +1,133 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T034451-0800",
+  "scheduled_for": "2026-12-18T03:44:51-08:00",
+  "started_at": "2026-12-18T03:40:33-08:00",
+  "completed_at": "2026-12-18T11:42:07Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T10:49:00Z",
+    "end": "2026-12-18T11:42:07Z",
+    "method": "Previous heartbeat completion through current research completion, including bounded retrospective recall."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+      "title": "Humanitarian Situation Report | 17 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "location": "Gaza Strip",
+      "source_type": "Primary official humanitarian operational report",
+      "classification": "new",
+      "confidence": "high for attributed cluster reporting",
+      "bounded_discovery_context": "Directly retrieved the 18 December OCHA publication (17 December report), previously discovered in earlier runs. Distinct operational detail not present in findings of all 24 December 17 and three December 18 prior heartbeats screened. Retrospective recall, not a newly occurring event within the observation hour. Earlier ledgers and primary production not rescanned.",
+      "finding_id": "gaza-20261218-ocha-bread-production-37-percent-needs",
+      "event_date": "2026-12-01",
+      "event_date_range": null,
+      "affected_population_system": "Food Security Sector-supported daily bread production/provision amounted to about 310 metric tons, meeting an estimated 37% of daily needs as of December 1. Bakery breakdowns, engine oil and spare-parts shortages and unstable commercial flour supplies continue to disrupt provision.",
+      "supporting_passage": "covering 37 per cent of estimated daily needs"
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+      "title": "Humanitarian Situation Report | 17 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "location": "Gaza Strip",
+      "source_type": "Primary official humanitarian operational report",
+      "classification": "new",
+      "confidence": "high for attributed cluster reporting",
+      "bounded_discovery_context": "Directly retrieved the 18 December OCHA publication (17 December report), previously discovered in earlier runs. Distinct operational detail not present in findings of all 24 December 17 and three December 18 prior heartbeats screened. Retrospective recall, not a newly occurring event within the observation hour. Earlier ledgers and primary production not rescanned.",
+      "finding_id": "gaza-20261218-ocha-winter-shelter-stock-funding-gap",
+      "event_date": null,
+      "event_date_range": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "affected_population_system": "Shelter Cluster November fact sheet reports $143.7 million winter emergency shelter funding shortfall out of $283.2 million required even with pledges. Available and pipeline stocks estimated to meet only 6% of outstanding blanket needs, 4% of mattress needs, and 13% of winter clothing needs. Nearly 1.4 million residents living in tents and makeshift shelters per report.",
+      "supporting_passage": "funding shortfall of $143.7 million"
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Checked first via fresh search, updates index and direct report retrieval."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Checked first via fresh targeted site search; no fresh dated Gaza operational report surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Current civilian injuries and aid",
+      "hospital/ambulance/fuel/evacuation",
+      "ceasefire/negotiations/detention/hostages",
+      "food/water/displacement",
+      "WAFA",
+      "Anadolu",
+      "ReliefWeb",
+      "UN briefing",
+      "Reuters/AP/Al Jazeera",
+      "Rafah/medical returnees",
+      "date-constrained aid/health/flood/crossings",
+      "date-constrained casualties/ceasefire/evacuation/detention"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 27,
+      "dec17": 24,
+      "dec18": 3,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177926",
+        "reason": "Already logged two gunfire injuries."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/un-urges-israel-s-new-government-to-allow-more-aid-into-flood-hit-gaza/4163271",
+        "reason": "Previously logged storm impacts and field hospital reopening; no new approval confirmed."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177906",
+        "reason": "Previously logged flood disruptions to field hospitals."
+      },
+      {
+        "url": "https://gazanews.live/en/news/7645",
+        "reason": "Uncorroborated returnee movement claim; no sufficient primary attribution."
+      },
+      {
+        "url": "https://www.reuters.com/world/trumps-board-peace-signs-agreement-with-egypt-train-new-gaza-police-force-2026-12-17/",
+        "reason": "Previously logged agreement."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; no fresh WHO operational report verified.",
+      "Several search results were stale or irrelevant; excluded.",
+      "Earlier-than-December-17 ledgers and authoritative production not rescanned.",
+      "Both findings are retrospective operational details rather than newly occurring events.",
+      "Completion timestamp marks research completion, before commit. Run started before nominal scheduled time, as supplied by runtime."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

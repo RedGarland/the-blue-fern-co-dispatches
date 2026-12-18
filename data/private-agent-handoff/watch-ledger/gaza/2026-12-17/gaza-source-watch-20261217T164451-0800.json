@@ -1,0 +1,93 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T164451-0800",
+  "scheduled_for": "2026-12-17T16:44:51-08:00",
+  "started_at": "2026-12-17T16:46:20-08:00",
+  "completed_at": "2026-12-18T00:47:50.263Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T15:45:17-08:00",
+    "end": "2026-12-18T00:47:50.263Z",
+    "method": "Prior verified completion to current research completion; bounded retrospective recall of newly corroborated developments as well as newly published reports."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261217-jabalia-shelter-zainab-husni-al-ajrami-fatality",
+      "canonical_source_url": "https://safa.ps/post/426857/شهيدة-بنيران-الاحتلال-في-جباليا-شمال-غزة",
+      "title": "شهيدة بنيران الاحتلال في جباليا شمال غزة",
+      "publisher": "Safa",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": "2026-12-17T17:35:00+02:00",
+      "event_date": "2026-12-17",
+      "location": "Jabalia refugee camp, northern Gaza Strip",
+      "affected_population_system": "One reported civilian fatality: Zainab Husni al-Ajrami, aged 36, reportedly killed by Israeli gunfire directed at a displacement shelter. Other reporting attributes the fatality to medical sources and reports her body reached Al-Shifa. Do not count the generic northern Gaza female fatality as a second death or add to cumulative totals.",
+      "supporting_passage": "وأكد مراسلنا استشهاد المواطنة زينب حسني العجرمي (36 عامًا) جراء إطلاق قوات الاحتلال النار على مركز لإيواء النازحين في مخيم جباليا.",
+      "source_type": "Palestinian news agency correspondent report; corroborating local news reports citing medical sources",
+      "classification": "follow-up",
+      "confidence": "medium-high for attributed reported fatality; direct hospital record and independent investigation not obtained",
+      "bounded_discovery_context": "Arabic casualty search followed by exact-name corroboration search. Resolves the previously withheld lead in 11:44 heartbeat; no matching accepted finding in 16 prior December 17 heartbeats. Publication predates observation window; newly corroborated, not a new incident in this hour. Corroboration: https://www.khbrpress.ps/post/439364 (medical sources, body reached Al-Shifa); https://felesteen.news/post/192426 (medical sources, 20:23 Jerusalem time); https://palsawa.com/local/2026/12/17/استشهاد-مواطنة-برصاص-الاحتلال-في (hospital/local sources). Independence of underlying sourcing uncertain."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "result": "Searched first; latest operational report surfaced December 11, older reporting excluded; December 17 needs plan previously logged."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "result": "Searched first; December 14 HeRAMS publication surfaced with November 30 data cutoff; no newly verified operational change accepted from overview."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct open failed; existing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "English civilian casualties",
+      "Aid food water crossings",
+      "Hospital fuel ambulance evacuation",
+      "UNICEF WFP UNRWA ICRC shelter",
+      "Ceasefire detention hostages",
+      "Infrastructure flooding sewage",
+      "Arabic hospital fuel ambulance",
+      "Arabic civilian casualties",
+      "Arabic Rafah evacuation aid",
+      "UN daily briefing",
+      "Recent date constrained humanitarian news",
+      "Exact named Jabalia casualty corroboration"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 16,
+      "method": "All December 17 slots 00–15 read; previous 11:44 coverage notes confirmed named fatality had been withheld; production and older days not rescanned.",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      "WAFA 74,908 cumulative casualties and 2 bodies/10 injuries: already recorded in 02:44 heartbeat.",
+      "Anadolu article 4162680: 206 flood sites and municipal capacity previously recorded; alternate headline at same article ID.",
+      "Cold-related deaths figure: already logged; generic storm coverage does not establish distinct new change.",
+      "Generic northern Gaza woman fatality treated as potentially same named incident, not counted twice."
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; several searches returned stale or sparse results.",
+      "No direct hospital case record or independent investigation; medical attribution and correspondent reports are not necessarily independent.",
+      "Historical production records, previous-day ledger and full HeRAMS/UNICEF/UNOSAT assessments not rescanned.",
+      "Completed_at denotes research completion before persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

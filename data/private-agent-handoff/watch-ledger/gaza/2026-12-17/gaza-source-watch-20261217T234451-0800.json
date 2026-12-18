@@ -1,0 +1,106 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T234451-0800",
+  "scheduled_for": "2026-12-17T23:44:51-08:00",
+  "started_at": "2026-12-17T23:49:48-08:00",
+  "completed_at": "2026-12-18T07:51:03.989Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T22:47:37.338-08:00",
+    "end": "2026-12-18T07:51:03.989Z",
+    "method": "Previous heartbeat research completion through current research completion; bounded retrospective recall of distinct developments."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Initial search and direct homepage checked; latest listed relief chief statement December 13 and situation report published December 11. No newly dated report."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Initial WHO search and direct global emergency page accessible; December 14 HeRAMS landing page describes data through November 30; December 3 fuel warning is older."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct page inaccessible; recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "UN/OCHA humanitarian briefing",
+      "civilian casualties and displacement",
+      "hospital fuel ambulance dialysis evacuation",
+      "aid crossings food water",
+      "ceasefire detainees hostages",
+      "flooding infrastructure and humanitarian agencies",
+      "latest Gaza December 18",
+      "Arabic December 18 casualties hospitals crossings aid",
+      "WAFA December 18",
+      "UN News December 17 flooding and aid",
+      "Al Jazeera December 18",
+      "Anadolu and Middle East Eye humanitarian reporting"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 11,
+      "dec17": 11,
+      "dec16": 0,
+      "production_ledger_rescanned": false,
+      "method": "Read immediately preceding heartbeat (which screened 34 prior runs) plus ten relevant December 17 heartbeats; compared candidate URLs, event details and exclusions with prior findings."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177910",
+        "reason": "December 17 casualty update already logged at 02:44."
+      },
+      {
+        "url": "https://www.icrcnewsroom.org/story/en/1262/gaza-displaced-families-face-flooding-and-risk-of-disease-in-fourth-winter-in-tents",
+        "reason": "Already logged at 03:44."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/un-urges-israel-s-new-government-to-allow-more-aid-into-flood-hit-gaza/4163271",
+        "reason": "Field hospital reopening already logged at 14:44; other statements do not establish a new aid-access change."
+      },
+      {
+        "url": "https://www.reuters.com/world/trumps-board-peace-signs-agreement-with-egypt-train-new-gaza-police-force-2026-12-17/",
+        "reason": "Police agreement and Reuters follow-up already recorded at 15:44 and 17:44."
+      },
+      {
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "reason": "Retrospective data, previously screened; no distinct new service change established from landing page."
+      },
+      {
+        "url": "https://www.unocha.org/news/un-relief-chief-urges-immediate-action-seize-opening-more-aid-gaza",
+        "reason": "December 13 statement describes possible opening, not a newly implemented access change."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177829",
+        "reason": "December 14 retrospective weekly government report; no distinct newly dated development established."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill",
+        "reason": "December 13 analysis and older events, not a newly dated report."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; global WHO and OCHA OPT accessible.",
+      "UN News domain blocked by robots; other UN and established reporting available.",
+      "Many results stale or irrelevant; no comprehensive search guarantee.",
+      "Full HeRAMS report, all earlier heartbeats and production ledger not rescanned.",
+      "Completed_at marks research completion before persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

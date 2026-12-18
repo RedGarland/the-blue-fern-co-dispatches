@@ -1,0 +1,97 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T154451-0800",
+  "scheduled_for": "2026-12-18T15:44:51-08:00",
+  "started_at": "2026-12-18T15:48:43-08:00",
+  "completed_at": "2026-12-18T23:49:58.252Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T14:45:08-08:00",
+    "end": "2026-12-18T23:49:58.252Z",
+    "method": "Previous heartbeat research completion to current research completion; distinct same-day recall permitted, duplicate or recycled developments excluded."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Searched first alongside WHO; retrieved report published Dec 18 covering Dec 8–14 and later updates. Already repeatedly screened; no distinct new development established."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Searched first alongside OCHA; no relevant newly published primary result returned."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; continuing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Latest Gaza casualties/hospital/aid/ceasefire",
+      "WAFA civilian casualties and infant cold death",
+      "UN/UNICEF/UNRWA/WFP water and shelter",
+      "WHO rehabilitation/evacuation/hospital/ambulance/fuel",
+      "Crossings/COGAT/Rafah/Kerem Shalom",
+      "Reuters/AP ceasefire/detainees/hostages",
+      "WAFA late Friday Gaza updates",
+      "Anadolu late Friday updates",
+      "UNRWA/UNICEF/WFP situation updates",
+      "PRCS/MSF hospital and medical evacuations",
+      "Al Jazeera/Middle East Eye latest",
+      "Karam Al-Mughrabi infant death corroboration"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 15,
+      "dec18": 15,
+      "dec17": 0,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot",
+        "reason": "Previously recorded ceasefire position and Shuja'iyya casualties. AFP attribution to civil defence spokesman supports previously reported two fatalities, but no distinct additional incident or increased toll established; retained as corroboration only."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade",
+        "reason": "Raja Abu Hatab death previously recorded; report attributes third seasonal child death to Gaza MoH."
+      },
+      {
+        "url": "https://www.siasat.com/gazas-youngest-victims-two-more-babies-die-amid-freezing-cold-3603762/",
+        "reason": "Fourth infant death lead still lacks corroboration; Al Jazeera reports three, not four."
+      },
+      {
+        "url": "https://www.timesofisrael.com/liveblog_entry/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government/",
+        "reason": "Reuters aid/medical restrictions report already recorded."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training",
+        "reason": "Police training agreement already reported; no actual deployment confirmed."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go",
+        "reason": "Explainer describing planned meeting, not verified outcome; overlapping ceasefire coverage."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible and WHO search yielded no fresh relevant primary result.",
+      "Additional searches returned predominantly overlapping, irrelevant or older material; no exact in-window publication established for qualifying new events.",
+      "December 17 and historical production records not directly rescanned; deduplication bounded to all 15 earlier Dec 18 heartbeats and supplied prior context.",
+      "Completion timestamp marks research completion before commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

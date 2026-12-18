@@ -1,0 +1,186 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T014451-0800",
+  "scheduled_for": "2026-12-18T01:44:51-08:00",
+  "started_at": "2026-12-18T01:43:28-08:00",
+  "completed_at": "2026-12-18T09:45:57.879Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T08:43:04.612Z",
+    "end": "2026-12-18T09:45:57.879Z",
+    "method": "Prior heartbeat completion to research completion; bounded recall of distinct details not previously logged."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+      "title": "Humanitarian Situation Report | 17 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "source_type": "Primary official humanitarian operational report",
+      "confidence": "high for attributed cluster reporting",
+      "bounded_discovery_context": "Direct retrieval of OCHA report already discovered last run; additional distinct operational details recovered on this pass. Compared against all 24 December 17 heartbeats and the December 18 00:44 heartbeat; not a new event within this hour. Older production and earlier ledgers not checked.",
+      "finding_id": "gaza-20261218-ocha-meningitis-weekly-decline",
+      "event_date": null,
+      "event_date_range": {
+        "start": "2026-12-07",
+        "end": "2026-12-13"
+      },
+      "location": "Gaza Strip",
+      "affected_population_system": "Health Cluster reports 58 probable meningitis cases, 51 viral and seven bacterial, a 34% decline from the preceding week. Probable cases rather than laboratory-confirmed incidence; not a current-hour change.",
+      "supporting_passage": "58 probable meningitis cases",
+      "classification": "new"
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+      "title": "Humanitarian Situation Report | 17 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "source_type": "Primary official humanitarian operational report",
+      "confidence": "high for attributed cluster reporting",
+      "bounded_discovery_context": "Direct retrieval of OCHA report already discovered last run; additional distinct operational details recovered on this pass. Compared against all 24 December 17 heartbeats and the December 18 00:44 heartbeat; not a new event within this hour. Older production and earlier ledgers not checked.",
+      "finding_id": "gaza-20261210-ocha-gaza-city-collapse-16-families-relocated",
+      "event_date": "2026-12-10",
+      "location": "Gaza city",
+      "affected_population_system": "Sixteen families affected by a building collapse were relocated to a nearby site. Distinct from previously recorded Al Bureij collapse on December 15. Household sizes and injuries among these families not specified.",
+      "supporting_passage": "16 families affected by the collapse",
+      "classification": "new"
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+      "title": "Humanitarian Situation Report | 17 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "source_type": "Primary official humanitarian operational report",
+      "confidence": "high for attributed cluster reporting",
+      "bounded_discovery_context": "Direct retrieval of OCHA report already discovered last run; additional distinct operational details recovered on this pass. Compared against all 24 December 17 heartbeats and the December 18 00:44 heartbeat; not a new event within this hour. Older production and earlier ledgers not checked.",
+      "finding_id": "gaza-20261218-ocha-wfp-commercial-inflows-market-access-november",
+      "event_date": null,
+      "event_date_range": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "location": "Gaza Strip",
+      "affected_population_system": "WFP citing Gaza Chamber of Commerce and Crossings and Border Authority reports commercial truck entries increased from 1,849 in October to 3,441 in November. Household market-access difficulties fell from 79% to 72% of survey respondents, while 59% of those experiencing difficulties reported being unable to afford basic foods. Commercial entries are not humanitarian truck counts or proof of adequate food access.",
+      "supporting_passage": "3,441 in November",
+      "classification": "new"
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+      "title": "Humanitarian Situation Report | 17 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "source_type": "Primary official humanitarian operational report",
+      "confidence": "high for attributed cluster reporting",
+      "bounded_discovery_context": "Direct retrieval of OCHA report already discovered last run; additional distinct operational details recovered on this pass. Compared against all 24 December 17 heartbeats and the December 18 00:44 heartbeat; not a new event within this hour. Older production and earlier ledgers not checked.",
+      "finding_id": "gaza-20261218-ocha-child-malnutrition-treatment-november-second-half",
+      "event_date": null,
+      "event_date_range": {
+        "start": "2026-11-16",
+        "end": "2026-11-30"
+      },
+      "location": "Gaza Strip",
+      "affected_population_system": "Nutrition partners screened 36,786 children aged six to 59 months; 909 admitted for acute malnutrition treatment, including 139 with severe acute malnutrition. OCHA reports 312 nutrition sites operational. Screening is not population prevalence; site capacity not specified.",
+      "supporting_passage": "909 were admitted for treatment",
+      "classification": "new"
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+      "title": "Humanitarian Situation Report | 17 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "source_type": "Primary official humanitarian operational report",
+      "confidence": "high for attributed cluster reporting",
+      "bounded_discovery_context": "Direct retrieval of OCHA report already discovered last run; additional distinct operational details recovered on this pass. Compared against all 24 December 17 heartbeats and the December 18 00:44 heartbeat; not a new event within this hour. Older production and earlier ledgers not checked.",
+      "finding_id": "gaza-20261218-ocha-kerem-shalom-convoy-road-delays",
+      "event_date": null,
+      "event_date_range": {
+        "start": "2026-12-08",
+        "end": "2026-12-14"
+      },
+      "location": "Route to Kerem Shalom crossing, Gaza Strip",
+      "affected_population_system": "OCHA identifies damaged roads, potholes and truck congestion on the crossing route as continuing to delay humanitarian convoys and create safety risks. Specific delay duration, convoy count and crossing closure not reported. Adds documented logistics effect to previously logged Al Mawasi road damage.",
+      "supporting_passage": "delay humanitarian convoys",
+      "classification": "follow-up"
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Report and homepage retrieved; additional detail reviewed."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "result": "WHO search retrieved December 14 HeRAMS publication landing page; no newly dated WHO operational update identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "additional_targeted_searches_successful": 5,
+    "additional_targeted_searches_failed": 7,
+    "search_topics": [
+      "civilian casualties and displacement",
+      "aid crossing fuel water food",
+      "hospital ambulance medical evacuation",
+      "ceasefire detention hostages",
+      "flood shelter infrastructure military impact",
+      "WAFA",
+      "Arabic reporting",
+      "ReliefWeb",
+      "UN briefing",
+      "MSF",
+      "ICRC",
+      "Rafah convoy and medical crossings"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 25,
+      "dec17": 24,
+      "dec18": 1,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go",
+        "reason": "Prospective meeting and expert analysis; no completed negotiation outcome established."
+      },
+      {
+        "url": "https://www.vaticannews.va/en/world/news/2026-12/winter-storms-gaza-humanitarian-emergency-palestinians.html",
+        "reason": "Previously logged flooding and hospital disruptions."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO direct retrieval inaccessible, continuing prior limitation.",
+      "Second batch of seven targeted search queries returned no tool response; counted all attempts toward cap and did not retry.",
+      "OCHA source published December 18; exact publication timestamp unknown. Findings are retrospective, newly extracted from already known report.",
+      "Historical production and earlier than December 17 heartbeats not rescanned.",
+      "HeRAMS full assessment not rescanned.",
+      "completed_at records research completion before GitHub commit."
+    ],
+    "material_new_degradation": true,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

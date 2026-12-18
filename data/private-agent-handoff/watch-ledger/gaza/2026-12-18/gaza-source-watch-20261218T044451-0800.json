@@ -1,0 +1,128 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T044451-0800",
+  "scheduled_for": "2026-12-18T04:44:51-08:00",
+  "started_at": "2026-12-18T04:48:12-08:00",
+  "completed_at": "2026-12-18T04:49:44-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T03:42:07-08:00",
+    "end": "2026-12-18T04:49:44-08:00",
+    "method": "Previous heartbeat research completion to current research completion; bounded recall of newly surfaced distinct reporting, including earlier events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261218-reuters-maghazi-militia-displacement",
+      "canonical_source_url": "https://www.reuters.com/investigations/gazas-new-gunmen-inside-palestinian-militias-working-israel-2026-12-17/",
+      "title": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel",
+      "publisher": "Reuters",
+      "source_date": null,
+      "publication_date": null,
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Al-Maghazi refugee camp, central Gaza",
+      "affected_population_system": "Municipal council head Mohammed Musleh estimates approximately 5,000 residents displaced from southern and eastern sections in recent weeks by militia raids and searches alongside Israeli strikes and shelling. He estimates Israeli control of the camp increased from 10% at ceasefire to about 45%. The Free Homeland Forces did not respond to questions about the camp. Estimates are attributed, not independently verified counts.",
+      "supporting_passage": "have driven about 5,000 residents from the camp’s southern and eastern sections",
+      "source_type": "Established news agency original investigation with direct interviews",
+      "classification": "new",
+      "confidence": "medium-high for attributed municipal estimate; exact count unverified",
+      "bounded_discovery_context": "Direct Reuters report retrieved after targeted search for civilian impact of militias. URL dated December 17; search index labels today, December 18; no explicit publication date or time in retrieved article, so dates left null. December 18 secondary report corroborates that investigation is circulating today. Not in 28 screened December 17–18 heartbeats. Recent-weeks displacement, not an event confirmed this hour."
+    },
+    {
+      "finding_id": "gaza-20261217-hrw-northern-ambulance-capacity-access",
+      "canonical_source_url": "https://www.hrw.org/news/2026/12/17/gaza-israeli-forces-kill-wound-children",
+      "title": "Gaza: Israeli Forces Kill, Wound Children",
+      "publisher": "Human Rights Watch",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": "2026-12-17T00:00:00-05:00",
+      "event_date": null,
+      "location": "Northern Gaza, areas near the Yellow Line",
+      "affected_population_system": "Paramedic Fares Afana describes daily emergency calls near the line and difficulty reaching patients, reporting that nearly 80% of ambulance capacity has been destroyed. Spare parts are blocked, and missions near the line require military coordination that does not guarantee safety. Denominator, assessment date and current capacity not independently verified; statement is not a new 80% loss.",
+      "supporting_passage": "nearly 80 percent of ambulance capacity has been destroyed",
+      "source_type": "Human rights organization original interview-based documentation",
+      "classification": "new",
+      "confidence": "medium-high for attributed paramedic account; medium for capacity estimate",
+      "bounded_discovery_context": "Published December 17 at midnight EST; earlier than the observation window. Newly recovered operational detail from direct report, not a current-hour event. Compared with 28 prior heartbeat findings; no matching ambulance-capacity figure found. Earlier ledgers and production not rescanned. HRW interviewed residents and humanitarian organizations October–December."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Checked first via fresh targeted search; direct report retrieved. Previously recorded report."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first via targeted site search; global emergency page also retrieved. No new dated Gaza operational report verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct retrieval inaccessible; ongoing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA/Anadolu civilian casualties and aid",
+      "Reuters/AP ceasefire and aid",
+      "UNRWA UNICEF WFP winter",
+      "MSF ICRC PRCS medical transport",
+      "Reuters militia civilian impact",
+      "WAFA injuries",
+      "Rafah crossings and patients",
+      "hospital evacuation WHO",
+      "detainees and hostages",
+      "water infrastructure",
+      "Reuters militia investigation",
+      "date constrained Gaza humanitarian reporting"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 28,
+      "dec17": 24,
+      "dec18": 4,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177926",
+        "reason": "Previously logged gunfire injuries."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade",
+        "reason": "Previously logged infant fatality."
+      },
+      {
+        "url": "https://pmedia.ps/2026/12/18/israeli-army-continues-ceasefire-violations-woman-martyred-in-gaza/?lang=en",
+        "reason": "Direct retrieval failed; search excerpt describes previously logged Zainab al-Ajrami fatality and storm figures."
+      },
+      {
+        "url": "https://www.reuters.com/world/trumps-board-peace-signs-agreement-with-egypt-train-new-gaza-police-force-2026-12-17/",
+        "reason": "Previously logged police agreement."
+      },
+      {
+        "url": "https://f.aa.com.tr/en/middle-east/un-urges-israel-s-new-government-to-allow-more-aid-into-flood-hit-gaza/4163271",
+        "reason": "Previously logged flood and field hospital impacts; no new approval."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; direct Pmedia retrieval also failed, but candidate already recorded elsewhere.",
+      "Reuters explicit publication date/time not verified; URL date and search metadata differ.",
+      "Both findings are retrospective newly recovered reports; no assertion of events in the observation hour.",
+      "Historical production and pre-December-17 heartbeat records not rescanned.",
+      "Completion timestamp marks research completion prior to commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

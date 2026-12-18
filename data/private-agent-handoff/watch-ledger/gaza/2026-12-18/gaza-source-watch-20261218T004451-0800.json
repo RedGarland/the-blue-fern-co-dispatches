@@ -1,0 +1,202 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T004451-0800",
+  "scheduled_for": "2026-12-18T00:44:51-08:00",
+  "started_at": "2026-12-18T00:40:58-08:00",
+  "completed_at": "2026-12-18T08:43:04.612Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T07:51:03.989Z",
+    "end": "2026-12-18T08:43:04.612Z",
+    "method": "Previous heartbeat completion to current research completion; bounded retrospective recall of distinct newly surfaced findings."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261218-wafa-raja-abu-hatab-cold-death",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177925",
+      "title": "Newborn girl dies from extreme cold in Gaza, bringing child death toll to three this winter",
+      "publisher": "WAFA",
+      "source_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "event_date": "2026-12-18",
+      "location": "Gaza Strip",
+      "affected_population_system": "Medical sources report 33-day-old Raja Abu Hatab died of cold exposure; third child reported to die from cold this winter. Separate from Dec 10 infant death. Exact place of death and independent medical records not available.",
+      "supporting_passage": "A 33-day-old Palestinian baby girl died on Friday due to exposure to extreme cold",
+      "source_type": "Official Palestinian news agency citing medical sources",
+      "classification": "new",
+      "confidence": "medium-high for attributed report",
+      "bounded_discovery_context": "WAFA article displays Dec 18 10:15 AM, offset not explicit; consistent with 00:15 PST if Palestine local time. No equivalent named infant in 24 directly screened prior day heartbeats."
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+      "title": "Humanitarian Situation Report | 17 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "source_type": "Primary official humanitarian operational report",
+      "confidence": "high for attributed cluster data",
+      "bounded_discovery_context": "Newly listed in OCHA updates index, direct URL initially failed, index link succeeded. Publication clock time unknown; reporting period 8–14 December unless specified. Not found in 24 directly screened December 17 heartbeats; older production and December 16 records not rescanned.",
+      "finding_id": "gaza-20261218-ocha-cooking-gas-waste-burning",
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "WFP November market monitoring: only 8% of population obtained cooking gas; 82% reported burning waste to cook versus 80% in October. This is newly published/recovered retrospective survey evidence, not a change occurring this hour.",
+      "supporting_passage": "burning waste for cooking",
+      "classification": "new"
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+      "title": "Humanitarian Situation Report | 17 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "source_type": "Primary official humanitarian operational report",
+      "confidence": "high for attributed cluster data",
+      "bounded_discovery_context": "Newly listed in OCHA updates index, direct URL initially failed, index link succeeded. Publication clock time unknown; reporting period 8–14 December unless specified. Not found in 24 directly screened December 17 heartbeats; older production and December 16 records not rescanned.",
+      "finding_id": "gaza-20261218-ocha-flood-assistance-10800-of-45400",
+      "event_date": null,
+      "location": "Gaza Strip flood-affected sites",
+      "affected_population_system": "Joint Distribution Mechanism assessed over 45,400 households and provided emergency aid to about 10,800 during Dec 2–15, about 24% of assessed households; prior watch recorded assessments but not the quantified response gap. Not additive to other shelter program counts.",
+      "supporting_passage": "about 10,800 households",
+      "classification": "follow-up"
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+      "title": "Humanitarian Situation Report | 17 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "source_type": "Primary official humanitarian operational report",
+      "confidence": "high for attributed cluster data",
+      "bounded_discovery_context": "Newly listed in OCHA updates index, direct URL initially failed, index link succeeded. Publication clock time unknown; reporting period 8–14 December unless specified. Not found in 24 directly screened December 17 heartbeats; older production and December 16 records not rescanned.",
+      "finding_id": "gaza-20261218-ocha-education-attendance-flood-impact",
+      "event_date": "2026-12-15",
+      "location": "Gaza Strip",
+      "affected_population_system": "19 Education Cluster partners report nearly 29,500 students unable to attend, 213 tents/classrooms torn, 196 flooded, 49 unusable, eight learning spaces fully closed. Reporting covers only 11% of students reached by cluster; categories may overlap. Adds counts and attendance impact to prior education damage finding.",
+      "supporting_passage": "nearly 29,500 students",
+      "classification": "follow-up"
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+      "title": "Humanitarian Situation Report | 17 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "source_type": "Primary official humanitarian operational report",
+      "confidence": "high for attributed cluster data",
+      "bounded_discovery_context": "Newly listed in OCHA updates index, direct URL initially failed, index link succeeded. Publication clock time unknown; reporting period 8–14 December unless specified. Not found in 24 directly screened December 17 heartbeats; older production and December 16 records not rescanned.",
+      "finding_id": "gaza-20261218-ocha-rehabilitation-protection-service-suspension",
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Weather-related suspension of psychosocial support, speech therapy and physical rehabilitation affected 224 people during reporting period; no restart date established.",
+      "supporting_passage": "physical rehabilitation services affecting 224 people",
+      "classification": "new"
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+      "title": "Humanitarian Situation Report | 17 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "source_type": "Primary official humanitarian operational report",
+      "confidence": "high for attributed cluster data",
+      "bounded_discovery_context": "Newly listed in OCHA updates index, direct URL initially failed, index link succeeded. Publication clock time unknown; reporting period 8–14 December unless specified. Not found in 24 directly screened December 17 heartbeats; older production and December 16 records not rescanned.",
+      "finding_id": "gaza-20261218-ocha-abu-rashed-lagoon-residual-risk",
+      "event_date": "2026-12-15",
+      "location": "Abu Rashed lagoon, Jabalya",
+      "affected_population_system": "Despite wider reductions in lagoon levels, Abu Rashed remained approximately 94% full and less than 0.5m below overflow threshold as of Dec 15; access restrictions impede equipment and technicians. Later Dec 17 briefing reports all four lagoons receded, so Dec 15 status is historical and not proof of current level.",
+      "supporting_passage": "94 per cent of capacity",
+      "classification": "follow-up"
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+      "title": "Humanitarian Situation Report | 17 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "source_type": "Primary official humanitarian operational report",
+      "confidence": "high for attributed cluster data",
+      "bounded_discovery_context": "Newly listed in OCHA updates index, direct URL initially failed, index link succeeded. Publication clock time unknown; reporting period 8–14 December unless specified. Not found in 24 directly screened December 17 heartbeats; older production and December 16 records not rescanned.",
+      "finding_id": "gaza-20261218-ocha-southern-desalination-temporary-outage",
+      "event_date": "2026-12-10",
+      "location": "Southern Gaza Desalination Plant",
+      "affected_population_system": "Electricity fault halted water production temporarily while backup generator was deployed to Sheikh Radwan lagoon. Production resumed same day. Retrospective specific outage and recovery, not ongoing shutdown; earlier UNICEF Dec 12 report describes reduced output, which may overlap.",
+      "supporting_passage": null,
+      "classification": "follow-up"
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "New Dec 18 report retrieved via index link after initial direct URL error."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Global emergency page surfaced; no new dated operational item identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/palestine/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed."
+      }
+    ],
+    "additional_targeted_search_count": 13,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "casualties and military civilian impact",
+      "OCHA report and UN briefing",
+      "food water aid displacement",
+      "hospital fuel ambulance medical evacuation",
+      "crossings detention hostages ceasefire",
+      "WAFA",
+      "Arabic Gaza reporting",
+      "retrospective water outage verification"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 24,
+      "dec17": 24,
+      "dec16": 0,
+      "production_ledger_rescanned": false,
+      "method": "All Dec 17 heartbeats fetched in batches after initial oversized call failed; compared URLs, figures and events."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177910",
+        "reason": "Previously logged daily toll."
+      },
+      {
+        "url": "https://www.reuters.com/world/trumps-board-peace-signs-agreement-with-egypt-train-new-gaza-police-force-2026-12-17/",
+        "reason": "Previously logged agreement."
+      },
+      {
+        "url": "https://ozarab.media/conjoined-gaza-twins-die-after-evacuation-delay/",
+        "reason": "Secondary repeat of earlier Al Jazeera report; no distinct newly dated development."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible.",
+      "An extra verification search inadvertently exceeded the additional-search cap by one; stopped immediately thereafter.",
+      "Publication times unknown; OCHA reports retrospective conditions and some details may already be in production or older ledgers.",
+      "No independent confirmation of infant medical records.",
+      "Completed_at marks research completion prior to commit."
+    ],
+    "material_new_degradation": true,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

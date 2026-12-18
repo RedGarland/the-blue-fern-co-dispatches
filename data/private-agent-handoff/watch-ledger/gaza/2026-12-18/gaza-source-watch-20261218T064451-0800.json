@@ -1,0 +1,112 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T064451-0800",
+  "scheduled_for": "2026-12-18T06:44:51-08:00",
+  "started_at": "2026-12-18T06:42:22-08:00",
+  "completed_at": "2026-12-18T14:43:56.014Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T05:45:59-08:00",
+    "end": "2026-12-18T14:43:56.014Z",
+    "method": "Previous verified heartbeat completion to current research completion; limited retrospective recall of distinct operational developments."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first by current search and direct homepage. December 17 report published December 18 remains latest; extensively logged in earlier runs."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first by current targeted search; global emergency page subsequently retrieved, no new dated Gaza-specific operational report verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct retrieval unavailable; ongoing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Cold-related infant deaths",
+      "Hospital, ambulance, evacuation, fuel",
+      "Aid, crossing, food, water",
+      "Ceasefire, negotiations, detention, hostages",
+      "Displacement and flood infrastructure",
+      "Civilian injuries and fatalities",
+      "Karam Al-Mughrabi corroboration",
+      "WHO rehabilitation injuries",
+      "UN humanitarian briefing",
+      "WAFA dated updates",
+      "Al Jazeera crossings, detention and health",
+      "ReliefWeb humanitarian updates"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 6,
+      "dec18": 6,
+      "dec17": 0,
+      "previous_conversation_summaries_also_used": true,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177925",
+        "reason": "Previously recorded infant death; Anadolu and SANA repeat it."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177926",
+        "reason": "Previously recorded two gunfire injuries; Anadolu and SANA repeat them."
+      },
+      {
+        "url": "https://www.siasat.com/gazas-youngest-victims-two-more-babies-die-amid-freezing-cold-3603762/",
+        "reason": "Previously withheld fourth infant death lead. Direct article attributes Raja's death to Health Ministry but does not establish source for Karam Al-Mughrabi; no independent corroboration recovered."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/un-urges-israel-s-new-government-to-allow-more-aid-into-flood-hit-gaza/4163271",
+        "reason": "Reports December 17 UN briefing, prior hospital resumption and storm figures; spokesperson explicitly had not been informed of any change in shelter entry authorization."
+      },
+      {
+        "url": "https://www.icrcnewsroom.org/story/en/1262/gaza-displaced-families-face-flooding-and-risk-of-disease-in-fourth-winter-in-tents",
+        "reason": "December 17 retrospective flood response and sanitation measures; no fresh change verified. Earlier run summaries already record sanitation assistance."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261218-heavy-rains-flood-indonesian-field-hospital-in-gaza-forcing-six-departments-out-of-service/",
+        "reason": "Direct article unavailable; headline overlaps previously recorded hospital disruption. No distinct current change verified."
+      },
+      {
+        "url": "https://www.reuters.com/investigations/gazas-new-gunmen-inside-palestinian-militias-working-israel-2026-12-17/",
+        "reason": "Previously logged Al-Maghazi displacement; other incidents are older and not a verified current-hour development."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177927",
+        "reason": "Statement welcomes previously logged Egypt police training agreement; no new implementation, crossing or ceasefire change established."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Previously logged extensively; no further current-hour change established."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible as in earlier runs.",
+      "Middle East Monitor direct retrieval failed for one overlapping hospital headline; remaining sources accessible.",
+      "Several topical searches returned old or irrelevant results despite recency filters.",
+      "Direct duplicate screening covered all six December 18 prior heartbeats; December 17 summaries consulted but full older ledger and production not rescanned.",
+      "No qualifying current-window development verified; not proof that no development occurred.",
+      "Completion timestamp marks research completion before commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

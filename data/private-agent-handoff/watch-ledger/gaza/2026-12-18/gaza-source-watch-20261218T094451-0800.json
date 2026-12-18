@@ -1,0 +1,99 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T094451-0800",
+  "scheduled_for": "2026-12-18T09:44:51-08:00",
+  "started_at": "2026-12-18T09:41:28-08:00",
+  "completed_at": "2026-12-18T17:43:01.746Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T08:44:39.828-08:00",
+    "end": "2026-12-18T17:43:01.746Z",
+    "method": "Prior heartbeat completion through this research completion; bounded recall, not exhaustive surveillance."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Searched first; full December 17 situation report published December 18 retrieved. Same report previously extensively screened; no distinct new current-window development established."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first alongside OCHA; global page retrieved; November HeRAMS report published December 14 found again, full assessment not rescanned."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; known continuing coverage limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Casualties and fourth infant death",
+      "Hospital ambulance fuel medical evacuation",
+      "Aid crossings water food flooding displacement",
+      "Ceasefire negotiations detention hostages",
+      "WHO EMRO",
+      "Military civilian impact",
+      "WAFA and Anadolu casualties",
+      "Reuters aid and government transition",
+      "UNRWA UNICEF humanitarian aid",
+      "Hospital and medical evacuation news",
+      "Karam Mughrabi cold death corroboration",
+      "Detainees crossings ceasefire"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 9,
+      "dec18": 9,
+      "dec17": 0,
+      "previous_conversation_summaries_also_used": true,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177925",
+        "reason": "Raja Abu Hatab death already logged."
+      },
+      {
+        "url": "https://www.dropsitenews.com/p/newborn-freezes-gaza-congress-trump-epstein-caribbean-strike",
+        "reason": "Repeats infant death and two injuries already logged."
+      },
+      {
+        "url": "https://www.reuters.com/investigations/gazas-new-gunmen-inside-palestinian-militias-working-israel-2026-12-17/",
+        "reason": "Previously screened investigation; displacement already logged, remaining historical allegations not established as new developments within this interval."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+        "reason": "Prior heartbeat captured medical supply and shelter access findings."
+      },
+      {
+        "url": "https://www.dawn.com/news/2052174/eisenkot-says-israel-wont-leave-gaza-for-foreseeable-future",
+        "reason": "Overlapping withdrawal and ceasefire implementation reporting already logged; no distinct verified change established."
+      },
+      {
+        "url": "https://tribune.com.pk/story/2646214/trumps-board-of-peace-signs-egypt-deal-to-train-new-gaza-police-force",
+        "reason": "Police training deal already logged."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible, continuing limitation.",
+      "Several targeted searches returned stale or irrelevant material; no independent corroboration found for previously unresolved fourth infant death.",
+      "December 17 heartbeats and production records not directly rescanned.",
+      "No attempt to treat further retrospective details in previously screened reports as a new hourly development without distinct new evidence.",
+      "Completion time denotes research completion before commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

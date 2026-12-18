@@ -1,0 +1,119 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T114451-0800",
+  "scheduled_for": "2026-12-18T11:44:51-08:00",
+  "started_at": "2026-12-18T11:42:47-08:00",
+  "completed_at": "2026-12-18T19:44:13.559Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T10:45:17.520-08:00",
+    "end": "2026-12-18T19:44:13.559Z",
+    "method": "Prior research completion through current research completion; bounded recall of distinct newly discovered same-day developments also permitted, not necessarily published within the hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261218-rifi-detention-cancer-care-release-decision",
+      "canonical_source_url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+      "publisher": "The Guardian",
+      "source_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": "2026-12-18T14:06:00+01:00",
+      "source_updated_at": "2026-12-18T18:51:00+01:00",
+      "event_date": null,
+      "location": "Rafah crossing, Gaza/Egypt; Givon prison, Israel",
+      "affected_population_system": "PHRI reports terminal cancer patient Amal Rifi remains detained despite a release decision, without cancer treatment since arrest on October 20. Israeli prison service disputes allegations.",
+      "supporting_passage": "PHRI said Israeli authorities had decided to release Rifi this week",
+      "source_type": "Established reporting citing Physicians for Human Rights Israel and medical records; includes Israeli prison service response",
+      "classification": "new",
+      "confidence": "medium-high for attributed reporting; no primary records or release decision directly retrieved",
+      "bounded_discovery_context": "Discovered in targeted search for detention/medical evacuation and directly retrieved. First published 05:06 PST, updated 09:51 PST; both before hourly observation window. Distinct same-day recall, not a new event within this hour. Release decision reportedly this week, precise date unknown; actual release unverified. No matching finding in eleven Dec 18 and three late Dec 17 heartbeats."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Checked first; Dec 18 publication previously extensively screened; no additional distinct current change established."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "result": "Checked first alongside OCHA; Dec 14 HeRAMS report previously known; no new primary update located."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Targeted search and direct retrieval; direct retrieval inaccessible, continuing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA/Anadolu casualties",
+      "healthcare/fuel/medical evacuation",
+      "aid/food/water/displacement",
+      "ceasefire/detention/hostages",
+      "fourth infant death",
+      "WHO EMRO",
+      "latest casualties",
+      "UN briefing/crossings",
+      "UNRWA",
+      "detention/release/crossings/medical evacuation",
+      "hospital/fuel/water/aid",
+      "ceasefire/police/international force"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 14,
+      "dec18": 11,
+      "dec17": 3,
+      "previous_conversation_summaries_also_used": true,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177933",
+        "reason": "Shujaiya incident, Tafesh death and other injuries already recorded."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177925",
+        "reason": "Raja Abu Hatab death previously logged."
+      },
+      {
+        "url": "https://www.siasat.com/gazas-youngest-victims-two-more-babies-die-amid-freezing-cold-3603762/",
+        "reason": "Fourth infant death still uncorroborated; Al Jazeera and WAFA report three."
+      },
+      {
+        "url": "https://www.reuters.com/investigations/gazas-new-gunmen-inside-palestinian-militias-working-israel-2026-12-17/",
+        "reason": "Earlier findings already capture displacement; no distinct current-window event established."
+      },
+      {
+        "url": "https://www.timesofisrael.com/liveblog_entry/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government/",
+        "reason": "Already logged aid and medical supply restrictions."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade",
+        "reason": "Infant death and municipal capacity previously recorded; additional aid truck figures lack sufficiently specific source/counting basis for distinct finding."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO direct retrieval inaccessible, continuing limitation.",
+      "Some searches returned stale or overlapping results; no new UNRWA/UN briefing retrieved.",
+      "Primary PHRI records not retrieved within bounded search.",
+      "Production and earlier Dec 17 heartbeats not rescanned.",
+      "Finding first published and updated before the observation window; newly recovered same-day report.",
+      "Research completion timestamp precedes heartbeat commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

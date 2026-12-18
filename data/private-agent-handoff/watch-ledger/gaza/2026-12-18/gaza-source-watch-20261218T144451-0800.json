@@ -1,0 +1,92 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T144451-0800",
+  "scheduled_for": "2026-12-18T14:44:51-08:00",
+  "started_at": "2026-12-18T14:44:07-08:00",
+  "completed_at": "2026-12-18T14:45:08-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T13:42:57.005-08:00",
+    "end": "2026-12-18T14:45:08-08:00",
+    "method": "Prior research completion through current research completion; distinct same-day recall only."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "December 18 report retrieved, previously screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Checked alongside OCHA first; search returned stale and unrelated primary material."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA/Anadolu casualties",
+      "UN aid crossings fuel evacuation",
+      "hospital ambulance MSF",
+      "ceasefire detention",
+      "infant cold death",
+      "UNICEF UNRWA flood displacement",
+      "latest Palestinian casualties",
+      "UN agency updates",
+      "WAFA Anadolu Al Jazeera",
+      "Reuters AP Guardian",
+      "WHO rehabilitation",
+      "medical evacuation crossings PRCS"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 14,
+      "dec18": 14,
+      "dec17": 0,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177933",
+        "reason": "Previously recorded casualties."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+        "reason": "Previously recorded aid and rehabilitation restrictions."
+      },
+      {
+        "url": "https://antigua.news/2026/12/18/qatar-gaza-fuel-grant-humanitarian-health",
+        "reason": "Prior heartbeat identifies duplicate of December 17 fuel pledge; delivery still unconfirmed."
+      },
+      {
+        "url": "https://www.siasat.com/gazas-youngest-victims-two-more-babies-die-amid-freezing-cold-3603762/",
+        "reason": "Fourth infant death remains insufficiently corroborated."
+      },
+      {
+        "url": "https://www.reuters.com/world/trumps-board-peace-signs-agreement-with-egypt-train-new-gaza-police-force-2026-12-17/",
+        "reason": "Previously reported police training agreement."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; no fresh relevant primary WHO result.",
+      "Searches yielded stale, overlapping or irrelevant results.",
+      "December 17 listing retry exceeded tool call budget; prior day not directly rescanned. Historical production not rescanned.",
+      "Completion timestamp marks research completion before commit."
+    ],
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

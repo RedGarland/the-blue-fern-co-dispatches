@@ -1,0 +1,111 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T024451-0800",
+  "scheduled_for": "2026-12-18T02:44:51-08:00",
+  "started_at": "2026-12-18T02:47:34-08:00",
+  "completed_at": "2026-12-18T10:49:00Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T09:45:57.879Z",
+    "end": "2026-12-18T10:49:00Z",
+    "method": "Prior heartbeat research completion through current research completion, including bounded recall of newly discovered distinct earlier events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261218-beit-lahia-jaafarawi-two-gunfire-injuries",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177926",
+      "title": "Two Palestinians, including a child, injured by Israeli gunfire in Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "event_date": "2026-12-18",
+      "location": "Beit Lahia, northern Gaza; Jaafarawi area east of Deir al-Balah, central Gaza",
+      "affected_population_system": "Two Palestinians reportedly injured in separate incidents of Israeli gunfire. WAFA cites Al-Shifa medical sources for the northern injury and reports the central casualty was transferred to Al-Aqsa Martyrs Hospital. Anadolu cites a medic at Al-Aqsa and describes central injuries as moderate. WAFA calls the northern casualty a child; Anadolu describes a 19-year-old man. Exact age and civilian status of both are not independently established. Do not count the reports as separate casualties.",
+      "supporting_passage": "a child was shot and injured by Israeli army gunfire in Beit Lahia",
+      "source_type": "Official Palestinian news agency citing medical sources; corroborating established news agency reporting",
+      "classification": "new",
+      "confidence": "medium-high for two reported injuries and locations; unresolved age discrepancy",
+      "corroborating_sources": [
+        {
+          "canonical_source_url": "https://aa.com.tr/en/middle-east/israeli-forces-wound-2-palestinians-in-gaza-in-latest-ceasefire-violations/4163627",
+          "publisher": "Anadolu",
+          "publication_date": "2026-12-18",
+          "supporting_passage": "Israeli forces also shot and wounded a 19-year-old man in the northern town of Beit Lahia"
+        }
+      ],
+      "bounded_discovery_context": "Discovered in bounded current searches and direct articles checked. WAFA displays 10:42 AM December 18 without explicit offset; if Palestine local time, approximately 00:42 PST, before the observation window. Newly recovered, not claimed to have occurred this hour. Neither of the two December 18 heartbeats nor four immediately preceding December 17 heartbeats contains this finding. Earlier ledgers and production not fully rescanned. No casualty impact documented for separate Khan Younis military activity in Anadolu; excluded."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Fresh search returned December 18 publication and updates index; previously recorded report."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Direct global emergency page retrieved; no new dated operational report established."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/palestine/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "civilian casualties",
+      "hospital ambulance fuel medical evacuation",
+      "aid crossings",
+      "displacement flooding water sanitation",
+      "food access malnutrition",
+      "ceasefire detention hostages",
+      "WAFA current reports",
+      "current Gaza casualties and aid",
+      "Anadolu",
+      "UN briefing",
+      "ReliefWeb",
+      "ceasefire crossings detainees follow-up"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 6,
+      "dec17": 4,
+      "dec18": 2,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177927",
+        "reason": "Official welcome and policy demands concerning previously logged police training agreement; no distinct implementation outcome."
+      },
+      {
+        "url": "https://www.vaticannews.va/en/world/news/2026-12/winter-storms-gaza-humanitarian-emergency-palestinians.html",
+        "reason": "Previously logged storm and hospital disruptions."
+      },
+      {
+        "url": "https://www.reuters.com/world/trumps-board-peace-signs-agreement-with-egypt-train-new-gaza-police-force-2026-12-17/",
+        "reason": "Prior recorded agreement."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible.",
+      "Many search hits were stale or unrelated; excluded.",
+      "A bulk ledger read exceeded the tool-call limit; six prior records were subsequently directly read successfully, including both December 18 records. Earlier ledgers and production not fully rescanned.",
+      "Publication times not independently offset-verified; injury reports differ on age.",
+      "completed_at records research completion prior to commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

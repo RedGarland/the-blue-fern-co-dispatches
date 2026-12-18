@@ -1,0 +1,101 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T204451-0800",
+  "scheduled_for": "2026-12-17T20:44:51-08:00",
+  "started_at": "2026-12-17T20:45:02-08:00",
+  "completed_at": "2026-12-17T20:46:51.365-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T19:45:47-08:00",
+    "end": "2026-12-17T20:46:51.365-08:00",
+    "method": "Prior heartbeat research completion through current research completion; bounded retrospective recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first and opened. Latest directly visible situation report December 10 published December 11; search-indexed 2027 plan already recorded in 01:44 heartbeat."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first and opened; December 14 HeRAMS and December 3 fuel alert previously screened."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel dialysis evacuation ambulance",
+      "Casualties displacement shelter flooding",
+      "UN aid crossings food and water",
+      "Ceasefire negotiations detention hostages",
+      "ICRC MSF PRCS",
+      "OCHA 2027 plan",
+      "December 18 dated developments",
+      "WAFA casualties aid hospital",
+      "Medical fuel and PRCS",
+      "UN humanitarian funding",
+      "UNOSAT flood extent",
+      "Conjoined twins medical evacuation"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 20,
+      "dec17": 20,
+      "dec16": 0,
+      "production_ledger_rescanned": false,
+      "method": "All earlier Dec 17 heartbeat files retrieved and findings compared; earlier exclusion notes also reviewed where emitted. No distinct new incident verified."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-somalia-south-sudan-democratic-republic",
+        "reason": "Previously logged meal expansion, flood response, PRCS reopening and Al Bureij displacement."
+      },
+      {
+        "url": "https://www.washingtonpost.com/world/2026/12/17/gaza-christmas-pizzaballa-israel-war-christians/356f1974-fa3a-11f1-bec4-04625276562d_story.html",
+        "reason": "AP report published Dec 17 16:18 EST; visit to already flooded camp and nonspecific pledge, no distinct operational humanitarian change."
+      },
+      {
+        "url": "https://www.winnmediaskn.com/severe-storms-continue-to-batter-gaza-amid-israeli-blockade/",
+        "reason": "Recycled reporting on already logged hospital flooding and MSF interruption."
+      },
+      {
+        "url": "https://reliefweb.int/map/occupied-palestinian-territory/preliminary-satellite-derived-flood-impact-assessment-gaza-strip-occupied-palestinian-territory-report-issued-15-dec-2026-based-data-11-dec-2026",
+        "reason": "December 15 UNOSAT assessment based on December 11 imagery; direct retrieval failed, no distinct quantified finding verified."
+      },
+      {
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "reason": "Previously screened retrospective data through November 30."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/-gaza-storms-kill-at-least-18-palestinians-affect-over-500-000-displaced-people-officials/4162680",
+        "reason": "Already recorded in 10:44 heartbeat."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies",
+        "reason": "Already logged per earlier heartbeat; aggregation returned no new verified detail."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; UNOSAT ReliefWeb assessment direct retrieval failed, so full assessment was not examined.",
+      "Several searches returned stale or irrelevant articles; no claim of exhaustive coverage.",
+      "Earlier dates and production records not directly rescanned.",
+      "Completion timestamp records research completion prior to durable write."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

@@ -1,7 +1,7 @@
 {
   "dispatches": {
     "care-line": {
-      "enabled": true,
+      "enabled": false,
       "runner_root": "C:\\BlueFernRunner\\CareLineNationalCurrent8"
     },
     "food-line": {

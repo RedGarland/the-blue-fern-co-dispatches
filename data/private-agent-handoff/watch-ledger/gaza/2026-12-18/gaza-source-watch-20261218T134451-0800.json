@@ -1,0 +1,93 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T134451-0800",
+  "scheduled_for": "2026-12-18T13:44:51-08:00",
+  "started_at": "2026-12-18T13:40:39-08:00",
+  "completed_at": "2026-12-18T21:42:57.005Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T12:42:51.669-08:00",
+    "end": "2026-12-18T21:42:57.005Z",
+    "method": "Prior heartbeat research completion through current research completion; bounded same-day recall only for distinct newly recovered developments."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Checked first alongside WHO; December 18 report returned with detailed text, extensively screened previously; no distinct new operational development identified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Checked first alongside OCHA; targeted searches returned older or irrelevant primary material and already recorded WHO briefing in secondary reporting."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; continuing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA and Anadolu latest casualties",
+      "UN humanitarian briefing and crossing/fuel/evacuation",
+      "WHO rehabilitation and medical transport",
+      "ceasefire negotiations hostages detention",
+      "fourth infant death",
+      "UNICEF and UNRWA flood displacement water",
+      "Qatar UNOPS fuel grant",
+      "UNOPS fuel primary source",
+      "UN briefing and rehabilitation",
+      "Reuters AP Al Jazeera civilian impact",
+      "UNRWA situation report",
+      "crossings water aid detention evacuation"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 37,
+      "dec18": 13,
+      "dec17": 24,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://antigua.news/2026/12/18/qatar-gaza-fuel-grant-humanitarian-health",
+        "reason": "Duplicate of December 17 10:44 heartbeat Qatar 2.7 million litre grant; no delivery or allocation confirmation. December 17 reporting also returned."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177933",
+        "reason": "Shujaiya strike, earlier-wound death, shooting injuries and infant death already recorded; no new documented civilian outcome from other reported activity."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261218-nearly-45000-people-in-gaza-suffer-potentially-life-changing-injuries-who/",
+        "reason": "Previously screened WHO briefing and rehabilitation capacity; aggregate injury estimate is not a distinct newly occurring event."
+      },
+      {
+        "url": "https://www.siasat.com/gazas-youngest-victims-two-more-babies-die-amid-freezing-cold-3603762/",
+        "reason": "Fourth infant death remains insufficiently corroborated; no newly traceable primary medical attribution."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Existing report previously screened across multiple runs; no distinct new change identified."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible.",
+      "Several targeted searches returned old or overlapping material, and no fresh relevant UNRWA or UN briefing was retrieved.",
+      "Historical production and pre-December 17 ledgers not rescanned.",
+      "Research completion timestamp precedes heartbeat commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

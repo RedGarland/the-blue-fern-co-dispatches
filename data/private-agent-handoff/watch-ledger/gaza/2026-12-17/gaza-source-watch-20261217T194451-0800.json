@@ -1,0 +1,94 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T194451-0800",
+  "scheduled_for": "2026-12-17T19:44:51-08:00",
+  "started_at": "2026-12-17T19:44:23-08:00",
+  "completed_at": "2026-12-17T19:45:47-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T18:43:08.138-08:00",
+    "end": "2026-12-17T19:45:47-08:00",
+    "method": "Prior recorded research completion through current research completion; bounded retrospective recall of materially distinct evidence, not necessarily first published during this window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261217-rafah-convoy-336-quantity-returnee-staging",
+      "canonical_source_url": "https://www.youm7.com/story/2026/12/17/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D8%AE%D8%A8%D8%A7%D8%B1%D9%8A%D8%A9-%D9%82%D8%A7%D9%81%D9%84%D8%A9-%C2%AB%D8%B2%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D8%A9%C2%BB-%D8%A7%D9%84%D9%80336-%D8%AA%D8%AF%D8%AE%D9%84-%D8%BA%D8%B2%D8%A9-%D8%A8%D9%86%D8%AD%D9%88-%D8%A3%D9%84%D9%81%D9%8A/7659005",
+      "title": "القاهرة الإخبارية: قافلة «زاد العزة» الـ336 تدخل غزة بنحو ألفي طن من المساعدات",
+      "publisher": "Youm7, citing Al Qahera News correspondent Ziad Qassem at Rafah",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": null,
+      "event_date": "2026-12-17",
+      "location": "Rafah crossing, Egyptian side",
+      "affected_population_system": "Aid logistics and medical returnees: correspondent reports Egyptian Red Crescent convoy 336 staged with approximately 2,000 tons of aid including about 1,000 tons of food, winter shelter supplies and unspecified fuel products. Also reports Egyptian-side reception of a new group of Palestinians returning after treatment abroad. Body of article establishes staging, not verified delivery into Gaza despite stronger headline; no returnee count or confirmed entry into Gaza, and no new outward medical evacuation confirmed.",
+      "supporting_passage": "القافلة تضم نحو ألفي طن من المساعدات المتنوعة",
+      "source_type": "Established secondary reporting citing named on-site television correspondent",
+      "classification": "follow-up",
+      "confidence": "medium for attributed staging and returnee reception; actual entry unverified",
+      "bounded_discovery_context": "Recovered in Arabic targeted search; article explicitly dated Dec 17 at 13:56 local publisher time (offset not explicit), before hourly observation window. Adds convoy identifier, load breakdown and reported returnee reception to previously logged Rafah staging finding gaza-20261217-youm7-rafah-ambulance-and-aid-staging; not a second convoy or proof of actual crossing. No equivalent quantified convoy or returnee reception found in 27 screened heartbeats."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first and directly opened; local situation report December 10 published December 11; no newer distinct operational report verified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Searched first; December 14 HeRAMS November data and December 3 Health Cluster warning returned; previously screened."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Health and evacuation",
+      "Civilian casualties and displacement",
+      "Aid food water crossings and UN",
+      "Ceasefire hostages detention",
+      "Humanitarian agencies",
+      "Infrastructure and shelter",
+      "Date bounded Gaza developments",
+      "WAFA recent articles",
+      "Arabic health crossing casualties",
+      "UN and ReliefWeb",
+      "MSF ICRC UNICEF",
+      "Anadolu Reuters AP aid and detention"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 27,
+      "dec17": 19,
+      "dec16": 8,
+      "production_ledger_rescanned": false,
+      "method": "All earlier Dec 17 and last eight Dec 16 heartbeats compared, including earlier exclusion notes where available; no full historical rescan."
+    },
+    "excluded_candidates": [
+      "WAFA daily 2 deaths/10 injuries, Dec 16 Jabalia girl injury, storm totals, UN PRCS reopening, Egyptian ambulance staging, and earlier WHO/UNICEF reports previously recorded or screened.",
+      "No confirmed new medical evacuation, hospital shutdown, or actual aid delivery established.",
+      "Opinion, unrelated West Bank reports and older recycled results excluded."
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; many search results stale.",
+      "Accepted follow-up predates observation window; source article headline overstates evidence of delivery; actual crossing and independent corroboration unavailable.",
+      "Historical production records and earlier Dec 16/older ledger not rescanned.",
+      "Completion timestamp records research completion before heartbeat commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

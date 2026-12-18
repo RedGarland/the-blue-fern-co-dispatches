@@ -1,0 +1,128 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T054451-0800",
+  "scheduled_for": "2026-12-18T05:44:51-08:00",
+  "started_at": "2026-12-18T05:45:08-08:00",
+  "completed_at": "2026-12-18T05:45:59-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T04:49:44-08:00",
+    "end": "2026-12-18T05:45:59-08:00",
+    "method": "Prior heartbeat research completion to current research completion; bounded recall includes distinct newly recovered retrospective details."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261209-ocha-al-saftawi-dewatering-pump-operational",
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+      "title": "Humanitarian Situation Report | 17 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "source_type": "Primary official humanitarian situation report",
+      "classification": "follow-up",
+      "confidence": "high for attributed OCHA reporting",
+      "event_date": "2026-12-09",
+      "location": "Al Saftawi lagoon, Jabalya, northern Gaza",
+      "affected_population_system": "UNICEF-supplied pump installed by Coastal Municipalities Water Utility reduced lagoon water level by 1.5 meters in its first day of operation. OCHA says UNICEF and CMWU are also working to upgrade Sheikh Radwan pumping capacity to about 4,000 cubic meters/hour; this is a target, not achieved capacity. Sewage-contaminated stormwater threatens nearby communities; beneficiary count and current pump status unknown.",
+      "supporting_passage": "reduced water levels by 1.5 metres within its first day of operation",
+      "bounded_discovery_context": "Direct OCHA report lines 48–52, identified on mandatory source review. Prior ledger documented generalized lagoon-level reductions and Abu Rashed risk, but no matching Al Saftawi pump installation or measured first-day reduction in 29 screened heartbeats. Retrospective operational detail, not event in the observation hour."
+    },
+    {
+      "finding_id": "gaza-20261201-ocha-emergency-shelter-timber-entry",
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+      "title": "Humanitarian Situation Report | 17 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "source_type": "Primary official humanitarian situation report",
+      "classification": "follow-up",
+      "confidence": "high for attributed OCHA reporting",
+      "event_date": "2026-12-01",
+      "location": "Gaza Strip; crossing unspecified",
+      "affected_population_system": "OCHA reports Israeli-approved timber entry on December 1 sufficient for 1,200 emergency shelter kits, a small fraction of overall need. Separately, partners reported completing 134 relief housing units since early December as of December 15. Actual assembly of kits, beneficiaries and relationship between the two figures unverified. Do not conflate relief housing units with mobile housing units.",
+      "supporting_passage": "timber sufficient for 1,200 emergency shelter kits entered Gaza",
+      "bounded_discovery_context": "Direct OCHA report lines 70 and 84, mandatory source review. Prior ledger logged severe winter shelter funding and stock gaps but not these specific physical supply and installation milestones in 29 screened heartbeats. Retrospective; no current-hour delivery claimed."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Checked first; latest report published December 18, already recorded. Two distinct operational follow-ups recovered."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first via fresh targeted search, then retrieved global emergency page; no new dated Gaza operational report verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct access failed; continuing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA/Anadolu casualties and crossings",
+      "medical aid MSF PRCS ICRC",
+      "UNRWA UNICEF WFP winter",
+      "Reuters AP ceasefire hostages",
+      "hospital ambulance oxygen",
+      "flood infrastructure shelter",
+      "Qatar fuel grant",
+      "fourth infant cold death",
+      "WAFA updates",
+      "Anadolu updates",
+      "detention hostages crossings",
+      "ReliefWeb humanitarian aid"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 29,
+      "dec17": 24,
+      "dec18": 5,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.gulf-times.com/article/740500/qatar/qatar-provides-27mn-litres-of-urgent-fuel-grant-to-gaza",
+        "reason": "Already recorded December 17 at 10:44 slot, no actual delivery established."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/greenline/climate-change/gaza-storms-kill-at-least-18-palestinians-affect-over-500-000-displaced-people-officials/1832593",
+        "reason": "Previously logged government storm figures and municipal capacity."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177925",
+        "reason": "Previously logged Raja Abu Hatab fatality."
+      },
+      {
+        "url": "https://www.siasat.com/gazas-youngest-victims-two-more-babies-die-amid-freezing-cold-3603762/",
+        "reason": "Updated article names Karam Al-Mughrabi as a second infant and raises seasonal toll to four, but does not explicitly attribute the second death to a named source; corroboration not established within search cap. Hold as unresolved lead, not finding."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177910",
+        "reason": "Prior daily casualty report."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; no new material coverage degradation beyond existing limitation.",
+      "Searches returned substantial older and duplicate material; precise publication times for OCHA unavailable.",
+      "Both qualifying items are newly recovered retrospective details from a previously logged report, not current-hour events.",
+      "Earlier than December 17 and production records not rescanned.",
+      "Completion timestamp denotes research completion before commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

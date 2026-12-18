@@ -32,6 +32,7 @@ from scripts.dispatch_ops import (  # noqa: E402
 )
 from bluefern_dispatches.operational_status_exporter import (  # noqa: E402
     classify_status_checkout_state,
+    export_gaza_status,
     export_status,
     prepare_status_checkout,
 )
@@ -3293,14 +3294,14 @@ def _status_export_scope(dispatch: str, date: str | None) -> list[str]:
 
 def _refresh_status_export_scope(dispatch: str, date: str | None) -> list[str]:
     day = date or "<date>"
+    if dispatch == "gaza":
+        return sorted(_status_export_scope(dispatch, date))
     paths = [
         "ops/status/food-line/latest.json",
         f"ops/status/food-line/history/{day}.json",
     ]
     if dispatch == "care-line":
         paths.extend(["ops/status/care-line/latest.json", f"ops/status/care-line/history/{day}.json"])
-    if dispatch == "gaza":
-        paths.extend(["ops/status/gaza/latest.json", f"ops/status/gaza/history/{day}.json"])
     if dispatch == "ice":
         paths.extend(["ops/status/ice/latest.json", f"ops/status/ice/history/{day}.json"])
     paths.append("ops/status/system/latest.json")
@@ -3777,6 +3778,32 @@ def _status_last_exported_at(status_root: Path, dispatch: str) -> str | None:
     return str(value) if value else None
 
 
+def _export_refresh_payload(
+    *, dispatch: str, runner_root: Path, destination_root: Path,
+    date: str, started: str, config: OperatorConfig,
+) -> dict[str, Any]:
+    if dispatch == "gaza":
+        return export_gaza_status(
+            source_root=runner_root, status_checkout=destination_root,
+            date=date, evaluated_at=started, exported_at=started,
+        )
+    food_root = config.dispatches["food-line"].runner_root.resolve()
+    export_kwargs: dict[str, Any] = {
+        "source_root": runner_root.resolve() if dispatch == "food-line" else food_root,
+        "status_checkout": destination_root.resolve(),
+        "date": date,
+        "evaluated_at": started,
+        "exported_at": started,
+        "force_refresh_dispatches": {dispatch},
+    }
+    if dispatch == "care-line":
+        export_kwargs["care_source_root"] = runner_root.resolve()
+        export_kwargs["care_expected_instances"] = care_expected_instances_from_task_scheduler(date)
+    elif dispatch == "ice":
+        export_kwargs["ice_source_root"] = runner_root.resolve()
+    return export_status(**export_kwargs)
+
+
 def _apply_refresh_status_export(
     plan: RemediationActionPlan,
     *,
@@ -3907,23 +3934,10 @@ def _apply_refresh_status_export(
     remote_overlap_paths: list[str] = []
     try:
         prepare_status_checkout(destination_root, branch=config.status_branch, allow_local_status_changes=True)
-        food_root = config.dispatches["food-line"].runner_root.resolve()
-        export_kwargs: dict[str, Any] = {
-            "source_root": runner_root.resolve() if plan.dispatch == "food-line" else food_root,
-            "status_checkout": destination_root.resolve(),
-            "date": date,
-            "evaluated_at": started,
-            "exported_at": started,
-            "force_refresh_dispatches": {plan.dispatch},
-        }
-        if plan.dispatch == "care-line":
-            export_kwargs["care_source_root"] = runner_root.resolve()
-            export_kwargs["care_expected_instances"] = care_expected_instances_from_task_scheduler(date)
-        elif plan.dispatch == "gaza":
-            export_kwargs["gaza_source_root"] = runner_root.resolve()
-        elif plan.dispatch == "ice":
-            export_kwargs["ice_source_root"] = runner_root.resolve()
-        result = export_status(**export_kwargs)
+        result = _export_refresh_payload(
+            dispatch=plan.dispatch, runner_root=runner_root, destination_root=destination_root,
+            date=date, started=started, config=config,
+        )
     except Exception as exc:  # noqa: BLE001
         message = str(exc)
         if "overlap local ops/status changes:" in message:
@@ -3970,7 +3984,8 @@ def _apply_refresh_status_export(
         )
         return _write_remediation_receipt(operator_root, receipt)
 
-    allowed_paths = sorted(str(path).replace("\\", "/") for path in result.get("paths", []))
+    if plan.dispatch != "gaza":
+        allowed_paths = sorted(str(path).replace("\\", "/") for path in result.get("paths", []))
     after_tree = _snapshot_status_destination(destination_root)
     checkout_state_after = classify_status_checkout_state(destination_root).to_payload()
     status_head_after = _git_stdout(_run_command, ["rev-parse", "HEAD"], cwd=destination_root)

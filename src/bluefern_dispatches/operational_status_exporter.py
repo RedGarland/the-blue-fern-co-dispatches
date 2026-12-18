@@ -3282,6 +3282,43 @@ def export_status(
     return result
 
 
+def export_gaza_status(
+    *,
+    source_root: Path,
+    status_checkout: Path,
+    date: str,
+    evaluated_at: str,
+    exported_at: str,
+) -> dict[str, Any]:
+    """Refresh Gaza status only; leave the shared summary and other desks untouched."""
+    try:
+        parsed_date = datetime.strptime(date, "%Y-%m-%d").date().isoformat()
+    except (TypeError, ValueError) as exc:
+        raise ExportError("invalid Gaza status date") from exc
+    if parsed_date != date:
+        raise ExportError("invalid Gaza status date")
+    source_root = source_root.resolve()
+    status_checkout = status_checkout.resolve()
+    if source_root == status_checkout:
+        raise ExportError("status checkout must be separate from the production source root")
+    paths = [
+        "ops/status/gaza/latest.json",
+        f"ops/status/gaza/history/{date}.json",
+    ]
+    with exporter_lock(status_checkout):
+        payload = build_gaza_status(
+            source_root=source_root, date=date,
+            evaluated_at=evaluated_at, exported_at=exported_at,
+        )
+        for relative in paths:
+            path = status_checkout / relative
+            if path.resolve() != path:
+                raise ExportError("Gaza status output path is redirected")
+        for relative in paths:
+            atomic_write_json(status_checkout / relative, payload)
+    return {"gaza": payload, "paths": paths}
+
+
 def rebuild_dispatch_status_artifacts(
     *,
     source_root: Path,

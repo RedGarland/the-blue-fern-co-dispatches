@@ -1,0 +1,94 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T174451-0800",
+  "scheduled_for": "2026-12-17T17:44:51-08:00",
+  "started_at": "2026-12-17T17:40:06-08:00",
+  "completed_at": "2026-12-18T01:41:56.696Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T16:47:50.263-08:00",
+    "end": "2026-12-18T01:41:56.696Z",
+    "method": "Prior recorded completion through current research completion; bounded recall of new evidence, including older dated reports newly recovered."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261217-police-mou-corroboration-training-timing-return-permissions",
+      "canonical_source_url": "https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza/",
+      "title": "Board of Peace inks deal with Egypt to start training new Gaza police force",
+      "publisher": "The Times of Israel",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": "2026-12-17T23:35:00+02:00",
+      "event_date": "2026-12-17",
+      "location": "Egypt; Gaza Strip",
+      "affected_population_system": "Ceasefire implementation and civilian policing. A Board of Peace official says an initial group of 400 Palestinians already in Egypt is expected to start training in mid-January. Reuters separately confirms agreement with two Egyptian security sources, who expect about 3,000 total trainees. The Times of Israel reports a disputed prior assurance of return to Gaza and that the current Israeli government has not yet discussed permission for recruits still in Gaza to leave for training; Reuters sources say Israel agreed to proceed, but no implementation date was set. Do not treat crossing permissions, training commencement or deployment as confirmed.",
+      "supporting_passage": "Their course will begin in mid-January, the Board of Peace official said.",
+      "source_type": "Established reporting with direct attribution to a Board of Peace official and separate Reuters reporting citing Egyptian security sources",
+      "classification": "follow-up",
+      "confidence": "high for corroborated signing; medium for projected initial cohort and training timing; unresolved for crossing authorization and deployment",
+      "bounded_discovery_context": "Targeted ceasefire search surfaced Reuters and Times of Israel liveblog; followed liveblog link to more detailed December 17 report. This is a material evidence update to the 15:44 heartbeat, not a second agreement. Report predates hourly observation window; newly recovered. Reuters corroboration: https://www.reuters.com/world/trumps-board-peace-signs-agreement-with-egypt-train-new-gaza-police-force-2026-12-17/ . i24NEWS separately reports initial 400 recruits but cites an unnamed source and gives differing applicant totals; applicant pool counts excluded."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first and opened homepage; latest listed news December 13 and latest situation report December 11. December 17 response plan already recorded."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first; emergency overview and older health cluster documents returned, no new dated operational update accepted."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct open inaccessible; existing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Hospital fuel ambulance evacuation",
+      "Civilian casualties displacement and aid",
+      "UN humanitarian food water",
+      "Crossings ceasefire detention hostages",
+      "Palestine Red Crescent hospital ambulance",
+      "Infrastructure sewage shelter",
+      "Arabic hospital injuries Rafah",
+      "Arabic generators patients",
+      "ICRC winter response MSF reopening",
+      "UN daily briefing",
+      "Police training and official statement",
+      "Recent dated humanitarian news"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 17,
+      "method": "All 00–16 December 17 records retrieved and screened. Earlier days and production not rescanned.",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      "ICRC winter sanitation response already recorded; direct source open failed this run but indexed text available.",
+      "Palestine Medical Complex generator shutdown, 206 flooded sites and storm cumulative figures already recorded.",
+      "Qatar fuel grant already recorded; secondary photo caption claims trucks entering Gaza but no independently verified delivery amount or hospital receipt; not promoted to confirmed fulfillment.",
+      "Generic flood reports and hospital damage repeated prior findings."
+    ],
+    "limitations": [
+      "WHO EMRO and direct ICRC newsroom open failed; useful other coverage remained.",
+      "Publication time of Reuters article not verified; Times of Israel article predates the window.",
+      "No direct official agreement text, verified start of training, or confirmed crossing permissions.",
+      "Older ledger dates, production and full agency assessments not rescanned.",
+      "Run initiated before nominal scheduled slot per runtime clock; completion timestamp represents research completion before persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

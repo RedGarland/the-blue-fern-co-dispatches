@@ -1,0 +1,139 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T074451-0800",
+  "scheduled_for": "2026-12-18T07:44:51-08:00",
+  "started_at": "2026-12-18T07:49:15-08:00",
+  "completed_at": "2026-12-18T15:51:05.546Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T06:43:56.014-08:00",
+    "end": "2026-12-18T15:51:05.546Z",
+    "method": "Previous verified heartbeat research completion to current research completion; distinct newly recovered reporting permitted, not presumed to be current-hour events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261218-hamouda-tafesh-death-earlier-wounds",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/1-killed-2-injured-by-israeli-fire-in-gaza/4163627",
+      "title": "1 killed, 2 injured by Israeli fire in Gaza",
+      "publisher": "Anadolu",
+      "source_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "event_date": "2026-12-18",
+      "location": "Gaza City, Al-Samer intersection (earlier injury); place of death unknown",
+      "affected_population_system": "Medical source reports Palestinian man Hamouda Tafesh died December 18 of injuries from an Israeli attack roughly a week earlier. Civilian status not independently established. Two injuries in same article already logged; do not count again.",
+      "supporting_passage": "Hamouda Tafesh succumbed to injuries sustained in an Israeli attack on Al-Samer intersection in Gaza City about a week ago.",
+      "source_type": "Established news agency citing medical source",
+      "classification": "follow-up",
+      "confidence": "medium-high for attributed death; civilian status unverified",
+      "corroborating_sources": [
+        {
+          "canonical_source_url": "https://petra.gov.jo/en/news/palestinian-killed-two-injured-in-israeli-attacks-across-gaza",
+          "publisher": "Jordan News Agency (Petra)",
+          "publication_date": "2026-12-18",
+          "publication_timestamp": null,
+          "notes": "Displays 14:37:31 without explicit offset, earlier than observation window if Jordan local time. Cites Palestinian media; independence uncertain. Disagrees on locations of two previously recorded injuries, which are not new findings."
+        }
+      ],
+      "bounded_discovery_context": "Anadolu article ID 4163627 previously logged with headline reporting only two injuries at 02:44; current version adds named fatality. Exact update time unknown. No matching fatality among seven Dec 18 prior heartbeats directly screened. Newly recovered, not confirmed to have occurred during current hour."
+    },
+    {
+      "finding_id": "gaza-20261218-israel-announced-international-force-police-travel-approval",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/-israeli-premier-approves-entry-of-international-forces-into-gaza-palestinian-police-training-in-egypt/4163931",
+      "title": "Israeli premier approves entry of international forces into Gaza, Palestinian police training in Egypt",
+      "publisher": "Anadolu",
+      "source_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "event_date": "2026-12-18",
+      "location": "Gaza Strip; Egypt (planned training)",
+      "affected_population_system": "Israeli PM Gadi Eisenkot reportedly announced authorization for entry of international personnel and departure of Palestinian police for training in Egypt, and ruled out withdrawal from the Yellow Line. Follows December 17 Egypt training memorandum already logged; actual entry, departure, deployment dates and independent official confirmation not established.",
+      "supporting_passage": "he had approved the entry of international forces into the Gaza Strip and the departure of hundreds of Palestinian police officers for training in Egypt.",
+      "source_type": "Established news agency reporting attributed prime minister remarks and Israeli media",
+      "classification": "follow-up",
+      "confidence": "medium-high for attributed announcement; implementation unverified",
+      "bounded_discovery_context": "Related article link on directly retrieved casualty report, no extra search query. December 18 publication time unknown. Prior Dec 18 heartbeats report agreement and welcome statements but no distinct Israeli authorization; newly recovered announcement, not confirmed current-hour event."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first via search and direct index; latest Dec 17 situation report published Dec 18, already extensively logged."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first via search and directly retrieved global page; no new dated Gaza-specific operational update verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; ongoing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA/Anadolu civilian casualties",
+      "Karam Al-Mughrabi cold death",
+      "hospital/ambulance/evacuation/fuel",
+      "aid/crossings/food/water",
+      "ceasefire/negotiations/detention/hostages",
+      "displacement/flood/infrastructure",
+      "Hamouda Tafesh corroboration",
+      "WAFA fatality updates",
+      "ReliefWeb humanitarian health",
+      "UN humanitarian briefing",
+      "Al Jazeera/BBC/Guardian hospital/crossings",
+      "civil defense and municipal storm response"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 7,
+      "dec18": 7,
+      "dec17": 0,
+      "previous_conversation_summaries_also_used": true,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177925",
+        "reason": "Previously logged Raja Abu Hatab death."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177926",
+        "reason": "Previously logged two gunfire injuries; revised Anadolu article repeats them."
+      },
+      {
+        "url": "https://www.siasat.com/gazas-youngest-victims-two-more-babies-die-amid-freezing-cold-3603762/",
+        "reason": "Fourth infant death remains without clear attributed independent corroboration."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/greenline/climate-change/gaza-storms-kill-at-least-18-palestinians-affect-over-500-000-displaced-people-officials/1832593",
+        "reason": "Earlier heartbeat explicitly identifies storm and municipal capacity figures as previously logged."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Already extensively logged; no additional current-window change verified."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; ongoing limitation.",
+      "Some search topics yielded older or irrelevant reports despite recency filters.",
+      "No precise publication/update clock time for either positive finding; neither is asserted to have occurred in observation hour.",
+      "Direct screening covered all seven prior Dec 18 heartbeats, not older ledgers or production.",
+      "Completion timestamp marks research completion before commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

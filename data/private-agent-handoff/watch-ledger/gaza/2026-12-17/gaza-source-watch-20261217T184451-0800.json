@@ -1,0 +1,136 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261217T184451-0800",
+  "scheduled_for": "2026-12-17T18:44:51-08:00",
+  "started_at": "2026-12-17T18:41:04-08:00",
+  "completed_at": "2026-12-18T02:43:08.138Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-17",
+    "start": "2026-12-17T17:41:56.696-08:00",
+    "end": "2026-12-18T02:43:08.138Z",
+    "method": "Prior recorded research completion to current research completion, with bounded retrospective recall of new evidence and explicit publication/event dates."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-somalia-south-sudan-democratic-republic",
+      "title": "Today's top news: Yemen, Occupied Palestinian Territory, Somalia, South Sudan, Democratic Republic of the Congo",
+      "publisher": "UN OCHA",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": null,
+      "source_type": "Primary official humanitarian operational update",
+      "confidence": "high for attributed OCHA report",
+      "finding_id": "gaza-20261217-ocha-hot-meals-650000",
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Humanitarian food access: partners are preparing daily hot meals for about 650,000 people since recent rainfall, up from about 600,000 in November. This is reported preparation reach, not independent verification of actual consumption, unique beneficiaries or food security adequacy.",
+      "supporting_passage": "daily hot meals for about 650,000 people",
+      "classification": "follow-up",
+      "bounded_discovery_context": "Recovered via bounded UN-targeted search; OCHA page explicitly posted Dec 17 and UN same-day briefing repeats the figures. Exact publication time and start of expanded preparation unknown; no equivalent finding in 42 screened Dec 16–17 heartbeats. Newly recovered earlier briefing, not established as first published in the hourly window.",
+      "related_source_urls": [
+        "https://transcripts.un.org/en/briefing/sg/2026-12-17.txt"
+      ]
+    },
+    {
+      "canonical_source_url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-somalia-south-sudan-democratic-republic",
+      "title": "Today's top news: Yemen, Occupied Palestinian Territory, Somalia, South Sudan, Democratic Republic of the Congo",
+      "publisher": "UN OCHA",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": null,
+      "source_type": "Primary official humanitarian operational update",
+      "confidence": "high for attributed OCHA report",
+      "finding_id": "gaza-20261217-ocha-stormwater-debris-response",
+      "event_date": null,
+      "location": "Gaza Strip, four major stormwater lagoons and flood-affected sites",
+      "affected_population_system": "OCHA reports reduced water levels at all four major stormwater lagoons, easing immediate risk, and debris partners reaching 88% of about 900 flood-affected sites identified over the previous two weeks, including road clearance and soil reinforcement. Rapid response teams assessed needs of more than 45,000 households since early December. Not proof that sites were completely cleared or habitable, not additive to COGAT's previously logged 866 sites/87% claim.",
+      "supporting_passage": "Water levels have dropped in all four major stormwater lagoons",
+      "classification": "follow-up",
+      "bounded_discovery_context": "Newly recovered direct OCHA operational update and same-day UN briefing; independent humanitarian attribution and updated scope relative to Dec 16 COGAT-reported flood response. Publication time and precise measurement dates unknown; prior PRCS hospital reopening excluded as duplicate.",
+      "related_source_urls": [
+        "https://transcripts.un.org/en/briefing/sg/2026-12-17.txt"
+      ]
+    },
+    {
+      "canonical_source_url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-somalia-south-sudan-democratic-republic",
+      "title": "Today's top news: Yemen, Occupied Palestinian Territory, Somalia, South Sudan, Democratic Republic of the Congo",
+      "publisher": "UN OCHA",
+      "source_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_timestamp": null,
+      "source_type": "Primary official humanitarian operational update",
+      "confidence": "high for attributed OCHA report",
+      "finding_id": "gaza-20261215-ocha-al-bureij-ceiling-collapse-displacement",
+      "event_date": "2026-12-15",
+      "location": "Al Bureij, Deir al Balah governorate, Gaza Strip",
+      "affected_population_system": "Two families living in a war-damaged building survived a ceiling collapse and were forced to relocate. UN and humanitarian partners supplied emergency shelter and essential items. No injury count or household size specified.",
+      "supporting_passage": "Both families living there survived but had to relocate.",
+      "classification": "new",
+      "bounded_discovery_context": "Direct OCHA update posted Thursday Dec 17, specifying Tuesday (Dec 15) for the event. Earlier event recovered in current search, no matching incident found in 42 screened Dec 16–17 heartbeats; publication time unknown."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first and directly opened. Latest local situation report December 10 (published December 11); response plan December 17 already recorded. Global OCHA daily update recovered in supplementary search."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Searched first; December 14 HeRAMS November overview and December 3 Health Cluster fuel warning returned; no distinct newer operational release verified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible, existing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Latest casualty and aid reports",
+      "UN humanitarian briefing food/water",
+      "PRCS hospital ambulance evacuation",
+      "UNICEF WFP UNRWA ICRC MSF shelter",
+      "Crossings detainees ceasefire civilian impact",
+      "Arabic hospital and crossing",
+      "Date-bounded humanitarian news",
+      "UN date-bounded briefing",
+      "WAFA date-bounded casualties",
+      "Anadolu date-bounded aid and health",
+      "Arabic date-bounded health",
+      "ReliefWeb date-bounded humanitarian updates"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 42,
+      "dec16": 24,
+      "dec17": 18,
+      "production_ledger_rescanned": false,
+      "method": "Compared all 42 retrieved findings across Dec 16–17, plus selected earlier exclusion notes. No historical production or pre-Dec 16 full rescan."
+    },
+    "excluded_candidates": [
+      "PRCS Al-Mawasi reopening already recorded; WAFA casualty update and MSF field hospital disruption already recorded.",
+      "WHO oxygen capacity reduction already recorded; conjoined twins deaths and generator failure already recorded.",
+      "Dec 12 UNICEF winter assessment previously screened; WHO HeRAMS November data previously screened.",
+      "Dec 10 telecommunications meeting published Dec 17: accessible summary repeats previously documented constraints, no distinct new operational change established."
+    ],
+    "limitations": [
+      "WHO EMRO direct access remains unavailable; many searches returned stale results.",
+      "Accepted developments are newly recovered earlier reporting; exact publication times unavailable.",
+      "Full underlying assessments, production records and older ledger not rescanned.",
+      "No new confirmation of actual Rafah transfer or Al-Shifa/Al-Rantisi service shutdowns.",
+      "Research completed before nominal scheduled slot per runtime clock; timestamp is research completion before persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false
+  }
+}

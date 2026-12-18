@@ -480,8 +480,7 @@ def test_gaza_refresh_uses_external_status_builder(tmp_path: Path) -> None:
     assert plan.proposed_action == "REFRESH_STATUS_EXPORT"
     assert plan.executable is True
     assert plan.safety_checks["refresh_supported"] is True
-    assert "ops/status/gaza/latest.json" in plan.expected_mutation_scope
-    assert "ops/status/system/latest.json" in plan.expected_mutation_scope
+    assert set(plan.expected_mutation_scope) == set(operator._status_export_scope("gaza", plan.affected_date))
 
 
 def test_replanned_recovered_incident_does_not_offer_second_refresh(monkeypatch, tmp_path: Path) -> None:

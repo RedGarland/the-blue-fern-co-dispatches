@@ -1,0 +1,143 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T104451-0800",
+  "scheduled_for": "2026-12-18T10:44:51-08:00",
+  "started_at": "2026-12-18T10:43:43-08:00",
+  "completed_at": "2026-12-18T18:45:17.520Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T09:43:01.746-08:00",
+    "end": "2026-12-18T18:45:17.520Z",
+    "method": "Prior heartbeat research completion through this research completion; bounded recall also admits distinct newly discovered same-day developments, not necessarily first published within the window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261218-shujaiya-two-minors-reported-killed",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177933",
+      "title": "Israeli strike kills two minors, injures others east of Gaza City",
+      "publisher": "WAFA",
+      "source_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "event_date": "2026-12-18",
+      "location": "Shuja'iyya, east of Gaza City, Gaza Strip",
+      "affected_population_system": "WAFA, citing local sources, reports two children aged 13 and 15 killed and several others wounded, including serious injuries. SANA reports one fatality in the same incident citing WAFA; the figures differ and must not be added. Exact toll independently unverified. Other casualties in the WAFA report already logged.",
+      "supporting_passage": "An Israeli strike on Friday evening killed two minors and injured several others near the Shuja'iyya intersection, east of Gaza City, according to local sources.",
+      "source_type": "Official Palestinian news agency reporting attributed to local sources",
+      "classification": "new",
+      "confidence": "medium-high for occurrence; medium for precise toll due to conflicting secondary account",
+      "bounded_discovery_context": "Recovered in targeted casualty search and follow-up corroboration. WAFA displays 18:23 on Dec 18 without explicit timezone; if Gaza local, publication predates this observation window. Newly recovered distinct incident, not confirmed within hour. Ten earlier Dec 18 heartbeats directly screened; no duplicate incident found. SANA is not independent corroboration of WAFA and differs on toll.",
+      "additional_sources": [
+        {
+          "url": "https://sana.sy/en/middle-east/2369678/",
+          "publisher": "SANA",
+          "publication_date": "2026-12-18",
+          "note": "Reports one death and several injuries in same incident, citing WAFA."
+        }
+      ]
+    },
+    {
+      "finding_id": "gaza-20261218-who-inpatient-rehabilitation-capacity-expansion",
+      "canonical_source_url": "https://www.middleeastmonitor.com/20261218-nearly-45000-people-in-gaza-suffer-potentially-life-changing-injuries-who/",
+      "title": "Nearly 45,000 people in Gaza suffer potentially life-changing injuries: WHO",
+      "publisher": "Middle East Monitor (Anadolu reporting)",
+      "source_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "WHO emergency rehabilitation lead Peter Edwin Skelton told reporters in Geneva on Dec 18 that inpatient rehabilitation capacity increased from 140 to 203 beds and more than 21,000 assistive products had been imported. About 21% of 2,758 assessed amputees had received prosthetics inside Gaza. Dates of capacity expansion and individual deliveries unknown. Earlier Reuters six-year prosthetic backlog finding excluded as duplicate.",
+      "supporting_passage": "WHO has helped expand inpatient rehabilitation capacity from 140 to 203 beds and imported more than 21,000 assistive products",
+      "source_type": "Established agency reporting republished by news outlet, directly attributed to WHO official",
+      "classification": "follow-up",
+      "confidence": "medium-high for attributed WHO figures; primary briefing transcript not retrieved",
+      "bounded_discovery_context": "Targeted healthcare search returned same-day report; full article directly retrieved. Distinct operational capacity change not present in ten earlier Dec 18 heartbeat findings. Retrospective operational update, not asserted to have occurred in this hour."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Searched first; same report published December 18 previously screened extensively, no further distinct change established."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "result": "Searched first alongside OCHA; Dec 14 HeRAMS publication returned; no new primary report located. Same-day WHO rehabilitation briefing recovered via attributed news report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Targeted search and direct retrieval; direct retrieval inaccessible (continuing limitation)."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA/Anadolu casualties",
+      "Health/fuel/evacuation",
+      "Crossings/food/water/displacement",
+      "Ceasefire/detention/hostages",
+      "Fourth infant death",
+      "WHO EMRO",
+      "Shujaiya children casualties",
+      "Shujaiya corroboration",
+      "UN humanitarian briefing",
+      "UNRWA",
+      "Hospital/fuel/ambulance",
+      "Ceasefire/crossing/detention"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 10,
+      "dec18": 10,
+      "dec17": 0,
+      "previous_conversation_summaries_also_used": true,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.gulf-times.com/article/740500/qatar/qatar-provides-27mn-litres-of-urgent-fuel-grant-to-gaza",
+        "reason": "Earlier 05:44 heartbeat identifies grant as logged December 17; no delivery verified."
+      },
+      {
+        "url": "https://www.siasat.com/gazas-youngest-victims-two-more-babies-die-amid-freezing-cold-3603762/",
+        "reason": "Unresolved fourth infant death lead still lacks independent corroboration."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/1-killed-2-injured-by-israeli-fire-in-gaza/4163627",
+        "reason": "Previously recorded death of Tafesh and injuries in two incidents."
+      },
+      {
+        "url": "https://www.timesofisrael.com/liveblog_entry/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government/",
+        "reason": "Reuters report already recorded."
+      },
+      {
+        "url": "https://menatoday.info/news/israeli-pm-netanyahu-to-hold-security-meeting-after-delegation-returns-from-cairo",
+        "reason": "Apparent recycled older reporting, inconsistent political and ceasefire chronology."
+      },
+      {
+        "url": "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-241-humanitarian-crisis-gaza-strip-and-west-bank",
+        "reason": "December 17 report page retrieved title/date only; body not available in returned text; no new claim extracted."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO direct retrieval inaccessible (continuing).",
+      "UNRWA report 241 page returned title/date only.",
+      "Several searches returned stale or irrelevant material.",
+      "December 17 heartbeats and production records not directly rescanned.",
+      "WAFA publication timezone not independently verified; newly discovered same-day incident not confirmed to fall within hourly publication window.",
+      "Research completion timestamp precedes heartbeat commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

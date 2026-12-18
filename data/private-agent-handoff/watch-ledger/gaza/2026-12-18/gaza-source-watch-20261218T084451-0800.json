@@ -1,0 +1,135 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T084451-0800",
+  "scheduled_for": "2026-12-18T08:44:51-08:00",
+  "started_at": "2026-12-18T08:43:08-08:00",
+  "completed_at": "2026-12-18T16:44:39.828Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T07:51:05.546-08:00",
+    "end": "2026-12-18T16:44:39.828Z",
+    "method": "Previous verified heartbeat completion through current research completion; bounded recall of distinct operational evidence; not necessarily events in this interval."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+      "title": "Aid groups say Gaza aid curbs persist under new Israeli government",
+      "publisher": "Reuters",
+      "source_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip",
+      "source_type": "Established news agency original reporting quoting WHO, aid agencies and Israeli authorities",
+      "classification": "follow-up",
+      "confidence": "medium-high for attributed statements; underlying records not independently obtained",
+      "bounded_discovery_context": "December 18 Reuters report found during targeted fresh search and directly retrieved. Date supported by search result and URL; exact publication time not displayed. All eight earlier December 18 heartbeat findings directly screened; neither specific operational assessment found. December 17 and production records not directly rescanned; not assumed to be a current-hour event.",
+      "finding_id": "gaza-20261218-reuters-who-medical-supply-pending-rehabilitation",
+      "affected_population_system": "WHO November analysis, as reported by Reuters, found nearly 25% of requests for trauma and diagnostic items still pending. WHO estimated almost six years to provide prostheses to approximately 6,600 amputees given barriers to rehabilitation supplies. MAP reported continued delays in X-ray and laboratory equipment. COGAT said advanced medical equipment had entered in the preceding month and that it had never rejected entry requests for medicines or vaccines. The WHO request denominator and prosthesis estimate methodology were not provided; pending is not synonymous with rejected.",
+      "supporting_passage": "almost a quarter of requests for trauma and diagnostic items were still pending",
+      "event_date_range": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      }
+    },
+    {
+      "canonical_source_url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+      "title": "Aid groups say Gaza aid curbs persist under new Israeli government",
+      "publisher": "Reuters",
+      "source_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip",
+      "source_type": "Established news agency original reporting quoting WHO, aid agencies and Israeli authorities",
+      "classification": "follow-up",
+      "confidence": "medium-high for attributed statements; underlying records not independently obtained",
+      "bounded_discovery_context": "December 18 Reuters report found during targeted fresh search and directly retrieved. Date supported by search result and URL; exact publication time not displayed. All eight earlier December 18 heartbeat findings directly screened; neither specific operational assessment found. December 17 and production records not directly rescanned; not assumed to be a current-hour event.",
+      "finding_id": "gaza-20261218-reuters-aid-access-post-transition-shelter-backlog",
+      "affected_population_system": "Six UN and aid organizations reported no easing of restrictions following the Israeli government transition. MAP said more than 150,000 tents remained at the border and restricted heavy equipment impeded flood clearance. COGAT disputed the tent figure, said tens of thousands of approved tents awaited distribution coordination by agencies, and reported more than 120,000 had entered. These counts are competing attributed claims, not a verified inventory or proof of a new closure.",
+      "supporting_passage": "More than 150,000 tents were stuck"
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first by targeted search; December 17 report published December 18 already extensively recorded. No distinct current-hour update established."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first via targeted search and direct global page retrieval. HeRAMS November report dated December 14 found, not fully rescanned."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access failed; continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA/Reuters/Anadolu casualties and infant cold death",
+      "hospitals/ambulances/fuel/evacuations",
+      "UN humanitarian aid/crossings/food/water/displacement",
+      "ceasefire/hostages/detention",
+      "military civilian impact/infrastructure",
+      "WHO EMRO",
+      "Reuters WHO medical aid and shelter",
+      "fourth infant death corroboration",
+      "WAFA casualties and crossings",
+      "ReliefWeb",
+      "UN humanitarian briefings",
+      "ICRC/UNICEF/MSF"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 8,
+      "dec18": 8,
+      "dec17": 0,
+      "previous_conversation_summaries_also_used": true,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177925",
+        "reason": "Raja Abu Hatab death already recorded."
+      },
+      {
+        "url": "https://m.aa.com.tr/en/middle-east/israeli-forces-wound-2-palestinians-in-gaza-in-latest-ceasefire-violations/4163627",
+        "reason": "Two injuries already recorded."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177906",
+        "reason": "Previously recorded field hospital flooding."
+      },
+      {
+        "url": "https://www.reuters.com/world/trumps-board-peace-signs-agreement-with-egypt-train-new-gaza-police-force-2026-12-17/",
+        "reason": "Previously recorded police training agreement."
+      },
+      {
+        "url": "https://www.siasat.com/gazas-youngest-victims-two-more-babies-die-amid-freezing-cold-3603762/",
+        "reason": "Prior unresolved lead, no independent corroboration recovered."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; ongoing limitation.",
+      "Several search results were stale or irrelevant despite recency filters; some targeted searches returned no usable results.",
+      "Reuters publication date supported by search index and URL, exact clock time unavailable.",
+      "WHO analysis and MAP/COGAT underlying records not directly obtained.",
+      "December 17 ledger and production not directly rescanned.",
+      "Completion timestamp marks research completion immediately before commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

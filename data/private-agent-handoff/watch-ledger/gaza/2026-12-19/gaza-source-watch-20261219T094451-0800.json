@@ -1,0 +1,106 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T094451-0800",
+  "scheduled_for": "2026-12-19T09:44:51-08:00",
+  "started_at": "2026-12-19T09:40:50-08:00",
+  "completed_at": "2026-12-19T17:42:33.087Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T16:47:43.454Z",
+    "end": "2026-12-19T17:42:33.087Z",
+    "method": "Prior persisted research completion through current research completion; date-bounded search, direct article review, and prior heartbeat comparison. Execution started before nominal scheduled slot. Completion precedes heartbeat write."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Retrieved updates index and latest situation report published Dec 18; previously recorded."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Searched WHO domain first alongside OCHA; no current dated Gaza-specific WHO release returned."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA recent civilian casualties",
+      "UNICEF WFP UNRWA displacement and aid",
+      "Hospital ambulance evacuation fuel MSF PRCS",
+      "Crossings food water infrastructure",
+      "Ceasefire negotiations hostages detainees Reuters AP",
+      "Al Jazeera Anadolu AFP updates",
+      "WAFA date-restricted casualty updates",
+      "Evening Gaza casualty reports",
+      "UN humanitarian and medical evacuation",
+      "Detainees crossing Rafah ceasefire",
+      "WAM UAE winter aid official confirmation",
+      "Reuters humanitarian restrictions"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 23,
+      "dec19": 9,
+      "dec18": 14,
+      "prior_run_broader_dedupe_reviewed": true,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.wam.ae/en/article/17kzo1e-uae-president-directs-aed37-million-urgent-relief",
+        "reason": "Official primary confirmation of previously logged AED37 million UAE winter-relief announcement (07:44 heartbeat); source timestamp 2026-12-19T00:24:04+04:00, equivalent to Dec 18 12:24 PST; body dateline Dec 18. Emirates Red Crescent named as delivery coordinator under Operation Chivalrous Knight 3. Supporting passage: 'the ERC will deliver shelter materials, food supplies and other essential aid'. No actual delivery or new funding increment documented. Source-only corroboration retained here, not counted again."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+        "reason": "Previously recorded ongoing restrictions; syndicated copies do not establish new developments."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177943",
+        "reason": "Previously recorded al-Qarara fatality."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177945",
+        "reason": "Previously recorded Beit Lahia and Sheikh Radwan incidents."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177942",
+        "reason": "Previously recorded Al-Maghazi incident."
+      },
+      {
+        "url": "https://www.aol.com/articles/gaza-trying-survive-winter-decimated-130017000.html",
+        "reason": "HuffPost feature published 05:00 PST, before window; largely retrospective, named patient's amputation lacks event date and clinical corroboration; no verified new capacity change."
+      },
+      {
+        "url": "https://www.doctorswithoutborders.org/latest/gazas-water-system-collapsing-under-israeli-restrictions-and-destruction",
+        "reason": "Dec 7 source linked from retrospective feature; no current update."
+      },
+      {
+        "url": "https://jinhaagency.com/en/actual/israeli-escalation-in-gaza-leaves-40-dead-and-over-100-injured-40859",
+        "reason": "Aggregate headline without verified new incident or reconciled reporting period; no incremental tally accepted."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; WHO domain search did not surface fresh Gaza-specific material.",
+      "Uneven search results; multiple topic queries returned stale or overlapping material, so absence of new developments is not established.",
+      "Direct retrieval of previously recorded WAFA 177954 failed on this run; no new change established.",
+      "Historical production records not rescanned; older heartbeats outside directly reviewed set not exhaustively checked."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

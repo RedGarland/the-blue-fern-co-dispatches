@@ -1,0 +1,141 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T074451-0800",
+  "scheduled_for": "2026-12-19T07:44:51-08:00",
+  "started_at": "2026-12-19T07:46:56-08:00",
+  "completed_at": "2026-12-19T15:49:04.582Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T14:45:13.220Z",
+    "end": "2026-12-19T15:49:04.582Z",
+    "method": "Previous persisted research completion through current research completion; date-bounded discovery, with earlier and uncertain publication times explicitly identified. Completion precedes heartbeat write."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261219-uae-winter-relief-funding-announcement",
+      "canonical_source_url": "https://www.thenationalnews.com/news/uae/2026/12/19/president-sheikh-mohamed-orders-dh37-million-in-urgent-winter-aid-for-gaza/",
+      "title": "President Sheikh Mohamed orders Dh37 million in urgent winter aid for Gaza",
+      "publisher": "The National",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "UAE president reportedly ordered AED 37 million (US$10.07 million) in additional emergency winter assistance for displaced families, including shelter materials and food, to be led by Emirates Red Crescent. Announcement is not evidence of delivery, border entry, expenditure or reduction in the OCHA funding gap.",
+      "supporting_passage": "The crucial funding will be used to deliver shelter materials, food and other essentials",
+      "source_type": "Established reporting with named Emirates Red Crescent official attribution",
+      "classification": "new",
+      "confidence": "medium-high for announcement; delivery unverified",
+      "bounded_discovery_context": "Discovered in final four targeted searches and retrieved full article dated Dec 19. Publication hour and precise date of order not established. No matching finding in 31 directly screened Dec 18–19 heartbeats. Primary government announcement not independently retrieved within search budget."
+    },
+    {
+      "finding_id": "gaza-20261219-deir-al-balah-ap-reported-fatality-possible-followup",
+      "canonical_source_url": "https://apnews.com/article/01e64230ab21398794be81725bae3c84",
+      "title": "Israeli strikes kill 3 in Gaza as army reinforces troops in West Bank, and other Mideast news",
+      "publisher": "Associated Press",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Deir al-Balah, central Gaza Strip",
+      "affected_population_system": "AP indexed summary reports a fatality and multiple injuries in a strike in Deir al-Balah. Possible follow-up to the prior watch's WAFA Al-Baraka injury report, but precise site, identity, civilian status, timing, and linkage cannot be established. Do not increment the casualty tally or treat this as a separate verified incident.",
+      "supporting_passage": null,
+      "source_type": "Established wire reporting; indexed summary only",
+      "classification": "follow-up",
+      "confidence": "medium-low; full article inaccessible, incident linkage unverified",
+      "bounded_discovery_context": "Final targeted searches returned an AP indexed summary with new Deir al-Balah detail beyond previous run's indexed coverage; direct article open failed. Prior 06:44 heartbeat recorded injuries only. Retain as reconciliation candidate, not confirmed new death; exact passage unavailable."
+    },
+    {
+      "finding_id": "gaza-20261218-shujaiya-minors-military-acknowledgment-followup",
+      "canonical_source_url": "https://www.timesofisrael.com/three-members-of-gaza-family-said-killed-in-idf-strike-targeting-hamas-operative/",
+      "title": "Three members of Gaza family said killed in IDF strike targeting Hamas operative",
+      "publisher": "The Times of Israel",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "event_date": "2026-12-18",
+      "location": "Shuja'iyya, Gaza City",
+      "affected_population_system": "Report adds attributed Israeli military acknowledgment of a strike against people it described as a threat, alongside Palestinian media identification of the two previously reported teenage fatalities as Siraj Hamada Abu Bayed and Ziad Khaled Jundiya. The military account does not independently establish the identities or status of the victims. No additional fatalities counted.",
+      "supporting_passage": "Palestinian media reported that the strike killed two boys, aged 15 and 13.",
+      "source_type": "Established reporting citing military statement and Palestinian media",
+      "classification": "follow-up",
+      "confidence": "medium for attributed accounts; circumstances and identities not independently established",
+      "bounded_discovery_context": "Full article retrieved from final targeted searches. Displayed publication 4:19 pm Dec 19, timezone not explicitly specified; likely prior to current window if Israeli local time. Material attribution and identity follow-up to Dec 18 10:44 finding; not a new incident."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Homepage and targeted search retrieved; latest listed report published Dec 18, previously logged."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Targeted WHO search returned general emergency page and older documents; no new dated Gaza update identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct retrieval inaccessible, continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "Reuters AP AFP ceasefire casualties",
+      "UNICEF UNRWA displacement food water",
+      "Hospitals ambulance fuel evacuation PRCS MSF",
+      "Crossings COGAT",
+      "Al Jazeera updates",
+      "Detention hostages ICRC",
+      "UN WFP infrastructure water",
+      "WAFA dated incidents",
+      "Aid hospitals displacement",
+      "Ceasefire crossings attacks",
+      "PRCS UN humanitarian"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 31,
+      "dec19": 7,
+      "dec18": 24,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "reason": "Family casualties and UNICEF aid metrics previously logged."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-airstrike-kills-palestinian-couple-daughter-in-central-gaza/4164386",
+        "reason": "Father status remains conflicting; indexed version repeats AFP account, direct article exposes only changed headline, insufficient to reconcile."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+        "reason": "Previously recorded aid restrictions and rehabilitation backlog."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177945",
+        "reason": "Previously logged Beit Lahia and Sheikh Radwan incidents."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO and AP full text inaccessible; Anadolu full article not returned.",
+      "Search responses sparse across some topics; independent coverage of each miss class not assured.",
+      "Production ledger and Dec 17 or earlier watch files not rescanned.",
+      "No exact current-hour publication or event timestamp confirmed for findings. UAE announcement not verified against an official primary release. AP candidate may duplicate WAFA incident."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

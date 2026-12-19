@@ -1,0 +1,144 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T154451-0800",
+  "scheduled_for": "2026-12-19T15:44:51-08:00",
+  "started_at": "2026-12-19T15:47:00-08:00",
+  "completed_at": "2026-12-19T15:47:52-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T14:49:06.625-08:00",
+    "end": "2026-12-19T15:47:52-08:00",
+    "method": "Previous persisted research completion through current research completion; date-targeted discovery and direct article review, with earlier or uncertain publication times labeled recall. Completion precedes heartbeat write."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261219-al-musddar-gunfire-injury",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386",
+      "title": "Israeli attacks kill 8 Palestinians, including girl, injure at least 8 others in Gaza",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_time": null,
+      "event_date": "2026-12-19",
+      "event_time": null,
+      "location": "Al-Musddar, east of Deir al-Balah, central Gaza Strip",
+      "affected_population_system": "Palestinian individual; civilian status not independently established",
+      "supporting_passage": "Another Palestinian was injured by Israeli army gunfire in the town of Al-Musddar, east of Deir al-Balah.",
+      "source_type": "established news agency reporting",
+      "classification": "new",
+      "confidence": "medium-low",
+      "discovery_context": {
+        "summary": "Distinct reported injury in a different locality from prior Al-Baraka and Khan Younis reports; no prior Dec 19 heartbeat finding for Al-Musddar. Article does not explicitly attribute this particular sentence to a named source; broader report cites medical sources. Independent corroboration and precise event or update time unknown.",
+        "discovery_method": "Direct retrieval of updated Anadolu article 4164386 following targeted casualty searches",
+        "within_observation_window": null,
+        "production_novelty_verified": false
+      }
+    },
+    {
+      "finding_id": "gaza-20261219-al-mawasi-police-post-linkage-followup",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386",
+      "title": "Israeli attacks kill 8 Palestinians, including girl, injure at least 8 others in Gaza",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_time": null,
+      "event_date": "2026-12-19",
+      "event_time": null,
+      "location": "Al-Mawasi, Khan Younis, southern Gaza Strip",
+      "affected_population_system": "Civil police personnel according to Gaza Interior Ministry; status contested and not independently established",
+      "supporting_passage": "civil police officers and personnel",
+      "source_type": "established news agency quoting official statement and medical source",
+      "classification": "follow-up",
+      "confidence": "medium-low",
+      "discovery_context": {
+        "summary": "Anadolu quotes Gaza Interior Ministry identifying a police facility in Al-Mawasi as the target, strengthening the possible link between previously recorded Al-Nuss strike and AP checkpoint report. Anadolu medical-source toll differs from the prior WAFA/AP toll. Prior AP report attributes to Israeli military a claim it targeted militants. No distinct incident or additional casualty counted; exact linkage and civilian status remain unresolved.",
+        "related_finding_ids": [
+          "gaza-20261219-al-mawasi-nuss-four-fatalities-followup"
+        ],
+        "discovery_method": "Direct retrieval of updated Anadolu article 4164386",
+        "within_observation_window": null,
+        "production_novelty_verified": false
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first; most recent listed report dated Dec 17, published Dec 18; outside window."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first by domain search; no new date-specific release; Dec 14 HeRAMS covers data through Nov 30."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; ongoing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA and Anadolu casualties",
+      "UNRWA UNICEF WFP aid crossing shelter flooding",
+      "WHO EMRO MSF ICRC hospital ambulance fuel evacuation",
+      "Reuters AP ceasefire negotiations hostage detention",
+      "water infrastructure demolition displacement",
+      "WAFA latest",
+      "late evening and next local day",
+      "UN humanitarian and evacuation",
+      "MSF ICRC PRCS healthcare",
+      "AFP AP ceasefire and crossings",
+      "WFP ReliefWeb food water fuel",
+      "Anadolu AP WAFA checkpoint"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 15,
+      "dec19": 15,
+      "dec18": 0,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177949",
+        "reason": "Previously logged hospital tally and record reconciliation."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177954",
+        "reason": "Earlier indexed version of previously logged Al-Nuss strike."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177953",
+        "reason": "Previously logged Al-Baraka incident and Khan Younis injury overlap."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177957",
+        "reason": "Previously logged fatality and demolitions."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386",
+        "reason": "Al-Maghazi father resuscitation account repeats previously documented conflicting account; no new status established. Other reported incidents overlap prior findings."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible.",
+      "All 15 preceding Dec 19 heartbeat finding arrays screened; Dec 18 files and production ledger not rescanned.",
+      "Exact source update and event times unverified; both findings are retrospective recall rather than confirmed hourly events.",
+      "Neither finding independently corroborated; police status and event linkage contested.",
+      "Search returns largely older or overlapping material."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

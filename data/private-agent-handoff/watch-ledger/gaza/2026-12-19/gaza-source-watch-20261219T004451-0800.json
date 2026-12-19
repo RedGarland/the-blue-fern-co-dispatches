@@ -1,0 +1,108 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T004451-0800",
+  "scheduled_for": "2026-12-19T00:44:51-08:00",
+  "started_at": "2026-12-19T00:40:25-08:00",
+  "completed_at": "2026-12-19T00:41:07-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-18T23:49:42-08:00",
+    "end": "2026-12-19T00:41:07-08:00",
+    "method": "Prior persisted research completion through current research completion, spanning midnight; date-based search and manual screening. Completion precedes heartbeat write."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Searched first alongside WHO; December 18 published situation report and updates index retrieved; already screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Initial targeted search and direct global emergency page retrieved; no new dated relevant primary report identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Casualties displacement attack Dec 18/19",
+      "Aid crossings fuel hospitals ambulance evacuation",
+      "Ceasefire negotiations hostages detention Reuters AP AFP",
+      "UNRWA UNICEF WFP food water shelter flooding",
+      "MSF ICRC hospital medical access",
+      "WAFA civilian injuries",
+      "Dec 19 morning casualties",
+      "WAFA Dec 19",
+      "Humanitarian aid crossing UN ReliefWeb",
+      "PRCS hospital ambulance fuel evacuation",
+      "Withdrawal negotiations Egypt Qatar",
+      "Detention hostages military civilian impact"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 11,
+      "dec18": 11,
+      "dec17": 0,
+      "directly_screened_slots": [
+        "00:44",
+        "08:44",
+        "10:44",
+        "11:44",
+        "12:44",
+        "13:44",
+        "19:44",
+        "20:44",
+        "21:44",
+        "22:44",
+        "23:44"
+      ],
+      "prior_run_dedupe_summary_consulted": true,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade",
+        "reason": "Raja Abu Hatab death already recorded at 00:44 Dec 18."
+      },
+      {
+        "url": "https://www.dawn.com/news/2052174",
+        "reason": "AFP article updated December 18 22:31 as displayed, no offset; earlier Friday withdrawal remarks and previously logged Shuja'iyya casualties and police agreement; no current-window change established."
+      },
+      {
+        "url": "https://antigua.news/2026/12/19/gaza-aid-restrictions-winter-tents-israel-eisenkot",
+        "reason": "Overlapping December 18 OCHA and Reuters aid/shelter reports, no new operational change established."
+      },
+      {
+        "url": "https://newscord.org/article/heavy-rain-floods-gaza-displacement-camps-and-field-medical-centers--Story_20261217_50dbb9a2",
+        "reason": "December 17 aggregation; field hospital flooding previously recorded."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Previously screened report; multiple developments already logged."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible.",
+      "Searches produced sparse, older or overlapping results; second batch of six targeted queries returned no separate search results, only the separately requested AFP page. Independent coverage of every topic not established.",
+      "Eleven relevant December 18 heartbeats directly screened; other historical heartbeats and authoritative production not rescanned.",
+      "No qualifying new development verified; not evidence that no events occurred.",
+      "Run started before nominal scheduled time; actual research timestamps retained."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

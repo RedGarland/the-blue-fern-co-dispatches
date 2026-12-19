@@ -1,0 +1,105 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T194451-0800",
+  "scheduled_for": "2026-12-18T19:44:51-08:00",
+  "started_at": "2026-12-18T19:40:17-08:00",
+  "completed_at": "2026-12-19T03:41:54.053Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-19T02:46:34.078Z",
+    "end": "2026-12-19T03:41:54.053Z",
+    "method": "Prior persisted research completion through current research completion; nominal scheduled slot began early per runtime."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261218-police-vetting-force-deployment-implementation-status",
+      "canonical_source_url": "https://www.jpost.com/israel-news/article-918677",
+      "title": "US Gaza plan stalled on ground ahead of Eisenkot-Trump summit, security source says",
+      "publisher": "The Jerusalem Post",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": null,
+      "location": "Gaza Strip; Egypt",
+      "affected_population_system": "An unnamed Israeli security source says Shin Bet has completed vetting approximately 500 Palestinian police officers, but police have not departed for training in Egypt and multinational force entry documents remain unsigned. This adds a specific reported implementation status to previously logged authorization. No actual deployment, training start or independent confirmation established.",
+      "supporting_passage": "the Shin Bet has already completed the security screening process for approximately 500 Palestinian police officers from Gaza",
+      "source_type": "Established reporting citing an unnamed security source",
+      "classification": "follow-up",
+      "confidence": "medium for attributed reporting; low-to-medium for uncorroborated implementation details",
+      "bounded_discovery_context": "Located via related link on a current Jerusalem Post casualty article discovered in the bounded search. Article displays Dec 19 04:12, updated 05:22, without explicit offset; if Israel local time, update corresponds to Dec 18 19:22 PST, within observation window. Earlier Dec 18 police authorization and Dec 17 training arrangements are not counted again. All 19 earlier Dec 18 heartbeats and six late Dec 17 heartbeats directly screened; earlier production not rescanned. Exact date of vetting unknown; no inference that vetting occurred this hour."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Checked first with WHO. Dec 18 published report and index retrieved, already screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Targeted search first; direct global emergency page subsequently retrieved; no fresh relevant primary update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access failed; continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Casualties WAFA Reuters AFP",
+      "Aid crossing UNRWA UNICEF WFP",
+      "Hospital ambulance fuel evacuation WHO MSF PRCS",
+      "Displacement flooding water infrastructure",
+      "Ceasefire negotiations hostages detention",
+      "WAFA late update",
+      "UN humanitarian briefing",
+      "Late Friday casualties",
+      "Late Dec 18/19 date-bounded news",
+      "Al Jazeera WAFA Anadolu late reporting",
+      "UN WHO UNICEF MSF ICRC medical evacuation crossings",
+      "Ceasefire detainees military civilian impact"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 25,
+      "dec18": 19,
+      "dec17": 6,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.jpost.com/israel-news/defense-news/article-918674",
+        "reason": "Same reported incident involving two teenagers aged 13 and 15 already logged. Safa via Jerusalem Post reports a higher aggregate fatality count, which cannot be reconciled or independently confirmed; not counted as a separate incident or additional confirmed deaths. Military account does not independently identify casualties."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+        "reason": "Already logged medical supply and shelter restrictions."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/-gaza-storms-kill-at-least-18-palestinians-affect-over-500-000-displaced-people-officials/4162680",
+        "reason": "December 17 weather-impact reporting, previously covered subject; not a distinct new current-window change."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible.",
+      "Several searches yielded stale, overlapping or irrelevant material.",
+      "Unnamed security source; no independently retrieved official confirmation or precise source timezone.",
+      "Only six late Dec 17 heartbeats directly rescanned; older ledger and authoritative production not rescanned.",
+      "Run started before nominal scheduled time; actual research timestamps retained. Research completion precedes commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

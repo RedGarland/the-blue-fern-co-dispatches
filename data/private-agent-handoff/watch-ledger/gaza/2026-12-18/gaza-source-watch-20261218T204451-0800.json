@@ -1,0 +1,85 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T204451-0800",
+  "scheduled_for": "2026-12-18T20:44:51-08:00",
+  "started_at": "2026-12-18T20:41:53-08:00",
+  "completed_at": "2026-12-19T04:42:46.053Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-19T03:41:54.053Z",
+    "end": "2026-12-19T04:42:46.053Z",
+    "method": "Prior persisted research completion through current research completion; early runtime start; completion precedes heartbeat write."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "First search retrieved December 18 published situation report and index; relevant findings already logged."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "First search returned no fresh applicable primary update; direct global emergency page accessible, no December 2026 text match."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct page inaccessible; continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Late Dec 18/19 casualties displacement WAFA AFP",
+      "Aid crossings food water WFP UNRWA UNICEF",
+      "Hospitals ambulance fuel medical evacuation WHO MSF PRCS",
+      "Ceasefire negotiations force hostages Reuters AP",
+      "Detention ICRC PHRI",
+      "Flooding infrastructure shelter UNDP",
+      "Overnight Dec 19 Palestinian news",
+      "WAFA Dec 19",
+      "Al Jazeera Anadolu casualties humanitarian",
+      "UN humanitarian briefing water aid",
+      "WHO rehabilitation",
+      "Dec 19 ceasefire Rafah crossings"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 20,
+      "dec18": 20,
+      "dec17": 0,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177940",
+        "reason": "Dec 18 WAFA republication of Reuters reporting on unchanged aid restrictions, medical supplies and tent backlog already logged at 08:44 slot."
+      },
+      {
+        "url": "https://www.reuters.com/investigations/gazas-new-gunmen-inside-palestinian-militias-working-israel-2026-12-17/",
+        "reason": "Previously screened and Maghazi displacement logged in 04:44 slot; not a new current-window development."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Dec 18 report already screened and multiple findings logged earlier; no independently verified new current-window change."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO still inaccessible.",
+      "Targeted searches produced sparse and predominantly older or overlapping results; topic-by-topic exhaustive coverage not established.",
+      "December 17 and historical production records were not directly rescanned.",
+      "No event or publication newly verified within the observation window; not evidence that no developments occurred."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

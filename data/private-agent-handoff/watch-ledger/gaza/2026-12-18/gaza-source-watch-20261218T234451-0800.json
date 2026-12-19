@@ -1,0 +1,103 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T234451-0800",
+  "scheduled_for": "2026-12-18T23:44:51-08:00",
+  "started_at": "2026-12-18T23:48:53-08:00",
+  "completed_at": "2026-12-19T07:49:42Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-19T06:42:57.125Z",
+    "end": "2026-12-19T07:49:42Z",
+    "method": "Previous persisted research completion to current research completion; calendar-date searches with manual screening for new material since prior check."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Searched first alongside WHO; report dated December 17 and published December 18 retrieved, already logged."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Targeted search and global emergency page returned; no fresh dated Gaza update established."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible, continuing prior degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Civilian casualties, strikes, displacement",
+      "Hospital, ambulance, evacuation, fuel, PRCS/MSF",
+      "Aid, crossings, water, food, WFP/UNICEF/UNRWA",
+      "Ceasefire, negotiations, hostages and detainees, Reuters/AP",
+      "Al Jazeera recent Gaza",
+      "WAFA recent Gaza",
+      "ReliefWeb/UNICEF/UNRWA recent Gaza",
+      "MSF/ICRC/PRCS recent Gaza",
+      "Humanitarian aid, fuel, crossings",
+      "Ceasefire, police, security force, detainees",
+      "Casualties, flooding, infrastructure",
+      "Reuters/AP/BBC recent Gaza"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 5,
+      "dec18": 5,
+      "dec17": 0,
+      "production_ledger_rescanned": false,
+      "prior_run_dedupe_summary_consulted": true,
+      "directly_screened_slots": [
+        "00:44",
+        "08:44",
+        "10:44",
+        "19:44",
+        "22:44"
+      ]
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Prior 00:44 run recorded multiple developments; older reporting period and no new update established."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177933",
+        "reason": "Shuja'iyya casualties and infant death previously recorded (10:44 and 00:44); publication predates window."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177940",
+        "reason": "Reuters syndicated aid restrictions, medical supply and shelter backlog already recorded at 08:44."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177927",
+        "reason": "Previously reported police training arrangements; earlier publication."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177936",
+        "reason": "Earlier December 18 ministerial discussion; reaffirmation without verified new operational change."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible.",
+      "BBC blocked by robots.txt in combined search.",
+      "Results predominantly stale, overlapping or sparse; independent coverage of all subjects not established.",
+      "Directory listing returned empty content; targeted retrieval of five relevant December 18 heartbeats succeeded, including the latest prior run with its own broader deduplication summary. Other heartbeats and production records were not directly rescanned.",
+      "No qualifying development could be verified as new in the observation window; this is not proof that no developments occurred.",
+      "Completion timestamp marks research completion before commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

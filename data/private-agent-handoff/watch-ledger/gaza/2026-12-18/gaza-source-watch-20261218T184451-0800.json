@@ -1,0 +1,93 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T184451-0800",
+  "scheduled_for": "2026-12-18T18:44:51-08:00",
+  "started_at": "2026-12-18T18:45:14-08:00",
+  "completed_at": "2026-12-19T02:46:34.078Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-19T01:44:36.730Z",
+    "end": "2026-12-19T02:46:34.078Z",
+    "method": "Prior recorded research completion to current research completion; distinct newly recovered developments only."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Searched first with WHO; December 18 publication and index retrieved, previously screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first with OCHA; global emergency page directly accessible, latest displayed news and speeches predate window."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access to regional home and situation reports failed, consistent with prior runs."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Late casualties WAFA Reuters AFP",
+      "UNRWA UNICEF IOM flooding/displacement",
+      "WHO hospitals ambulances fuel evacuation",
+      "WFP water food crossings",
+      "Ceasefire negotiations hostages detention",
+      "Gaza city Khan Younis Rafah civilian impacts",
+      "Latest casualty and aid news",
+      "MSF ICRC hospital transport fuel",
+      "UN shelter water food crossing access",
+      "Detainees hostages military impact",
+      "Anadolu two injured follow-up",
+      "UNRWA emergency appeal primary source"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 18,
+      "dec18": 18,
+      "dec17": 0,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177933",
+        "reason": "Shuja'iyya casualties and related incidents already recorded."
+      },
+      {
+        "url": "https://mobile.aa.com.tr/en/middle-east/israeli-forces-wound-2-palestinians-in-gaza-in-latest-ceasefire-violations/4163627",
+        "reason": "Two injuries already recorded at 02:44; updated fatality at 07:44."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+        "reason": "Aid restrictions and rehabilitation supply findings already recorded."
+      },
+      {
+        "url": "https://www.unrwa.org/news-reports/emergency-appeals/unrwa-occupied-palestinian-territory-emergency-appeal-2027",
+        "reason": "Primary appeal published December 16; December 18 secondary coverage recycles appeal; no newly verified operational change."
+      },
+      {
+        "url": "https://www.nature.com/articles/s43016-026-01477-z",
+        "reason": "Newly published December 18 historical food-access study covering October 2023–September 2025; not a current humanitarian operational development. Exact publication time unknown."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible.",
+      "Some searches returned mostly older or overlapping material; coverage is not exhaustive.",
+      "All 18 prior December 18 heartbeat findings screened. December 17 batch retrieval exceeded tool-call budget; earlier records and primary production not rescanned.",
+      "Research completion timestamp precedes commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

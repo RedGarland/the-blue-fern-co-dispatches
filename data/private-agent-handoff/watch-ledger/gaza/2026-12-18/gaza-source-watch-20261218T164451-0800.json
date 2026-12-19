@@ -1,0 +1,93 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T164451-0800",
+  "scheduled_for": "2026-12-18T16:44:51-08:00",
+  "started_at": "2026-12-18T16:47:43-08:00",
+  "completed_at": "2026-12-19T00:48:43.563Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T15:49:58.252-08:00",
+    "end": "2026-12-19T00:48:43.563Z",
+    "method": "Prior research completion through current research completion; distinct same-day recall only; recycled reporting excluded."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Searched first with WHO; report published December 18 covering December 8–14 and later updates already repeatedly screened in prior heartbeats."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first with OCHA; no fresh relevant primary report surfaced; global emergency page retrieved."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Targeted search and direct retrieval attempted; direct retrieval inaccessible."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WHO EMRO hospital and evacuation",
+      "December 18–19 casualties WAFA",
+      "Reuters/AFP ceasefire/crossings",
+      "Hospital/ambulance/fuel/PRCS",
+      "UNRWA/UNICEF displacement/water",
+      "WFP food/water/aid",
+      "Late December 18–19 Gaza news",
+      "Anadolu latest injuries/aid",
+      "UN humanitarian briefings",
+      "Al Jazeera ceasefire/attacks",
+      "Detention/hostages/release",
+      "MSF/ICRC"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 16,
+      "dec18": 16,
+      "dec17": 0,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177933",
+        "reason": "Previously recorded Shuja'iyya casualties, infant death and other injuries; no distinct new development established."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/1-killed-2-injured-by-israeli-fire-in-gaza/4163627",
+        "reason": "Named fatality and two injuries already recorded."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot",
+        "reason": "Previously recorded ceasefire position and casualties."
+      },
+      {
+        "url": "https://www.msf.org/remembering-our-colleagues-killed-gaza",
+        "reason": "November 27 incident, recycled relative to current window."
+      },
+      {
+        "url": "https://www.msf.org/addressing-frequently-asked-questions-and-allegations-about-msf-work-gaza-palestine",
+        "reason": "Older operational FAQ, no distinct current change established."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; WHO global search did not yield a fresh relevant primary report.",
+      "Search returns predominantly overlapping, older or irrelevant material; no qualifying new event verified in the observation window.",
+      "All 16 earlier December 18 heartbeats screened; December 17 and historical production records not directly rescanned.",
+      "Completion timestamp marks research completion before commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

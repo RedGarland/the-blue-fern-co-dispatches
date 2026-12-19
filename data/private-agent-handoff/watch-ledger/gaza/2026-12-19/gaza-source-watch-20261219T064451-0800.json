@@ -1,0 +1,121 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T064451-0800",
+  "scheduled_for": "2026-12-19T06:44:51-08:00",
+  "started_at": "2026-12-19T06:43:50-08:00",
+  "completed_at": "2026-12-19T14:45:13.220Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T13:44:36.872Z",
+    "end": "2026-12-19T14:45:13.220Z",
+    "method": "Prior persisted research completion through current research completion; date-bounded searches and direct article review. Completion precedes heartbeat write."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261219-deir-al-balah-al-baraka-drone-strike-injuries",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177953",
+      "title": "Palestinians injured in Israeli airstrikes on Deir al-Balah and gunfire south of Khan Younis",
+      "publisher": "WAFA",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": "2026-12-19",
+      "location": "Al-Baraka area, southwest of Deir al-Balah, central Gaza Strip",
+      "affected_population_system": "Medical sources reported several injured people taken to hospital following an Israeli drone strike; exact number, ages and civilian status not independently established.",
+      "supporting_passage": "several injured people with varying degrees of wounds were brought to hospital following an Israeli drone strike targeting the al-Baraka area",
+      "source_type": "Palestinian official news agency citing medical sources",
+      "classification": "new",
+      "confidence": "medium; attributed medical-source report, independent corroboration not retrieved",
+      "bounded_discovery_context": "Followed related-news link from WAFA casualty update retrieved during targeted searches. Full article displays December 19 04:05 PM, unspecified timezone; if Palestinian local time, 06:05 PST, within observation window. Exact event time unverified. Distinct location from incidents in six preceding December 19 heartbeats. Separate reported injury of a woman south of Khan Younis in same article held out because overlap with earlier gunfire injuries cannot be ruled out."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Initial search and homepage retrieved; latest listed situation report dated December 17, published December 18; previously screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Initial targeted site search returned no new dated Gaza primary update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct retrieval inaccessible; continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Casualties WAFA Reuters AP",
+      "Al Jazeera casualties",
+      "Aid crossings displacement UNICEF UNRWA",
+      "Hospitals ambulance evacuation fuel PRCS MSF",
+      "Food water sanitation WFP",
+      "Ceasefire negotiations detainees hostages",
+      "WAFA dated incidents",
+      "Anadolu dated incidents",
+      "Reuters AFP aid and ceasefire",
+      "ReliefWeb humanitarian updates",
+      "UN News humanitarian updates",
+      "Detention crossings hospitals"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 6,
+      "dec19": 6,
+      "dec18": 0,
+      "prior_run_dedupe_summary_consulted": true,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177943",
+        "reason": "Al-Qarara previously logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177945",
+        "reason": "Beit Lahia and Sheikh Radwan previously logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177949",
+        "reason": "Aggregate and historical reconciliation previously logged."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "reason": "Family and UNICEF metrics previously logged."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-airstrike-kills-palestinian-couple-daughter-in-central-gaza/4164386",
+        "reason": "Indexed version conflicts with previously logged correction; direct article returns only changed headline, insufficient to resolve father's status."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177953",
+        "reason": "Separate Khan Younis woman injury may overlap earlier reported gunfire injuries; held from independent finding pending differentiation."
+      },
+      {
+        "url": "https://apnews.com/article/01e64230ab21398794be81725bae3c84",
+        "reason": "Indexed summary repeats Maghazi strike and withdrawal context; full retrieval inaccessible."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; UN News blocked by robots; AP full article inaccessible.",
+      "Search results largely older or overlapping; independent fresh coverage of every topic not established.",
+      "Six preceding December 19 heartbeats directly screened; December 18 and production ledger not rescanned.",
+      "Publication timezone and exact event time unverified; no independent corroboration of al-Baraka injuries."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T054451-0800",
+  "scheduled_for": "2026-12-19T05:44:51-08:00",
+  "started_at": "2026-12-19T05:42:17-08:00",
+  "completed_at": "2026-12-19T13:44:36.872Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T04:50:26.354-08:00",
+    "end": "2026-12-19T13:44:36.872Z",
+    "method": "Prior persisted research completion through current research completion; current date-bounded searches also permit clearly labeled retrospective recall. Nominal hourly slot retained as stable identity; execution began ahead of nominal slot."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261219-al-maghazi-father-status-conflicting-afp-report",
+      "canonical_source_url": "https://www.arabnews.com/middle-east/israel-kills-several-members-of-gaza-family-in-strike-hospital-3017054",
+      "title": "Israel kills several members of Gaza family in strike: hospital",
+      "publisher": "AFP via Arab News",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": "2026-12-19",
+      "location": "Al-Maghazi refugee camp, central Gaza",
+      "affected_population_system": "AFP cites Al-Aqsa hospital and Gaza civil defense reporting the father, Mohammed Adnan Abdoul Rahman, 46, killed alongside the previously logged mother and daughter; four wounded reportedly include a 12-year-old daughter. This conflicts with Anadolu's report that the father was resuscitated and remained critical. AFP also records the Israeli military's claim that it targeted a Hamas member; identity and status of that target not independently established. Do not add a third death or additional injuries to the ledger pending reconciliation.",
+      "supporting_passage": "Israeli forces killed a Palestinian man, his wife and their daughter on Saturday in central Gaza, according to a nearby hospital",
+      "source_type": "Established wire reporting citing hospital, civil defense and military",
+      "classification": "follow-up",
+      "confidence": "medium for existence of attributed conflicting reports; low for father's ultimate outcome; unresolved",
+      "bounded_discovery_context": "Targeted follow-up casualty searches returned AFP, TRT/Anadolu and Times of Israel. AFP full article displays December 19 13:43 without timezone; publication likely predates observation window depending on offset. Anadolu full article explicitly states initial death report was corrected after resuscitation: https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-palestinian-mother-daughter-injure-4-others-in-gaza/4164386. Military response also reported at https://www.timesofisrael.com/liveblog_entry/israeli-strike-in-central-gaza-targeted-terror-operative-idf-assessing-results/. Material conflicting follow-up to 02:44 and 03:44 findings, not new confirmed fatality. Nineteen prior heartbeats directly screened; authoritative production not rescanned."
+    },
+    {
+      "finding_id": "gaza-20261218-who-first-hearing-aid-entry",
+      "canonical_source_url": "https://www.unognewsroom.org/story/en/3365/un-geneva-press-briefing-18-december-2026/0/WjnegYbwZ1",
+      "title": "UN Geneva Press Briefing - 18 December 2026",
+      "publisher": "United Nations Office at Geneva / WHO",
+      "source_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "WHO rehabilitation lead Peter Edwin Skelton reported 2,450 hearing aids entered Gaza, described as the first since the conflict began. This is a specific assistive-care access development beyond the previously logged total of 21,000 assistive products; not additional to that total. Actual delivery date, distribution and patient access unknown.",
+      "supporting_passage": "This includes 2450 hearing aids, the first to enter Gaza since the conflict began.",
+      "source_type": "Official UN briefing indexed text, attributed to named WHO official",
+      "classification": "follow-up",
+      "confidence": "medium; official indexed passage, briefing landing page verifies topic and speaker but full storyline download requires login",
+      "bounded_discovery_context": "Retrieved official indexed passage during initial WHO search and final targeted WHO query. Opened official landing page and attempted storyline download; login required. No matching hearing-aid-specific finding in 19 screened prior heartbeats; Dec 18 10:44 heartbeat already records total assistive products and inpatient bed expansion, which are not repeated. Earlier Dec 18 briefing, retrospective recall not current-hour delivery; production not rescanned."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Initial search and direct full report; published December 18 and already screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Initial search and direct global overview; official UN Geneva briefing also returned."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA/Anadolu casualties",
+      "hospital ambulance evacuation fuel",
+      "UNICEF UNRWA WFP water food shelter",
+      "crossings aid displacement flood infrastructure",
+      "ceasefire negotiations hostages detainees Reuters AP",
+      "Al Jazeera civilian strikes",
+      "Anadolu Al-Maghazi father",
+      "WAFA dated incidents crossings detention",
+      "Al-Maghazi father follow-up",
+      "PRCS MSF ICRC health transport fuel",
+      "ceasefire negotiations Egypt Qatar detention",
+      "WHO UN Geneva rehabilitation"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 19,
+      "dec19": 5,
+      "dec18": 14,
+      "production_ledger_rescanned": false,
+      "prior_run_dedupe_summary_consulted": true
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177943",
+        "reason": "Previously recorded Al-Qarara death."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177949",
+        "reason": "Prior run recorded aggregate and retrospective reconciliation."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177933",
+        "reason": "Prior Shuja'iyya casualties and infant death."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+        "reason": "Prior December 18 08:44 findings cover medical supply backlog and shelter access."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "reason": "Prior family and UNICEF aid metrics."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177927",
+        "reason": "Previously logged police training arrangements."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; official UN Geneva storyline download requires login; indexed passage available.",
+      "AFP and Anadolu disagree on father's status. No new confirmed fatality counted; AFP's four wounded not added to totals.",
+      "Neither finding established as occurring inside observation window; newly recovered follow-ups.",
+      "Search results mostly overlapping or older; fresh independent coverage of every topic not established.",
+      "Nineteen prior heartbeats screened; historical production not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

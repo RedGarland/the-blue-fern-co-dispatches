@@ -1,0 +1,147 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T124451-0800",
+  "scheduled_for": "2026-12-19T12:44:51-08:00",
+  "started_at": "2026-12-19T12:44:24-08:00",
+  "completed_at": "2026-12-19T20:46:50.561Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T19:42:54.482Z",
+    "end": "2026-12-19T20:46:50.561Z",
+    "method": "Previous persisted research completion to current research completion; date-constrained targeted search and direct retrieval, comparison with previous heartbeats. Completion precedes heartbeat write. Newly recovered earlier/uncertain publication times explicitly labeled."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261219-al-nasr-drone-strike-serious-injury",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-4-palestinians-including-girl-injure-5-others-in-gaza/4164386",
+      "title": "Israeli attacks kill 4 Palestinians, including girl, injure 5 others in Gaza",
+      "publisher": "Anadolu",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": "2026-12-19",
+      "source_type": "Established news agency citing hospital medical source",
+      "location": "Al-Nasr neighborhood, western Gaza City",
+      "affected_population_system": "One Palestinian reportedly seriously injured in an Israeli drone strike, according to a medical source at Al-Shifa Hospital. Identity, civilian status, independent corroboration and precise incident time unknown. Do not add to aggregate injury counts without reconciliation.",
+      "supporting_passage": "seriously wounded in an Israeli drone strike on the Al-Nasr neighborhood in western Gaza City",
+      "classification": "new",
+      "confidence": "medium for attributed report; civilian status unverified",
+      "bounded_discovery_context": "Found in date-targeted Anadolu search and directly retrieved updated article. Distinct reported location and mechanism from logged Sheikh Radwan shelling, Beit Lahia fatality and southern Gaza incidents. No match surfaced in 36 directly screened Dec 18–19 heartbeats. Earlier/unknown publication hour: newly recovered recall, not an event verified within the hourly window."
+    },
+    {
+      "finding_id": "gaza-20261219-al-maghazi-girl-relationship-correction-followup",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-4-palestinians-including-girl-injure-5-others-in-gaza/4164386",
+      "title": "Israeli attacks kill 4 Palestinians, including girl, injure 5 others in Gaza",
+      "publisher": "Anadolu",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": "2026-12-19",
+      "source_type": "Established news agency citing hospital medical source",
+      "location": "Al-Maghazi refugee camp, central Gaza Strip",
+      "affected_population_system": "Anadolu's retrieved version says a hospital source corrected the previously reported relationship between the 14-year-old girl and the adult woman: the girl was not the woman's daughter. The outlet also retains its resuscitation account for the husband, which conflicts with other earlier logged reports. Neither the relationship nor the husband's current status is independently resolved. No new fatality or injury counted.",
+      "supporting_passage": "daughter but later clarified that it was not the case.",
+      "classification": "follow-up",
+      "confidence": "medium for existence of explicit attributed correction; low-to-medium for underlying relationship pending corroboration",
+      "bounded_discovery_context": "Direct retrieval of updated Anadolu article, lines 64–67, supplies new explicit correction to the 03:44 family relationship finding. Prior 05:44 and 08:44 heartbeats already documented competing accounts of the husband's condition. No matching relationship correction in screened heartbeats. Update time unknown; recall only."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first. Latest listed report dated Dec 17, published Dec 18; previously screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first via WHO-domain search; general crisis page returned, no new date-specific Gaza release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct regional landing page and reports endpoint inaccessible; known limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Gaza latest casualties WAFA Al Jazeera",
+      "Healthcare and medical evacuation PRCS MSF",
+      "Aid access and food water UNICEF WFP UNRWA",
+      "Displacement and infrastructure UN IOM",
+      "Ceasefire negotiations hostages detainees Reuters AP",
+      "WAFA evening incidents",
+      "Date-constrained latest WAFA Anadolu",
+      "Date-constrained UN humanitarian sources",
+      "Date-constrained ceasefire and crossings",
+      "Date-constrained medical capacity",
+      "Date-constrained PCHR",
+      "Date-constrained Reuters and AP"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 36,
+      "dec19": 12,
+      "dec18": 24,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Previously reviewed Dec 18 publication."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177943",
+        "reason": "Previously recorded Al-Qarara fatality."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177949",
+        "reason": "Previously recorded aggregate casualty figures and retrospective reconciliation."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177953",
+        "reason": "Previously logged Al-Baraka strike and follow-up."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "reason": "Earlier casualty and UNICEF findings already logged."
+      },
+      {
+        "url": "https://apnews.com/article/01e64230ab21398794be81725bae3c84",
+        "reason": "Direct access failed; indexed southern police checkpoint reference still insufficient for distinct civilian impact or event time, previously screened."
+      },
+      {
+        "url": "https://www.timesofisrael.com/eisenkot-said-planing-to-give-hamas-4-months-to-disarm-or-risk-renewed-israeli-campaign-in-gaza/",
+        "reason": "Media-reported four-month plan and leaked remarks dated Dec 18; not verified as formally adopted deadline, actual ceasefire change, or new operation. Prior police training agreement and authorization already logged; actual training commencement not established."
+      },
+      {
+        "url": "https://www.reuters.com/investigations/gazas-new-gunmen-inside-palestinian-militias-working-israel-2026-12-17/",
+        "reason": "Earlier investigation previously reviewed; Maghazi displacement logged."
+      },
+      {
+        "url": "https://menatoday.info/news/hamas-seeks-changes-in-u.s.-gaza-proposal-witkoff-calls-response-unacceptable",
+        "reason": "Apparent recycled ceasefire coverage inconsistent with current timeline; excluded."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO regional sources inaccessible; AP direct retrieval inaccessible, both previously known.",
+      "Publication and update times unknown for both findings. Neither established as a current-hour event.",
+      "Civilian status of Al-Nasr casualty unverified; relationship correction not independently corroborated.",
+      "Date-filtered results mostly older or overlapping; absence of evidence is not proof of no other developments.",
+      "Historical production records not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

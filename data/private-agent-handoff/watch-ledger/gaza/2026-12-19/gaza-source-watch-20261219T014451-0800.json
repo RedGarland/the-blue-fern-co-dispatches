@@ -1,0 +1,105 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T014451-0800",
+  "scheduled_for": "2026-12-19T01:44:51-08:00",
+  "started_at": "2026-12-19T01:47:05-08:00",
+  "completed_at": "2026-12-19T01:47:54-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T00:41:07-08:00",
+    "end": "2026-12-19T01:47:54-08:00",
+    "method": "Prior persisted research completion through current research completion; date-based search and manual screening. Completion precedes heartbeat write."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Initial targeted search and homepage retrieved first; latest listed report dated December 17, published December 18, already screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Initial targeted search; global emergency overview subsequently retrieved, no new dated relevant primary update found."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; ongoing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Civilian casualties and strikes overnight",
+      "Hospitals ambulance medical evacuation fuel",
+      "Aid crossings food water UN UNICEF WFP",
+      "Displacement flooding shelters infrastructure",
+      "Ceasefire hostages detention police",
+      "Reuters AP AFP",
+      "WAFA casualties",
+      "Al Jazeera",
+      "PRCS MSF ICRC medical transport",
+      "UNRWA UNICEF WFP shelter water",
+      "Rafah Kerem Shalom evacuation Qatar fuel",
+      "Military operations negotiations detention Anadolu"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 5,
+      "dec18": 4,
+      "dec19": 1,
+      "directly_screened_slots": [
+        "2026-12-18 00:44",
+        "2026-12-18 12:44",
+        "2026-12-18 19:44",
+        "2026-12-18 23:44",
+        "2026-12-19 00:44"
+      ],
+      "prior_run_dedupe_summary_consulted": true,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict",
+        "reason": "December 18 drone strike involving two teenagers already logged."
+      },
+      {
+        "url": "https://antigua.news/2026/12/19/gaza-aid-restrictions-winter-tents-israel-eisenkot",
+        "reason": "Previously screened by immediately preceding run; repeats December 18 Reuters/OCHA reporting and earlier Qatar fuel pledge."
+      },
+      {
+        "url": "https://newscord.org/article/heavy-rain-floods-gaza-displacement-camps-and-field-medical-centers--Story_20261217_50dbb9a2",
+        "reason": "December 17 flooding aggregation already screened."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go",
+        "reason": "December 18 explainer and previously recorded police agreement, no newly verified implementation change."
+      },
+      {
+        "url": "https://ozarab.media/gaza-baby-dies-as-cold-deepens-crisis/",
+        "reason": "Secondary report with no distinct new incident established; prior named infant death already recorded."
+      },
+      {
+        "url": "https://www.anews.com.tr/middle-east/2026/12/15/gaza-health-ministry-warns-4-hospitals-face-imminent-shutdown-as-fuel-runs-out",
+        "reason": "December 15 older warning."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible.",
+      "Search results sparse, largely older or overlapping; not every submitted query returned separately identifiable results. Independent coverage of all topics not established.",
+      "Five prior heartbeats directly screened; historical production and remaining heartbeats not rescanned.",
+      "No new qualifying development verified; this does not establish that no events occurred."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

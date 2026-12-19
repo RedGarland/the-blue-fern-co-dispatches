@@ -1,0 +1,118 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T114451-0800",
+  "scheduled_for": "2026-12-19T11:44:51-08:00",
+  "started_at": "2026-12-19T11:41:32-08:00",
+  "completed_at": "2026-12-19T19:42:54.482Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T10:44:52.060-08:00",
+    "end": "2026-12-19T19:42:54.482Z",
+    "method": "Prior persisted research completion to current research completion; bounded date-targeted searches with source retrieval and prior-heartbeat comparison. Completion timestamp precedes heartbeat write."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; December 18 publication of December 17 situation report remains latest listed, previously screened. Full report retrieved."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Checked first via WHO-domain search; no new relevant Gaza-specific release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/palestine/",
+        "result": "Landing page accessible but cached eight months earlier; emergency situation reports endpoint https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html remained inaccessible."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA civilian casualty updates",
+      "Hospitals ambulance fuel medical evacuation MSF ICRC",
+      "UNICEF UNRWA WFP food water aid crossings",
+      "Displacement flooding infrastructure shelter",
+      "Ceasefire negotiations hostages detainees Reuters AP",
+      "Al Jazeera strikes and injuries",
+      "WAFA date-filtered evening incidents",
+      "Anadolu date-filtered aid and attacks",
+      "Reuters date-filtered ceasefire",
+      "AP date-filtered aid",
+      "UN date-filtered humanitarian updates",
+      "Rafah crossings detention medical services"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 11,
+      "dec19": 11,
+      "dec18": 0,
+      "prior_run_broader_dedupe_reviewed": true,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Published December 18, previously reviewed; primarily covers December 8–14."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177949",
+        "reason": "Aggregate casualty and retrospective reconciliation already recorded at 04:44."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177945",
+        "reason": "Beit Lahia and Sheikh Radwan incidents already recorded."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177943",
+        "reason": "Al-Qarara death from wounds already recorded."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177942",
+        "reason": "Al-Maghazi family strike already recorded."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-airstrike-kills-palestinian-couple-daughter-in-central-gaza/4164386",
+        "reason": "Competing Anadolu accounts previously recorded; no definitive reconciliation this run."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "reason": "Previously recorded casualty and aid-access developments."
+      },
+      {
+        "url": "https://apnews.com/article/01e64230ab21398794be81725bae3c84",
+        "reason": "Indexed summary describes eight reported deaths including already logged incidents and mentions southern police checkpoint without sufficient detail to establish distinct civilian impact or timing; direct retrieval failed. Prior 10:44 run already screened fuller indexed coverage. No new separately established fatality or implemented ceasefire change."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+        "reason": "Full report retrieved; aid restrictions and rehabilitation backlog already screened and logged in earlier watches; December 19 syndication does not establish a new event."
+      },
+      {
+        "url": "https://www.icrcnewsroom.org/story/en/1262/gaza-displaced-families-face-flooding-and-risk-of-disease-in-fourth-winter-in-tents",
+        "reason": "December 17 report previously screened; assistance delivery dates not established."
+      },
+      {
+        "url": "https://www.aol.com/articles/gaza-trying-survive-winter-decimated-130017000.html",
+        "reason": "Earlier publication on December 19 about ongoing winter crisis; no distinct new development established from returned excerpt."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO emergency reports inaccessible; landing page stale. AP direct article unavailable. Both limitations existed in earlier watches.",
+      "Search results uneven, largely older or overlapping; topic-specific negative results do not establish absence of developments.",
+      "Only today's eleven prior heartbeats directly read this run; earlier days covered indirectly through prior recorded deduplication notes. Historical production records not rescanned.",
+      "No independently verified development within exact hourly window."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

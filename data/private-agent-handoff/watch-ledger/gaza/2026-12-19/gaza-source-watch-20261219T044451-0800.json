@@ -1,0 +1,150 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T044451-0800",
+  "scheduled_for": "2026-12-19T04:44:51-08:00",
+  "started_at": "2026-12-19T04:48:46-08:00",
+  "completed_at": "2026-12-19T12:50:26.354Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T03:45:38.995-08:00",
+    "end": "2026-12-19T12:50:26.354Z",
+    "method": "Previous persisted research completion to current research completion; date-bounded targeted searches and article screening; newly discovered earlier reports labeled recall. Completion precedes heartbeat write."
+  },
+  "findings": [
+    {
+      "publisher": "WAFA",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "source_type": "Palestinian official news agency citing medical sources",
+      "confidence": "medium; attributed medical-source reporting, not independently corroborated",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177945",
+      "title": "Palestinian killed, others injured in Israeli shelling of northern Gaza",
+      "event_date": "2026-12-19",
+      "classification": "new",
+      "bounded_discovery_context": "Discovered by following a related-news link on the retrieved WAFA daily casualty update after targeted casualty searches; published display 12:40 PM December 19, timezone unspecified (02:40 PST if Palestinian local time), likely before observation window; newly recovered recall, not a verified current-hour event. Distinct from prior Al-Maghazi, Al-Qarara and Khan Younis reports. Eight prior heartbeats screened; authoritative production not rescanned.",
+      "finding_id": "gaza-20261219-beit-lahia-saadi-al-attar-fatality",
+      "location": "Beit Lahia, northern Gaza Strip",
+      "affected_population_system": "WAFA correspondents citing medical sources report Saadi al-Attar, 25, killed in shelling. Individual civilian status not independently established.",
+      "supporting_passage": "Saadi al-Attar, 25, was killed"
+    },
+    {
+      "publisher": "WAFA",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "source_type": "Palestinian official news agency citing medical sources",
+      "confidence": "medium; attributed medical-source reporting, not independently corroborated",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177945",
+      "title": "Palestinian killed, others injured in Israeli shelling of northern Gaza",
+      "event_date": "2026-12-19",
+      "classification": "new",
+      "bounded_discovery_context": "Discovered by following a related-news link on the retrieved WAFA daily casualty update after targeted casualty searches; published display 12:40 PM December 19, timezone unspecified (02:40 PST if Palestinian local time), likely before observation window; newly recovered recall, not a verified current-hour event. Distinct from prior Al-Maghazi, Al-Qarara and Khan Younis reports. Eight prior heartbeats screened; authoritative production not rescanned.",
+      "finding_id": "gaza-20261219-sheikh-radwan-gathering-injuries",
+      "location": "Sheikh Radwan neighborhood, northern Gaza City",
+      "affected_population_system": "Medical sources report several Palestinians injured, some critically, in shelling affecting a gathering. Number, names and civilian status not independently established; distinct location from Beit Lahia.",
+      "supporting_passage": "several Palestinians were injured, some critically"
+    },
+    {
+      "publisher": "WAFA",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "source_type": "Palestinian official news agency citing medical sources",
+      "confidence": "medium; attributed medical-source reporting, not independently corroborated",
+      "finding_id": "gaza-20261219-48hour-hospital-casualty-update-and-record-reconciliation",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177949",
+      "title": "Nearly 74,933 Palestinians killed in Israel’s genocidal war on Gaza",
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Medical sources report hospitals received six bodies and 12 injured people over the preceding 48 hours; 19 historical deaths were added after record verification. Cumulative reported deaths 74,933 and injuries 176,638. Ambulance and rescue teams still unable to reach some victims. These are overlapping aggregate and retrospective figures, not additional incident casualties; civilian breakdown unknown.",
+      "supporting_passage": "hospitals across the Gaza Strip received six bodies and 12 injured people over the past 48 hours.",
+      "classification": "follow-up",
+      "bounded_discovery_context": "Targeted WAFA casualty search and full English report; display 13:49 December 19, timezone unspecified (03:49 PST if local). Arabic WAFA version displayed 12:18, likely earlier; new to screened heartbeat set, not necessarily first published in window. Historical additions must not be treated as newly killed. Prior incident reports may overlap; no independent reconciliation."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "First search retrieved latest indexed situation report, published December 18, already screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched alongside OCHA first; global emergency overview retrieved, no fresh dated primary update identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/pse/palestine-news/",
+        "result": "Direct retrieval inaccessible; continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "Hospitals ambulance fuel evacuation PRCS",
+      "Aid crossings food water UNICEF UNRWA WFP",
+      "Ceasefire negotiations detention hostages Reuters AP AFP",
+      "Displacement shelter flooding infrastructure",
+      "Civilian impacts WAFA",
+      "UN UNICEF UNRWA health and aid",
+      "Ceasefire Egypt Qatar Israel",
+      "MSF ICRC hospital fuel ambulance",
+      "Crossings detention WAFA Anadolu",
+      "Al Jazeera live news",
+      "Aid food water displacement"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 8,
+      "dec19": 4,
+      "dec18": 4,
+      "production_ledger_rescanned": false,
+      "prior_run_dedupe_summary_consulted": true
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177943",
+        "reason": "Prior Al-Qarara death recorded."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177942",
+        "reason": "Prior Al-Maghazi casualties recorded."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "reason": "Prior family details and UNICEF aid metrics recorded."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis",
+        "reason": "Earlier fuel pledge already screened in prior runs."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177933",
+        "reason": "Previously recorded Shuja'iyya and infant death reporting."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible.",
+      "Search results largely stale or overlapping, independent fresh coverage of every topic not established.",
+      "Eight prior heartbeats directly screened; historical production not rescanned.",
+      "New northern incidents likely predate observation window based on displayed publication time; timezone and precise event times unverified.",
+      "Daily aggregate overlaps known incidents and includes retrospective record additions. Do not add to incident totals."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

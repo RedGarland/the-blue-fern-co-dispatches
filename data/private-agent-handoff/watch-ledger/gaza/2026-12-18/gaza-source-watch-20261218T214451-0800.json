@@ -1,0 +1,95 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T214451-0800",
+  "scheduled_for": "2026-12-18T21:44:51-08:00",
+  "started_at": "2026-12-18T21:40:46-08:00",
+  "completed_at": "2026-12-19T05:42:01Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-19T04:42:46.053Z",
+    "end": "2026-12-19T05:42:01Z",
+    "method": "Prior persisted research completion to current research completion; same-day recall of distinct developments allowed. Runtime commenced before scheduled slot."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Searched first alongside WHO; homepage and December 18 published report retrieved; already screened and findings logged earlier."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Targeted WHO search first returned no new applicable primary publication."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct retrieval inaccessible; continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Dec 18/19 casualties and displacement Reuters AP AFP",
+      "Hospital ambulance fuel medical evacuation PRCS MSF",
+      "Aid crossings food water WFP UNICEF UNRWA",
+      "Detention hostages ICRC prisoners",
+      "Ceasefire negotiations security force Reuters AP",
+      "Flooding shelter infrastructure roads desalination",
+      "Dec 19 latest attack aid medical",
+      "Dec 18 WAFA casualties hospital",
+      "UN News humanitarian access",
+      "MSF medical supplies health",
+      "Al Jazeera Anadolu Middle East Eye civilians",
+      "Crossing ceasefire hostages Palestinian prisoners"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 21,
+      "dec18": 21,
+      "dec17": 0,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.timesofisrael.com/liveblog_entry/palestinians-say-2-teens-killed-in-gaza-strike-idf-says-it-struck-suspects-who-crossed-ceasefire-line/",
+        "reason": "December 18 23:17 Israel time report corroborates previously logged Shuja'iyya two-minor incident from 10:44 slot; not a distinct new event."
+      },
+      {
+        "url": "https://www.timesofisrael.com/liveblog_entry/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government/",
+        "reason": "Reuters reporting already logged in 08:44 slot."
+      },
+      {
+        "url": "https://www.reuters.com/investigations/gazas-new-gunmen-inside-palestinian-militias-working-israel-2026-12-17/",
+        "reason": "Previously logged Maghazi displacement in 04:44 slot."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "December 18 published report already screened and multiple distinct findings logged; no newly established in-window change."
+      },
+      {
+        "url": "https://www.msf.org/addressing-frequently-asked-questions-and-allegations-about-msf-work-gaza-palestine",
+        "reason": "December 11 FAQ, older material."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible.",
+      "UN News search domain blocked by robots.txt; other useful coverage remained.",
+      "Searches returned sparse or overlapping material; not all topics independently covered and no in-window new event or publication verified.",
+      "December 17 and historical production records not directly rescanned.",
+      "Initial batched ledger fetch exceeded per-script tool-call limit; smaller batches successfully screened all 21 preceding December 18 files.",
+      "Completion timestamp marks research completion before commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

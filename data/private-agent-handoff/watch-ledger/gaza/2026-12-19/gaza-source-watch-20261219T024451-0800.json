@@ -1,0 +1,138 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T024451-0800",
+  "scheduled_for": "2026-12-19T02:44:51-08:00",
+  "started_at": "2026-12-19T02:44:28-08:00",
+  "completed_at": "2026-12-19T02:45:59.304-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T01:47:54-08:00",
+    "end": "2026-12-19T02:45:59.304-08:00",
+    "method": "Previous persisted research completion through current research completion; date-based search with newly discovered missed reports explicitly flagged; research completion precedes heartbeat write."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261219-al-maghazi-abu-shawarib-home-strike",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177942",
+      "title": "Two Palestinians killed, others injured in Israeli airstrike on home in central Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": "2026-12-19",
+      "location": "Al-Maghazi refugee camp, central Gaza Strip",
+      "affected_population_system": "WAFA correspondents citing medical sources report two Palestinians killed and others injured in a strike on the Abu Shawarib family home, which caught fire. Individual civilian status and injury count not established.",
+      "supporting_passage": "Two Palestinians were killed and others injured on Saturday when Israeli warplanes bombed a home in al-Maghazi refugee camp in the central Gaza Strip.",
+      "source_type": "Palestinian official news agency; correspondents citing medical sources",
+      "classification": "new",
+      "confidence": "medium; attributed report, no independent corroboration retrieved",
+      "bounded_discovery_context": "Found in targeted WAFA search and verified against full article. Displayed publication 19 December 09:33 AM, offset unspecified; if Palestinian local time, December 18 23:33 PST, before current search window. Newly discovered recall candidate absent from five screened prior heartbeats; not asserted to have occurred within this hour. The separate 177943 report reiterates these fatalities; do not count again."
+    },
+    {
+      "finding_id": "gaza-20261219-al-qarara-al-samiri-death-from-wounds",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177943",
+      "title": "Palestinian succumbs to wounds sustained in Israeli strike on Khan Yunis",
+      "publisher": "WAFA",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": "2026-12-19",
+      "location": "Al-Qarara, north of Khan Yunis, southern Gaza Strip",
+      "affected_population_system": "Medical sources report the death of Abdul Raouf Ali Jaber al-Samiri from wounds sustained in a strike the previous night (December 18 local). Civilian status not independently established. Distinct from the two al-Maghazi fatalities.",
+      "supporting_passage": "Abdul Raouf Ali Jaber al-Samiri succumbed to injuries sustained in an Israeli strike on the town of al-Qarara last night.",
+      "source_type": "Palestinian official news agency citing medical sources",
+      "classification": "follow-up",
+      "confidence": "medium; named fatality attributed to medical sources, no independent corroboration retrieved",
+      "bounded_discovery_context": "Found in targeted WAFA search and full article retrieved. Displayed publication December 19 11:35 AM, offset unspecified; if Palestinian local time, December 19 01:35 PST, shortly before prior research completion. Newly discovered recall candidate absent from five screened prior heartbeats. Follow-up to prior injury, not evidence that injury was previously logged. Aggregate three includes both al-Maghazi fatalities; no double counting."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Initial search first; latest report dated December 17, published December 18, already screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Initial search alongside OCHA and global overview retrieved; no new dated primary update found."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; ongoing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Civilian casualties and strikes",
+      "Hospital ambulance evacuation fuel",
+      "Aid crossing water food",
+      "Displacement flooding shelters infrastructure",
+      "Ceasefire negotiations hostages detainees",
+      "UNICEF UNRWA WFP ICRC MSF",
+      "Reuters AP AFP",
+      "WAFA",
+      "Al Jazeera",
+      "PRCS MSF ICRC hospitals",
+      "Rafah Kerem Shalom Qatar fuel",
+      "Anadolu military operations detention negotiations"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 5,
+      "dec18": 3,
+      "dec19": 2,
+      "directly_screened_slots": [
+        "2026-12-19 01:44",
+        "2026-12-19 00:44",
+        "2026-12-18 23:44",
+        "2026-12-18 22:44",
+        "2026-12-18 19:44"
+      ],
+      "prior_run_dedupe_summary_consulted": true,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://antigua.news/2026/12/19/gaza-aid-restrictions-winter-tents-israel-eisenkot",
+        "reason": "Prior run explicitly excluded overlapping December 18 Reuters/OCHA aid restrictions."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade",
+        "reason": "Named infant death previously recorded."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training",
+        "reason": "Previously logged police training agreement."
+      },
+      {
+        "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again",
+        "reason": "Feature on individual farm recovery; no verified new current-window material food access change."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel",
+        "reason": "No documented new Gaza civilian impact in retrieved result."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible.",
+      "Search returns sparse and often older or overlapping; several topics lacked identifiable current results.",
+      "Five prior heartbeats screened; historical production and remaining heartbeats not rescanned.",
+      "Both positive items are newly discovered recall candidates, with displayed publication times likely predating current interval; no verified publication offset. Independent corroboration and combatant/civilian status unavailable."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T134451-0800",
+  "scheduled_for": "2026-12-19T13:44:51-08:00",
+  "started_at": "2026-12-19T13:40:21-08:00",
+  "completed_at": "2026-12-19T21:41:50.802Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T20:46:50.561Z",
+    "end": "2026-12-19T21:41:50.802Z",
+    "method": "Previous persisted research completion to current research completion; bounded date-constrained discovery and direct retrieval. Earlier or uncertain publication times labeled as recall. Completion precedes ledger commit."
+  },
+  "findings": [
+    {
+      "publisher": "WAFA",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": "2026-12-19",
+      "source_type": "Palestinian official news agency",
+      "confidence": "medium; directly retrieved attributed reporting; independent corroboration absent",
+      "finding_id": "gaza-20261219-al-mawasi-nuss-four-fatalities-followup",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177954",
+      "title": "Four Palestinians killed in Israeli airstrike on Khan Younis",
+      "location": "Al-Nuss area, Al-Mawasi, west of Khan Younis, southern Gaza",
+      "affected_population_system": "Updated WAFA medical-source account reports four fatalities and several injuries, some serious, in the same strike previously reported as injuries only. Identity and civilian status not established. Do not count as a second incident or add to aggregate casualty figures without reconciliation.",
+      "supporting_passage": "four Palestinians were killed and others several others injured, some of them seriously",
+      "classification": "follow-up",
+      "bounded_discovery_context": "Date-bounded search returned changed headline and direct retrieval confirmed revised body, lines 46–57. Same URL as 08:44 heartbeat gaza-20261219-al-mawasi-nuss-airstrike-injuries. Displayed publication 18:43 on Dec 19, timezone unspecified; if Palestinian local time 08:43 PST, before window. Revision time unknown. Newly recovered material update, not a verified current-hour event."
+    },
+    {
+      "publisher": "WAFA",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": "2026-12-19",
+      "source_type": "Palestinian official news agency",
+      "confidence": "medium; directly retrieved attributed reporting; independent corroboration absent",
+      "finding_id": "gaza-20261219-south-khan-younis-gunfire-fatality",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177957",
+      "title": "Palestinian killed by Israeli gunfire in Khan Younis, today's death toll in Gaza rises to 10",
+      "location": "South of Khan Younis, Gaza Strip",
+      "affected_population_system": "WAFA correspondent reports one Palestinian killed by gunfire on Saturday evening. Identity, civilian status and possible linkage to previously reported gunfire injuries not established. Reported daily total is overlapping, not additional.",
+      "supporting_passage": "A Palestinian was killed on Saturday evening by Israeli occupation forces' gunfire south of Khan Younis",
+      "classification": "new",
+      "bounded_discovery_context": "Date-constrained WAFA search and directly retrieved article lines 46–54. Displayed publication 22:31 Dec 19; if Palestinian local time 12:31 PST, shortly before prior window completion. Offset and event time unverified. No matching fatality in 13 directly screened Dec 19 heartbeats; earlier gunfire injuries may overlap. Treat as newly recovered report, not independently confirmed separate casualty."
+    },
+    {
+      "publisher": "WAFA",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": "2026-12-19",
+      "source_type": "Palestinian official news agency",
+      "confidence": "medium; directly retrieved attributed reporting; independent corroboration absent",
+      "finding_id": "gaza-20261219-khan-younis-home-demolitions-nuseirat-house-damage",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177957",
+      "title": "Palestinian killed by Israeli gunfire in Khan Younis, today's death toll in Gaza rises to 10",
+      "location": "Northeastern Khan Younis and New Camp area northwest of al-Nuseirat refugee camp, Gaza Strip",
+      "affected_population_system": "WAFA reports five demolitions amid artillery fire in northeastern Khan Younis and a house bombed near Nuseirat. Occupancy, displacement and casualties from the property damage are not reported; do not infer them.",
+      "supporting_passage": "carrying out five demolitions, accompanied by heavy artillery fire in northeastern Khan Younis",
+      "classification": "new",
+      "bounded_discovery_context": "Directly retrieved same WAFA article, lines 52–54. New specific residential infrastructure report absent from 13 directly screened Dec 19 heartbeats. Other generic east Gaza City demolitions mentioned in article 177954 lacked enough detail for a separate finding. Publication displayed 22:31 local offset unknown, event time unspecified; recall rather than verified current-hour damage."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first; latest listed situation report dated Dec 17 and published Dec 18, previously reviewed."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Checked first via WHO domain search; no fresh date-specific Gaza release surfaced. Dec 18 UN Geneva WHO briefing surfaced again."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; known limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA/Anadolu casualties",
+      "UNICEF/UNRWA/WFP aid and shelter",
+      "MSF/WHO/PRCS health transport fuel",
+      "crossings water food infrastructure",
+      "Reuters/AP negotiations detention hostages",
+      "Al Jazeera/Guardian/BBC civilian impact",
+      "date-bounded evening casualties",
+      "date-bounded humanitarian and medical",
+      "date-bounded crossings and negotiations",
+      "date-bounded flood infrastructure",
+      "WAFA evening",
+      "Reuters/AP latest aid and checkpoint"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 13,
+      "dec19": 13,
+      "dec18": 0,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.dawn.com/news/2052271",
+        "reason": "Reuters syndicated Dec 19 item on persistent aid curbs; earlier Reuters restriction reporting already recorded, no new change established."
+      },
+      {
+        "url": "https://www.unognewsroom.org/story/en/3365/un-geneva-press-briefing-18-december-2026/0/WjnegYbwZ1",
+        "reason": "Earlier WHO rehabilitation and hearing aid reports previously logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177949",
+        "reason": "Previously recorded aggregate and retrospective reconciliation."
+      },
+      {
+        "url": "https://www.muslimnetwork.tv/unrwa-seeks-599-7m-for-palestine-emergency-response/",
+        "reason": "Dec 18 appeal coverage; novelty not established, primary announcement not recovered within search budget."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; previously known.",
+      "A batch attempt to read Dec 18 heartbeats exceeded connector call limit; dedupe used all 13 Dec 19 heartbeats, not Dec 18 or production records.",
+      "Precise event and update times, identity and civilian status unverified; no independent corroboration of new WAFA reports.",
+      "Search returned predominantly older and overlapping coverage."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

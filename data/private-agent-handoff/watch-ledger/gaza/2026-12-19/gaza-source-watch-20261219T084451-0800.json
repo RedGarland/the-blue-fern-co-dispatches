@@ -1,0 +1,149 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T084451-0800",
+  "scheduled_for": "2026-12-19T08:44:51-08:00",
+  "started_at": "2026-12-19T08:46:41-08:00",
+  "completed_at": "2026-12-19T16:47:43.454Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T15:49:04.582Z",
+    "end": "2026-12-19T16:47:43.454Z",
+    "method": "Previous persisted research completion to current research completion; date-bounded discovery and direct article review. Earlier or uncertain publication times labeled as recall; completion precedes ledger write."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261219-al-mawasi-nuss-airstrike-injuries",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177954",
+      "title": "Several Palestinians injured in Israeli airstrike on Khan Younis",
+      "publisher": "WAFA",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": "2026-12-19",
+      "location": "Nuss area, al-Mawasi, west of Khan Younis, southern Gaza Strip",
+      "affected_population_system": "Several Palestinians reportedly injured, some seriously, according to a medical source. Precise number, individual civilian status, and independent corroboration not established.",
+      "supporting_passage": "several Palestinians sustained injuries, some of them serious, when Israeli warplanes bombed the Nuss area in al-Mawasi, west of Khan Younis.",
+      "source_type": "Palestinian official news agency citing medical source",
+      "classification": "new",
+      "confidence": "medium; directly retrieved attributed report",
+      "bounded_discovery_context": "Followed a related-news link in WAFA article 177953 during bounded casualty searches. WAFA displays Dec 19 06:43 PM, unspecified offset; if Palestinian local time, 08:43 PST within window. Distinct mechanism and location from earlier Khan Younis gunfire and al-Qarara injury/death reports. No matching finding in eight directly screened Dec 19 heartbeats. Exact event time unverified."
+    },
+    {
+      "finding_id": "gaza-20261219-al-baraka-wafa-fatality-confirmation-followup",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177953",
+      "title": "Palestinian killed and several others injured in Israeli drone strike on Deir al-Balah",
+      "publisher": "WAFA",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": "2026-12-19",
+      "location": "Al-Baraka area, southwest of Deir al-Balah, central Gaza",
+      "affected_population_system": "Updated WAFA article now reports one fatality and several wounded brought to Al-Aqsa Martyrs Hospital; earlier version recorded injuries only. This supplies explicit site linkage missing from earlier AP follow-up. Treat as same reported incident and same possible fatality, not an additional death. Identity and civilian status unknown.",
+      "supporting_passage": "A Palestinian was killed on Saturday evening in an Israeli airstrike targeting Deir al-Balah in the central Gaza Strip.",
+      "source_type": "Palestinian official news agency citing medical sources; AP corroborates reported fatality at city level",
+      "classification": "follow-up",
+      "confidence": "medium-high for attributed fatality; no independent clinical records or definitive cross-source identity linkage",
+      "bounded_discovery_context": "Direct article retrieval revealed changed headline and body versus the 06:44 heartbeat, with explicit al-Baraka location in body. AP full indexed text retrieved this run: https://apnews.com/article/01e64230ab21398794be81725bae3c84; AP fatality was already recorded as possible overlap in the 07:44 heartbeat. WAFA displays 04:05 PM (06:05 PST if Palestinian local); update time unknown. Do not increment twice. Separate gunfire injury in same WAFA report held out as potential duplicate."
+    },
+    {
+      "finding_id": "gaza-20261219-al-maghazi-father-anadolu-revised-hospital-account",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/israeli-airstrike-kills-palestinian-couple-daughter-in-central-gaza/4164386",
+      "title": "Israeli airstrike kills Palestinian couple, daughter in central Gaza",
+      "publisher": "Anadolu",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": "2026-12-19",
+      "location": "Al-Maghazi refugee camp, central Gaza",
+      "affected_population_system": "A newly retrieved indexed version of Anadolu explicitly attributes the report of the father's body arriving at Al-Aqsa Martyrs Hospital to a medical source. This adds evidence consistent with AFP's earlier death report and conflicts with Anadolu's earlier resuscitation/critical condition account. Daughter's age also differs across reports. No additional fatality counted pending reconciliation.",
+      "supporting_passage": "the bodies of Mohammad Adnan Abdulrahman, 46, his wife Suha Abdulrahman, 43, and their daughter Alma, 15, were brought to the hospital",
+      "source_type": "Established news agency; indexed article passage citing medical source; direct article exposes headline only",
+      "classification": "follow-up",
+      "confidence": "medium-low; explicit indexed attribution but competing cached versions and incomplete direct retrieval",
+      "bounded_discovery_context": "Final targeted searches returned substantive indexed text beyond prior run's headline-only direct retrieval. Direct open now exposes a different updated headline without body. Earlier version https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-palestinian-mother-daughter-injure-4-others-in-gaza/4164386 remains indexed with resuscitation claim. Earlier 05:44 and 07:44 heartbeats document conflict; this is attribution-level evidence, not new incident or definitive clinical resolution."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Homepage and search retrieved; latest report published Dec 18, previously recorded."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Emergency page indexed; no new dated Gaza update identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "Hospital/ambulance/evacuation/fuel PRCS MSF",
+      "UNICEF UNRWA displacement and flood relief",
+      "Food water WFP aid crossings infrastructure",
+      "Ceasefire hostages detention Reuters AP",
+      "Al Jazeera Gaza strikes",
+      "WAFA timed incident updates",
+      "UN humanitarian health PRCS",
+      "Ceasefire crossing prisoner releases",
+      "UN aid crossing shelter water",
+      "Medical evacuation ambulance PRCS",
+      "Al-Mawasi Nuss strike"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 8,
+      "dec19": 8,
+      "dec18": 0,
+      "prior_run_broader_dedupe_reviewed": true,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "reason": "Previously logged family casualties, infant cold deaths and UNICEF aid metrics."
+      },
+      {
+        "url": "https://www.dawn.com/news/2052271/gaza-supply-curbs-persist-under-new-israeli-govt-aid-groups",
+        "reason": "Recycled Reuters aid restrictions."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177943",
+        "reason": "Already logged al-Qarara fatality."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177954",
+        "reason": "Separate demolition mention lacks specific affected infrastructure or civilian impact."
+      },
+      {
+        "url": "https://www.eupac.org/unicef-warns-gazas-children-face-worsening-conditions-seeks-97-million/",
+        "reason": "Secondary advocacy outlet; no direct official corroboration retrieved within budget."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; search coverage uneven and several topics returned stale items.",
+      "Anadolu direct article did not expose body; competing indexed versions remain unresolved.",
+      "Production ledger and older watch files not directly rescanned; prior run's broader dedupe summary reviewed.",
+      "WAFA display time offset not explicitly stated; publication/update and event times not independently verified."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

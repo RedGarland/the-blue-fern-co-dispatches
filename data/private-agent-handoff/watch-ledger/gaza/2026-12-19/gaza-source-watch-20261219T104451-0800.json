@@ -1,0 +1,106 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T104451-0800",
+  "scheduled_for": "2026-12-19T10:44:51-08:00",
+  "started_at": "2026-12-19T10:43:16-08:00",
+  "completed_at": "2026-12-19T18:44:52.060Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T09:42:33.087-08:00",
+    "end": "2026-12-19T18:44:52.060Z",
+    "method": "Prior persisted research completion through current research completion; date-bounded web searches, direct WHO EMRO retrieval attempt, source excerpt review and comparison with prior heartbeats. Completion precedes heartbeat write."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Updates index and latest situation report retrieved in initial search; report published Dec 18, already known."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Initial WHO-domain search returned older or unrelated material; no fresh Gaza-specific release identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA afternoon casualty updates",
+      "UN UNICEF WFP aid crossings water fuel",
+      "Hospital ambulance evacuation MoH PRCS",
+      "Ceasefire negotiations hostages detention Reuters AP AFP",
+      "Displacement shelters infrastructure flooding",
+      "WHO EMRO recent health",
+      "WAFA latest casualty reports",
+      "AP Reuters AFP strikes ceasefire",
+      "Al Jazeera latest aid casualties",
+      "UN UNICEF WHO humanitarian updates",
+      "Rafah detainees negotiations evacuation",
+      "PRCS hospital fuel water aid"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 14,
+      "dec19": 10,
+      "dec18": 4,
+      "prior_run_broader_dedupe_reviewed": true,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "December 18 publication already recorded in previous watch; covers primarily December 8–14."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+        "reason": "Older December 4 publication; no new update."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177945",
+        "reason": "Beit Lahia fatality and Sheikh Radwan injuries already logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/LastNews/1000",
+        "reason": "Latest indexed Gaza headlines correspond to previously recorded incidents and aggregate counts; no later qualifying headline surfaced."
+      },
+      {
+        "url": "https://apnews.com/article/01e64230ab21398794be81725bae3c84",
+        "reason": "Previously recorded Maghazi and Deir al-Balah incidents; AP report indexed in full this run, but no newly established incremental casualty or implemented ceasefire change."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "reason": "Previously logged casualties, winter deaths and UNICEF aid figures."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177940",
+        "reason": "December 18 syndicated Reuters report on ongoing aid restrictions, already screened in prior watch."
+      },
+      {
+        "url": "https://www.icrcnewsroom.org/story/en/1262/gaza-displaced-families-face-flooding-and-risk-of-disease-in-fourth-winter-in-tents",
+        "reason": "December 17 publication on previously reported winter displacement crisis; ICRC mitigation assistance described without delivery dates, no newly dated change established. Not counted as a fresh development."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible as in prior runs.",
+      "Search results uneven; several topic searches did not return distinct relevant current results. No new findings is not evidence that no developments occurred.",
+      "December 18 directory listing returned unparseable/incomplete JSON; four known prior paths fetched directly instead. Ten December 19 heartbeats reviewed successfully.",
+      "Historical production records not rescanned; older heartbeats beyond bounded directly reviewed set not exhaustively checked."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

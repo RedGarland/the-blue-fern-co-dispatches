@@ -1,0 +1,102 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T144451-0800",
+  "scheduled_for": "2026-12-19T14:44:51-08:00",
+  "started_at": "2026-12-19T14:47:35-08:00",
+  "completed_at": "2026-12-19T22:49:06.625Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T21:41:50.802Z",
+    "end": "2026-12-19T22:49:06.625Z",
+    "method": "Prior persisted research completion to current research completion; date-constrained searches and direct retrieval, earlier candidate evidence screened for novelty. Completion precedes ledger commit."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first; latest listed situation report dated Dec 17 published Dec 18, previously reviewed."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first by WHO domain search. No date-specific new release found; Dec 14 HeRAMS publication covers data through Nov 30."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed again; existing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA/Anadolu casualties",
+      "healthcare/ambulance/fuel/medical evacuation",
+      "UN aid food water displacement",
+      "crossings ceasefire negotiations detention hostages",
+      "evening civilian casualties",
+      "MSF ICRC PRCS health",
+      "WHO EMRO emergency reports",
+      "PCHR civilian harm",
+      "AP police checkpoint",
+      "UNRWA emergency appeal",
+      "Reuters AFP aid water fuel crossings",
+      "WAFA late evening and next local day"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 14,
+      "dec19": 14,
+      "dec18": 0,
+      "dec18_directory_listed": true,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177949",
+        "reason": "Previously logged cumulative tally and 19 retrospective fatalities."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177954",
+        "reason": "Previously logged Al-Nuss four fatalities and injuries; no subsequent update established."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177953",
+        "reason": "Previously logged Deir al-Balah fatalities and injuries."
+      },
+      {
+        "url": "https://halifax.citynews.ca/2026/12/19/israeli-strikes-kill-8-in-gaza-as-army-reinforces-troops-in-west-bank-and-other-mideast-news/",
+        "publisher": "Associated Press via CityNews Halifax",
+        "reason": "Recovered full syndicated AP report, updated Dec 19 16:22:14 displayed time, timezone not explicitly stated. Nasser Hospital officials attributed four deaths to an evening strike at a southern Gaza police checkpoint; Israeli military said it targeted militants. Likely overlap with WAFA's previously logged four Al-Nuss fatalities; linkage and civilian status unconfirmed. No distinct casualty added. Maghazi, Deir al-Balah, and Beit Lahia reports overlap prior records.",
+        "supporting_passage": "an Israeli strike on a police checkpoint in southern Gaza killed four people, health officials at Nasser Hospital said"
+      },
+      {
+        "url": "https://www.unrwa.org/news-reports/emergency-appeals/unrwa-occupied-palestinian-territory-emergency-appeal-2027",
+        "publisher": "UNRWA",
+        "reason": "Primary announcement recovered for prior 13:44 candidate: official page published Dec 16, seeks US$599.7m across OPT, not Gaza alone. Proposed 2027 services are plans, not delivered aid or fresh operational change. Outside observation window and production novelty not established; retained as evidence rather than a new finding."
+      },
+      {
+        "url": "https://newscord.org/article/israeli-forces-kill-four-palestinians-in-gaza-attacks-medical-sources-say--Story_20261219_Palestiniankilledoth5939aab5",
+        "reason": "Aggregator summarizes overlapping Dec 19 incidents and Dec 12–15 PCHR coverage; not new primary reporting."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO direct page remains inaccessible.",
+      "Prior-day directory was listed but its files were not individually rescanned; all 14 prior Dec 19 heartbeat files were retrieved and screened.",
+      "Exact event and revision timestamps and civilian status of checkpoint casualties not established.",
+      "Production ledger not rescanned; older UNRWA appeal excluded rather than assuming a production miss.",
+      "Most search hits were older or overlapping."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T174451-0800",
+  "scheduled_for": "2026-12-18T17:44:51-08:00",
+  "started_at": "2026-12-18T17:43:35-08:00",
+  "completed_at": "2026-12-19T01:44:36.730Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-18T16:48:43.563-08:00",
+    "end": "2026-12-19T01:44:36.730Z",
+    "method": "Prior research completion through current research completion; distinct newly recovered developments only; recycled reports excluded."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Searched first with WHO; December 18 report directly retrieved. Previously repeatedly screened; no distinct new qualifying development verified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first with OCHA; global emergency page accessible but stale; December 14 HeRAMS November publication surfaced, outside current observation window; no fresh primary update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Targeted query and direct retrieval attempted; direct retrieval remains inaccessible."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WHO EMRO hospital reports",
+      "Late WAFA casualties",
+      "Hospital/ambulance/evacuation/fuel/PRCS",
+      "Aid/crossings/food/water/WFP/UNICEF/UNRWA",
+      "Reuters/AFP ceasefire/crossings",
+      "Al Jazeera/Anadolu latest",
+      "Detention/hostages/release",
+      "UN humanitarian briefing/flood/displacement",
+      "MSF/ICRC",
+      "Evening civilian impact AFP/AP",
+      "WAFA winter shelter",
+      "WHO Geneva rehabilitation briefing"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 17,
+      "dec18": 17,
+      "dec17": 0,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+        "reason": "Amal Rifi detention and healthcare disruption already recorded."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "reason": "Older report; no new change established."
+      },
+      {
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "reason": "Published December 14, data through November 30; no new hourly development established."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible, consistent with prior runs.",
+      "Twelve additional queries submitted; combined result sparse and returned only two visible sources, both older or duplicate. No evidence that every topic was independently represented in returned results.",
+      "All 17 preceding December 18 heartbeat files directly fetched; December 17 and historical production not rescanned.",
+      "Research completion precedes commit; scheduled time is the nominal slot, not actual start."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

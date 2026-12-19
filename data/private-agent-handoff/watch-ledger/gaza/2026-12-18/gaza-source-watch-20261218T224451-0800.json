@@ -1,0 +1,98 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261218T224451-0800",
+  "scheduled_for": "2026-12-18T22:44:51-08:00",
+  "started_at": "2026-12-18T22:41:28-08:00",
+  "completed_at": "2026-12-19T06:42:57.125Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-18",
+    "start": "2026-12-19T05:42:01Z",
+    "end": "2026-12-19T06:42:57.125Z",
+    "method": "Previous persisted research completion to current research completion. Runtime started before nominal slot. Search results restricted to verifiable new developments; older contextual reporting not treated as new."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Searched first with WHO; December 18 published report retrieved; previously logged."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Targeted search and global emergency page retrieved; no new dated primary publication established."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; ongoing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Casualties, strikes Reuters AP AFP",
+      "Hospital ambulance fuel evacuation PRCS MSF",
+      "Aid crossings food water WFP UNICEF UNRWA",
+      "Displacement flooding infrastructure shelter UN",
+      "Ceasefire negotiations hostages detainees Egypt Qatar",
+      "Military operations civilian impact WAFA Al Jazeera",
+      "Dec 19 latest Palestinian casualties and aid",
+      "WAFA Dec 18/19 casualties hospital",
+      "Al Jazeera Dec 18/19 latest",
+      "Prisoners hostages ICRC detention",
+      "Medical supplies health MSF WHO PRCS",
+      "Humanitarian access crossing fuel UN News ReliefWeb"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 28,
+      "dec18": 22,
+      "dec17": 6,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Previously screened and multiple findings recorded in earlier Dec 18 runs."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade",
+        "reason": "Raja Abu Hatab death already recorded at 00:44. Other municipal capacity, transport, flooding and aid figures are earlier contextual statements with no verified new change or publication within this observation window."
+      },
+      {
+        "url": "https://www.straitstimes.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government",
+        "reason": "Overlapping Reuters aid restrictions previously recorded at 08:44."
+      },
+      {
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict",
+        "reason": "Dec 18 two-teenager incident already recorded at 10:44."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go",
+        "reason": "Explainer and previously logged police training agreement; no verified outcome of proposed talks or new implementation change."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/un-urges-israel-s-new-government-to-allow-more-aid-into-flood-hit-gaza/4163271",
+        "reason": "Earlier Dec 18 appeal and storm impact, no distinct new operational change verified."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible.",
+      "Searches yielded predominantly sparse, older or overlapping results; independent coverage of all topics cannot be confirmed.",
+      "Publication times not verified for some Dec 18 reports; contextual figures not promoted as new in-window developments.",
+      "Earlier Dec 17 heartbeats and historical production records not directly rescanned.",
+      "Completion timestamp marks research completion before commit."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

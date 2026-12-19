@@ -1,0 +1,164 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T034451-0800",
+  "scheduled_for": "2026-12-19T03:44:51-08:00",
+  "started_at": "2026-12-19T03:43:45-08:00",
+  "completed_at": "2026-12-19T11:45:38.995Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T02:45:59.304-08:00",
+    "end": "2026-12-19T11:45:38.995Z",
+    "method": "Previous persisted research completion to current research completion; date-bounded search, direct article screening and prior heartbeat comparison. Publication hours unavailable for qualifying reports, so classified as newly discovered recall, not events verified to have occurred this hour. Completion precedes heartbeat write."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-palestinian-mother-daughter-injure-4-others-in-gaza/4164386",
+      "title": "Israeli attacks kill Palestinian mother, daughter, injure 4 others in Gaza",
+      "publisher": "Anadolu",
+      "source_type": "Established news agency citing medical or education authority sources",
+      "finding_id": "gaza-20261219-al-maghazi-family-civilian-impact-injury-update",
+      "event_date": "2026-12-19",
+      "location": "Al-Maghazi refugee camp, central Gaza",
+      "affected_population_system": "Medical source at Al-Aqsa Martyrs Hospital identifies the two previously recorded fatalities as a 43-year-old mother and her 14-year-old daughter. Husband and son wounded; husband resuscitated after cardiac arrest and reported critical, correcting an initial report of his death. Al Jazeera separately reports the mother and daughter's ages and relationship. Naming differs between outlets; no definitive name reconciliation. Do not add these two fatalities to previous run's count.",
+      "supporting_passage": "he remained in critical condition",
+      "classification": "follow-up",
+      "confidence": "medium-high for reported relationship and ages, medium for critical condition as attributed; independent clinical records unavailable",
+      "bounded_discovery_context": "New material details of existing finding gaza-20261219-al-maghazi-abu-shawarib-home-strike in 02:44 heartbeat. Full Anadolu and Al Jazeera reports retrieved after targeted casualty searches. Corroborating URL: https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter. Precise publication time unknown; no assertion that injury or resuscitation occurred during observation window."
+    },
+    {
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-palestinian-mother-daughter-injure-4-others-in-gaza/4164386",
+      "title": "Israeli attacks kill Palestinian mother, daughter, injure 4 others in Gaza",
+      "publisher": "Anadolu",
+      "source_type": "Established news agency citing medical or education authority sources",
+      "finding_id": "gaza-20261219-khan-yunis-two-gunfire-injuries",
+      "event_date": "2026-12-19",
+      "location": "Khan Younis, southern Gaza",
+      "affected_population_system": "Medical sources report two Palestinians, one a woman, wounded by Israeli military gunfire in separate areas. Report describes these separately from the Al-Maghazi household casualties; no identities, precise sites or independent clinical corroboration.",
+      "supporting_passage": "two Palestinians, including a woman, were injured by Israeli army gunfire in separate areas",
+      "classification": "new",
+      "confidence": "medium; attributed medical-source report; identities and civilian status not independently established",
+      "bounded_discovery_context": "Additional incidents in full Anadolu article found via targeted casualty search; distinct reported injury mechanism from prior Al-Qarara death after earlier strike. No matching finding in 20 screened prior heartbeats. No precise publication or event time; avoid adding to aggregate totals without reconciliation."
+    },
+    {
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-palestinian-mother-daughter-injure-4-others-in-gaza/4164386",
+      "title": "Israeli attacks kill Palestinian mother, daughter, injure 4 others in Gaza",
+      "publisher": "Anadolu",
+      "source_type": "Established news agency citing medical or education authority sources",
+      "finding_id": "gaza-20261217-al-kamaliya-school-classroom-tents-collapse",
+      "event_date": "2026-12-17",
+      "location": "Al-Kamaliya School, eastern Gaza City",
+      "affected_population_system": "East Gaza Directorate of Education said a school wall collapsed onto temporary classrooms following a military explosion Thursday night, destroying tents and damaging desks and other furniture. No casualties reported. Alternative learning space affected; enrollment and current operating status unknown.",
+      "supporting_passage": "The collapse destroyed the tents",
+      "classification": "new",
+      "confidence": "medium; named education authority cited by Anadolu, original statement not independently retrieved",
+      "bounded_discovery_context": "Distinct infrastructure damage report in full Anadolu article dated Dec 19, attributed to Friday Dec 18 education statement. Event predates window; newly recovered recall candidate, not current-hour damage. No matching finding in 20 screened heartbeats; production not rescanned."
+    },
+    {
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "finding_id": "gaza-20261219-unicef-weekly-aid-truck-shortfall-tent-loss",
+      "canonical_source_url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+      "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+      "publisher": "Al Jazeera",
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "UNICEF communications specialist Lilly Carlisle told Al Jazeera that 290 aid trucks entered against 4,200 expected over the previous week and over 20,000 tents were destroyed, displacing occupants. Precise reporting dates, truck-count definition and shelter-loss methodology not given; not a verified crossing closure or all commercial and humanitarian traffic total.",
+      "supporting_passage": "only 290 aid trucks out of an expected 4,200 entered Gaza over the past week",
+      "source_type": "Established reporting with direct named UNICEF spokesperson attribution",
+      "classification": "follow-up",
+      "confidence": "medium for attributed metrics, not independently reconciled with crossing datasets",
+      "bounded_discovery_context": "Full Al Jazeera report returned by targeted search. Adds quantified aid-access and shelter losses to earlier recorded OCHA/Reuters restrictions and flood response. No exact match in 20 screened heartbeats. Publication hour and interview time unknown; reporting period retrospective."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Checked first alongside WHO; latest index shows report dated Dec 17, published Dec 18, already extensively screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Initial targeted search and direct emergency overview retrieved; no fresh dated Gaza primary update identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "Reuters AP AFP ceasefire and civilian casualties",
+      "Hospital ambulance evacuation fuel PRCS",
+      "UNRWA UNICEF displacement flooding shelter",
+      "WFP food water sanitation crossings",
+      "ICRC detention hostages negotiations",
+      "Health ministry casualties",
+      "Humanitarian aid Qatar fuel Reuters",
+      "Ceasefire Rafah crossing negotiations",
+      "ReliefWeb humanitarian updates",
+      "WAFA current-day reports",
+      "Middle East Eye Guardian BBC"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 20,
+      "dec18": 17,
+      "dec19": 3,
+      "production_ledger_rescanned": false,
+      "prior_run_dedupe_summary_consulted": true
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177942",
+        "reason": "Prior heartbeat recorded two Al-Maghazi fatalities; new detail only, not another fatality count."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177943",
+        "reason": "Al-Qarara death already recorded."
+      },
+      {
+        "url": "https://www.jpost.com/israel-news/defense-news/article-918674",
+        "reason": "Prior heartbeats excluded conflicting aggregate toll for previously recorded east Gaza City minors incident."
+      },
+      {
+        "url": "https://antigua.news/2026/12/19/gaza-aid-restrictions-winter-tents-israel-eisenkot",
+        "reason": "Recycled prior Reuters/OCHA aid restrictions."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible and BBC blocked by robots.txt.",
+      "Multiple query results were old or overlapping; not all topics yielded independently identifiable fresh reporting.",
+      "Exact publication times and event times unavailable for retained findings. School damage predates window and is included as newly recovered recall.",
+      "Twenty selected prior heartbeats directly screened; remaining historical heartbeats and authoritative production not rescanned.",
+      "UNICEF truck-count definition, exact dates and tent-loss methodology unavailable; casualty names and totals not fully reconciled."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

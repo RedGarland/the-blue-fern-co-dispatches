@@ -1,0 +1,36 @@
+{
+  "dispatch_slug": "gaza",
+  "edition_date": "2026-12-11",
+  "generated_at": "2026-12-19T18:48:42.758730+00:00",
+  "audio_status": "audio_file_ready",
+  "audio_file": "2026-12-11.mp3",
+  "audio_url": "/gaza/audio/2026-12-11.mp3",
+  "audio_mime_type": "audio/mpeg",
+  "tts_provider": "openai",
+  "tts_model": "gpt-realtime-2.1-mini",
+  "tts_voice": "alloy",
+  "tts_error": null,
+  "voice_mode": "single",
+  "tts_voices_used": [
+    "alloy"
+  ],
+  "segment_voice_map": [
+    {
+      "segment_index": 0,
+      "segment_type": "full",
+      "voice": "alloy"
+    }
+  ],
+  "tts_input_character_count": 411,
+  "tts_input_word_count": 58,
+  "tts_segment_count": 1,
+  "audio_duration_seconds": 28.1,
+  "audio_file_size_bytes": 225452,
+  "segue_chime": "none",
+  "segue_chime_count": 0,
+  "transcript_url": "https://dispatches.thebluefernco.com/gaza/audio/2026-12-11-transcript.html",
+  "edition_url": "https://dispatches.thebluefernco.com/gaza/editions/2026-12-11/",
+  "edition_source_blob": "6f53bd01b00af7d1d7fc96f17ba399a32c1d4984",
+  "summary": "Alghad reported that a visiting cardiac surgery team joined Palestinian clinicians at Al-Quds Hospital in Gaza City. The report described operations expected after initial assessments, not completed procedures. Separately, UNICEF launched a humanitarian appeal for Gaza and the West Bank. Its funding figures are requests, not money pledged or delivered.",
+  "script_text": "This is Dispatches From Gaza, a limited-source briefing. Alghad reported that a visiting cardiac surgery team joined Palestinian clinicians at Al-Quds Hospital in Gaza City. The report described operations expected after initial assessments, not completed procedures. Separately, UNICEF launched a humanitarian appeal for Gaza and the West Bank. Its funding figures are requests, not money pledged or delivered."
+}

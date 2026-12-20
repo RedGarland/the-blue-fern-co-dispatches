@@ -1,0 +1,108 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T174451-0800",
+  "scheduled_for": "2026-12-19T17:44:51-08:00",
+  "started_at": "2026-12-19T17:49:48-08:00",
+  "completed_at": "2026-12-19T17:50:55-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T16:44:58.673-08:00",
+    "end": "2026-12-19T17:50:55-08:00",
+    "method": "Prior persisted research completion to current research completion; date-targeted searches include December 20 Palestinian local date; older items screened for recall, not assumed new."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Searched first and checked index; latest report dated Dec 17, posted Dec 18, previously logged."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first and opened emergency page; no new dated Gaza update surfaced; Nov HeRAMS published Dec 14 outside window."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; ongoing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA Dec 19–20 overnight casualties",
+      "Anadolu casualties and hospitals",
+      "Reuters AP ceasefire crossings hostage negotiations",
+      "UNRWA UNICEF WFP shelter food flooding",
+      "MSF ICRC PRCS hospital ambulance evacuation fuel",
+      "Water sanitation demolition displacement infrastructure",
+      "Dec 20 overnight casualties and aid",
+      "PCHR Al Mezan civilian impact",
+      "UN News ReliefWeb humanitarian health",
+      "Rafah crossing detention hostages ceasefire",
+      "Late-night bombing and infant cold deaths",
+      "Medical evacuation hospital aid access"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 20,
+      "dec19": 17,
+      "dec18": 3,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://today.lorientlejour.com/article/1558314/two-babies-die-from-cold-in-gaza-in-two-days.html",
+        "reason": "Dated Dec 19 17:59 publisher local time (offset not explicit), before observation window if local Lebanon time. AFP attributes two cold deaths to ministry; 33-day-old already logged Dec 18 00:44, 11-day-old overlaps earlier reports and chronology conflicts with prior OCHA report. Earlier Dec 19 heartbeat also explicitly excluded duplicate infant cold deaths. No distinct death established; do not increment tally."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177925",
+        "reason": "Named 33-day-old infant death dated Dec 18 10:15 AM; directly verified in Dec 18 00:44 heartbeat."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-4-palestinians-including-girl-injure-5-others-in-gaza/4164386",
+        "reason": "Indexed older article repeats logged injuries and fatalities. Direct page exposes revised headline but not article body; no distinct event supported by headline alone."
+      },
+      {
+        "url": "https://apnews.com/article/01e64230ab21398794be81725bae3c84",
+        "reason": "Previously logged/assessed incidents in Al-Maghazi, Deir al-Balah, Beit Lahia and southern police checkpoint."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177957",
+        "reason": "Dec 19 evening fatality and demolition reports already logged 13:44."
+      },
+      {
+        "url": "https://www.unognewsroom.org/story/en/3365/un-geneva-press-briefing-18-december-2026/0/WjnegYbwZ1",
+        "reason": "Dec 18 rehabilitation and first hearing aid delivery previously screened and logged."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+        "reason": "Earlier aid restrictions and rehabilitation backlog already screened."
+      },
+      {
+        "url": "https://www.reuters.com/world/trumps-board-peace-signs-agreement-with-egypt-train-new-gaza-police-force-2026-12-17/",
+        "reason": "Dec 17 agreement predates observation window; no new deployment established."
+      },
+      {
+        "url": "https://menatoday.info/news/hamas-urges-mediators-to-push-for-next-steps-under-ceasefire",
+        "reason": "Dec 19 report describes Friday statement and Thursday preparations; no actual reopening or implemented ceasefire change verified."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; Anadolu revised full article body unavailable, same limitation as previous run.",
+      "Search results largely older or overlapping; no fresh overnight report verified. Not evidence of absence.",
+      "All preceding Dec 19 heartbeats plus three targeted Dec 18 heartbeats screened; remaining Dec 18 and historical production records not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

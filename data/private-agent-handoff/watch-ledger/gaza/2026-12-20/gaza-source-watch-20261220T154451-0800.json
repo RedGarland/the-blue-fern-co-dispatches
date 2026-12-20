@@ -1,0 +1,138 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T154451-0800",
+  "scheduled_for": "2026-12-20T15:44:51-08:00",
+  "started_at": "2026-12-20T15:40:23-08:00",
+  "completed_at": "2026-12-20T23:42:27.680Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T22:41:46.077Z",
+    "end": "2026-12-20T23:42:27.680Z",
+    "method": "Prior persisted completion through current research completion; bounded recall of newly discovered material details; older event/publication dates distinguished."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261220-nuseirat-miqdad-house-flight-followup",
+      "canonical_source_url": "https://almanassa.com/en/news/35587",
+      "title": "Israeli forces kill 9 Palestinians; Hamas accuses new government of escalation",
+      "publisher": "Al Manassa",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "publication_time": "13:07 displayed; timezone unspecified",
+      "event_date": "2026-12-19",
+      "event_time": null,
+      "location": "New Camp, Nuseirat refugee camp, central Gaza",
+      "affected_population_system": "Named reporter attributes to an eyewitness that families left homes and displaced people left tents following an evacuation warning; the report identifies the destroyed home as belonging to the Miqdad family and describes damage to adjacent houses and tents. Likely related to previously recorded Nuseirat destruction, not additional structures or casualties. Duration and scale of flight unknown.",
+      "supporting_passage": "prompting some families to flee their homes and displaced people to leave their tents",
+      "source_type": "Independent Egyptian news outlet; named reporter Salem Elrayyes citing eyewitness; indexed article text only",
+      "classification": "follow-up",
+      "confidence": "medium-low; detailed attributable indexed report, direct page inaccessible and exact linkage not independently confirmed",
+      "bounded_discovery_context": "First additional targeted search batch surfaced full indexed article; direct page failed on three attempts. Earlier Dec 19 13:44 and Dec 20 11:44 heartbeats documented house damage, two buildings and six tents destroyed, warning and loss of belongings; did not explicitly record actual flight from nearby homes/tents or identify the Miqdad family home. Publication precedes observation window if displayed time is local; newly discovered recall rather than new strike. No additional casualty or building totals inferred. Production novelty not checked."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "result": "Checked first; latest report dated Dec 17, published Dec 18."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "result": "Checked first; Dec 14 HeRAMS release, data through Nov 30; no newer Gaza publication surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct page inaccessible; continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA/Anadolu casualties displacement",
+      "Hospitals ambulances dialysis evacuation PRCS",
+      "Aid access crossings food water",
+      "Ceasefire negotiation detention hostages AP/Reuters",
+      "Infrastructure shelter flooding Al Jazeera",
+      "Evening medical sources",
+      "WAFA date rollover",
+      "Al Jazeera liveblog",
+      "ReliefWeb UNRWA UNICEF WFP",
+      "PRCS MSF ICRC",
+      "Detention releases crossings",
+      "AP Reuters humanitarian ceasefire"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 38,
+      "previous_heartbeat": "gaza-source-watch-20261220T144451-0800",
+      "production_ledger_rescanned": false,
+      "older_screening_limitation": "Dec 19 18:44 file could not be retrieved; other 23 Dec 19 and all 15 Dec 20 earlier heartbeats read."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177995",
+        "reason": "Already logged grocery strike and tent injuries."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-5-palestinians-injure-others-in-gaza-despite-ceasefire/4164953",
+        "reason": "Previously logged revised casualty reports."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza",
+        "reason": "Previously logged death and hospital detail; historical weather deaths not confirmed new."
+      },
+      {
+        "url": "https://www.siasat.com/gaza-israeli-strike-kills-3-as-palestinians-search-through-rubble-3605007/",
+        "reason": "Already logged Nuseirat damage and displacement context."
+      },
+      {
+        "url": "https://almanassa.com/en/news/35587",
+        "reason": "Police-post victim breakdown and Al-Qarara fatality already logged; Al-Zaytoun withdrawn warning lacks evidence of actual civilian displacement or damage, not a separate finding."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177961",
+        "reason": "Repeated advocacy appeal; congressional resolution dated Dec 17, no new detention status."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177972",
+        "reason": "Named detainees from West Bank, no Gaza link established."
+      },
+      {
+        "url": "https://images.wafa.ps/album/Details/12127",
+        "reason": "Gallery published Oct 7 2024, recycled."
+      },
+      {
+        "url": "https://images.wafa.ps/album/Details/12126",
+        "reason": "Gallery published Oct 7 2024, recycled."
+      },
+      {
+        "url": "https://www.msf.org/gaza-water-systems-are-collapsing-under-israeli-restrictions-and-destruction",
+        "reason": "Older report and November withdrawal plans; no newly verified in-window change."
+      },
+      {
+        "url": "https://menatoday.info/news/israel-and-hamas-diverge-over-ceasefire-with-first-phase-set-to-expire",
+        "reason": "Apparent recycled 2025 account inconsistent with current chronology."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible.",
+      "Al Manassa direct access failed; indexed text retained; exact publication time and event linkage unverified.",
+      "One Dec 19 ledger file retrieval failed.",
+      "Historical production records not rescanned.",
+      "Search results predominantly older or overlapping."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

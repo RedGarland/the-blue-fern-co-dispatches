@@ -1,0 +1,112 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T134451-0800",
+  "scheduled_for": "2026-12-20T13:44:51-08:00",
+  "started_at": "2026-12-20T13:44:54-08:00",
+  "completed_at": "2026-12-20T21:46:28.792Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T20:48:16.975Z",
+    "end": "2026-12-20T21:46:28.792Z",
+    "method": "Prior persisted completion to current research completion; bounded discovery of material developments, not proof of in-window event or publication."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261220-lieberman-board-of-peace-three-month-disarmament-demand",
+      "canonical_source_url": "https://apnews.com/article/mideast-jordan-church-attack-gaza-israel-eisenkot-december-20-2026-0efe534fcfd665b91bb13676cf8f85ee",
+      "title": "A baby dies of hypothermia in Gaza, and other Mideast news",
+      "publisher": "Associated Press",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Israel / Gaza Strip; meeting location not stated in retrieved article",
+      "affected_population_system": "Gaza ceasefire and demilitarization process: AP reports Israeli defense minister Avigdor Lieberman met Board of Peace officials and told board chief Nickolay Mladenov that Hamas must disarm within three months, with threatened Israeli action if the board fails. AP attributes the demand to Lieberman's office. This is a reported official negotiating demand, not a mutually agreed deadline, a change to the ceasefire text, or an implemented military operation. Earlier reported four-month proposal attributed to Eisenkot differs; relationship between the two timelines unresolved.",
+      "supporting_passage": "Lieberman told board chief Nickolay Mladenov that Hamas must disarm within three months.",
+      "source_type": "Established independent news agency citing a statement by the Israeli defense minister's office",
+      "classification": "follow-up",
+      "confidence": "medium-high for attributed official demand; primary release, exact meeting date/time, publication time and independent corroboration not verified",
+      "bounded_discovery_context": "Targeted Dec 20 ceasefire and aid search surfaced AP regional roundup; directly retrieved article lines 1856–1862. Article describes Sunday developments but does not explicitly date the meeting. Dec 19 12:44 heartbeat excluded a leaked four-month proposal and 22:44 heartbeat excluded a Dec 18 meeting preview. No matching three-month demand in 24 directly retrieved Dec 19–20 heartbeats. Newly discovered material negotiating development, not confirmed in-window event. Production novelty unchecked."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first via search and direct homepage; latest listed report dated Dec 17, published Dec 18; no newer dated release."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "result": "Checked first via WHO search; Dec 14 HeRAMS publication based on data through Nov 30, no newer dated update surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/index.html",
+        "result": "Direct retrieval inaccessible; continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA evening casualties",
+      "Aid crossings fuel water food UNRWA WFP UNICEF",
+      "PRCS hospital ambulance evacuation dialysis",
+      "Reuters AP ceasefire hostages detainees",
+      "Al Jazeera civilian impact",
+      "Infrastructure shelter winter flooding",
+      "MSF ICRC health detention access",
+      "Anadolu Middle East Eye evening casualties",
+      "Late Sunday casualties",
+      "Aid medical evacuation crossings ceasefire",
+      "WAFA exact date evening",
+      "Hospital health ministry PRCS"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 24,
+      "previous_heartbeat": "gaza-source-watch-20261220T124451-0800",
+      "production_ledger_rescanned": false,
+      "missing_heartbeat": "gaza-source-watch-20261219T184451-0800"
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177995",
+        "reason": "Prior run recorded both grocery strike and tent injuries."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177989",
+        "reason": "Duplicate naval gunfire injury."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza",
+        "reason": "Previously recorded infant death and hospital detail. AP adds corrected name and age, but no new clinical outcome; not treated as new development."
+      },
+      {
+        "url": "https://alshorouk.ps/en/post?id=15641&slug=over-21000-patients-in-gaza-wait-to-be-evacuated-via-rafah",
+        "reason": "Evacuation already recorded; indexed headline claims backlog above 21,000 but full article inaccessible, source attribution and change versus prior baseline not established."
+      },
+      {
+        "url": "https://www.aljazeera.com/amp/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+        "reason": "Indexed text largely overlaps prior Deir al-Balah displacement, ambulance access and casualty reports; full page inaccessible; no reliable incident reconciliation."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible, and several candidate pages inaccessible; useful AP and OCHA coverage remains.",
+      "One Dec 19 heartbeat returned 404, previously encountered; 24 other heartbeats screened.",
+      "Official defense ministry statement not independently retrieved; exact timestamps unknown; no claim of implemented ceasefire change.",
+      "Historical production and older watch ledger not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

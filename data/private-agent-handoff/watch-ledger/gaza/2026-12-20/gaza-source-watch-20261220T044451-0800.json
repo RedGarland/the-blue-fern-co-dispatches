@@ -1,0 +1,114 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T044451-0800",
+  "scheduled_for": "2026-12-20T04:44:51-08:00",
+  "started_at": "2026-12-20T04:43:49-08:00",
+  "completed_at": "2026-12-20T12:45:04.333Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T11:50:49.476Z",
+    "end": "2026-12-20T12:45:04.333Z",
+    "method": "Previous persisted research completion to current research completion; bounded recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Searched first; latest indexed report dated Dec 17 and published Dec 18, directly retrieved and previously screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first; overview retrieved, no new dated Gaza update surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Both regional health crisis and emergency reports links inaccessible, recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA casualties Khan Younis Jabalia",
+      "UN UNICEF WFP aid crossings water food displacement",
+      "WHO PRCS hospitals ambulance fuel evacuation",
+      "Reuters AP ceasefire negotiations hostages detainees",
+      "Infrastructure flooding shelter civilian attacks",
+      "WAFA exact date",
+      "WAFA Anadolu Al Jazeera current casualties",
+      "WAFA exact date wounded killed",
+      "UNRWA ICRC MSF hospital aid",
+      "Rafah crossing ceasefire talks",
+      "Prisoners detention hospital director",
+      "Live Gaza civilian strike updates"
+    ],
+    "direct_source_checks": [
+      "https://english.wafa.ps/",
+      "https://www.aa.com.tr/en/middle-east",
+      "https://www.aljazeera.com/where/palestine/"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 6,
+      "dec20": 4,
+      "dec19": 2,
+      "previous_heartbeat": "gaza-source-watch-20261220T034451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177958",
+        "reason": "Previously logged Abu Houli fatalities."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177953",
+        "reason": "Dec 19 Al-Baraka and Khan Younis injury report previously screened; no new event."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177954",
+        "reason": "Dec 19 Al-Mawasi report previously logged; no new distinct event."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177967",
+        "reason": "Prior Al-Buraq incident."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177965",
+        "reason": "Prior hospital aggregate."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177969",
+        "reason": "Previously screened retrospective neonatal feature."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177972",
+        "reason": "Previously screened Ofer detainees; named subjects have West Bank origins, no Gaza-specific link established."
+      },
+      {
+        "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+        "reason": "Published and updated Dec 18, outside hourly window; no current-hour release or health-status update established. Historical ledger novelty not verified."
+      },
+      {
+        "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again",
+        "reason": "Dec 19 feature on ongoing farming recovery, no dated new in-window food-access change."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO regional pages inaccessible, recurring limitation.",
+      "Many targeted searches returned no separately visible relevant fresh results; direct source indexes were checked in addition. No qualifying discovery is not proof of absence.",
+      "Six recent heartbeats screened including previous exclusion inventory; historical production records not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

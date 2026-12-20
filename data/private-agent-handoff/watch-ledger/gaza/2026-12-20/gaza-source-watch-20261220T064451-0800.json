@@ -1,0 +1,118 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T064451-0800",
+  "scheduled_for": "2026-12-20T06:44:51-08:00",
+  "started_at": "2026-12-20T06:40:24-08:00",
+  "completed_at": "2026-12-20T14:41:51.301Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T13:43:22.699Z",
+    "end": "2026-12-20T14:41:51.301Z",
+    "method": "Prior persisted research completion through current research completion; bounded recall. Publication timezone not assumed verified."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261220-infant-girl-cold-death",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177980",
+      "title": "Gaza: Infant girl dies due to extreme cold",
+      "publisher": "WAFA",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "publication_time": "03:48 PM displayed; offset unspecified",
+      "event_date": "2026-12-20",
+      "event_time": null,
+      "location": "Gaza Strip; precise location unknown",
+      "affected_population_system": "Infant girl reportedly died from cold exposure on Sunday; medical sources report four child fatalities due to cold this winter. Identity, age in days and independent corroboration unknown. Do not sum cumulative total with earlier individual reports.",
+      "supporting_passage": "an infant girl died on Sunday as a result of exposure to a bitter cold spell and a sharp drop in temperatures.",
+      "source_type": "Palestinian official news agency citing medical sources",
+      "classification": "new",
+      "confidence": "medium-low for attributed report; independent corroboration and identity reconciliation pending",
+      "bounded_discovery_context": "Direct WAFA homepage and article 177980 lines 42–47. Displayed 15:48 corresponds to 05:48 PST if Palestinian local UTC+02, within observation window. Prior six December 20 heartbeats do not record this report. Partial Dec 18–19 screening shows older infant deaths reported before Sunday; OCHA Dec 18 report cited two child deaths as of its report period. WAFA cites four this winter, not four new deaths. Production novelty unverified."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Searched first; direct index latest Dec 17 situation report published Dec 18, previously screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first; global emergency overview retrieved; November HeRAMS published Dec 14, no newer dated release found."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed, recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA latest casualties displacement ambulance",
+      "Al Jazeera live civilian strikes",
+      "Anadolu medical sources",
+      "UNRWA WFP UNICEF aid crossing water food shelter",
+      "PRCS MSF ICRC medical evacuation hospital fuel ambulance",
+      "Reuters AP ceasefire negotiations hostages detainees",
+      "WAFA exact date",
+      "Anadolu exact date",
+      "Al Jazeera exact date",
+      "Shelter flooding infrastructure collapse civil defense",
+      "ReliefWeb UN UNICEF WFP",
+      "Arabic WAFA Gaza casualties aid health"
+    ],
+    "direct_source_checks": [
+      "https://english.wafa.ps/",
+      "https://www.aa.com.tr/en/middle-east",
+      "https://www.aljazeera.com/where/palestine/"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 6,
+      "additional_older_screening": "Partial Dec 18–19 retrieval, tool-call limit prevented full batch summary; at least five older exclusion records directly observed.",
+      "previous_heartbeat": "gaza-source-watch-20261220T054451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177958",
+        "reason": "Previously logged Abu Houli casualties; Petra repeats WAFA."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177965",
+        "reason": "Previously logged aggregate."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177969",
+        "reason": "Previously reviewed neonatal retrospective."
+      },
+      {
+        "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-9-palestinians-including-girl-injure-several-others-in-gaza/4164386",
+        "reason": "Prior casualty roundup and school damage previously logged."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Previously reviewed Dec 18 publication."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; UN News blocked by robots.txt.",
+      "Search results predominantly stale or overlapping, some queries yielded no separately visible results.",
+      "Older heartbeat screening interrupted by tool call limit; six most recent directly screened; historical production records not rescanned.",
+      "Exact source timezone, infant identity and independent corroboration unknown."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

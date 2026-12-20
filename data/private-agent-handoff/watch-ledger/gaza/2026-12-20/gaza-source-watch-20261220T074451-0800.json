@@ -1,0 +1,166 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T074451-0800",
+  "scheduled_for": "2026-12-20T07:44:51-08:00",
+  "started_at": "2026-12-20T07:46:14-08:00",
+  "completed_at": "2026-12-20T15:47:13.797Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T14:41:51.301Z",
+    "end": "2026-12-20T15:47:13.797Z",
+    "method": "Prior persisted research completion through current research completion; bounded discovery, not proof of in-window event or publication."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-5-palestinians-injure-others-in-gaza-despite-ceasefire/4164953",
+      "title": "Israeli attacks kill 5 Palestinians, injure others in Gaza despite ceasefire",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "event_date": "2026-12-20",
+      "event_time": null,
+      "source_type": "Established news agency citing medical and local sources",
+      "finding_id": "gaza-20261220-al-buraq-injury-death-followup",
+      "location": "Al-Mawasi / Al-Buraq, west or southwest of Khan Younis",
+      "affected_population_system": "Nasser Hospital medical source reports the previously injured person in the strike subsequently died; likely progression of WAFA's earlier one-dead/one-injured report, not a new attack. Civilian status and identity unknown. Do not add aggregate counts.",
+      "supporting_passage": "the injured was later pronounced dead",
+      "classification": "follow-up",
+      "confidence": "medium for attributed medical report; incident matching probable but not independently verified",
+      "bounded_discovery_context": "Anadolu article 4164953 revised from three to five fatalities; direct text lines 51–54. Prior 02:44 heartbeat recorded WAFA 177967, one killed and one wounded in Al-Buraq; prior 00:44 heartbeat preserved original Anadolu three-fatality version. Update hour not displayed; newly discovered follow-up."
+    },
+    {
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-5-palestinians-injure-others-in-gaza-despite-ceasefire/4164953",
+      "title": "Israeli attacks kill 5 Palestinians, injure others in Gaza despite ceasefire",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "event_date": "2026-12-20",
+      "event_time": null,
+      "source_type": "Established news agency citing medical and local sources",
+      "finding_id": "gaza-20261220-abu-houli-additional-gunshot-injuries-followup",
+      "location": "Abu Holi (Abu Houli), south of Deir al-Balah",
+      "affected_population_system": "Hospital source reporting in revised Anadolu article describes additional people brought to Al-Aqsa Martyrs Hospital with gunshot wounds; number, civilian status, and overlap with other injury reports unknown.",
+      "supporting_passage": "Several more Palestinians were later brought to the hospital with gunshot wounds",
+      "classification": "follow-up",
+      "confidence": "medium-low; attributed reporting, numerical and incident reconciliation unavailable",
+      "bounded_discovery_context": "Direct revised article lines 57–60; earlier 00:44 heartbeat records two deaths and body-recovery injury, but not subsequent unspecified gunshot injuries. Do not sum counts or treat as a separate attack."
+    },
+    {
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-5-palestinians-injure-others-in-gaza-despite-ceasefire/4164953",
+      "title": "Israeli attacks kill 5 Palestinians, injure others in Gaza despite ceasefire",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "event_date": "2026-12-20",
+      "event_time": null,
+      "source_type": "Established news agency citing medical and local sources",
+      "finding_id": "gaza-20261220-al-bassa-deir-al-balah-drone-injuries",
+      "location": "Al-Bassa area, Deir al-Balah",
+      "affected_population_system": "Medical source reports several Palestinians wounded in a drone strike; exact count and civilian status unknown. Possible overlap with earlier central Gaza injury reports; no aggregate increment asserted.",
+      "supporting_passage": "wounded several Palestinians in the Al-Bassa area",
+      "classification": "new",
+      "confidence": "medium-low for attributed report; distinct incident and production novelty unconfirmed",
+      "bounded_discovery_context": "Direct revised Anadolu article line 62. No specific Al-Bassa incident found in seven directly screened December 20 heartbeats; earlier Deir al-Balah injuries recorded at other or less precise locations. Publication/update time unknown; newly discovered recall."
+    },
+    {
+      "finding_id": "gaza-20261220-infant-cold-death-rantisi-hospital-followup",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/palestinian-infant-dies-from-severe-cold-in-gaza-bringing-winter-child-death-toll-to-4/4165190",
+      "title": "Palestinian infant dies from severe cold in Gaza, bringing winter child death toll to 4",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "event_date": "2026-12-20",
+      "event_time": null,
+      "location": "Al-Rantisi Hospital, Gaza Strip; residence and precise exposure location unknown",
+      "affected_population_system": "Health Ministry statement quoted by Anadolu specifies the infant girl was brought to Al-Rantisi Hospital with hypothermia before death. Same death previously reported by WAFA; four winter child deaths is unchanged. No additional death counted.",
+      "supporting_passage": "after being brought to Al-Rantisi Hospital suffering from hypothermia",
+      "source_type": "Established news agency quoting Gaza Health Ministry statement",
+      "classification": "follow-up",
+      "confidence": "medium for attributed ministry statement; primary statement not directly retrieved and independent corroboration not established",
+      "bounded_discovery_context": "Anadolu article 4165190 lines 51–56, linked from revised casualty article. Prior 06:44 heartbeat logged infant girl death but hospital and clinical detail were absent. Publication hour unknown. New clinical detail only."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest situation report dated Dec 17, published Dec 18, previously reviewed."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Search first; global emergency page accessible, no new dated release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA Anadolu casualty strikes",
+      "Al Jazeera displacement ambulances operations",
+      "Hospital medical evacuation fuel PRCS",
+      "UN aid crossings UNRWA UNICEF",
+      "Food water WFP shelter cold infrastructure",
+      "Ceasefire negotiations hostages detainees Reuters AP",
+      "WAFA exact date",
+      "Anadolu exact date",
+      "Al Jazeera exact date",
+      "ReliefWeb UNICEF MSF ICRC humanitarian health",
+      "Arabic Gaza casualty aid health",
+      "Anadolu revised five-fatality report"
+    ],
+    "direct_source_checks": [
+      "https://english.wafa.ps/",
+      "https://www.aa.com.tr/en/middle-east",
+      "https://www.aljazeera.com/where/palestine/"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 7,
+      "previous_heartbeat": "gaza-source-watch-20261220T064451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177972",
+        "reason": "West Bank detainees; no Gaza-specific link."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats",
+        "reason": "Analysis of Friday remarks and reported private plans; no verified newly implemented ceasefire change. No independently verified new decision in window."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Previously screened Dec 18 publication."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177980",
+        "reason": "Same infant death already logged; new hospital/clinical detail separately recorded only."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible, recurring limitation.",
+      "Many search queries returned overlapping or stale material; not all topics produced separately visible fresh results.",
+      "Anadolu update times, exact event times, civilian status and independent corroboration not verified; prior production records not rescanned.",
+      "Potential overlap among injuries and aggregate totals; no independently reconciled net casualty counts."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

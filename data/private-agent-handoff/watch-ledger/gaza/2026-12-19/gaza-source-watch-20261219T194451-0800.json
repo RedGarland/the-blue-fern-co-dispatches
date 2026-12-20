@@ -1,0 +1,118 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T194451-0800",
+  "scheduled_for": "2026-12-19T19:44:51-08:00",
+  "started_at": "2026-12-19T19:47:25-08:00",
+  "completed_at": "2026-12-20T03:48:50.993Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T17:50:55-08:00",
+    "end": "2026-12-20T03:48:50.993Z",
+    "method": "Overlapped from last persisted research completion because the previous hourly run reported a failed heartbeat write. Prior reported check ended approximately 18:43 PST. Date-targeted recall included Dec 20 Palestinian local date. Completion precedes ledger write."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Searched first, opened update index; latest listed report dated Dec 17, published Dec 18, already screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first, opened emergency page; no new dated Gaza report surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible, recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Dec 19 WAFA casualties",
+      "Dec 20 WAFA/Anadolu casualties",
+      "Hospitals ambulance evacuation fuel MSF PRCS",
+      "UNRWA UNICEF WFP food water displacement",
+      "Crossings COGAT Rafah",
+      "Ceasefire negotiations hostages detention Reuters AP",
+      "Overnight Dec 19–20 attacks aid",
+      "Medical evacuation rehabilitation humanitarian health",
+      "Winter flooding shelter aid UN agencies",
+      "Ceasefire crossings detainees Reuters AP AFP",
+      "Anadolu Dec 19 updates",
+      "WAFA Dec 20 overnight"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 18,
+      "dec19": 18,
+      "dec18": 0,
+      "production_ledger_rescanned": false,
+      "previous_missing_slot": "2026-12-19T18:44:51-08:00"
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Dec 18 publication predates window, previously screened."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177957",
+        "reason": "Southern Khan Younis fatality and demolitions previously logged 13:44."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177943",
+        "reason": "Al-Qarara death previously logged 02:44."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177949",
+        "reason": "Health Ministry totals previously logged 04:44."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177953",
+        "reason": "Deir al-Balah incident previously logged 06:44 and 08:44."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177954",
+        "reason": "Al-Nuss incident and subsequent casualty update previously logged 08:44 and 13:44; indexed injuries-only version superseded."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386",
+        "reason": "Indexed eight-fatality version overlaps recorded incidents; direct retrieval shows revised headline reporting nine but lacks body, update timestamp and distinct incident evidence. No incremental casualty claim accepted."
+      },
+      {
+        "url": "https://apnews.com/article/01e64230ab21398794be81725bae3c84",
+        "reason": "Search summary repeats recorded incidents; full article inaccessible."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "reason": "Direct article reviewed; casualties, weekly aid truck shortfall and shelter losses previously logged; cumulative clothing distribution lacks new delivery date. Infant cold deaths overlap earlier reports."
+      },
+      {
+        "url": "https://www.dawn.com/news/2052271/gaza-supply-curbs-persist-under-new-israeli-govt-aid-groups",
+        "reason": "Reuters Dec 18 syndication repeats restrictions, rehabilitation and crossing status already screened."
+      },
+      {
+        "url": "https://antigua.news/2026/12/19/gaza-aid-restrictions-winter-tents-israel-eisenkot",
+        "reason": "Recycled OCHA/Reuters material."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO, AP direct article, and Anadolu revised full article body inaccessible; recurring limitations.",
+      "Results mainly older or overlapping. No new qualifying developments verified; this is not evidence of absence.",
+      "All 18 persisted Dec 19 prior heartbeats directly screened; Dec 18 and historical production records not rescanned.",
+      "Prior 18:44 heartbeat absent in directory; widened current window to cover gap. No retroactive heartbeat created."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

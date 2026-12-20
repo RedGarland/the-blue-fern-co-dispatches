@@ -1,0 +1,168 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T094451-0800",
+  "scheduled_for": "2026-12-20T09:44:51-08:00",
+  "started_at": "2026-12-20T09:41:42-08:00",
+  "completed_at": "2026-12-20T17:43:38.662Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T16:42:46.647Z",
+    "end": "2026-12-20T17:43:38.662Z",
+    "method": "Prior persisted completion through current research completion; bounded recall includes newly discovered earlier reporting; runtime began before nominal schedule."
+  },
+  "findings": [
+    {
+      "publisher": "Yemen News Agency (SABA)",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "event_time": null,
+      "classification": "new",
+      "finding_id": "gaza-20261220-rafah-prcs-20-patient-evacuation",
+      "canonical_source_url": "https://www.saba.ye/en/news3864189.htm",
+      "title": "Palestine Red Crescent Society Assists in Evacuating 20 Patients and 25 Companions from Gaza",
+      "publication_timestamp": "2026-12-20T20:01:14+03:00",
+      "event_date": "2026-12-20",
+      "location": "Rafah crossing; PRCS Al-Mawasi field hospital, Gaza Strip",
+      "affected_population_system": "PRCS reportedly assisted evacuation of 20 patients and 25 companions in coordination with WHO; patients prepared at Al-Mawasi field hospital. No evidence of a general crossing-policy change.",
+      "supporting_passage": "participated in the evacuation of 20 patients and 25 companions from the Gaza Strip via the Rafah border crossing",
+      "source_type": "Yemeni news agency relaying an attributed official PRCS Facebook statement",
+      "confidence": "medium-low; full text retrieved, primary statement and independent confirmation unavailable",
+      "bounded_discovery_context": "Targeted hospital/ambulance/evacuation search; direct article lines 40–44, initial open failed but retry succeeded. Published 09:01:14 PST within window; reported Sunday morning event predates window. No corresponding finding in 26 screened heartbeats. PRCS website index did not expose this statement. Treat as attributed, not independently verified; production novelty unchecked."
+    },
+    {
+      "publisher": "Yemen News Agency (SABA)",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "event_time": null,
+      "classification": "new",
+      "finding_id": "gaza-20261220-dialysis-683-patients-shutdown-warning",
+      "canonical_source_url": "https://www.saba.ye/en/news3864071.htm",
+      "title": "Gaza Health Ministry Warns of Threat to the Lives of 683 Kidney Failure Patients",
+      "publication_timestamp": "2026-12-20T18:28:31+03:00",
+      "event_date": null,
+      "location": "Gaza Strip hospitals, territory-wide",
+      "affected_population_system": "Health Ministry spokesman Khalil Al-Daqran reportedly told Safa that 683 kidney failure patients face risk; citric acid shortage may force complete dialysis-unit shutdown in about ten days; sessions shortened from four hours to 2.5 hours and reduced from three to two weekly. Fuel, filters and other supplies also constrained. Shutdown is a warning, not a confirmed closure.",
+      "supporting_passage": "dialysis units in hospitals across the Strip are at risk of shutting down completely within about ten days",
+      "source_type": "Yemeni news agency relaying named Gaza Health Ministry spokesperson interview to Safa",
+      "confidence": "medium-low for attributed capacity warning; original interview and independent confirmation not retrieved",
+      "bounded_discovery_context": "Direct linked article lines 40–49 from evacuation report; published 07:28:31 PST before observation window, newly discovered recall. No matching finding in 26 screened heartbeats. Date when capacity changed unknown; no claim of in-window shutdown. Production novelty unchecked."
+    },
+    {
+      "publisher": "Yemen News Agency (SABA)",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "event_time": null,
+      "classification": "new",
+      "finding_id": "gaza-20261220-housing-damage-survey-november-progress",
+      "canonical_source_url": "https://www.saba.ye/en/news3864159.htm",
+      "title": "Gaza Public Works Ministry: Over 191,000 housing units surveyed for damage",
+      "publication_timestamp": "2026-12-20T19:43:01+03:00",
+      "event_date": null,
+      "location": "Gaza Strip, territory-wide",
+      "affected_population_system": "Public Works and Housing Ministry reportedly surveyed 191,825 damaged housing units by end-November, 46.8% of estimated 410,000 units; November teams documented 25 newly identified damaged buildings and inspected 11 newly targeted sites. Survey progress, not 191,825 newly damaged homes.",
+      "supporting_passage": "surveyed 191,825 damaged housing units by the end of November 2026",
+      "source_type": "Yemeni news agency attributing figures to Gaza Public Works Ministry and Government Media Office",
+      "confidence": "medium-low; attributed official figures, original release not retrieved",
+      "bounded_discovery_context": "Direct related article lines 40–44; published 08:43:01 PST, just after prior completion 08:42:46.647. Underlying survey period ended November 30, not a new damage incident today. No matching finding in 26 screened heartbeats. Production novelty unchecked."
+    },
+    {
+      "publisher": "Yemen News Agency (SABA)",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "event_time": null,
+      "classification": "new",
+      "finding_id": "gaza-20261220-civil-defense-unsafe-buildings-40000-residents",
+      "canonical_source_url": "https://www.saba.ye/en/news3864058.htm",
+      "title": "Gaza civil defense warns of collapse risk at over 2,000 buildings",
+      "publication_timestamp": "2026-12-20T18:14:12+03:00",
+      "event_date": null,
+      "location": "Gaza Strip, territory-wide",
+      "affected_population_system": "Civil Defense spokesperson Mahmoud Bassal reportedly warned of collapse risk at more than 2,000 damaged buildings, with about 40,000 people living in unsafe structures; some buildings inaccessible to rescue teams. Risk assessment, not a new collapse or displacement count.",
+      "supporting_passage": "more than 2,000 damaged buildings are at risk of collapse, with around 40,000 people still living in unsafe structures",
+      "source_type": "Yemeni news agency attributing warning to Gaza Civil Defense and named spokesperson",
+      "confidence": "medium-low; attributed statement, underlying assessment and independent confirmation unavailable",
+      "bounded_discovery_context": "Direct linked article lines 40–45 from kidney warning. Published 07:14:12 PST before window; newly discovered recall, no matching finding in 26 screened heartbeats. Assessment reference period unknown; general structural risks previously reported by OCHA. Production novelty unchecked."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest report Dec 17 published Dec 18, previously reviewed."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first; global emergency page directly accessible, no new dated Gaza release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "UN UNICEF WFP aid food water displacement",
+      "hospital ambulance fuel evacuation PRCS",
+      "crossings ceasefire negotiations detention Reuters AP",
+      "Al Jazeera strikes infrastructure",
+      "Anadolu attacks and cold",
+      "exact evacuation patient/companion numbers",
+      "WAFA evacuation",
+      "Arabic PRCS evacuation",
+      "PRCS website evacuation",
+      "Rafah evacuation ceasefire detainees",
+      "Al Jazeera Anadolu Reuters date-filtered"
+    ],
+    "direct_source_checks": [
+      "https://english.wafa.ps/",
+      "https://www.palestinercs.org/en",
+      "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+      "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza",
+      "SABA four directly retrieved articles"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 26,
+      "previous_heartbeat": "gaza-source-watch-20261220T084451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+        "reason": "Overlaps earlier Deir al-Balah displacement/ambulance disruption and casualties. Reference to woman and child killed in residential building lacks sufficiently precise location and incident linkage; no new count."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza",
+        "reason": "Previously logged death and Rantisi admission."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177965",
+        "reason": "Previously logged aggregate."
+      },
+      {
+        "url": "https://www.reuters.com/investigations/gazas-new-gunmen-inside-palestinian-militias-working-israel-2026-12-17/",
+        "reason": "Previously reviewed investigation."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; recurring limitation.",
+      "All four new recall items are attributed reports from the same politically aligned Yemeni agency; primary PRCS, ministry, Safa and Civil Defense statements not retrieved; no independent confirmation. Official organizational attribution distinguishes from unsupported social claims.",
+      "Two warnings published before window; accepted as newly discovered rather than in-window events. No production history rescan.",
+      "Search results predominantly stale or overlapping; no evidence of absence inferred."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

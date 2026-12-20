@@ -1,0 +1,153 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T004451-0800",
+  "scheduled_for": "2026-12-20T00:44:51-08:00",
+  "started_at": "2026-12-20T00:45:24-08:00",
+  "completed_at": "2026-12-20T08:47:19.498Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T07:47:58.847Z",
+    "end": "2026-12-20T08:47:19.498Z",
+    "method": "Prior persisted research completion to current research completion. Include newly discovered material follow-ups and bounded recall; date-only source times not assumed to establish in-window publication."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/3-palestinians-killed-1-injured-in-israeli-attacks-on-gaza/4164953",
+      "title": "3 Palestinians killed, 1 injured in Israeli attacks on Gaza",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "event_date": "2026-12-20",
+      "event_time": null,
+      "source_type": "Established news agency citing medical sources and witnesses",
+      "classification": "follow-up",
+      "confidence": "medium for attributed reporting; civilian status and exact event time unverified",
+      "finding_id": "gaza-20261220-abu-houli-body-recovery-injury-followup",
+      "location": "Abu Holi (Abu Houli), south of Deir al-Balah, central Gaza",
+      "affected_population_system": "Two previously reported fatalities corroborated by a separate outlet citing a hospital source; witnesses report a person wounded while trying to recover the bodies. Do not count the two deaths again or infer that the injury is additional to previously reported injuries.",
+      "supporting_passage": "shot and wounded as he attempted to retrieve their bodies",
+      "bounded_discovery_context": "Anadolu full text lines 51–57, recovered during targeted casualty search. Matches prior heartbeat gaza-20261220-abu-houli-deir-al-balah-strike. WAFA previously described an airstrike; Anadolu describes shelling and gunfire, exact mechanism unresolved. TRT World https://www.trtworld.com/article/e3d92f2db67d explicitly credits Anadolu and is not independent corroboration. Exact publication hour unknown; production novelty not checked."
+    },
+    {
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/3-palestinians-killed-1-injured-in-israeli-attacks-on-gaza/4164953",
+      "title": "3 Palestinians killed, 1 injured in Israeli attacks on Gaza",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "event_date": "2026-12-20",
+      "event_time": null,
+      "source_type": "Established news agency citing medical sources and witnesses",
+      "classification": "follow-up",
+      "confidence": "medium for attributed reporting; civilian status and exact event time unverified",
+      "finding_id": "gaza-20261220-al-nasr-osama-siam-death-followup",
+      "location": "Al-Nasr neighborhood, western Gaza City",
+      "affected_population_system": "Medical source reports Osama Kamal Siam, 33, died from injuries sustained in the December 19 strike. Possible progression of previously logged serious injury; identity linkage and civilian status unconfirmed. One reported death, not a new strike or an independently reconciled aggregate increment.",
+      "supporting_passage": "Osama Kamal Siam, 33, died from wounds sustained in an Israeli strike",
+      "bounded_discovery_context": "Anadolu full text line 58; prior heartbeat 12:44 Dec 19 logged gaza-20261219-al-nasr-drone-strike-serious-injury without identity. Injury event Dec 19, death reported Dec 20. TRT World republishes same source; independent corroboration absent. Exact death and publication time unknown; production novelty not checked."
+    },
+    {
+      "finding_id": "gaza-20261220-jabalia-east-deir-al-balah-gunfire-injuries",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177964",
+      "title": "Two Palestinians injured by Israeli gunfire in Gaza, one critically",
+      "publisher": "WAFA",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "publication_time": "10:40 AM displayed, offset unspecified",
+      "event_date": "2026-12-20",
+      "event_time": null,
+      "location": "Jabalia, northern Gaza; east of Deir al-Balah, central Gaza",
+      "affected_population_system": "A man critically injured in Jabalia and a woman wounded east of Deir al-Balah, according to local sources. Civilian status not independently established.",
+      "supporting_passage": "critically injuring a man in Jabalia and a woman in Deir al-Balah.",
+      "source_type": "Palestinian official news agency citing local sources",
+      "classification": "new",
+      "confidence": "medium-low; directly retrieved attributed report, no independent corroboration",
+      "bounded_discovery_context": "Discovered through related-news link on WAFA 177953; direct full text lines 35–41. Displayed 10:40 AM corresponds to Dec 20 00:40 PST if Palestine local UTC+02; within window, offset not stated. Article treats these injuries separately from earlier Deir al-Balah shelling. Potential overlap with other injury reports not fully excluded; do not aggregate. No matching report in 16 screened prior heartbeats; production novelty not verified."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "result": "Searched first and directly verified index; latest report dated Dec 17 published Dec 18, previously screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first and opened emergency overview; no fresh dated Gaza release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/priority-areas/emergency-situation-in-gaza.html",
+        "result": "Direct retrieval failed, recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA Abu Houli",
+      "Reuters AP AFP casualties displacement flooding",
+      "Hospitals ambulances fuel evacuation PRCS",
+      "Aid crossings food water UNRWA WFP UNICEF",
+      "Ceasefire hostages detention military civilian impact",
+      "WAFA Gaza latest",
+      "Siam Al-Nasr Abu Holi corroboration",
+      "Arabic WAFA search",
+      "ReliefWeb health and aid",
+      "UNRWA UNICEF WFP aid and water",
+      "Reuters AP Al Jazeera ceasefire crossings",
+      "ICRC MSF PRCS medical evacuation detention"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 16,
+      "dec19": 16,
+      "dec18": 0,
+      "previous_heartbeat": "gaza-source-watch-20261219T234451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177958",
+        "reason": "Previously logged Abu Houli fatalities; direct retrieval failed this run, prior source passage available in ledger."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177953",
+        "reason": "Dec 19 Al-Baraka report previously logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177961",
+        "reason": "Renewed Amnesty call for Abu Safiya release; no newly dated detention or health change established; Dec 17 congressional resolution outside window."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+        "reason": "Previously reviewed restrictions."
+      },
+      {
+        "url": "https://www.trtworld.com/article/e3d92f2db67d",
+        "reason": "Syndicated Anadolu reporting, not independent source or separate casualties."
+      },
+      {
+        "url": "https://alquds.com/en/posts/529988-ten-palestinians-killed-in-ceasefire-violations-in-gaza",
+        "reason": "Full text unavailable; no distinct development verified."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; WAFA 177958 and Al Quds full text unavailable this run.",
+      "Search returns predominantly old or overlapping material; not all individual queries yielded fresh relevant results.",
+      "Exact publication times and civilian status not verified; no independent corroboration of new injury or death follow-ups. No production ledger or Dec 18 files rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

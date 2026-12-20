@@ -1,0 +1,117 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T114451-0800",
+  "scheduled_for": "2026-12-20T11:44:51-08:00",
+  "started_at": "2026-12-20T11:48:25-08:00",
+  "completed_at": "2026-12-20T19:49:39.125Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T18:49:52.500Z",
+    "end": "2026-12-20T19:49:39.125Z",
+    "method": "Previous persisted research completion to current research completion; bounded recall of earlier newly discovered material details, not proof of in-window publication."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261220-nuseirat-building-tent-destruction-displacement-followup",
+      "canonical_source_url": "https://www.siasat.com/gaza-israeli-strike-kills-3-as-palestinians-search-through-rubble-3605007/",
+      "title": "Gaza: Israeli strike kills 3 as Palestinians search through rubble",
+      "publisher": "Associated Press (republished by The Siasat Daily)",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": "2026-12-20T19:21:00+05:30",
+      "event_date": "2026-12-19",
+      "event_time": null,
+      "location": "Nuseirat, central Gaza Strip",
+      "affected_population_system": "AP reports two buildings and six tents destroyed in Saturday's airstrikes; displaced residents searched rubble for belongings Sunday. A named displaced resident described receiving a warning to leave. Israeli military described targets as terrorist infrastructure. Number of displaced households, casualties from this specific damage and exact linkage to earlier reported house damage remain unknown. No casualties added.",
+      "supporting_passage": "Israeli airstrikes destroyed two buildings and six tents on Saturday.",
+      "source_type": "Established independent news agency, republished wire report; named displaced resident and military statement",
+      "classification": "follow-up",
+      "confidence": "medium for AP attributed reporting; exact linkage to earlier WAFA property damage and independent confirmation of damage count unverified",
+      "bounded_discovery_context": "Found through targeted Dec 20 casualty search; direct AP syndicated article lines 23–35. Publication displayed 19:21 IST (05:51 PST), before observation window; newly discovered material recall, not new attack within hour. Dec 19 13:44 heartbeat gaza-20261219-khan-younis-home-demolitions-nuseirat-house-damage logged one house damaged but not six tents, second building, or displaced residents' loss of belongings. Dec 20 08:44 excluded older nonspecific infrastructure reporting, not this quantified AP detail. Treat as likely related follow-up, not separate additive damage count. No original AP URL verified; canonical retrieved syndication URL retained. Production novelty not checked."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Searched first; latest listed Gaza situation report dated Dec 17, published Dec 18, previously reviewed."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first; global emergency page accessible, no new dated Gaza update located."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA evening casualties",
+      "Al Jazeera Anadolu civilian displacement",
+      "PRCS WHO medical evacuation dialysis hospital fuel",
+      "UN UNICEF UNRWA WFP aid food water shelter",
+      "Reuters AP ceasefire crossings detention",
+      "Infrastructure water electricity",
+      "WAFA exact date",
+      "Anadolu exact date",
+      "Al Jazeera exact date",
+      "ReliefWeb humanitarian",
+      "PRCS MSF ICRC detention evacuation",
+      "Evening civilian water aid ceasefire"
+    ],
+    "direct_source_checks": [
+      "https://english.wafa.ps/",
+      "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "https://www.siasat.com/gaza-israeli-strike-kills-3-as-palestinians-search-through-rubble-3605007/",
+      "https://english.wafa.ps/Pages/Details/177969"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 23,
+      "previous_heartbeat": "gaza-source-watch-20261220T104451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://aa.com.tr/en/middle-east/3-palestinians-killed-1-injured-in-israeli-attacks-on-gaza/4164953",
+        "reason": "Earlier version of previously recorded casualty roundup; already logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177969",
+        "reason": "Previously screened neonatal feature; no newly established clinical outcome."
+      },
+      {
+        "url": "https://www.straitstimes.com/world/middle-east/israeli-forces-kill-11-as-hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+        "reason": "Older casualty reporting and political statements, no newly implemented negotiation change."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go",
+        "reason": "Older explainer, no new outcome."
+      },
+      {
+        "url": "https://english.wafa.ps/",
+        "reason": "Latest Gaza injury and infant death entries match previous heartbeats."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; no new material deterioration.",
+      "Search results predominantly older or overlapping. AP damage report was published earlier today, accepted as newly discovered material follow-up.",
+      "Only 11 Dec 20 and 12 Dec 19 heartbeats directly screened; older history and authoritative production ledger not rescanned.",
+      "Exact linkage of Nuseirat damage accounts, displacement count and independent corroboration unverified."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T034451-0800",
+  "scheduled_for": "2026-12-20T03:44:51-08:00",
+  "started_at": "2026-12-20T03:49:16-08:00",
+  "completed_at": "2026-12-20T11:50:49.476Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T10:49:57.211Z",
+    "end": "2026-12-20T11:50:49.476Z",
+    "method": "Prior persisted research completion through current research completion; bounded recall with explicit date checks."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Searched first; latest listed report dated Dec 17 published Dec 18, already screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first; emergency overview directly retrieved, no new dated Gaza release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed, recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "Anadolu casualties",
+      "Reuters AP AFP ceasefire and hostages",
+      "UN aid crossings fuel water food",
+      "Hospitals ambulance medical evacuation MSF PRCS",
+      "Displacement flooding shelter UNRWA UNICEF",
+      "WAFA exact date",
+      "Anadolu exact date",
+      "Exact date casualties aid crossings",
+      "Al Jazeera Middle East Eye Guardian",
+      "ReliefWeb ICRC UNRWA medical aid infrastructure",
+      "Detention prisoners Rafah crossing ceasefire talks"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 34,
+      "dec20": 3,
+      "dec19": 3,
+      "dec12": 24,
+      "dec13": 4,
+      "previous_heartbeat": "gaza-source-watch-20261220T024451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177969",
+        "reason": "Dec 20 retrospective feature on Dec 12 Abu Musa family strike. Original attack and infant survival, injury and critical neonatal condition already logged in Dec 12 08:44 heartbeat; no dated new clinical outcome, discharge or capacity change established."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177972",
+        "reason": "Named detainees in Ofer prison have West Bank origins; no specific Gaza link established."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177961",
+        "reason": "Renewed Amnesty advocacy and Dec 17 congressional resolution; no newly dated health assessment, release or detention status change established."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177963",
+        "reason": "OIC condemnation of prior attacks; no operational ceasefire change."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177958",
+        "reason": "Previously logged Abu Houli fatalities."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177965",
+        "reason": "Previously logged hospital aggregate."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177967",
+        "reason": "Immediately prior heartbeat recorded Al-Buraq strike."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177954",
+        "reason": "Previously screened Dec 19 Al-Mawasi strike; subsequent report clarifies four fatalities."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Previously screened report published Dec 18."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO retrieval remains inaccessible.",
+      "Search results mostly old, overlapping or unrelated; not every query yielded separately visible fresh results. No qualifying discovery is not proof of absence.",
+      "Historical production records not rescanned; targeted Dec 12–13 ledger review used to exclude retrospective neonatal feature."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

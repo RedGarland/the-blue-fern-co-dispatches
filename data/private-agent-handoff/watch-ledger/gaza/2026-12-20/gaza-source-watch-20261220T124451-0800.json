@@ -1,0 +1,127 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T124451-0800",
+  "scheduled_for": "2026-12-20T12:44:51-08:00",
+  "started_at": "2026-12-20T12:46:51-08:00",
+  "completed_at": "2026-12-20T20:48:16.975Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T19:49:39.125Z",
+    "end": "2026-12-20T20:48:16.975Z",
+    "method": "Prior persisted research completion through current research completion; local PST observation day. Bounded recall; not necessarily event time."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177995",
+      "title": "Palestinian killed, three injured in Israeli drone strike on grocery store in central Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "publication_time": "10:28 PM displayed; offset unspecified",
+      "event_date": "2026-12-20",
+      "event_time": null,
+      "source_type": "Palestinian official news agency; article includes medical-source attribution for aggregate totals, but does not explicitly attribute each incident",
+      "confidence": "medium-low for single-source reporting; individual civilian status and independent corroboration unknown",
+      "finding_id": "gaza-20261220-al-bassa-grocery-strike-casualty-followup",
+      "location": "Al-Bassa, west of Deir al-Balah, central Gaza Strip",
+      "affected_population_system": "WAFA reports one Palestinian killed and three injured in a strike on a grocery store. Possible overlap with earlier Anadolu Al-Bassa drone injuries; newly reported fatality, count and civilian-use location warrant follow-up, but no additional casualty increment asserted. Store damage extent and victims' status unknown.",
+      "supporting_passage": "an Israeli drone targeted a grocery store in the Al-Bassa area",
+      "classification": "follow-up",
+      "bounded_discovery_context": "Targeted WAFA evening casualty search; direct article lines 50–61. Displayed 22:28 corresponds to 12:28 PST if Palestinian local UTC+02, within observation window; timezone not explicitly verified. Prior 07:44 heartbeat logged unspecified Al-Bassa injuries, not a grocery store or fatality. Exact incident linkage unresolved; conservative follow-up classification, not a confirmed distinct attack. No historical production rescan."
+    },
+    {
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177995",
+      "title": "Palestinian killed, three injured in Israeli drone strike on grocery store in central Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "publication_time": "10:28 PM displayed; offset unspecified",
+      "event_date": "2026-12-20",
+      "event_time": null,
+      "source_type": "Palestinian official news agency; article includes medical-source attribution for aggregate totals, but does not explicitly attribute each incident",
+      "confidence": "medium-low for single-source reporting; individual civilian status and independent corroboration unknown",
+      "finding_id": "gaza-20261220-al-mawasi-tent-attack-injuries",
+      "location": "Al-Mawasi, Khan Younis, southern Gaza Strip",
+      "affected_population_system": "WAFA reports several Palestinians injured in a separate attack on a tent. Number, injury severity, displacement status, shelter damage and independent corroboration unknown. Distinct from grocery strike per WAFA; linkage to earlier Al-Mawasi incidents not conclusively resolved.",
+      "supporting_passage": "Several Palestinians were also injured in a separate Israeli attack targeting a tent",
+      "classification": "new",
+      "bounded_discovery_context": "Same direct article, line 58. Published 22:28 displayed, likely 12:28 PST assuming Palestinian local time; offset not explicit. No matching tent-specific incident in 12 directly screened December 20 heartbeats. Earlier Al-Buraq and coastal naval-gunfire findings not merged; no aggregate adjustment. Historical production novelty not checked."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest listed situation report dated Dec 17, published Dec 18; no new dated release."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first via WHO search; global emergency page and Dec 14 HeRAMS publication surfaced; no new dated Gaza update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA evening casualties",
+      "Aid crossings medical evacuation fuel hospital PRCS",
+      "Displacement shelter flooding water food UN UNICEF WFP",
+      "Ceasefire negotiations hostages detention Reuters AP",
+      "WAFA exact date evening",
+      "Al Jazeera latest humanitarian",
+      "Grocery strike",
+      "Dialysis hospital evening",
+      "ICRC PRCS crossings",
+      "Late Sunday casualties Reuters AP WAFA Anadolu",
+      "Shelter water infrastructure",
+      "Detainees ceasefire civilian impact"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 12,
+      "previous_heartbeat": "gaza-source-watch-20261220T114451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177958",
+        "reason": "Previously logged Abu Houli casualties."
+      },
+      {
+        "url": "https://www.siasat.com/gaza-israeli-strike-kills-3-as-palestinians-search-through-rubble-3605007/",
+        "reason": "Prior heartbeat logged AP shelter destruction; earlier casualty reports overlap."
+      },
+      {
+        "url": "https://www.dawn.com/news/2052596/baby-dies-of-cold-in-gaza-fourth-since-november",
+        "reason": "Previously logged infant death; no new clinical outcome established."
+      },
+      {
+        "url": "https://www.straitstimes.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government",
+        "reason": "Older aid restriction reporting; no new change verified in observation window."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; continuing degradation.",
+      "Both findings from one WAFA article; no independent corroboration or individually attributed named medical source.",
+      "Publication timezone inferred, not verified; incident overlap unresolved. No aggregate casualty counts adjusted.",
+      "Only December 20 heartbeats screened; older history and production ledger not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

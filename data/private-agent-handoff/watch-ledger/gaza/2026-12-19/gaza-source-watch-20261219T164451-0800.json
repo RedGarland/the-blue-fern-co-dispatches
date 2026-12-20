@@ -1,0 +1,101 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T164451-0800",
+  "scheduled_for": "2026-12-19T16:44:51-08:00",
+  "started_at": "2026-12-19T16:43:55-08:00",
+  "completed_at": "2026-12-19T16:44:58.673-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T15:47:52-08:00",
+    "end": "2026-12-19T16:44:58.673-08:00",
+    "method": "Prior persisted research completion through current research completion; date-targeted discovery including next Palestinian local date, with older or uncertain items screened for recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first; latest listed report dated December 17 and posted December 18, outside window."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first via WHO domain search and direct emergency page; no new date-specific update surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible, ongoing limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA late-day casualties",
+      "Anadolu late-day casualties and police",
+      "Reuters AP ceasefire negotiations hostages crossings",
+      "UNRWA UNICEF WFP aid flooding shelter",
+      "MSF ICRC PRCS hospital ambulance evacuation fuel",
+      "water sewage infrastructure demolition displacement",
+      "WAFA December 20",
+      "December 20 overnight updates",
+      "UN News aid access",
+      "ReliefWeb humanitarian health food water",
+      "Reuters AP AFP police checkpoint and ceasefire",
+      "PCHR Al Mezan infrastructure school civilian casualties"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 16,
+      "dec19": 16,
+      "dec18": 0,
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.vaticannews.va/en/church/news/2026-12/cardinal-pizzaballa-visits-gaza-meets-with-displaced-families.html",
+        "reason": "Pastoral visit began December 17; confirms existing flooding at Sind displacement camp but no newly dated displacement or aid delivery or access change established."
+      },
+      {
+        "url": "https://www.timesofisrael.com/liveblog_entry/three-reportedly-killed-in-strike-on-police-station-in-southern-gaza/",
+        "reason": "December 19 earlier report of same Al-Mawasi police facility strike, lower preliminary toll, cites local media; no material update."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177945",
+        "reason": "Beit Lahia fatality and Sheikh Radwan injuries previously logged in 04:44 heartbeat."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177953",
+        "reason": "Previously logged Al-Baraka strike and casualty follow-up."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177954",
+        "reason": "Previously logged Al-Nuss strike and casualty follow-up."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-palestinian-mother-daughter-injure-4-others-in-gaza/4164386",
+        "reason": "Older indexed version of previously screened article; Al-Maghazi, Khan Younis injuries and Al-Kamaliya school damage already logged."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Published December 18; older reporting period."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; UN News domain blocked by robots.txt.",
+      "Direct retrieval of latest Anadolu article version failed, but older indexed version and prior persisted findings were available. No distinct new candidate identified.",
+      "December 18 heartbeats and production ledger not rescanned; all preceding December 19 finding arrays screened.",
+      "Search results largely stale or overlapping; no qualifying development verified, not proof of absence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

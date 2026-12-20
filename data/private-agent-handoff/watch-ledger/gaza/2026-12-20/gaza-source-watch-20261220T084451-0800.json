@@ -1,0 +1,105 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T084451-0800",
+  "scheduled_for": "2026-12-20T08:44:51-08:00",
+  "started_at": "2026-12-20T08:41:05-08:00",
+  "completed_at": "2026-12-20T16:42:46.647Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T15:47:13.797Z",
+    "end": "2026-12-20T16:42:46.647Z",
+    "method": "Prior persisted completion through current research completion; bounded discovery, not proof of in-window publication or event. Runtime started before nominal scheduled timestamp."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first by search and direct index; latest report dated Dec 17, published Dec 18, previously reviewed."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first; global emergency page accessible on direct follow-up, no new dated release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA Anadolu Al Jazeera casualty reports",
+      "Displacement winter shelter UNRWA IOM UNICEF",
+      "Aid food water crossings WFP COGAT",
+      "Hospital ambulance fuel medical evacuation PRCS MSF",
+      "Ceasefire negotiations hostages detention Reuters AP",
+      "Infrastructure and military operations civilian impact",
+      "WAFA exact date",
+      "Anadolu exact date",
+      "Al Jazeera exact date",
+      "ReliefWeb UNICEF UNRWA MSF",
+      "Arabic Gaza casualties aid crossings hospital",
+      "Gaza Sunday humanitarian and ceasefire date-filtered"
+    ],
+    "direct_source_checks": [
+      "https://english.wafa.ps/",
+      "https://www.aa.com.tr/en/middle-east",
+      "https://www.aljazeera.com/where/palestine/",
+      "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-5-palestinians-injure-others-in-gaza-despite-ceasefire/4164953"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 24,
+      "previous_heartbeat": "gaza-source-watch-20261220T074451-0800",
+      "failed_heartbeat_reads": [
+        "gaza-source-watch-20261219T184451-0800"
+      ],
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza",
+        "reason": "Same infant death and Rantisi hypothermia admission previously logged; weather-death statistics explicitly attributed to Thursday and no new dated operational change. No extra death counted."
+      },
+      {
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals",
+        "reason": "Repackages Reuters Dec 17 investigation already screened; no new incident or operational change."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-5-palestinians-injure-others-in-gaza-despite-ceasefire/4164953",
+        "reason": "Direct article text matches prior four findings and earlier casualty reports."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177965",
+        "reason": "Previously logged aggregate."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177972",
+        "reason": "Previously screened Ofer detainees; Gaza-specific connection not established."
+      },
+      {
+        "url": "https://www.aljazeera.net/news/2026/12/20/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D9%89-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%86-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D9%81%D9%8A",
+        "reason": "Updated 10:08 Mecca time (Dec 19 23:08 PST), overlapping Abu Houli casualties, police-post victim status, Deir al-Balah operation and prior Nuseirat property damage; residential-block damage lacks a precise event date or distinct site to establish novelty; no aggregate increment."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible, recurring limitation.",
+      "One Dec 19 heartbeat returned 404 (also reported on earlier run); remaining 24 screened successfully.",
+      "Search results predominantly stale or overlapping; some queries returned no separately visible fresh result. No evidence of absence inferred.",
+      "Historical production records not rescanned; event novelty limited to bounded recall."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

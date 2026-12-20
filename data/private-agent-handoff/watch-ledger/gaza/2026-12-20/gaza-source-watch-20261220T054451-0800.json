@@ -1,0 +1,122 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T054451-0800",
+  "scheduled_for": "2026-12-20T05:44:51-08:00",
+  "started_at": "2026-12-20T05:41:48-08:00",
+  "completed_at": "2026-12-20T13:43:22.699Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T12:45:04.333Z",
+    "end": "2026-12-20T13:43:22.699Z",
+    "method": "Prior persisted research completion through current research completion; bounded recall, not necessarily newly published within hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261220-deir-al-balah-incursion-displacement-ambulance-access-followup",
+      "canonical_source_url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
+      "title": "Live: Deadly Israeli attacks on Gaza Strip as escalation continues — Deadly new ground incursion near Deir el-Balah in central Gaza",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Southeastern Deir al-Balah, central Gaza Strip",
+      "affected_population_system": "Displaced residents living in tents reportedly forced to evacuate by military operations; emergency medical personnel and ambulances reportedly unable to reach the area to treat injured people. Number displaced, duration of access disruption and independent corroboration unknown. No additional casualties counted.",
+      "supporting_passage": "Paramedics and ambulances haven’t been able to get to the area",
+      "source_type": "Established news outlet; named on-the-ground correspondent Hani Mahmoud; indexed liveblog entry",
+      "classification": "follow-up",
+      "confidence": "medium-low: attributable correspondent reporting in search index; direct page retrieved but dynamic entry text and timestamp not exposed; independent corroboration absent",
+      "bounded_discovery_context": "Found in targeted Al Jazeera/Reuters/AP search. Search index exposed named correspondent's entry reporting displacement and ambulance access disruption; direct liveblog retrieval verified title and date but not individual dynamic entries. Same liveblog also connects nearby Abu Holi casualties to escalation beginning Saturday night (Dec 19 Gaza local), but precise linkage and timing unverified. These operational impacts are absent in 23 screened prior heartbeats, including prior Abu Houli reports. Treat as newly discovered follow-up, not confirmed in-window event or publication. Production novelty unverified."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "result": "Searched first; latest listed report dated Dec 17 published Dec 18, previously screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first; global emergency overview retrieved, no new dated relevant release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "Anadolu Reuters AP casualties",
+      "Aid crossings fuel evacuation",
+      "Hospital ambulance health ministry PRCS",
+      "Displacement flooding shelter water",
+      "UNRWA UNICEF WFP food",
+      "WAFA exact date",
+      "Ceasefire negotiation hostages detention",
+      "Al Jazeera Reuters AP exact date",
+      "Anadolu exact date",
+      "ReliefWeb UN MSF humanitarian health water",
+      "PRCS hospital fuel crossings detention infrastructure"
+    ],
+    "direct_source_checks": [
+      "https://english.wafa.ps/",
+      "https://www.aa.com.tr/en/middle-east",
+      "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 23,
+      "dec20": 5,
+      "dec19": 18,
+      "missing_requested_heartbeat": "gaza-source-watch-20261219T184451-0800",
+      "previous_heartbeat": "gaza-source-watch-20261220T044451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177958",
+        "reason": "Previously logged Abu Houli fatalities; no incremental count."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177965",
+        "reason": "Previously logged aggregate."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "reason": "Prior casualty roundup, aid shortfall, shelter losses previously logged."
+      },
+      {
+        "url": "https://apnews.com/article/01e64230ab21398794be81725bae3c84",
+        "reason": "Prior Dec 19 incidents."
+      },
+      {
+        "url": "https://www.afp.com/en/israeli-forces-kill-11-hamas-accuses-eisenkot-blatant-disregard-gaza-ceasefire",
+        "reason": "Prior roundup and conflicting victim status already screened."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/gaza-s-flooded-displacement-sites-rise-to-206-officials-seek-100-000-mobile-homes/4162680",
+        "reason": "Dec 17 report outside window, no current-hour change."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; several searches returned no separately visible fresh results.",
+      "Al Jazeera dynamic liveblog entry visible in indexed text only; direct page lacks entry text and exact timestamp. No independent corroboration.",
+      "One Dec 19 heartbeat request returned 404; screened 23 others. Historical production records not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

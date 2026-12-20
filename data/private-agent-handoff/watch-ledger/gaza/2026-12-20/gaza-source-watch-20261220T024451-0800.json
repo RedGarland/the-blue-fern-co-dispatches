@@ -1,0 +1,117 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T024451-0800",
+  "scheduled_for": "2026-12-20T02:44:51-08:00",
+  "started_at": "2026-12-20T02:48:25-08:00",
+  "completed_at": "2026-12-20T10:49:57.211Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T09:50:51.038Z",
+    "end": "2026-12-20T10:49:57.211Z",
+    "method": "Prior persisted research completion to current research completion; bounded recall of previously unlogged reports; source clock offset not assumed verified."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261220-al-buraq-khan-younis-strike",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177967",
+      "title": "Palestinian killed in Israeli drone strike in Khan Younis",
+      "publisher": "WAFA",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "publication_time": "11:46 AM displayed, offset unspecified",
+      "event_date": "2026-12-20",
+      "event_time": null,
+      "location": "Al-Buraq neighborhood, west of Khan Younis, southern Gaza",
+      "affected_population_system": "A medical source reports one Palestinian killed and another injured, both brought to hospital. Civilian status unknown; no independent corroboration or aggregate reconciliation.",
+      "supporting_passage": "the body of a Palestinian and an injured person were brought to hospital",
+      "source_type": "Palestinian official news agency citing medical source",
+      "classification": "new",
+      "confidence": "medium-low for attributed medical-source report; civilian status and independent corroboration unverified",
+      "bounded_discovery_context": "WAFA article 177967 full text lines 35–41, also listed on WAFA homepage. No matching location/date report in six recent heartbeats. Displayed 11:46 AM corresponds to 01:46 PST if Palestine UTC+02, about five minutes before prior research completion; classified as newly discovered recall rather than confirmed in-window publication. Prior Dec 19 Khan Younis incidents differ in reported date/location. Relationship to prior hospital aggregate unverified; do not add counts automatically. Production novelty not verified."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Searched first; latest listed report dated Dec 17 published Dec 18, directly retrieved; previously screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first; emergency overview accessible; HeRAMS Nov report published Dec 14, no new dated release identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/priority-areas/emergency-situation-in-gaza.html",
+        "result": "Specific Gaza emergency page inaccessible; regional country landing page accessible but stale (crawl eight months old)."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA latest casualties",
+      "Anadolu Deir al-Balah/Jabalia",
+      "UN humanitarian aid displacement floods",
+      "Hospitals ambulances evacuation fuel PRCS MSF",
+      "Water food WFP crossings",
+      "Ceasefire negotiations detainees hostages Reuters AP",
+      "WAFA exact date aid injuries",
+      "Anadolu exact date",
+      "Al Jazeera Middle East Eye Guardian",
+      "AFP civil defence Sunday",
+      "ReliefWeb ICRC shelter hospitals crossings",
+      "WAFA Sunday casualties"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 6,
+      "dec20": 2,
+      "dec19": 4,
+      "previous_heartbeat": "gaza-source-watch-20261220T014451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177965",
+        "reason": "Prior run's hospital aggregate."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177964",
+        "reason": "Previously logged injuries."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177958",
+        "reason": "Previously logged Abu Houli fatalities."
+      },
+      {
+        "url": "https://www.afp.com/en/israeli-forces-kill-11-hamas-accuses-eisenkot-blatant-disregard-gaza-ceasefire",
+        "reason": "Dec 19 incident roundup overlaps prior reports; aggregate not independently reconciled and conflicting Al-Maghazi family fatality status already flagged. No new implemented ceasefire change; statements only. Infant death previously reported."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+        "reason": "Previously reviewed restrictions; syndicated update not a new development."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "reason": "Prior casualty and winter aid reporting."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO Gaza-specific page remains inaccessible; regional landing page stale.",
+      "Search batches returned predominantly older, irrelevant or overlapping items; not all topics yielded separately visible fresh results.",
+      "WAFA source timezone, event time, civilian status, independent corroboration and production novelty not verified. Historical production ledger not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

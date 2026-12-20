@@ -1,0 +1,116 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T144451-0800",
+  "scheduled_for": "2026-12-20T14:44:51-08:00",
+  "started_at": "2026-12-20T14:40:09-08:00",
+  "completed_at": "2026-12-20T22:41:46.077Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T21:46:28.792Z",
+    "end": "2026-12-20T22:41:46.077Z",
+    "method": "Prior persisted completion to current research completion; bounded recall of material newly discovered reports; publication/event times not assumed to fall within window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261220-egyptian-red-crescent-337th-aid-convoy",
+      "canonical_source_url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586283",
+      "title": "Egypt sends 53,000 food parcels, 15,000 blankets to Gaza as cold claims infant’s life",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "event_date": "2026-12-20",
+      "event_time": null,
+      "location": "Egypt-to-Gaza aid route; exact crossing and delivery locations unverified",
+      "affected_population_system": "Egyptian Red Crescent reportedly dispatched convoy 337 on Sunday with approximately 53,000 food parcels, over 589 tons of flour, over 348 tons of medical and relief supplies, over 601 tons of fuel, over 220 tents and 15,176 blankets. Intended beneficiaries include displaced residents, hospitals and bakeries. Dispatch is not proof of crossing clearance, receipt or distribution.",
+      "supporting_passage": "The Egyptian Red Crescent (ERC) launched its 337th humanitarian aid convoy",
+      "source_type": "Established Egyptian news outlet citing Egyptian Red Crescent statement",
+      "classification": "new",
+      "confidence": "medium for attributed dispatch; primary statement and delivery confirmation not obtained",
+      "bounded_discovery_context": "Found in final targeted search batch; direct Ahram article lines 41–55. Sunday early-hours dispatch predates observation window; publication clock time unknown. Newly discovered recall, not confirmed in-window event. No matching convoy in 14 directly screened December 20 heartbeats or four late December 19 heartbeats. Older ledger and production novelty unverified. Distinct from prior PRCS medical evacuation."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; newest report dated December 17 and published December 18; no newer item listed."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "result": "Checked first; December 14 HeRAMS publication based on November 30 data, no newer Gaza release found."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct page inaccessible; continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA/Anadolu evening casualties and displacement",
+      "AP/Reuters ceasefire hostages detention",
+      "Aid crossings food water fuel",
+      "Hospitals ambulances dialysis evacuation PRCS",
+      "UNRWA UNICEF WFP ICRC winter shelter",
+      "Al Jazeera evening reporting",
+      "UNICEF truck and shelter shortfall",
+      "WAFA late evening and local date rollover",
+      "ReliefWeb humanitarian sources",
+      "WAFA/Anadolu detention release",
+      "PRCS MSF UN healthcare and evacuation",
+      "Reuters/AP infrastructure and humanitarian access"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 18,
+      "previous_heartbeat": "gaza-source-watch-20261220T134451-0800",
+      "production_ledger_rescanned": false,
+      "older_screening_limitation": "Attempt to retrieve all 24 Dec 19 files in one call exceeded tool-call limit; four late files then retrieved successfully."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177995",
+        "reason": "Previously recorded grocery strike and tent injuries."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza",
+        "reason": "Prior cold death and hospital follow-up; earlier weather death figures not confirmed as new."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "reason": "Prior Dec 19 23:44 heartbeat expressly excluded as previously logged casualties and aid shortfall."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+        "reason": "Already reviewed aid restrictions."
+      },
+      {
+        "url": "https://apnews.com/article/0efe534fcfd665b91bb13676cf8f85ee",
+        "reason": "Prior heartbeat recorded disarmament demand and screened infant death."
+      },
+      {
+        "url": "https://www.reuters.com/world/trumps-board-peace-signs-agreement-with-egypt-train-new-gaza-police-force-2026-12-17/",
+        "reason": "Previously screened agreement."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible.",
+      "Older heartbeat bulk retrieval exceeded tool-call limit; 18 files actually read successfully.",
+      "Primary Egyptian Red Crescent statement and aid receipt unverified; report is bounded recall, publication hour unknown.",
+      "Historical production records not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

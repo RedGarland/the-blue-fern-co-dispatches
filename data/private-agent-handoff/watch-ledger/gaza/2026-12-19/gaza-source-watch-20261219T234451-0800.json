@@ -1,0 +1,121 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T234451-0800",
+  "scheduled_for": "2026-12-19T23:44:51-08:00",
+  "started_at": "2026-12-19T23:46:14-08:00",
+  "completed_at": "2026-12-20T07:47:58.847Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-20T06:50:32.194Z",
+    "end": "2026-12-20T07:47:58.847Z",
+    "method": "Prior persisted research completion to current research completion. Bounded recall includes newly discovered, previously unlogged reports before window, explicitly labeled."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261220-abu-houli-deir-al-balah-strike",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177958",
+      "title": "Two Palestinians killed in Israeli airstrike on Deir al-Balah",
+      "publisher": "WAFA",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "publication_time": "08:17 AM (publisher displayed local time, offset not stated)",
+      "event_date": "2026-12-20",
+      "event_time": null,
+      "location": "Abu Houli area, south of Deir al-Balah, central Gaza Strip",
+      "affected_population_system": "Two Palestinians reported killed and several injured; civilian status not established independently.",
+      "supporting_passage": "two Palestinians were killed and others wounded in an Israeli airstrike near the Abu Houli area, south of the city.",
+      "source_type": "Palestinian official news agency citing medical sources",
+      "classification": "new",
+      "confidence": "medium-low; directly retrieved attributed medical-source report, no independent corroboration",
+      "bounded_discovery_context": "Newly recovered WAFA report 177958 via targeted casualty search and full-text retrieval. Dated Dec 20 Palestinian local date; displayed 08:17 would correspond to Dec 19 22:17 PST assuming Palestine UTC+02, before current window. Exact offset not stated and precise event time unknown. Distinct date and named area from already logged Dec 19 Al-Baraka and other Deir al-Balah reports; absent from seven directly screened heartbeats, including previous run's broader 15-heartbeat review. Production novelty not verified. Do not aggregate with prior Dec 19 toll."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Searched first; report dated Dec 17, published Dec 18, already reviewed."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "result": "Searched first; HeRAMS November report published Dec 14, older than window; no fresh release identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct access failed, recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA Dec 19–20 casualties",
+      "Reuters AP ceasefire hostages",
+      "Hospitals ambulances evacuation fuel PRCS MSF",
+      "UNRWA UNICEF WFP aid water food crossings displacement",
+      "Anadolu Al Jazeera casualties",
+      "Flooding shelter infrastructure",
+      "Dec 20 Deir al-Balah casualty corroboration",
+      "Dec 20 aid crossing medical evacuation",
+      "Dec 20 ceasefire detention hostages",
+      "Dec 20 infrastructure shelter water fuel",
+      "Exact Abu Houli Dec 20",
+      "Abu Houli WAFA Anadolu corroboration"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 7,
+      "dec19": 7,
+      "dec18": 0,
+      "previous_heartbeat": "gaza-source-watch-20261219T224451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177953",
+        "reason": "Dec 19 Al-Baraka strike and Khan Younis injury previously logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177949",
+        "reason": "Prior aggregate and retrospective reconciliations."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177954",
+        "reason": "Previously logged Al-Mawasi strike."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "reason": "Previously logged casualties and aid shortfall."
+      },
+      {
+        "url": "https://apnews.com/article/01e64230ab21398794be81725bae3c84",
+        "reason": "Prior Dec 19 incidents; not corroboration of Dec 20 Abu Houli incident."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+        "reason": "Previously reviewed restrictions; syndicated update timestamp does not establish new change."
+      },
+      {
+        "url": "https://menatoday.info/news/hamas-urges-mediators-to-push-for-next-steps-under-ceasefire",
+        "reason": "Previously screened statement, no implemented crossing or negotiation change."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; no independent corroboration of Abu Houli casualty report or civilian status.",
+      "Search returns mostly older or recycled material. Newly recovered report likely published before current window based on inferred source timezone; treated as recall, not in-window publication.",
+      "Seven prior Dec 19 heartbeats directly screened, including latest broader exclusion inventory; historical production ledger not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

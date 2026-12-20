@@ -1,0 +1,89 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T204451-0800",
+  "scheduled_for": "2026-12-19T20:44:51-08:00",
+  "started_at": "2026-12-19T20:48:22-08:00",
+  "completed_at": "2026-12-20T04:49:13.062Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-20T03:48:50.993Z",
+    "end": "2026-12-20T04:49:13.062Z",
+    "method": "From previous persisted research completion; date-targeted recall includes December 20 Palestinian local date. Completion timestamp precedes ledger commit."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Searched first and retrieved update index; latest entry December 18, report dated December 17, already screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first and retrieved emergency page; no new dated Gaza update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed, recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Dec 19–20 casualties WAFA Anadolu Reuters AP",
+      "UNRWA UNICEF UN News displacement flooding aid",
+      "Hospital ambulance fuel evacuation MSF PRCS",
+      "Crossings food water WFP ICRC",
+      "Ceasefire negotiations hostages detention",
+      "Dec 20 dated WAFA Anadolu casualties",
+      "Dec 19 dated Anadolu AFP casualties",
+      "Al Jazeera Guardian Middle East Eye",
+      "WAFA Dec 20",
+      "Anadolu Dec 19",
+      "UNRWA MSF UNICEF WFP Dec 19",
+      "WHO EMRO PRCS ICRC Dec 19"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 6,
+      "dec19": 6,
+      "dec18": 0,
+      "previous_heartbeat": "gaza-source-watch-20261219T194451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Published December 18, already screened; no fresh update."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177949",
+        "reason": "December 19 medical-source aggregate, 19 retrospective reconciliations; confirmed duplicate in 04:44 heartbeat."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386",
+        "reason": "Direct retrieval shows same revised nine-fatality headline as preceding heartbeat, no body to identify distinct incident; do not count incremental casualty."
+      },
+      {
+        "url": "https://english.ahram.org.eg/NewsContent/58/1262/585282/War-on-Gaza/War-on-Gaza/Gaza-winter-storm-kills-%2C-affects-%2C-families-as-Eg.aspx",
+        "reason": "December 7, outside window."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO and Anadolu revised full text inaccessible as before.",
+      "Search returns sparse; seven additional targeted queries in second batch yielded no visible separate search hits. Not proof of absence.",
+      "Directly screened six December 19 heartbeats including preceding run with its broader exclusion list; other heartbeats and production records not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

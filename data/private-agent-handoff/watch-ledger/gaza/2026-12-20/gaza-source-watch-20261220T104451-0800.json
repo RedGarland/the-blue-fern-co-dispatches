@@ -1,0 +1,127 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T104451-0800",
+  "scheduled_for": "2026-12-20T10:44:51-08:00",
+  "started_at": "2026-12-20T10:48:28-08:00",
+  "completed_at": "2026-12-20T18:49:52.500Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T17:43:38.662Z",
+    "end": "2026-12-20T18:49:52.500Z",
+    "method": "Prior persisted research completion through current research completion; bounded recall, not proof of event or publication time."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261220-khan-younis-coastal-naval-gunfire-woman-injury",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177987",
+      "title": "Woman wounded by fire from Israeli naval vessels off the coast of Gaza's Khan Yunis",
+      "publisher": "WAFA",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "publication_time": "07:43 PM displayed; offset unspecified",
+      "event_date": "2026-12-20",
+      "event_time": null,
+      "location": "Coast of Khan Younis, southern Gaza Strip",
+      "affected_population_system": "A woman reportedly wounded by naval gunfire, according to Nasser Medical Complex. Identity, injury severity and civilian status not independently verified. No aggregate casualty adjustment.",
+      "supporting_passage": "A woman was wounded this Sunday evening by gunfire from Israeli naval vessels directed toward the coast of Khan Yunis",
+      "source_type": "Palestinian official news agency citing named medical institution",
+      "classification": "new",
+      "confidence": "medium for attributed medical report; independent confirmation unavailable",
+      "bounded_discovery_context": "Direct WAFA index and article 177987 lines 50–55. Displayed 19:43 corresponds to 09:43 PST assuming Palestinian UTC+02; exact publication offset and seconds not verified, so could straddle prior completion at 09:43:38. Identical article 177989 displayed 20:31 (10:31 PST under same assumption); duplicate excluded. Distinct from previously logged Al-Buraq drone strike and earlier Jabalia/Deir al-Balah injuries. No matching finding in all ten earlier Dec 20 heartbeats screened. Production novelty unverified."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "result": "Searched first; latest report dated Dec 17, published Dec 18, already reviewed."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first; direct global page accessible; latest located HeRAMS publication Dec 14, no newer relevant dated release found."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA latest casualty reports",
+      "Dialysis and PRCS evacuation",
+      "UN UNICEF WFP aid food water displacement crossings fuel",
+      "Reuters AP ceasefire negotiations detention hostages",
+      "Infrastructure shelter civilian casualties",
+      "WAFA exact date",
+      "Anadolu exact date",
+      "Al Jazeera exact date",
+      "ReliefWeb humanitarian",
+      "SABA dialysis and PRCS",
+      "Gaza afternoon health aid ceasefire",
+      "PIC exact date"
+    ],
+    "direct_source_checks": [
+      "https://english.wafa.ps/",
+      "https://english.wafa.ps/Pages/Details/177987",
+      "https://english.wafa.ps/Pages/Details/177989",
+      "https://www.aa.com.tr/en/middle-east/hamas-accuses-israel-s-eisenkot-of-continuing-netanyahu-s-aggressive-approach-in-gaza/4165339",
+      "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 10,
+      "previous_heartbeat": "gaza-source-watch-20261220T094451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177989",
+        "reason": "Identical duplicate of 177987, later displayed time."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/hamas-accuses-israel-s-eisenkot-of-continuing-netanyahu-s-aggressive-approach-in-gaza/4165339",
+        "reason": "Advocacy statement and overlapping casualty roundup; no implemented ceasefire or negotiation change."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats",
+        "reason": "Analysis of Friday remarks, previously screened."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza",
+        "reason": "Previously logged infant death."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177965",
+        "reason": "Previously logged aggregate."
+      },
+      {
+        "url": "https://english.palinfo.com/news/2026/12/20/375778/",
+        "reason": "Political assessment, not new operational development."
+      },
+      {
+        "url": "https://menatoday.info/news/israeli-pm-netanyahu-to-hold-security-meeting-after-delegation-returns-from-cairo",
+        "reason": "Apparent recycled account of earlier ceasefire and Ramadan timetable, inconsistent with contemporary chronology."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; no new material deterioration relative to previous run.",
+      "Search results mostly older or overlapping; not proof of absence.",
+      "Only ten December 20 heartbeats directly screened; older history and production ledger not rescanned.",
+      "Exact publication offset, identity, severity, independent confirmation and casualty aggregate inclusion unverified."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

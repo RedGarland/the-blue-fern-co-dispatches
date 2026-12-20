@@ -1,0 +1,114 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T224451-0800",
+  "scheduled_for": "2026-12-19T22:44:51-08:00",
+  "started_at": "2026-12-19T22:48:58-08:00",
+  "completed_at": "2026-12-20T06:50:32.194Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-19T21:42:15.279-08:00",
+    "end": "2026-12-20T06:50:32.194Z",
+    "method": "Prior persisted research completion to current research completion; includes December 20 Palestinian local date. Start timestamp taken from supplied run context; completion precedes ledger write."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261219-al-mawasi-police-post-four-fatalities-civilian-status-followup",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-9-palestinians-including-girl-injure-several-others-in-gaza/4164386",
+      "title": "Israeli attacks kill 9 Palestinians, including girl, injure several others in Gaza",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "publication_timestamp": null,
+      "source_updated_date": "2026-12-20",
+      "source_updated_at": null,
+      "event_date": "2026-12-19",
+      "event_time": null,
+      "location": "Al-Mawasi, west of Khan Younis, southern Gaza Strip",
+      "affected_population_system": "Gaza Interior Ministry now explicitly attributes four deaths in the previously reported police-post strike to three police assistants (Iyad al-Amour, 25; Amr Khreis, 22; Mohammed al-Lahham, 21) and one civilian whose name was not disclosed. This is a material victim-status and identity clarification, not four new deaths. Earlier AP reporting attributes a competing militant-target claim to the Israeli military; civilian status and exact incident linkage remain unverified independently.",
+      "supporting_passage": "three police assistants and a civilian were killed",
+      "source_type": "Established news agency citing Gaza Interior Ministry statement",
+      "classification": "follow-up",
+      "confidence": "medium for directly retrieved attributed statement; low-to-medium for independently unverified victim status",
+      "bounded_discovery_context": "Full body of revised article 4164386 recovered after preceding runs could retrieve only its headline. Lines 47, 52, 58–62 support the new attribution and identification. Related findings gaza-20261219-al-mawasi-nuss-four-fatalities-followup and gaza-20261219-al-mawasi-police-post-linkage-followup; AP checkpoint report likely overlaps. No new distinct casualty counted. Publication date Dec 19, displayed update Dec 20, no update time/offset; newly recovered clarification, not a current-hour incident. No corresponding victim-status breakdown found in the 15 directly screened Dec 19 heartbeats; production novelty not verified."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Searched first and directly retrieved; Dec 17 report published Dec 18, previously screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first and opened emergency overview; no new dated release. HeRAMS November infographics published Dec 14, outside window."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Targeted search and direct open attempted; regional site inaccessible, recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WHO EMRO situation reports",
+      "Dec 20 WAFA Anadolu casualties",
+      "Hospitals ambulances fuel medical evacuation PRCS MSF",
+      "Aid crossings water displacement UNRWA UNICEF WFP",
+      "Ceasefire negotiations detention hostages Reuters AP",
+      "Dec 20 civilian injuries infrastructure",
+      "Exact Dec 20 WAFA",
+      "Exact Dec 20 Anadolu",
+      "Revised nine-fatality Anadolu report",
+      "Dec 20 Al Jazeera",
+      "ReliefWeb aid hospital evacuation",
+      "Reuters AFP AP crossings ceasefire humanitarian"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 15,
+      "dec19": 15,
+      "dec18": 0,
+      "previous_heartbeat": "gaza-source-watch-20261219T214451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-9-palestinians-including-girl-injure-several-others-in-gaza/4164386",
+        "reason": "Full body recovered. Revised nine-death aggregate includes already logged Al-Qarara death from prior wounds, police-post deaths, Deir al-Balah, Beit Lahia and Al-Maghazi. All other incidents including Al-Musddar, Al-Nasr, Khan Younis injuries and Al-Kamaliya school damage already recorded. Conflicting Al-Maghazi father status previously logged. No extra death inferred from headline; only police victim-status breakdown accepted."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Published Dec 18, prior reviewed report."
+      },
+      {
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "reason": "Published Dec 14 with data through Nov 30; not a new release in window."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot",
+        "reason": "Dec 18 statement, no newly implemented ceasefire change or dated operational change established."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go",
+        "reason": "Dec 18 explainer and previously screened police training agreement; no new implemented change."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO still inaccessible. Anadolu full-text access restored for revised URL in this execution.",
+      "Search results predominantly old, unrelated or overlapping; not all targeted queries yielded separately visible relevant results. No independent corroboration of victim breakdown.",
+      "15 Dec 19 heartbeat files directly screened, not complete historical production or Dec 18 ledger. Exact update timestamp and event time unknown."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

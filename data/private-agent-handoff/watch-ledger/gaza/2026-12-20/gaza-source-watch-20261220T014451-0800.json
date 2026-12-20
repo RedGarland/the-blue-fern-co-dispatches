@@ -1,0 +1,117 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T014451-0800",
+  "scheduled_for": "2026-12-20T01:44:51-08:00",
+  "started_at": "2026-12-20T01:49:35-08:00",
+  "completed_at": "2026-12-20T09:50:51.038Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T08:47:19.498Z",
+    "end": "2026-12-20T09:50:51.038Z",
+    "method": "Previous persisted research completion to current research completion; bounded recall of newly discovered material updates."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261220-hospital-casualty-report-24h-aggregate",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177965",
+      "title": "Death toll in Gaza rises to 74,944, with 176,651 injured since October 2023",
+      "publisher": "WAFA",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "publication_time": "10:51 AM displayed; offset unspecified",
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip, territory-wide",
+      "affected_population_system": "Medical sources report hospitals received 11 fatalities and 14 injured people in the previous 24 hours. Reported cumulative totals are 74,944 deaths and 176,651 injured, compared with 74,933 and 176,638 in the December 19 WAFA update. Ceasefire totals reported as 1,805 deaths and 6,503 injuries. Rescue access impediments persist; not a newly established change in rescue capability. Aggregate update only: overlaps previously recorded incidents and must not be added to their casualty counts. Civilian status and individual incident dates unknown.",
+      "supporting_passage": "hospitals across the Gaza Strip received 11 fatalities and 14 injured people over the past 24 hours.",
+      "source_type": "Palestinian official news agency citing medical sources",
+      "classification": "follow-up",
+      "confidence": "medium for attributed aggregate; individual casualty status, independent corroboration and reconciliation unverified",
+      "bounded_discovery_context": "WAFA article 177965 full text lines 35–46, discovered through related-news link on previously logged 177964 and confirmed on WAFA homepage. Displayed 10:51 AM corresponds to 00:51 PST if Palestinian local time UTC+02; offset not specified. Comparison with WAFA 177949 (December 19); earlier aggregate identified as previously logged by several prior heartbeats. No matching December 20 aggregate in six directly screened heartbeats. Treat as material new hospital reporting period, not 11 independently new deaths. Production novelty not checked."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "result": "Searched first. Index and Dec 17 report (published Dec 18) retrieved; no later report surfaced."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first; emergency overview accessible, no new dated release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/priority-areas/emergency-situation-in-gaza.html",
+        "result": "Direct retrieval failed, recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "Anadolu Reuters AP ceasefire casualties",
+      "Hospital ambulance evacuation fuel",
+      "Aid crossing food water displacement UN agencies",
+      "Negotiations hostages detention",
+      "Infrastructure flooding collapse",
+      "WAFA Anadolu recent casualties",
+      "Humanitarian aid health ceasefire",
+      "WAFA site recent",
+      "Anadolu site recent",
+      "WHO EMRO health",
+      "Al Jazeera Middle East Eye recent"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 6,
+      "dec19": 5,
+      "dec20": 1,
+      "previous_heartbeat": "gaza-source-watch-20261220T004451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177964",
+        "reason": "Already logged in immediately prior heartbeat."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/3-palestinians-killed-1-injured-in-israeli-attacks-on-gaza/4164953",
+        "reason": "Previously logged follow-ups; direct retrieval failed this run."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177949",
+        "reason": "Dec 19 aggregate previously logged; baseline only."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-9-palestinians-including-girl-injure-several-others-in-gaza/4164386",
+        "reason": "Prior incidents and victim-status follow-up already screened."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Published Dec 18, previously screened."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177906",
+        "reason": "Dec 17 field hospital flooding, outside window; no new capacity change established."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; direct retrieval of previously logged Anadolu Dec 20 article failed.",
+      "Many targeted searches returned stale, overlapping or no separately visible relevant results; no fresh developments verified in other monitored classes.",
+      "Source display time offset, individual casualty status and production novelty unverified. Six recent heartbeats directly screened; historical production and older ledgers not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

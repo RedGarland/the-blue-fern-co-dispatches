@@ -1,0 +1,110 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261219T214451-0800",
+  "scheduled_for": "2026-12-19T21:44:51-08:00",
+  "started_at": "2026-12-19T21:41:16-08:00",
+  "completed_at": "2026-12-20T05:42:15.279Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-19",
+    "start": "2026-12-20T04:49:13.062Z",
+    "end": "2026-12-20T05:42:15.279Z",
+    "method": "Prior persisted research completion through this research completion; date-targeted recall includes Dec 20 Palestinian local date. Runtime began shortly before nominal scheduled slot; completion precedes ledger write."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched and opened first; latest listed report dated Dec 17, published Dec 18, already screened."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched first; emergency overview subsequently opened, no new dated Gaza release."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct retrieval failed; recurring limitation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Dec 19–20 casualties WAFA Anadolu",
+      "Aid and crossings UNRWA WFP UNICEF",
+      "Hospitals ambulances fuel medical evacuation PRCS MSF",
+      "Flooding displacement water infrastructure",
+      "Ceasefire detention hostages Reuters AP",
+      "Dec 20 Al Jazeera civilian casualties",
+      "Exact Dec 20 WAFA Anadolu date",
+      "Anadolu revised fatality headline",
+      "WAFA Dec 20",
+      "UN humanitarian aid Dec 19",
+      "ICRC MSF medical evacuation crossings detention",
+      "Reuters AP AFP Guardian Middle East Eye latest attacks"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 6,
+      "dec19": 6,
+      "dec18": 0,
+      "previous_heartbeat": "gaza-source-watch-20261219T204451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Published Dec 18; previously reviewed."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177949",
+        "reason": "Dec 19 aggregate and retrospective reconciliation previously recorded."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386",
+        "reason": "Same revised nine-fatality headline; body still inaccessible, no distinct incident or update time verified."
+      },
+      {
+        "url": "https://apnews.com/article/01e64230ab21398794be81725bae3c84",
+        "reason": "Previously screened report; indexed summary overlaps prior Al-Maghazi, Deir al-Balah, Beit Lahia and checkpoint reports. Syndication dated Dec 19; no new incident established."
+      },
+      {
+        "url": "https://vancouver.citynews.ca/2026/12/19/israeli-strikes-kill-8-in-gaza-as-army-reinforces-troops-in-west-bank-and-other-mideast-news/",
+        "reason": "AP syndication last updated Dec 19 13:22 displayed time; direct retrieval failed; same report."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+        "reason": "Prior restriction and rehabilitation reporting, no new change."
+      },
+      {
+        "url": "https://www.reuters.com/world/trumps-board-peace-signs-agreement-with-egypt-train-new-gaza-police-force-2026-12-17/",
+        "reason": "Dec 17 agreement already screened; no new deployment."
+      },
+      {
+        "url": "https://www.reuters.com/investigations/gazas-new-gunmen-inside-palestinian-militias-working-israel-2026-12-17/",
+        "reason": "Earlier investigation already reviewed, no new development in window."
+      },
+      {
+        "url": "https://www.un.org/unispal/en/un-relief-chief-urges-immediate-action-seize-opening-more-aid-gaza",
+        "reason": "Dec 13 statement, outside window."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible and Anadolu article body unavailable as in preceding runs.",
+      "AP syndication direct retrieval failed; indexed AP reporting overlaps known incidents.",
+      "Results predominantly old or overlapping; batch responses did not establish fresh coverage for every individual search topic. No qualifying finding is not proof of absence.",
+      "Six Dec 19 heartbeat files read directly, including broader earlier exclusions; other heartbeat files and production records not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T004451-0800",
+  "scheduled_for": "2026-12-21T00:44:51-08:00",
+  "started_at": "2026-12-21T00:47:46-08:00",
+  "completed_at": "2026-12-21T00:48:48-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-20T23:41:47-08:00",
+    "end": "2026-12-21T00:48:48-08:00",
+    "method": "Prior persisted research completion through current research completion; source-local dates retained."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261221-gaza-city-zaytoun-rimal-injury-severity-hospital-followup-aa4165552",
+      "canonical_source_url": "https://aa.com.tr/en/middle-east/3-palestinians-in-gaza-killed-5-injured-in-fresh-israeli-attacks-amid-ceasefire-violations/4165552",
+      "title": "3 Palestinians in Gaza killed, 5 injured in fresh Israeli attacks amid ceasefire violations",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_timestamp": null,
+      "event_date": "2026-12-21",
+      "event_time": null,
+      "location": "Zeitoun and western Gaza City (Al-Rimal vicinity); Al-Shifa Hospital",
+      "affected_population_system": "Medical sources report one critically injured person from the Zeitoun incident and four injured from the western Gaza City incident received at Al-Shifa Hospital. Three previously reported fatalities are not new; five reported injuries clarify an earlier unspecified injury count, not additional injuries. Civilian status unverified.",
+      "supporting_passage": "another person in critical condition ... four Palestinians with varying injuries were taken to Al-Shifa Hospital",
+      "source_type": "Established news agency citing medical sources",
+      "classification": "follow-up",
+      "confidence": "medium; directly indexed attributable medical-source account, prior WAFA reporting consistent on fatalities and locations, exact injury count/severity independently unconfirmed",
+      "bounded_discovery_context": "Discovered in targeted December 21 casualty/healthcare search. Prior 22:44 December 20 PST heartbeat recorded WAFA 177998 reporting three fatalities and unspecified injuries in two incidents. Anadolu adds severity, quantified injury count and receiving hospital. Exact publication hour unknown; newly discovered follow-up, not confirmed in-window publication. Mobile duplicate excluded. No additional casualties counted; no hospital capacity change inferred; production novelty unverified."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest homepage report dated Dec 17, published Dec 18; no newer report surfaced."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first; main emergency page accessible; no new dated Gaza release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct retrieval inaccessible; continuing known degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Dec 21 WAFA casualties",
+      "aid crossings fuel hospitals evacuation",
+      "displacement flooding water food UN agencies",
+      "ceasefire detention hostages Rafah Reuters AP",
+      "Arabic WAFA casualties crossings",
+      "Arabic Al Jazeera hospitals displacement aid",
+      "PRCS MSF infrastructure",
+      "UN News ICRC humanitarian aid",
+      "Dec 21 casualty reports WAFA Anadolu Al Jazeera",
+      "humanitarian aid dialysis shelter water",
+      "Arabic latest Gaza humanitarian and casualties",
+      "ceasefire civilian impact Reuters AP AFP"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 24,
+      "previous_heartbeat": "gaza-source-watch-20261220T234451-0800",
+      "production_ledger_rescanned": false,
+      "method": "All 24 December 20 hourly files parsed; initial batch reached call ceiling after 18 successful reads; remaining six read in separate call with repeat of key 22:44 record. December 19 not independently reread."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177995",
+        "reason": "Grocery and tent casualties already logged."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Older release."
+      },
+      {
+        "url": "https://www.dawn.com/news/2052685",
+        "reason": "AFP weekend recap; not established as new incident or material follow-up within bounded window; potential overlap with prior reporting."
+      },
+      {
+        "url": "https://www.wafa.ps/news/2026/12/21/3-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%AC%D8%B1%D8%A7%D8%A1-%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%BA%D8%B2%D8%A9",
+        "reason": "Arabic counterpart to prior WAFA report; no new injury count. Reports fire toward tents without documented casualties/damage."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; OCHA and main WHO page accessible.",
+      "Sparse current-day search returns; no confirmed new incident.",
+      "Anadolu injury detail and hospital attribution remain independently unverified; exact publication time unknown.",
+      "December 19 and historical production records not rescanned.",
+      "Completion timestamp is research completion before persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

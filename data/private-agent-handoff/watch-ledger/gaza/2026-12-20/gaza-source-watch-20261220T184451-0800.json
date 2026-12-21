@@ -1,0 +1,101 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T184451-0800",
+  "scheduled_for": "2026-12-20T18:44:51-08:00",
+  "started_at": "2026-12-20T18:46:10-08:00",
+  "completed_at": "2026-12-20T18:46:58-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-21T01:48:10.604Z",
+    "end": "2026-12-21T02:46:58Z",
+    "method": "Prior persisted research completion through current research completion; bounded recall of material newly discovered reports; publication/event time not assumed."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first; latest listed report dated Dec 17, published Dec 18; no newer Gaza update surfaced."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Domain-restricted search first; direct emergency page also accessible, no new dated Gaza update identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access failed; continuing known degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Dec 20–21 late casualties/hospitals WAFA",
+      "Aid crossings fuel medical evacuation PRCS",
+      "Food water shelter flooding UN UNICEF WFP",
+      "Hospital ambulance dialysis MSF",
+      "Ceasefire hostages detainees Reuters AP",
+      "Infrastructure strikes civilian impact Al Jazeera",
+      "Dec 21 morning casualties and crossings",
+      "UNRWA PRCS MSF aid",
+      "Arabic Dec 21 early casualties hospitals crossings",
+      "Detention ceasefire Mladenov",
+      "Water sanitation shelter food medical supplies",
+      "Dec 20 late WAFA"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 18,
+      "previous_heartbeat": "gaza-source-watch-20261220T174451-0800",
+      "production_ledger_rescanned": false,
+      "older_screening_limitation": "All nominal Dec 20 hours 00–17 successfully retrieved; Dec 19 not reread."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177995",
+        "reason": "Previously logged Al-Bassa grocery strike and Al-Mawasi tent injuries."
+      },
+      {
+        "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-5-palestinians-injure-others-in-gaza-despite-ceasefire/4164953",
+        "reason": "Previously logged casualties and follow-ups."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+        "reason": "Previously logged displacement and medical transport disruption."
+      },
+      {
+        "url": "https://apnews.com/article/0efe534fcfd665b91bb13676cf8f85ee",
+        "reason": "Previously logged infant death and disarmament demand; same AP article identifier."
+      },
+      {
+        "url": "https://www.arabnews.com/middle-east/aid-groups-report-no-improvement-in-gaza-access-under-new-government-3017100",
+        "reason": "Reuters report on continued access restrictions, syndicated Dec 19–20; prior heartbeat explicitly excluded underlying Reuters report. No distinct new update established."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177906",
+        "reason": "Dec 17 field hospital flooding; older report, no new functioning-capacity change verified."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=gOBjcx08O2c",
+        "reason": "Al Jazeera Arabic indexed video description attributes over 21,000 patients needing treatment abroad and partial hospital operation to hospital spokesperson. Direct video retrieval failed; no verified new change or publication hour; not promoted on indexed description alone."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO still inaccessible; WHO main emergency page and OCHA available.",
+      "Search results mainly older or overlapping; no distinct new event or material follow-up verified.",
+      "December 19 and production records not rescanned.",
+      "Completion timestamp marks end of research immediately before heartbeat persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T084451-0800",
+  "scheduled_for": "2026-12-21T08:44:51-08:00",
+  "started_at": "2026-12-21T08:47:07-08:00",
+  "completed_at": "2026-12-21T08:48:23-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T07:49:33-08:00",
+    "end": "2026-12-21T08:48:23-08:00",
+    "method": "Previous persisted completion to observed research completion; newly discovered earlier reporting distinguished from in-window publication."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "event_date": "2026-12-21",
+      "event_time": null,
+      "classification": "new",
+      "finding_id": "gaza-20261221-deir-al-balah-khan-younis-afternoon-casualties-wafa",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/21/11-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7-%D9%85%D9%86-%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%86-%D8%A8%D9%8A%D9%86%D9%87%D9%85%D8%A7-%D8%B7%D9%81%D9%84%D8%A9",
+      "title": "11 شهيدا من فجر اليوم.. شهيدان بينهما طفلة وإصابتان برصاص الاحتلال في قطاع غزة",
+      "publisher": "WAFA",
+      "publication_timestamp": "2026-12-21T17:42:00+02:00",
+      "location": "Eastern Deir al-Balah and western Khan Younis, Gaza Strip",
+      "affected_population_system": "Al-Aqsa Martyrs Hospital reports two people, including a girl, killed by Israeli gunfire in eastern Deir al-Balah. WAFA separately reports two women wounded, one in eastern Deir al-Balah and one in western Khan Younis. Newly reported locations and incidents compared with eight same-day heartbeats. No cumulative casualty arithmetic; precise event timing and identities not verified.",
+      "supporting_passage": "وأفاد مستشفى شهداء الأقصى باستشهاد مواطن وطفلة برصاص قوات الاحتلال شرقي مدينة دير البلح وسط القطاع.",
+      "source_type": "Palestinian official news agency citing hospital and local reporting",
+      "confidence": "medium; named hospital attribution for deaths, injuries reported without independent corroboration",
+      "bounded_discovery_context": "Direct Arabic WAFA homepage navigation and article inspection after targeted searches; publication displayed 17:42 Palestinian local time (07:42 PST, seven minutes before window start), newly discovered recall. Timezone inferred from Palestinian agency local convention; exact event time unknown. Distinct from morning Nuseirat, Gaza City and earlier Khan Younis death-from-wounds records."
+    },
+    {
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "event_date": "2026-12-21",
+      "event_time": null,
+      "classification": "new",
+      "finding_id": "gaza-20261221-qalandiya-military-court-preparation-gaza-detainees-wafa",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/21/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%B4%D8%B1%D8%B9-%D8%A8%D8%AA%D8%AC%D8%B1%D9%8A%D9%81-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8D-%D9%81%D9%8A-%D9%82%D9%84%D9%86%D8%AF%D9%8A%D8%A7-%D9%84%D8%A5%D9%82%D8%A7%D9%85%D8%A9",
+      "title": "الاحتلال يشرع بتجريف أراضٍ في قلنديا لإقامة مجمع محاكم عسكرية لمحاكمة أسرى من غزة",
+      "publisher": "WAFA",
+      "publication_timestamp": "2026-12-21T17:57:00+02:00",
+      "location": "Qalandiya, north of Jerusalem; Gaza detainees affected",
+      "affected_population_system": "Jerusalem governorate, citing Israeli Channel 14, reports commencement of land clearance for a planned military court complex for Gaza detainees accused by Israel of involvement in October 7. This is preparatory construction, not a functioning court, new detention count, conviction or completed trial.",
+      "supporting_passage": "تمهيدا لإقامة مجمع محاكم عسكرية مخصص لمحاكمة أسرى من قطاع غزة",
+      "source_type": "Official Palestinian news agency relaying attributed governorate and Israeli media reporting",
+      "confidence": "medium-low; underlying Israeli report and construction not independently verified",
+      "bounded_discovery_context": "Direct Arabic WAFA homepage and article inspection. Published 17:57 Palestinian local time (07:57 PST, within window; timezone inferred from local convention). Gaza-specific detention link despite location outside Gaza. No corresponding same-day watch record."
+    },
+    {
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "event_date": "2026-12-21",
+      "event_time": null,
+      "classification": "follow-up",
+      "finding_id": "gaza-20261221-board-of-peace-eisenkot-implementation-meeting-reuters",
+      "canonical_source_url": "https://www.reuters.com/world/middle-east/board-peace-says-gaza-demilitarisation-has-chance-succeed-after-eisenkot-meeting-2026-12-21/",
+      "title": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
+      "publisher": "Reuters",
+      "publication_timestamp": null,
+      "location": "Israel; Gaza ceasefire, withdrawal and reconstruction",
+      "affected_population_system": "Board of Peace says Israeli PM Eisenkot reaffirmed prior agreements at a Monday meeting with Tony Blair and Nickolay Mladenov, with further implementation planning in coming weeks. Board links withdrawal and reconstruction to verified demilitarisation. Separate contact from already logged Egypt-Israel call; no new agreement, actual withdrawal, disarmament, or reconstruction verified.",
+      "supporting_passage": "the board did not specify how much time would be given to diplomatic efforts",
+      "source_type": "Established wire reporting citing Board of Peace statement",
+      "confidence": "medium; attributed board statement, no independent primary statement inspection",
+      "bounded_discovery_context": "Twelfth targeted query returned Reuters article; full text opened. Exact publication time unavailable; same-day meeting newly discovered. Prior week's police training agreement excluded as earlier reporting."
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched and opened first; OCHA latest situation report dated Dec 17 published Dec 18; WHO main emergency page accessible, WHO EMRO inaccessible. No new dated primary OCHA/WHO item surfaced. AP full article inaccessible; indexed summary and other reporting available.",
+    "Exactly 12 additional targeted searches: eight initial fast queries, two slow queries and two final fast queries; direct source navigation separately. Initial eight-query batch returned only one stale relevant report, subsequent queries and direct WAFA navigation recovered coverage.",
+    "Eight prior December 21 heartbeats read and screened; December 20 batch retrieval hit maximum tool calls and could not be fully verified this run. Prior visible conversation summaries supplemented deduplication. Historical production not rescanned.",
+    "Previously recorded infant deaths, UNRWA shelter incidents, tent shipments, evacuation arrangements, hospital aggregate and Egyptian aid convoy not repeated. No new verified aid or health capacity change found. Reported daily cumulative casualty figures not promoted. Exact event times unknown.",
+    "Completed_at reflects observed research completion prior to persistence. No production, publication, approvals or scheduling changes."
+  ]
+}

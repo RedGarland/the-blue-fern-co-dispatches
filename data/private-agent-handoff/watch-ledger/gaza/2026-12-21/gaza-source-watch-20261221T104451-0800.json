@@ -1,0 +1,45 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T104451-0800",
+  "scheduled_for": "2026-12-21T10:44:51-08:00",
+  "started_at": "2026-12-21T10:40:12-08:00",
+  "completed_at": "2026-12-21T10:42:12-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T09:41:28-08:00",
+    "end": "2026-12-21T10:42:12-08:00",
+    "method": "Prior persisted research completion to current observed research completion; earlier newly discovered reporting explicitly marked recall."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261221-infant-cold-death-neonatal-nursery-capacity-followup-ap",
+      "canonical_source_url": "https://apnews.com/article/b10a84fb9b0d4e5a3e0a7d70a3e9bfd7",
+      "accessed_source_url": "https://www.audacy.com/wwl/news/world/israel-eisenkot-trump-gaza-december-21-2026-b10a84fb9b0d4e5a3e0a7d70a3e9bfd7",
+      "title": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump",
+      "publisher": "Associated Press",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_timestamp": "2026-12-21T05:59:00-05:00",
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip; hospital and precise location unknown",
+      "affected_population_system": "Neonatal care access: AP reports named father Hassan al-Bahtiti said the family was told no room was available in the hospital nursery; his son Ali died two days later. Article also reports the Health Ministry's previously logged 12-day-old boy hypothermia death; likely related, but individual linkage not explicit. Do not count another death or infer hospital capacity figures or causation.",
+      "supporting_passage": "whose son Ali died two days after he said the family was told there was no room in the hospital nursery.",
+      "source_type": "Established wire reporting, named family testimony, full text accessible via syndication",
+      "classification": "follow-up",
+      "confidence": "medium for attributed family account; low for facility-level capacity inference and linkage to prior death; independent hospital confirmation absent",
+      "bounded_discovery_context": "Additional query on crossings/aid/ceasefire returned AP and Audacy syndication. AP direct access failed; full syndication lines 61–65 and 85–93 read. Displayed publication 05:59 ET (02:59 PST) predates window; newly discovered material recall, not new in-window event. Compared against all 34 prior Dec 20–21 ledger records; no prior nursery-access detail found. No aggregate casualty change."
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first; OCHA latest report dated Dec 17, published Dec 18. WHO global emergency page accessible, WHO EMRO unavailable. WHO Dec 18 amputation analysis posted Dec 20 on ReliefWeb corresponds to previously logged rehabilitation finding; excluded as duplicate.",
+    "Exactly 12 additional targeted search queries, two batches of 8 and 4, plus direct source navigation and opens. AP direct inaccessible but full AP syndication recovered. WHO EMRO remains a coverage limitation; no new material access degradation beyond recurring restrictions.",
+    "All 10 Dec 21 and all 24 Dec 20 heartbeat contents fetched and screened in bounded batches; historical production records not rescanned. Previously logged casualty, crossing, ceasefire and aid reports excluded; English WAFA 20:04 article largely repeats Arabic 19:04 report from prior watch. West Deir al-Balah/Al-Bassa report overlaps possible Dec 20 grocery strike with differing injury counts; no additional casualty count or new incident asserted. No verified new aid delivery or system-wide capacity change identified.",
+    "Started before nominal scheduled timestamp, as supplied by run clock. Completion is research completion before persistence. No production, publishing, approval or scheduling changes."
+  ]
+}

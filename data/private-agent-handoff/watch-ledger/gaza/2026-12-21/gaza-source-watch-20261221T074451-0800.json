@@ -1,0 +1,64 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T074451-0800",
+  "scheduled_for": "2026-12-21T07:44:51-08:00",
+  "started_at": "2026-12-21T07:48:25-08:00",
+  "completed_at": "2026-12-21T07:49:33-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T06:49:20.962-08:00",
+    "end": "2026-12-21T07:49:33-08:00",
+    "method": "Prior persisted research completion through current research completion; newly discovered earlier reporting classified as recall; source-local dates retained."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261221-unrwa-shelter-civil-defense-hospital-intake-followup-saudi-gazette",
+      "canonical_source_url": "https://saudigazette.com.sa/article/667119/world/8-palestinians-killed-in-israeli-attacks-on-gaza",
+      "title": "Eight Palestinians killed in Israeli attacks on Gaza",
+      "publisher": "Saudi Gazette (agencies; AFP and Anadolu attributed)",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_timestamp": null,
+      "event_date": "2026-12-21",
+      "event_time": null,
+      "location": "Gaza City; Al-Shifa Hospital",
+      "affected_population_system": "Gaza Civil Defence spokesperson Mahmoud Bassal reportedly gave a higher fatality figure and specified 11 injured patients transferred to Al-Shifa following the previously logged shelter incident. Anadolu separately attributes a higher fatality figure to a hospital medical source. Earlier WAFA and Reuters accounts differ. No added casualties inferred or totals reconciled; the previously recorded UNRWA correction to the location is retained.",
+      "supporting_passage": "He said four dead, including a woman, and 11 wounded had been taken to Al-Shifa Hospital",
+      "source_type": "Established newspaper republishing attributed wire reporting",
+      "classification": "follow-up",
+      "confidence": "medium; attributable civil defence statement with medical source reporting; discrepancy with earlier reports unresolved",
+      "bounded_discovery_context": "Single relevant indexed article returned from 12 targeted search attempts; directly opened full text. Displays Dec 21 15:15, timezone unspecified; if Saudi local time, 04:15 PST, before observation window. Newly discovered recall rather than newly published in-window event. Dec 21 01-hour WAFA shelter report and 04-hour Reuters UNRWA facility correction screened. No replacement of earlier casualty figures or confirmation of building identity."
+    },
+    {
+      "finding_id": "gaza-20261221-nuseirat-hospital-injury-count-followup-saudi-gazette",
+      "canonical_source_url": "https://saudigazette.com.sa/article/667119/world/8-palestinians-killed-in-israeli-attacks-on-gaza",
+      "title": "Eight Palestinians killed in Israeli attacks on Gaza",
+      "publisher": "Saudi Gazette (agencies; Anadolu attributed)",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_timestamp": null,
+      "event_date": "2026-12-21",
+      "event_time": null,
+      "location": "Nuseirat refugee camp, central Gaza; Al-Aqsa Martyrs Hospital",
+      "affected_population_system": "Anadolu cites an Al-Aqsa Martyrs Hospital medical source specifying two injured persons in the previously logged Nuseirat incident. Earlier WAFA described unspecified injuries and one fatality. No additional casualties counted.",
+      "supporting_passage": "injured two others in the Nuseirat refugee camp",
+      "source_type": "Established newspaper republishing attributed wire reporting",
+      "classification": "follow-up",
+      "confidence": "medium; medical source attributed through wire republication; underlying hospital record not independently verified",
+      "bounded_discovery_context": "Same article as shelter follow-up; different already logged incident. Dec 21 01-hour WAFA Nuseirat record screened. Exact event and publication times unknown; likely earlier reporting newly discovered, not a confirmed in-window event."
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first; OCHA latest situation report dated Dec 17, published Dec 18; WHO main emergency page accessible but no current dated update; WHO EMRO emergency situation reports inaccessible (ongoing).",
+    "Exactly 12 additional targeted search queries submitted in one batch: casualties/shelter; UN humanitarian food/water; hospital/ambulance/evacuation/fuel; crossing/aid; negotiations/hostages; military civilian harm; infrastructure/displacement; ICRC/MSF; Arabic humanitarian; UN News; Guardian/BBC; detention. Only one relevant result returned across batch, per-query success or failure not exposed. Direct source page navigation provided additional coverage but did not count as new search queries. Sparse search returns materially limit breadth.",
+    "English and Arabic WAFA homepages directly checked; latest relevant casualty/infant stories previously logged. Dec 20 grocery store and tent attacks already recorded; Dec 20 newborn feature describes Dec 12 incident and is outside bounded new-event window; Ofer detainee health article identifies West Bank detainees, excluded as no Gaza link.",
+    "All 31 prior Dec 20–21 heartbeats screened via seven Dec 21 full records and 24 Dec 20 title/URL/ID summaries; initial oversized retrieval exceeded call limit, recovered in batches. December 19 and historical production records not rescanned.",
+    "No cumulative casualty arithmetic or new incident count; two separate material follow-ups from one attributed wire roundup. Unspecified publication timezone and no primary hospital records. No new verified aid, crossing, healthcare capacity, displacement or ceasefire changes found in returned material.",
+    "No approval, publication, production or schedule changes. completed_at is last observed research completion timestamp before persistence."
+  ]
+}

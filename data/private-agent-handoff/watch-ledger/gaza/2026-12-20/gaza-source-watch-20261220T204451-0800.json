@@ -1,0 +1,134 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T204451-0800",
+  "scheduled_for": "2026-12-20T20:44:51-08:00",
+  "started_at": "2026-12-20T20:44:38-08:00",
+  "completed_at": "2026-12-21T04:46:32.976Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-21T03:45:24.243Z",
+    "end": "2026-12-21T04:46:32.976Z",
+    "method": "Prior persisted research completion through current research completion; bounded recall of material newly discovered reports; both reports predate window."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261220-rafah-awatif-washah-detention-return-access",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177996",
+      "title": "Israeli forces detain 62-year-old Palestinian woman upon her return to Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "event_date": "2026-12-20",
+      "event_time": null,
+      "location": "Rafah crossing, Gaza-Egypt border",
+      "affected_population_system": "WAFA reports detention of Awatif Abdul Rahman Washah, 62, while returning to Gaza. Passenger movement data cited by WAFA indicate 42 returned and two were turned back. The 45 departures (20 patients and 25 companions) duplicate prior 09-hour finding and are not counted again. Reason and destination of detention unknown.",
+      "supporting_passage": "Two passengers were turned back, while Washah was abducted by Israeli forces upon her return.",
+      "source_type": "Palestinian official news agency citing passenger movement data",
+      "classification": "new",
+      "confidence": "medium; full text directly retrieved, Sawa indexed report attributes detention to Gaza Crossings and Borders Authority; original authority statement and Israeli response not retrieved",
+      "bounded_discovery_context": "Late WAFA casualty search exposed related-news link; direct WAFA article lines 44–48, displayed 23:00 Dec 20, timezone not explicitly stated. Sawa indexed report https://palsawa.com/en/palestinian-news/2026/12/20/israel-detains-elderly-woman-at-rafah-crossing-bringing-arrests-to-14 corroborates the reported detention but direct retrieval failed. Newly discovered in recall, not an in-window event. No matching finding in 20 earlier same-day heartbeats; production novelty unchecked."
+    },
+    {
+      "finding_id": "gaza-20261220-medical-evacuation-21000-hospital-spokesperson-recall",
+      "canonical_source_url": "https://www.aljazeera.net/news/2026/12/20/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D9%89-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%86-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D9%81%D9%8A",
+      "title": "فلسطين.. شهداء ومصابون في غزة واعتقالات واسعة بالضفة الغربية",
+      "publisher": "Al Jazeera Arabic",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip; Al-Aqsa Martyrs Hospital spokesperson",
+      "affected_population_system": "Hospital spokesperson Khalil al-Daqran told Al Jazeera that more than 21,000 ill or injured people require treatment outside Gaza; he attributed more than 2,000 patient deaths to inability to travel for treatment and reported partial hospital operation amid shortages. Counts are attributed estimates, not independently verified, not necessarily new increases, and not added to casualty aggregates.",
+      "supporting_passage": "أكثر من 21 ألف مريض ومصاب بحاجة إلى العلاج خارج قطاع غزة",
+      "source_type": "Established broadcaster reporting named hospital spokesperson interview",
+      "classification": "follow-up",
+      "confidence": "medium for attributed statement; underlying patient register, methodology and time span not verified",
+      "bounded_discovery_context": "Arabic targeted search; directly retrieved article lines 89–94, last updated Dec 20 16:01 Mecca time (13:01 UTC); first publication and interview time unknown. Prior 18-hour heartbeat excluded indexed video due to failed direct retrieval; text now verified. Al Shorouk indexed report also mentions waiting cases; no independent count verification. Newly substantiated material medical-access detail, not an in-window change; production novelty unchecked."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first via domain search; most recent situation report dated Dec 17, published Dec 18; no newer release surfaced."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first via domain search and direct emergency page; no new dated Gaza release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access failed; known continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Late Dec 20–21 casualties WAFA Al Jazeera",
+      "Aid crossings food water fuel UN WFP UNICEF",
+      "Hospital ambulance evacuation PRCS MSF",
+      "Ceasefire hostages detainees Reuters AP",
+      "Displacement tents flooding infrastructure",
+      "Late casualties WAFA Al Jazeera alternate search",
+      "Late aid hospital ceasefire alternate search",
+      "Exact WAFA detention title",
+      "Arabic Dec 21 casualties crossings detention",
+      "PRCS detention return crossing",
+      "Medical evacuation dialysis fuel",
+      "Dec 21 humanitarian crossing water aid"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 20,
+      "previous_heartbeat": "gaza-source-watch-20261220T194451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.palinfo.com/news/2026/12/20/375785/",
+        "reason": "Dialysis shutdown warning and session reductions already recorded in 09-hour heartbeat."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177995",
+        "reason": "Prior grocery and tent strike findings."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+        "reason": "Prior casualty and transport/displacement findings."
+      },
+      {
+        "url": "https://english.ahram.org.eg/NewsContentP/58/586279/War-on-Gaza/Israel-detains-Palestinian-cancer-patient-returnin.aspx",
+        "reason": "Earlier October/December detentions re-reported; no distinct new event."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+        "reason": "Older report already excluded by earlier watch."
+      },
+      {
+        "url": "https://apnews.com/article/0efe534fcfd665b91bb13676cf8f85ee",
+        "reason": "Previously logged infant death and negotiation demand."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; OCHA and WHO main page accessible.",
+      "Sawa direct retrieval failed; WAFA direct text supports detention.",
+      "Both findings predate the window and are newly discovered or newly substantiated recall, not confirmed new in-window events.",
+      "December 19 records and production history not rescanned.",
+      "Completion timestamp marks end of research immediately before persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

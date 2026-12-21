@@ -1,0 +1,115 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T024451-0800",
+  "scheduled_for": "2026-12-21T02:44:51-08:00",
+  "started_at": "2026-12-21T02:44:17-08:00",
+  "completed_at": "2026-12-21T10:45:56.466Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T01:45:35-08:00",
+    "end": "2026-12-21T10:45:56.466Z",
+    "method": "Previous persisted research completion to current research completion; source-local dates retained."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261221-hospital-casualty-report-24h-aggregate-wafa",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/21/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9-%D8%A5%D9%84%D9%89-74947",
+      "title": "ارتفاع حصيلة الشهداء في قطاع غزة إلى 74,947 والإصابات إلى 176,677 منذ بدء العدوان",
+      "publisher": "WAFA",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip, territory-wide hospitals",
+      "affected_population_system": "Medical sources report hospitals received three fatalities and 26 injured people during the preceding 24 hours. Some victims remain inaccessible to emergency and rescue personnel. This is a newly reported rolling hospital intake measure, not a count of new incidents during the watch hour; overlap with previously logged incident reports unresolved. Do not add to incident totals. Cumulative totals not promoted.",
+      "supporting_passage": "وقالت مصادر طبية، إن مستشفيات قطاع غزة استقبلت، خلال الساعات الأربع والعشرين الماضية، 3 شهداء، و26 مصابا.",
+      "source_type": "Palestinian official news agency citing medical sources",
+      "classification": "new",
+      "confidence": "medium; direct article retrieved; underlying hospital records, reporting cutoff and independent corroboration unavailable",
+      "bounded_discovery_context": "Direct Arabic WAFA homepage navigation and linked full article, lines 64–73. Displayed December 21 12:12 PM; timezone not specified, if Palestinian local time approximately 02:12 PST, within observation window. Previous December 20 01-hour heartbeat recorded an earlier 24-hour intake measure, not this report. All 26 prior Dec 20–21 heartbeats screened. No cumulative arithmetic or independent production novelty claim."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest homepage situation report dated Dec 17, published Dec 18; no new release."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first; main emergency page accessible, no new dated release found."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 24,
+    "additional_targeted_search_limit": 12,
+    "unique_additional_targeted_search_count": 12,
+    "search_topics": [
+      "Gaza casualties WAFA",
+      "hospital ambulance evacuation fuel PRCS",
+      "aid food water shelter UNRWA UNICEF WFP",
+      "Rafah crossing detention hostages",
+      "ceasefire Reuters AP",
+      "civilian impact Al Jazeera Anadolu",
+      "Arabic WAFA casualties and hospital",
+      "infrastructure water electricity sewage",
+      "UN News ICRC MSF",
+      "Gaza live news",
+      "Arabic aid displacement fuel evacuation",
+      "English WAFA"
+    ],
+    "direct_navigation": "English and Arabic WAFA homepage and linked hospital report, AFP/Dawn and previously logged WAFA grocery strike article.",
+    "dedupe": {
+      "heartbeats_directly_screened": 26,
+      "previous_heartbeat": "gaza-source-watch-20261221T014451-0800",
+      "production_ledger_rescanned": false,
+      "method": "All 24 Dec 20 and two Dec 21 prior heartbeat files parsed; first batch hit call ceiling after 16 successful results; remaining ten read separately. Dec 19 and historical production not reread."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177995",
+        "reason": "Prior grocery/tent incidents already logged."
+      },
+      {
+        "url": "https://www.dawn.com/news/2052685",
+        "reason": "AFP weekend retrospective published/updated earlier than window assuming publisher local time; potential overlap with previously logged events, no verified new in-window change. Excluded rather than add retrospective incident counts."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+        "reason": "Old report."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178015",
+        "reason": "Previous heartbeat already logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178009",
+        "reason": "Previous heartbeat already logged."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible.",
+      "The identical 12-query search batch was inadvertently submitted twice, exceeding the explicit search execution cap; no additional distinct queries were introduced. No further targeted searches performed.",
+      "Latest hospital report is attributed, not independently corroborated. Publication timezone unstated. Rolling intake overlaps individual reports and is not incremental.",
+      "Dec 19 and historical production not rescanned.",
+      "Completion timestamp denotes research completion before persistence."
+    ],
+    "material_new_degradation": true,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

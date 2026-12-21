@@ -1,0 +1,109 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T034451-0800",
+  "scheduled_for": "2026-12-21T03:44:51-08:00",
+  "started_at": "2026-12-21T03:48:53-08:00",
+  "completed_at": "2026-12-21T03:50:08-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T02:45:56.466-08:00",
+    "end": "2026-12-21T03:50:08-08:00",
+    "method": "Prior persisted research completion to current research completion; publication dates source-local."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261221-infant-cold-death-fifth-winter-wafa178023",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178023",
+      "title": "Infant dies due to severe cold in Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_timestamp": null,
+      "event_date": "2026-12-21",
+      "event_time": null,
+      "location": "Gaza Strip; precise location unknown",
+      "affected_population_system": "Medical sources report death of a 12-day-old infant following severe cold exposure; reported winter child death toll from cold rose to five, compared with four reported December 20. No independent confirmation or addition to general casualty aggregates.",
+      "supporting_passage": "the death of a 12-day-old infant, following exposure to a bitter cold spell and a sharp drop in temperatures.",
+      "source_type": "Palestinian official news agency citing medical sources",
+      "classification": "new",
+      "confidence": "medium; directly retrieved bilingual report, underlying medical records and independent corroboration unavailable",
+      "bounded_discovery_context": "English WAFA homepage link; full article lines 66–71, Arabic counterpart lines 70–75 (12:53 PM vs English 12:56 PM, timezone unstated; approximately 02:53–02:56 PST if Palestine local time). Prior Dec 20 06 and 07 hour heartbeats record fourth cold death; Dec 21 report explicitly raises total to five. All 27 prior Dec 20–21 heartbeats screened. Both languages counted once; exact event time unknown."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first with WHO; newest situation report dated Dec 17, published Dec 18; no new release."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Main emergency page and dated releases checked; no new relevant release."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Inaccessible, continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "English WAFA casualties displacement",
+      "Arabic WAFA casualties",
+      "hospital ambulance evacuation fuel medical aid",
+      "crossings detention hostages ceasefire",
+      "displacement flooding food water UNRWA UNICEF WFP",
+      "UN News ICRC PRCS MSF",
+      "Reuters AP Al Jazeera civilian impact",
+      "Arabic hospital ambulance crossing water",
+      "Anadolu casualties",
+      "infrastructure shelter aid Middle East Eye Guardian",
+      "English WAFA site",
+      "UN site humanitarian updates"
+    ],
+    "direct_navigation": "English/Arabic WAFA homepages and linked cold death reports, older grocery strike, unrelated Qalqilya report; WHO emergency page and EMRO report index.",
+    "dedupe": {
+      "heartbeats_directly_screened": 27,
+      "previous_heartbeat": "gaza-source-watch-20261221T024451-0800",
+      "production_ledger_rescanned": false,
+      "method": "All 24 Dec 20 and three Dec 21 prior records parsed. December 19 and historical production not reread."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177980",
+        "reason": "Prior fourth winter cold death; comparison only."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177995",
+        "reason": "Already logged."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "reason": "Older weekend coverage."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Published Dec 18, outside window."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; current search results sparse and frequently returned old articles.",
+      "Cold death reported by one agency in two languages; no independent confirmation. Publication timezone unspecified.",
+      "Prior date Dec 19 and production records not independently screened.",
+      "Completed_at denotes research completion immediately before persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

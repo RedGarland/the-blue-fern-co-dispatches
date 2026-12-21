@@ -1,0 +1,64 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T064451-0800",
+  "scheduled_for": "2026-12-21T06:44:51-08:00",
+  "started_at": "2026-12-21T06:46:51-08:00",
+  "completed_at": "2026-12-21T14:49:20.962Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T05:45:22-08:00",
+    "end": "2026-12-21T14:49:20.962Z",
+    "method": "Prior persisted research completion through this research completion; source-local dates retained; older material follow-ups explicitly labeled."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261221-cold-death-eilaf-shallouf-identity-followup",
+      "canonical_source_url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+      "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+      "publisher": "The Guardian",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_timestamp": "2026-12-21T14:05:00Z",
+      "event_date": null,
+      "event_time": null,
+      "location": "Al-Rantisi children's hospital, Gaza City",
+      "affected_population_system": "Health ministry spokesperson Zaher al-Wahidi identifies the 38-day-old infant as Eilaf Shallouf. Probable follow-up to the December 20 infant death already logged by WAFA and Anadolu; not the separately reported 12-day-old infant on December 21. No additional death counted; do not replace the more recent reported winter total with the Guardian's older count of four.",
+      "supporting_passage": "The baby girl, named Eilaf Shallouf, died as a result of severe cold",
+      "source_type": "Established reporting citing named Palestinian health ministry spokesperson",
+      "classification": "follow-up",
+      "confidence": "medium-high for attributed identification; probable linkage to prior death, exact event date and underlying record not independently verified",
+      "bounded_discovery_context": "Direct Guardian article, lines 54–79. Displayed first publication Dec 22 01:05 AEDT, equivalent to Dec 21 06:05 PST; update 06:31 PST. Dec 20 06-hour and 07-hour heartbeats document unnamed infant girl and Al-Rantisi admission; Dec 21 03-hour heartbeat documents a separate younger infant. Newly substantiated identifying information, not a new death."
+    },
+    {
+      "finding_id": "gaza-20261221-france-linked-palestinians-evacuation-crossing-followup",
+      "canonical_source_url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+      "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+      "publisher": "The Guardian",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_timestamp": "2026-12-21T14:05:00Z",
+      "event_date": "2026-12-21",
+      "event_time": null,
+      "location": "Gaza Strip; French diplomatic visit at Kerem Shalom; evacuee route not specified",
+      "affected_population_system": "Guardian reports French foreign minister secured evacuation of Palestinians with ties to France, alongside previously logged tent shipment. AP indexed report also describes the minister welcoming evacuation of French-linked Palestinians. No number, destination, medical status, route or independent confirmation of completed passage; no general crossing reopening inferred.",
+      "supporting_passage": "the evacuation of Palestinians with ties to France",
+      "source_type": "Established reporting; AP indexed corroborating report",
+      "classification": "follow-up",
+      "confidence": "medium for reported evacuation arrangement; low for actual completed movement, not asserted",
+      "bounded_discovery_context": "Direct Guardian article line 71; first publication 06:05 PST within window. AP https://apnews.com/article/b10a84fb9b0d4e5a3e0a7d70a3e9bfd7 indexed corroboration but full retrieval failed. Prior Dec 21 04-hour heartbeat covered French tent shipments and prospective supplies, not this evacuation detail. No medical evacuation classification or added aid count."
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first: OCHA homepage latest report published Dec 18, https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026; WHO main emergency page accessible but crawl stale; WHO EMRO situation reports still inaccessible. No fresh dated official update found there.",
+    "Exactly 12 additional targeted searches in two batches of six: casualties/shelter; hospital/ambulance/evacuation/fuel; aid/crossings/food/water; displacement/flooding/UNRWA; ceasefire/detention/hostages; WFP/UNICEF/ICRC; disarmament/Board; English WAFA; Arabic humanitarian; major wires/broad reporting; UN/UNRWA/ReliefWeb; MSF/PRCS/ICRC/UNICEF. Source page opens not additional search queries.",
+    "UN News robots restriction; AP and Ahram article direct retrieval failed; useful coverage retained via other sources. WHO EMRO failure ongoing. No evidence of material new service interruption from these failures beyond restricted source coverage.",
+    "All 30 Dec 20–21 prior heartbeats screened in batches (24 + 6); initial oversized tool orchestration failed, recovered via batches of ten, with selected earlier records revisited. December 19 and historical production records not rescanned.",
+    "Excluded recycled casualty incidents and previously logged UNRWA facility correction, aid convoy, Sisi/Eisenkot call, three-month disarmament demand, and general ceasefire positions. New Board meeting report contained no substantive new agreement or position beyond prior records; excluded. Guardian infant count not treated as increase; no cumulative casualty arithmetic. Two distinct follow-up findings from one article.",
+    "No approval, production, publication or schedule changes. completed_at marks research completion immediately before heartbeat commit; persistence verified separately."
+  ]
+}

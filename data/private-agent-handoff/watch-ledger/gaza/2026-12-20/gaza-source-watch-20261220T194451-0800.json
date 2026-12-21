@@ -1,0 +1,109 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T194451-0800",
+  "scheduled_for": "2026-12-20T19:44:51-08:00",
+  "started_at": "2026-12-20T19:44:00-08:00",
+  "completed_at": "2026-12-21T03:45:24.243Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-21T02:46:58Z",
+    "end": "2026-12-21T03:45:24.243Z",
+    "method": "Prior persisted research completion through current research completion; bounded recall of material newly discovered reports; publication/event time not assumed."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Domain-restricted search first; latest listed situation report dated Dec 17, published Dec 18. No newer update surfaced."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Domain-restricted search first; main emergency page accessible; no new dated Gaza update identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; known continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Dec 20–21 WAFA late casualties",
+      "Hospital ambulance evacuation fuel dialysis",
+      "Aid crossings food water shelter UN UNICEF WFP",
+      "Ceasefire negotiations hostages detainees Reuters AP",
+      "Civilian impact Al Jazeera",
+      "PRCS MSF ICRC humanitarian",
+      "Dec 21 morning Gaza casualties",
+      "Dec 20 health aid humanitarian",
+      "Arabic Dec 21 casualties hospitals aid",
+      "Dec 20 ceasefire Mladenov detainees",
+      "UNRWA UNICEF MSF PRCS crossings water fuel",
+      "Dec 21 WAFA Anadolu Al Jazeera"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 19,
+      "previous_heartbeat": "gaza-source-watch-20261220T184451-0800",
+      "production_ledger_rescanned": false,
+      "older_screening_limitation": "All 19 Dec 20 hourly records directly screened; Dec 19 records not reread."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177995",
+        "reason": "Previously logged grocery store and tent strikes."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177965",
+        "reason": "Previously recorded Dec 20 daily casualty totals."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-5-palestinians-injure-others-in-gaza-despite-ceasefire/4164953",
+        "reason": "Previously logged casualty follow-ups."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+        "reason": "Previously recorded Deir al-Balah displacement and medical transport impacts; no verified additional distinct incident."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "reason": "Earlier reporting; no verified new update to casualties, shelter or aid."
+      },
+      {
+        "url": "https://t.me/s/mohmediagaza",
+        "reason": "Indexed official ministry post repeats earlier logged casualty and cold-related infant death reports."
+      },
+      {
+        "url": "https://thepeninsulaqatar.com/article/20/12/2026/gaza-death-toll-rises-to-74944-since-start-of-israeli-offensive",
+        "reason": "Earlier syndicated aggregate with inconsistent injury count compared with ministry and WAFA; no new confirmed change."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats",
+        "reason": "Analysis of previously reported policy, excluded."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Previously available Dec 18 publication, no new update."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; OCHA and WHO main emergency page accessible.",
+      "Search results predominantly older or overlapping, with sparse Dec 21 coverage; no distinct new development verified.",
+      "December 19 and historical production records not rescanned.",
+      "Completion timestamp marks end of research immediately before heartbeat persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

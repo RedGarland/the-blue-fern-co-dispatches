@@ -1,0 +1,96 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T174451-0800",
+  "scheduled_for": "2026-12-20T17:44:51-08:00",
+  "started_at": "2026-12-20T17:46:52-08:00",
+  "completed_at": "2026-12-21T01:48:10.604Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-21T00:42:36.057Z",
+    "end": "2026-12-21T01:48:10.604Z",
+    "method": "Prior persisted research completion through current research completion; bounded recall, with older and overlapping results excluded unless materially new and traceable."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Checked first; latest report dated Dec 17 and published Dec 18, previously screened. No newer report found."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11",
+        "result": "Checked first via domain-restricted query; no in-window Gaza publication surfaced. Later search returned November HeRAMS data (through Nov 30), published last week."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/palestine/index.html",
+        "result": "Direct page inaccessible, continuing known coverage degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Dec 20 evening casualties, ambulance, WAFA and Al Jazeera",
+      "Aid crossing fuel food water UNRWA WFP UNICEF",
+      "Hospital dialysis medical evacuation Red Crescent MSF",
+      "Displacement shelter flooding infrastructure",
+      "Ceasefire negotiations hostage detainees Reuters AP",
+      "Dec 21 early morning casualties aid",
+      "Dec 21 overnight WAFA",
+      "Anadolu health ministry hospital aid",
+      "UNRWA ICRC PRCS humanitarian",
+      "Reuters AP ceasefire aid",
+      "Arabic Dec 21 injuries hospital aid",
+      "Health water crossings Palestine news"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 17,
+      "previous_heartbeat": "gaza-source-watch-20261220T164451-0800",
+      "production_ledger_rescanned": false,
+      "older_screening_limitation": "All earlier nominal hourly Dec 20 files (00 through 16) read successfully; Dec 19 files not reread."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+        "reason": "Previously logged casualties, displacement and medical transport follow-up."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177995",
+        "reason": "Previously logged grocery-store strike and tent injuries."
+      },
+      {
+        "url": "https://u.aa.com.tr/en/middle-east/palestinian-infant-dies-from-severe-cold-in-gaza-bringing-winter-child-death-toll-to-4/4165190",
+        "reason": "Previously logged infant death and hospital follow-up."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "reason": "Older article previously screened; no distinct new update established."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+        "reason": "Dec 18 article repeatedly screened; no new update established."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/un-urges-israel-s-new-government-to-allow-more-aid-into-flood-hit-gaza/4163271",
+        "reason": "Dec 18 report, including historical field hospital temporary closure and resumption; no in-window change established."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible as in prior runs; WHO main domain and OCHA results available.",
+      "Search results predominantly older or overlapping; no distinct in-window event or material new follow-up verified.",
+      "December 19 and historical production records not rescanned."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

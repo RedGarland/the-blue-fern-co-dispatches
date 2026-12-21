@@ -1,0 +1,169 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T014451-0800",
+  "scheduled_for": "2026-12-21T01:44:51-08:00",
+  "started_at": "2026-12-21T01:44:03-08:00",
+  "completed_at": "2026-12-21T01:45:35-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T00:48:48-08:00",
+    "end": "2026-12-21T01:45:35-08:00",
+    "method": "Prior persisted research completion through current research completion; earlier newly discovered material reports explicitly classified as recall; source-local dates retained."
+  },
+  "findings": [
+    {
+      "publisher": "WAFA",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_timestamp": null,
+      "event_time": null,
+      "finding_id": "gaza-20261221-nuseirat-civilian-casualties-wafa178009",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178009",
+      "title": "One killed, others wounded in occupation shelling of Nuseirat camp",
+      "event_date": "2026-12-21",
+      "location": "Nuseirat refugee camp, central Gaza Strip",
+      "affected_population_system": "WAFA cites a medical source reporting one death and multiple injuries among a civilian gathering; precise injury count unknown.",
+      "supporting_passage": "one person was killed and several others were wounded",
+      "source_type": "Palestinian official news agency citing medical source",
+      "classification": "new",
+      "confidence": "medium; directly retrieved medical-source report; independent corroboration unavailable",
+      "bounded_discovery_context": "Direct English WAFA homepage navigation after targeted searches; article displayed 09:34 on Dec 21, timezone unstated (if Palestinian local time, Dec 20 23:34 PST, before window). Arabic counterpart retrieved and treated as duplicate. Newly discovered recall; distinct from Dec 20 Nuseirat shelter damage and Gaza City reports; no match in 25 prior heartbeats. Not a confirmed in-window event."
+    },
+    {
+      "publisher": "WAFA",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_timestamp": null,
+      "event_time": null,
+      "finding_id": "gaza-20261221-al-tuffah-displaced-shelter-casualties-wafa178015",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178015",
+      "title": "Casualties, including a child, reported following an Israeli strike on Gaza's Al-Tuffah neighborhood",
+      "event_date": "2026-12-21",
+      "location": "Al-Tuffah neighborhood, Gaza City",
+      "affected_population_system": "Al-Shifa Medical Complex reports three deaths including a woman and child, and additional injuries, after a strike on a shelter for displaced people. Extent of shelter damage unknown.",
+      "supporting_passage": "three individuals—including a woman and a child—were killed, and several others were wounded",
+      "source_type": "Palestinian official news agency citing Al-Shifa Medical Complex",
+      "classification": "new",
+      "confidence": "medium; directly retrieved named medical institution attribution; Arabic same-publisher report agrees on incident, not independent corroboration",
+      "bounded_discovery_context": "Direct WAFA homepage navigation; English page displayed 10:09 and Arabic counterpart 09:47 on Dec 21, timezone unstated; if Palestinian local time both predate window. Arabic and English cumulative totals differ (excluded); no aggregate arithmetic. Newly discovered recall, distinct from previously logged Zeitoun and western Gaza City events; no matching incident in prior 25 heartbeats."
+    },
+    {
+      "publisher": "WAFA",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_timestamp": null,
+      "event_time": null,
+      "finding_id": "gaza-20261221-khan-younis-miqdad-death-from-wounds-wafa",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/21/%D8%B4%D9%87%D9%8A%D8%AF-%D9%85%D8%AA%D8%A3%D8%AB%D8%B1%D8%A7%D9%8B-%D8%A8%D8%A5%D8%B5%D8%A7%D8%A8%D8%AA%D9%87-%D8%A8%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%AE%D8%A7%D9%86-%D9%8A%D9%88%D9%86%D8%B3",
+      "title": "شهيد متأثراً بإصابته بقصف الاحتلال خان يونس",
+      "event_date": "2026-12-21",
+      "location": "Western Khan Younis, southern Gaza Strip",
+      "affected_population_system": "Medical sources report that Muhammad Miqdad died from wounds sustained days earlier. Original injury date and relationship to earlier logged incidents unknown; do not count as a new strike or adjust aggregate totals.",
+      "supporting_passage": "محمد مقداد متأثرًا بجروح أصيب بها جرّاء قصف الاحتلال منطقة غربي خان يونس جنوب قطاع غزة قبل أيام.",
+      "source_type": "Palestinian official news agency citing medical sources",
+      "classification": "follow-up",
+      "confidence": "medium; full Arabic report retrieved; independent corroboration and prior injury linkage unavailable",
+      "bounded_discovery_context": "Arabic WAFA homepage direct retrieval; displayed Dec 21 11:11, timezone unstated; if Palestinian local time, 01:11 PST, within window. Death is newly reported, original injury not newly dated. No matching named death among prior 25 heartbeats."
+    },
+    {
+      "publisher": "WAFA",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_timestamp": null,
+      "event_time": null,
+      "finding_id": "gaza-20261221-down-syndrome-rehabilitation-capacity-right-to-life-wafa",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/21/%D9%85%D8%AA%D9%84%D8%A7%D8%B2%D9%85%D8%A9-%D8%AF%D8%A7%D9%88%D9%86-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B2%D9%85%D9%86",
+      "title": "\"متلازمة داون\" في غزة.. معركة الرعاية في زمن الحرب",
+      "event_date": null,
+      "location": "Gaza Strip; Right to Life Association rehabilitation services",
+      "affected_population_system": "Association director Bassem Abu Sharkh reports approximately 965 registered people with Down syndrome, destruction of all three association branches during the war, and shortages of equipment and support devices at replacement rehabilitation tents. Current capacity constrained; destruction dates and any new change in capacity unknown.",
+      "supporting_passage": "لكن فروع الجمعية الثلاثة تعرضت للتدمير خلال العدوان.",
+      "source_type": "Palestinian official news agency interviewing named disability service provider director",
+      "classification": "follow-up",
+      "confidence": "medium; directly retrieved named provider testimony; dates, registry and capacity not independently verified",
+      "bounded_discovery_context": "Arabic WAFA related/latest-news navigation; displayed Dec 21 11:18, timezone unstated; if Palestinian local time 01:18 PST, within window. Qualifies as newly documented sector-specific care disruption, not as a new destruction event. Historical personal anecdotes and cumulative casualties excluded; no corresponding finding among prior 25 heartbeats."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest homepage report Dec 17 published Dec 18; no newer release found."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first; main page accessible; no new dated Gaza release found."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct retrieval inaccessible; continuing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Dec 21 Gaza casualties WAFA Anadolu",
+      "aid crossing displacement water food",
+      "hospitals ambulance evacuation fuel health ministry PRCS",
+      "ceasefire hostage detention Reuters AP",
+      "Al Jazeera civilian infrastructure",
+      "Arabic Gaza casualties hospital crossing",
+      "English WAFA Dec 21",
+      "Anadolu Dec 21 humanitarian",
+      "Al Jazeera Dec 21 ceasefire",
+      "Reuters AP AFP displaced aid medical",
+      "Arabic WAFA injuries displacement",
+      "UNRWA ICRC MSF aid access"
+    ],
+    "direct_navigation": "English and Arabic WAFA homepages and linked articles, plus WHO main page date check; not additional search queries.",
+    "dedupe": {
+      "heartbeats_directly_screened": 25,
+      "previous_heartbeat": "gaza-source-watch-20261221T004451-0800",
+      "production_ledger_rescanned": false,
+      "method": "All 24 December 20 files and December 21 00-hour file parsed in three successful batches; initial oversized batch exceeded tool-call ceiling and was replaced by smaller batches. December 19 not reread."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://aa.com.tr/en/middle-east/3-palestinians-in-gaza-killed-5-injured-in-fresh-israeli-attacks-amid-ceasefire-violations/4165552",
+        "reason": "Prior heartbeat already logged injury and hospital details; no additional documented civilian impact from other reported firing."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177995",
+        "reason": "Prior grocery and tent casualty findings."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+        "reason": "Already logged medical transport/displacement."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Older release."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/americas/us-house-democratic-whip-opposes-transfer-of-7b-worth-of-arms-to-israel/4165479",
+        "reason": "Political reaction, not a documented Gaza operational or humanitarian change."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; no new material source-access degradation.",
+      "Two casualty reports are newly discovered recall from before the window based on inferred Palestinian local publication time; timezone not confirmed.",
+      "All four records derive from WAFA; independent corroboration unavailable.",
+      "Discrepant WAFA cumulative totals excluded. No casualty aggregate adjusted.",
+      "Historical production records and December 19 heartbeats not rescanned.",
+      "Completion timestamp represents research completion before persistence."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

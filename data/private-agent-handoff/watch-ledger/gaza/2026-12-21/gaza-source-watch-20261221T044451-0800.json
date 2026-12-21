@@ -1,0 +1,133 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T044451-0800",
+  "scheduled_for": "2026-12-21T04:44:51-08:00",
+  "started_at": "2026-12-21T04:43:17-08:00",
+  "completed_at": "2026-12-21T04:44:32-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T03:50:08-08:00",
+    "end": "2026-12-21T04:44:32-08:00",
+    "method": "Prior persisted research completion to current research completion; earlier newly discovered material expressly marked recall."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "event_date": "2026-12-21",
+      "event_time": null,
+      "finding_id": "gaza-20261221-unrwa-warehouse-shelter-location-correction-reuters",
+      "canonical_source_url": "https://www.reuters.com/world/middle-east/israeli-shells-hit-un-warehouse-gaza-killing-three-gaza-civil-defence-says-2026-12-21/",
+      "title": "Israeli shells hit UN warehouse in Gaza killing three, Gaza civil defence says",
+      "publisher": "Reuters",
+      "publication_timestamp": "2026-12-21T11:23:58Z",
+      "location": "Eastern Gaza City; exact building location unknown, UNRWA corrected initial Tuffah identification",
+      "affected_population_system": "Displaced people sheltering in a non-operational UNRWA warehouse; Civil Defence reports three deaths, while UNRWA confirms impact on a distribution centre and no staff present. Israeli military says it is investigating. Treated as probable follow-up to WAFA shelter incident recorded at 01:44; no additional fatalities counted, and exact incident linkage remains unverified.",
+      "supporting_passage": "UNRWA initially said a centre ⁠in Tuffah had been hit, but later said further checks on the ground showed the shells had struck a different ​building.",
+      "source_type": "Established wire service citing Civil Defence, UNRWA and Israeli military",
+      "classification": "follow-up",
+      "confidence": "high for attributed UNRWA facility confirmation and correction; medium for linkage to earlier WAFA incident",
+      "bounded_discovery_context": "Retrieved Reuters full article and timestamped search result. Published 03:23:58 PST, before prior research cutoff; newly discovered recall. Previous 01-hour heartbeat records Tuffah shelter casualty report; no new casualty count inferred. Exact publication of correction unknown."
+    },
+    {
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "event_date": "2026-12-21",
+      "event_time": null,
+      "finding_id": "gaza-20261221-france-kerem-shalom-seven-trucks-tents-afp",
+      "canonical_source_url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586394",
+      "title": "France's Barrot says enters Gaza briefly, first foreign minister since war",
+      "publisher": "AFP via Ahram Online",
+      "publication_timestamp": null,
+      "location": "Kerem Shalom crossing, Gaza-Israel border",
+      "affected_population_system": "French foreign minister reported accompanying seven truckloads of French-provided tents into Gaza. He announced further convoys totaling 90 tonnes of aid and ambulances in coming days. Future deliveries are not counted as completed; household distribution not confirmed. No general crossing policy change established.",
+      "supporting_passage": "Barrot said he accompanied seven trucks into Gaza that will provide tents provided by France for Palestinian families.",
+      "source_type": "Established wire service reporting named government official and on-site press remarks",
+      "classification": "new",
+      "confidence": "high for attributed convoy announcement, corroborated by AP indexed report and Jerusalem Post; independent recipient distribution not verified",
+      "bounded_discovery_context": "Targeted French aid/crossing search; AFP text via Ahram, separate AP index https://apnews.com/article/b10a84fb9b0d4e5a3e0a7d70a3e9bfd7 (direct retrieval failed), Jerusalem Post report https://fr.jpost.com/israel-news/article-918843 displayed 10:57 Dec 21, timezone unspecified. Newly discovered recall; exact AFP publication hour and crossing time unknown, not established within window. No corresponding prior finding."
+    },
+    {
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "event_date": "2026-12-21",
+      "event_time": null,
+      "finding_id": "gaza-20261221-egypt-israel-gaza-ceasefire-aid-call",
+      "canonical_source_url": "https://www.presidency.eg/ar/%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/news21122026/",
+      "title": "الرئيس عبد الفتاح السيسي يتلقى اتصالًا هاتفيًا من رئيس الوزراء الإسرائيلي",
+      "publisher": "Egyptian Presidency",
+      "publication_timestamp": null,
+      "location": "Egypt / Israel; telephone call concerning Gaza",
+      "affected_population_system": "Egyptian president and Israeli prime minister discussed implementing Gaza plan, including ceasefire, unimpeded humanitarian aid and recovery; Israeli office separately emphasized demilitarization and bilateral cooperation. New diplomatic contact, not an agreed or implemented ceasefire/access change.",
+      "supporting_passage": "بما فيها وقف إطلاق النار، وإدخال المساعدات الإنسانية دون عوائق أو عراقيل، والتعافي المبكر وإعادة الإعمار",
+      "source_type": "Primary official presidency statement; Reuters corroboration citing both governments",
+      "classification": "new",
+      "confidence": "high for announced contact and stated positions; no implementation outcome confirmed",
+      "bounded_discovery_context": "Targeted Egyptian presidency search found official Arabic statement displayed 11:54 AM Dec 21 (timezone unstated, if Egypt local then 01:54 PST). Reuters https://www.reuters.com/world/middle-east/egypts-president-israeli-pm-discuss-gaza-phone-call-egyptian-presidency-says-2026-12-21/ published 10:51:33 UTC (02:51:33 PST). Newly discovered recall from before window; distinct from earlier Board of Peace envoy talks. No new agreement inferred."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest listed report Dec 17 published Dec 18."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first; main emergency page accessible, no new dated Gaza release identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Inaccessible."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "additional_targeted_searches_returning_results": 4,
+    "search_topics": [
+      "Eight targeted queries (casualties, medical, aid, shelter, crossings, Arabic, established media, humanitarian agencies) failed as one batch with no tool response",
+      "Two broader Gaza casualty/humanitarian queries succeeded",
+      "French aid and Egyptian presidency targeted queries succeeded"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 28,
+      "previous_heartbeat": "gaza-source-watch-20261221T034451-0800",
+      "production_ledger_rescanned": false,
+      "method": "Dec 20–21 records inspected in batches; first script hit tool-call limit after 14 positive/empty record reads confirmed by output progression; remaining 14 separately fetched. Prior Dec 19 and production not reread."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Older release."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+        "reason": "Older coverage."
+      },
+      {
+        "url": "https://apnews.com/article/b10a84fb9b0d4e5a3e0a7d70a3e9bfd7",
+        "reason": "Direct retrieval failed; not counted as independent finding."
+      }
+    ],
+    "limitations": [
+      "Eight-query batch failed; four alternative queries returned useful coverage, within 12 attempted searches.",
+      "WHO EMRO and AP article direct retrieval unavailable.",
+      "No confirmed in-window publication timestamps for these findings; all treated as newly discovered recall, not necessarily new events since prior cutoff.",
+      "Research completed before nominal scheduled time; timestamps use supplied runtime start and verified local clock at research completion.",
+      "Production novelty unchecked."
+    ],
+    "material_new_degradation": true,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

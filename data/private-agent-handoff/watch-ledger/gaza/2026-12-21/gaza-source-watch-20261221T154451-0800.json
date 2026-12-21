@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T154451-0800",
+  "scheduled_for": "2026-12-21T15:44:51-08:00",
+  "started_at": "2026-12-21T15:45:26-08:00",
+  "completed_at": "2026-12-21T23:47:19.815Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T14:45:04.878-08:00",
+    "end": "2026-12-21T23:47:19.815Z",
+    "method": "Prior persisted research completion to current research completion; earlier discoveries screened as recall."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via two dedicated searches. OCHA latest listed report dated December 17, published December 18 (https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026); WHO global emergency page accessible (https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt); WHO EMRO reports page inaccessible, persistent degradation, not newly material.",
+    "Exactly 12 additional targeted searches (eight fast, four slow), covering casualty reports, shelter, aid, crossings, water/food, hospital, ambulance, fuel, medical evacuation, detention and ceasefire. Results sparse and mostly duplicate or outside window. Direct checks of English and Arabic WAFA indexes: latest Arabic entry Dec 21 23:36 local (previously recorded); English latest Gaza roundup 20:04 local. No later qualifying dated entry observed.",
+    "All 39 prior Dec 20–21 heartbeats screened (15 Dec 21, 24 Dec 20); one batch hit tool-call cap after 20 records and remaining four recovered in next call. Historical production not rescanned; authoritative production unchanged.",
+    "Excluded previously recorded shelter incident, Gaza City hospital intake, Nuseirat and Deir al-Balah casualty incidents, infant deaths, French aid and evacuation, and rolling casualty totals. Al Shorouk Dec 20 article (https://alshorouk.ps/en/post?id=15641&slug=over-21000-patients-in-gaza-wait-to-be-evacuated-via-rafah) duplicates evacuation of 20 patients/25 companions, two travellers turned back and >21,000 waiting. Its additional priority-category figures lacked directly linked dated primary evidence of a change and were not promoted. No new verified ceasefire/access change.",
+    "No new qualifying development or material new degradation identified. Research completion precedes commit. No publishing, approval or schedule changes."
+  ]
+}

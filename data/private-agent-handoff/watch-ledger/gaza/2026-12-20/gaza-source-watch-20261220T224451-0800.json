@@ -1,0 +1,121 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T224451-0800",
+  "scheduled_for": "2026-12-20T22:44:51-08:00",
+  "started_at": "2026-12-20T22:48:41-08:00",
+  "completed_at": "2026-12-20T22:49:49-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T21:41:28-08:00",
+    "end": "2026-12-20T22:49:49-08:00",
+    "method": "Prior persisted research completion through current research completion. Source-local dates retained; assumed Palestinian local clock only for approximate window placement."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261221-gaza-city-zaytoun-rimal-casualties-wafa177998",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/177998",
+      "title": "Gaza: Fatalities and injuries reported following Israeli bombardment",
+      "publisher": "WAFA",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_timestamp": null,
+      "event_date": "2026-12-21",
+      "event_time": null,
+      "location": "Al-Zaytoun and Al-Rimal neighborhoods, Gaza City",
+      "affected_population_system": "WAFA reports three Palestinians killed and several wounded in Al-Zaytoun, citing a medical source for hospital arrivals, and several people wounded in a separate Al-Rimal incident. Civilian status and exact injury counts unverified. No change to cumulative totals inferred.",
+      "supporting_passage": "three bodies and several wounded individuals were brought to a hospital ... several citizens were wounded when a group of people was targeted",
+      "source_type": "Palestinian official news agency; medical source cited for Al-Zaytoun",
+      "classification": "new",
+      "confidence": "medium; full article directly retrieved; single publisher, no independent confirmation; civilian status and exact incident times unverified",
+      "bounded_discovery_context": "Direct follow-up to targeted WAFA search via English WAFA homepage and article link. Homepage and article display December 21 at 08:29 AM; timezone not stated. If Palestinian local time, approximately December 20 at 22:29 PST, inside observation window. December 21 source-local event date is not an error. Six immediately preceding hourly heartbeats directly screened, no matching report. One source-level finding groups two distinct reported incidents; no cumulative casualty adjustment. Article also alleges firing toward displaced-person tents in southern Gaza, but does not document casualties or damage from that incident; not promoted as a separate finding."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first, direct page and targeted domain query. Latest situation report dated Dec 17, published Dec 18; no newer report surfaced."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first, targeted domain query and direct emergency page accessible; no new dated Gaza release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct retrieval inaccessible; continuing known degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Dec 21 casualties and displacement",
+      "Dec 21 aid crossing fuel food water healthcare evacuation",
+      "UN UNICEF WFP ICRC humanitarian update",
+      "Ceasefire negotiations hostages detention Reuters AP",
+      "WAFA Gaza casualties crossing",
+      "Al Jazeera latest Gaza",
+      "Arabic casualties crossing hospitals",
+      "Ambulance hospital medical evacuation PRCS",
+      "Infrastructure flooding displacement tents",
+      "Egyptian Red Crescent COGAT aid trucks",
+      "Military operations civilian impact Anadolu Middle East Eye",
+      "Dec 20 late evening and Dec 21 Palestinian news"
+    ],
+    "direct_followups": [
+      "WAFA English homepage and linked article 177998",
+      "WHO emergency page text check"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 6,
+      "previous_heartbeat": "gaza-source-watch-20261220T214451-0800",
+      "production_ledger_rescanned": false,
+      "method": "Screened hours 16–21 inclusive; relied on previous heartbeat's earlier same-day duplicate coverage and new source-local publication date; older files not independently reread."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+        "reason": "Prior casualty, displacement and medical transport coverage."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Dec 18 release previously available."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "reason": "Older report."
+      },
+      {
+        "url": "https://www.redcross.org.uk/stories/disasters-and-emergencies/world/how-is-aid-getting-into-gaza",
+        "reason": "Older background page, no new time-specific development."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177996",
+        "reason": "Detention already captured in prior 20-hour heartbeat."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177995",
+        "reason": "Grocery strike and tent injuries previously captured."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; OCHA and main WHO page available.",
+      "Search index sparse for December 21; direct WAFA homepage exposed a new report.",
+      "No independent corroboration of new casualty report; civilian status, exact incident times and injury counts unverified.",
+      "Earlier December 20 heartbeats before hour 16, December 19 heartbeats and production ledger not independently rescanned.",
+      "Completion timestamp marks research completion before persistence; start timestamp uses provided run context."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

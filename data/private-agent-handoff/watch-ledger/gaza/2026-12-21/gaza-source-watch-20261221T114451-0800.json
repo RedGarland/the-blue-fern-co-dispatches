@@ -1,0 +1,44 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T114451-0800",
+  "scheduled_for": "2026-12-21T11:44:51-08:00",
+  "started_at": "2026-12-21T11:43:53-08:00",
+  "completed_at": "2026-12-21T19:45:56.375Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T10:42:12-08:00",
+    "end": "2026-12-21T19:45:56.375Z",
+    "method": "Prior persisted research completion through current research completion; bounded earlier newly discovered reporting classified as recall, not in-window event."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261220-civilian-transport-tire-repair-capacity-wafa-recall",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/20/%D8%A7%D9%84%D8%AF%D9%82%D9%8A%D9%82-%D9%88%D8%A7%D9%84%D9%85%D8%A7%D8%A1-%D8%A8%D8%AF%D9%8A%D9%84%D8%A7%D9%86-%D9%84%D9%84%D8%BA%D8%B1%D8%A7%D8%A1-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D8%AD%D9%84%D9%88%D9%84",
+      "title": "الدقيق والماء بديلان للغراء في غزة.. حلول بدائية لمواجهة شح مستلزمات إصلاح إطارات السيارات",
+      "publisher": "WAFA",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": "2026-12-20T18:25:00+02:00",
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip; tire repair workshop west of Nuseirat camp",
+      "affected_population_system": "Civilian road transport and maintenance access. Named drivers and a repair technician report shortages of proper tire repair materials, unsafe makeshift repairs and sharply higher repair costs. WAFA reports simple puncture repair cost rising from about 5 to 30 shekels compared with before the war. A named driver reports some owners of nonfunctioning vehicles dismantle and sell tires to meet living expenses. No fleet-wide or ambulance capacity change verified. Article cites UNRWA vehicle/generator outage percentages without dating the original estimate; excluded as potentially recycled.",
+      "supporting_passage": "فقد ارتفعت تكلفة معالجة الثقب البسيط من نحو 5 شواقل قبل الحرب إلى 30 شيقلا حاليا",
+      "source_type": "Palestinian official news agency; original local reporting with named drivers and repair technician",
+      "classification": "new",
+      "confidence": "medium for attributed local observations; low for generalization or timing of onset",
+      "bounded_discovery_context": "Discovered via direct navigation of WAFA Arabic Gaza index after the 12-query batch. Article dated December 20 at 18:25 local (08:25 PST), before observation window; newly discovered evidence of civilian transport impairment rather than a newly occurring event. Screened all 35 preceding December 20–21 heartbeat records; no matching transport repair report. Historical production not rescanned; no new fleet outage statistic claimed."
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first using two targeted queries plus direct site navigation. OCHA latest situation report dated December 17 and published December 18; WHO global emergency page accessible, WHO EMRO situation reports page inaccessible. UNRWA latest listed report dated December 17; PRCS latest visible news older.",
+    "Exactly 12 additional targeted search queries issued in one batch; aggregate results sparse (three distinct results, all old or duplicate). No further search queries. Direct navigation to WAFA English/Arabic, UNRWA and PRCS and follow-through provided useful coverage. No independently corroborated in-window development identified. Search breadth materially limited; status DEGRADED.",
+    "All 11 December 21 and 24 December 20 heartbeat contents retrieved and screened. December 20 Al-Bassa grocery and Al-Mawasi tent incident already logged; excluded. WAFA latest casualty reports already recorded. Older undated UNRWA fleet outage figures excluded as possible recycled data. Historical production records not rescanned.",
+    "Start timestamp from supplied run clock, prior to nominal scheduled time. Completion timestamp is research completion before persistence. No publication, approval, production or scheduling changes."
+  ]
+}

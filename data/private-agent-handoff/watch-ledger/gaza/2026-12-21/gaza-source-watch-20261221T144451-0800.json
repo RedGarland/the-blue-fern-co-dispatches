@@ -1,0 +1,26 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T144451-0800",
+  "scheduled_for": "2026-12-21T14:44:51-08:00",
+  "started_at": "2026-12-21T14:42:11-08:00",
+  "completed_at": "2026-12-21T22:45:04.878Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T13:48:33.272-08:00",
+    "end": "2026-12-21T22:45:04.878Z",
+    "method": "Prior persisted research completion to current research completion."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first, two dedicated queries plus direct source pages. OCHA latest report dated Dec 17, published Dec 18 (https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026). WHO global emergency page and Health Cluster Dec 3 release accessible; WHO EMRO reports page inaccessible, recurring limitation. No new material deterioration in source coverage.",
+    "Exactly 12 additional targeted searches: six fast and six slow, covering casualties, shelter, aid, crossings, health, fuel, medical transport, water, food, infrastructure, hostages, detention and negotiations. Indexed results sparse, predominantly earlier or duplicate. Direct Arabic and English WAFA homepage and article checks, UNRWA emergency and Gaza pages (accessible again, no new dated report), PRCS homepage (latest news Nov 10), and Al Jazeera article and linked aid report inspected.",
+    "All 14 earlier Dec 21 heartbeat contents retrieved and screened in two seven-file batches. Latest prior research completion 13:48:33 PST. Dec 20 heartbeat contents and historical production records not rescanned in this run; no new candidate requiring historical deduplication survived.",
+    "Excluded previously recorded infant cold death, warehouse shelter incident, Gaza City and Nuseirat casualties, hospital intake, Khan Younis death from wounds, Egyptian convoy 338, French tent delivery, ceasefire meetings and prior OCHA/WHO reports. Arabic WAFA latest news list ended at Dec 21 23:36 local time (13:36 PST), the previously recorded Rima infant report; homepage date header already Dec 22 local, not evidence of new publication. Excluded Al Jazeera's indirect attribution to unspecified Israeli media of a defense minister three-month demilitarization threat; no independently verified deadline, official policy change or agreement. Health organizations' appeal concerned healthcare workers inside Israel and did not establish Gaza healthcare impact.",
+    "No qualifying new development or material new degradation identified. Research completion timestamp precedes persistence. Nominal scheduled time was later than supplied start time. Production, publication, approvals and scheduling unchanged."
+  ]
+}

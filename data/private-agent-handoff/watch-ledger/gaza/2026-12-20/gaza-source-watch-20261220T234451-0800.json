@@ -1,0 +1,102 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T234451-0800",
+  "scheduled_for": "2026-12-20T23:44:51-08:00",
+  "started_at": "2026-12-20T23:40:51-08:00",
+  "completed_at": "2026-12-20T23:41:47-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T22:49:49-08:00",
+    "end": "2026-12-20T23:41:47-08:00",
+    "method": "Prior persisted research completion through current research completion; source-local dates retained."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first by targeted domain search and direct homepage; latest situation report dated December 17, published December 18."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first by targeted domain search and direct emergency page; no new dated Gaza release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; continuing known degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Gaza Dec 21 casualties WAFA",
+      "Hospitals ambulance medical evacuation fuel",
+      "Aid crossings food water",
+      "Displacement flooding infrastructure",
+      "Ceasefire negotiations hostages detention Reuters AP",
+      "WAFA Dec 21",
+      "Al Jazeera Dec 21",
+      "UNRWA UNICEF WFP ICRC MSF",
+      "Arabic casualties hospitals Rafah",
+      "Palestine Red Crescent ambulances",
+      "Anadolu Middle East Eye civilian casualties",
+      "Egypt Red Crescent COGAT crossings"
+    ],
+    "direct_followups": [
+      "https://english.wafa.ps/",
+      "https://www.wafa.ps/",
+      "https://www.aljazeera.com/where/palestine/"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 23,
+      "previous_heartbeat": "gaza-source-watch-20261220T224451-0800",
+      "production_ledger_rescanned": false,
+      "method": "Read all 23 preceding same-date hourly heartbeats (hours 00–22); compared source URLs, titles and previous findings."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177998",
+        "reason": "Prior 22-hour finding; Arabic WAFA headline repeats Gaza City casualties."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177996",
+        "reason": "Prior 20-hour detention finding."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+        "reason": "Previously documented casualty and emergency transport details."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Published December 18, outside observation window."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "reason": "Older report."
+      },
+      {
+        "url": "https://www.aljazeera.com/where/palestine/",
+        "reason": "Older December 19–20 reports; militia reporting did not establish a new time-specific development in this window."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; main WHO and OCHA pages available.",
+      "Search index sparse for December 21; direct English/Arabic WAFA and Al Jazeera pages checked.",
+      "December 19 heartbeats and historical production ledger not independently rescanned.",
+      "Research completion precedes persistence; actual runtime began before nominal scheduled time."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

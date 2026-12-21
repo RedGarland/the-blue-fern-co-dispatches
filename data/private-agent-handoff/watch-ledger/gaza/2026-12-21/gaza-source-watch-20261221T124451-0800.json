@@ -1,0 +1,25 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T124451-0800",
+  "scheduled_for": "2026-12-21T12:44:51-08:00",
+  "started_at": "2026-12-21T12:47:48-08:00",
+  "completed_at": "2026-12-21T20:49:30.980Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T11:45:56.375-08:00",
+    "end": "2026-12-21T20:49:30.980Z",
+    "method": "Prior persisted research completion through current research completion; bounded earlier newly discovered reporting considered only if materially distinct."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via two dedicated queries and direct source navigation. OCHA latest listed report dated December 17, published December 18: https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026. WHO EMRO emergency situation reports inaccessible, longstanding limitation; WHO global emergency page accessible but no newly dated Gaza item: https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt.",
+    "Exactly 12 additional targeted queries issued in one batch, covering casualties, civilian impact, displacement, shelter, humanitarian aid, crossings, food, water, sanitation, fuel, health, ambulance, medical evacuation, detention, hostages and negotiations. Sparse aggregate output (three distinct reports); no extra targeted search queries. Direct source navigation to UNRWA, PRCS and MSF provided no new dated qualifying material; PRCS homepage latest news November 10. UNRWA emergency landing page returned old dated content; not proof of no newer updates.",
+    "All 36 prior December 20–21 heartbeat JSON contents retrieved and screened (24 December 20, 12 December 21). WAFA English daily casualty roundup https://english.wafa.ps/Pages/Details/178041 repeats previously logged incidents, including Arabic counterpart logged at December 21 09-hour; age details for already logged Deir al-Balah casualties and unquantified house strike do not establish material new humanitarian impact. No additional deaths counted and UN facility location correction from prior Reuters record retained. Al Jazeera December 20 ambulance-access story already recorded at December 20 16-hour. Older OCHA material excluded. WAFA health association story concerns medical staff in Israel rather than Gaza. Historical production records not rescanned.",
+    "Coverage degraded as in prior run due to WHO EMRO access and sparse indexed results; no new material degradation identified. No approvals, publication, production or scheduling changes. Completion timestamp records research completion before GitHub persistence."
+  ]
+}

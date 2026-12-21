@@ -1,0 +1,135 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T164451-0800",
+  "scheduled_for": "2026-12-20T16:44:51-08:00",
+  "started_at": "2026-12-20T16:40:47-08:00",
+  "completed_at": "2026-12-21T00:42:36.057Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-20T23:42:27.680Z",
+    "end": "2026-12-21T00:42:36.057Z",
+    "method": "Prior persisted research completion to current research completion; bounded recall of newly discovered material details; not proof of in-window publication or event. Runtime began before nominal schedule."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261220-deir-al-balah-civilian-medical-transport-followup",
+      "canonical_source_url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+      "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "event_date": "2026-12-20",
+      "event_time": null,
+      "location": "Southeastern Deir al-Balah, central Gaza Strip; Al-Aqsa Hospital",
+      "affected_population_system": "Injured Palestinians and emergency medical transport: correspondent Hani Mahmoud reports civilians transported some injured to Al-Aqsa Hospital when ambulances and paramedics could not reach the area; two died before reaching hospital. The previously logged ambulance-access disruption and displacement are not new. Casualty overlap unresolved; no additional fatalities counted.",
+      "supporting_passage": "The civilians in the area were able to transfer some of the injured to Al-Aqsa Hospital. Two Palestinians died before reaching the hospital.",
+      "source_type": "Established news outlet; named on-the-ground correspondent",
+      "classification": "follow-up",
+      "confidence": "medium: directly retrieved attributable reporting; independent corroboration and linkage to previously logged casualties unverified",
+      "bounded_discovery_context": "Found via targeted evening casualties search, then full article retrieved. Dec 20 05:44 heartbeat logged ambulance obstruction and displacement, but not actual civilian transport and prehospital deaths. Prior 09:44 and 13:44 exclusions noted overlap; full text now confirms specific transport detail. Compared against all 16 earlier Dec 20 heartbeats. Article date only; not established as published or occurring in this hour. Production novelty unchecked."
+    },
+    {
+      "finding_id": "gaza-20261220-mladenov-board-of-peace-response-disarmament-demand",
+      "canonical_source_url": "https://www.timesofisrael.com/liveblog_entry/mladenov-israel-and-board-of-peace-share-goal-of-fully-demilitarized-gaza/",
+      "title": "Mladenov: Israel and Board of Peace share goal of fully demilitarized Gaza",
+      "publisher": "The Times of Israel",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "event_date": "2026-12-20",
+      "event_time": null,
+      "location": "Israel / Gaza Strip; meeting at Israeli defense minister's office",
+      "affected_population_system": "Ceasefire negotiation and governance transition: Board of Peace envoy Nickolay Mladenov publicly endorsed demilitarization and governance transition after meeting Israel's defense minister. The outlet notes he did not acknowledge the three-month deadline demanded by the minister. No agreement on a deadline or implemented ceasefire change established.",
+      "supporting_passage": "demilitarization and transitioning governance must be given a genuine opportunity to succeed.",
+      "source_type": "Established reporting attributing public statement to named official and reporting direct comment from Board adviser",
+      "classification": "follow-up",
+      "confidence": "medium-high for attributed public response; original statement not independently retrieved",
+      "bounded_discovery_context": "Found via targeted ceasefire/hostage search; article directly opened, lines 102–127. Displayed publication time 10:41 pm Dec 20; offset not explicitly verified, so publication_timestamp null. Earlier 13:44 heartbeat documented Israeli three-month demand but not envoy response. Newly discovered negotiating position, not in-window event or mutually agreed deadline; production novelty unchecked."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications/humanitarian-situation-update",
+        "result": "Checked first: latest report dated Dec 17, published Dec 18; no new report found."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/",
+        "result": "Checked first via site-restricted Gaza health search; no new December 20 WHO publication surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct page inaccessible; ongoing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA evening casualties",
+      "Hospital ambulance dialysis evacuation",
+      "Aid crossing fuel food water UN",
+      "Displacement flooding shelter infrastructure",
+      "Ceasefire hostage detention AP Reuters",
+      "Dec 21 early WAFA attacks",
+      "Arabic Dec 21 hospital injuries",
+      "WAFA date rollover",
+      "PRCS MSF ICRC",
+      "UNRWA UNICEF ReliefWeb",
+      "COGAT Rafah crossings",
+      "Hostage prisoner ceasefire Mladenov"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 16,
+      "previous_heartbeat": "gaza-source-watch-20261220T154451-0800",
+      "production_ledger_rescanned": false,
+      "older_screening_limitation": "Dec 19 heartbeats not directly reread this run; all 16 earlier Dec 20 files read."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177995",
+        "reason": "Previously logged grocery strike and tent injuries."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-5-palestinians-injure-others-in-gaza-despite-ceasefire/4164953",
+        "reason": "Previously logged casualty follow-ups."
+      },
+      {
+        "url": "https://www.saba.ye/en/news3864189.htm",
+        "reason": "Previously logged medical evacuation."
+      },
+      {
+        "url": "https://www.dawn.com/news/2052596/baby-dies-of-cold-in-gaza-fourth-since-november",
+        "reason": "Previously logged infant death."
+      },
+      {
+        "url": "https://t.co/6PJup9o0bB",
+        "reason": "Previously logged dialysis warning, no new capacity change."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+        "reason": "Other casualty figures overlap or lack incident linkage; woman and child report lacks precise location; no new counts."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; prior liveblog direct retrieval also inaccessible, but full Al Jazeera article retrieved.",
+      "Both retained findings are bounded recall follow-ups, not verified in-window events.",
+      "Independent corroboration and original Mladenov statement not retrieved.",
+      "December 19 and historical production records not rescanned.",
+      "Search results predominantly older or overlapping."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261220T214451-0800",
+  "scheduled_for": "2026-12-20T21:44:51-08:00",
+  "started_at": "2026-12-20T21:40:11-08:00",
+  "completed_at": "2026-12-21T05:41:28Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-20",
+    "start": "2026-12-21T04:46:32.976Z",
+    "end": "2026-12-21T05:41:28Z",
+    "method": "Prior persisted research completion through current research completion; bounded recall including earlier reports only if materially novel."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest situation report dated Dec 17 and published Dec 18; no newer update surfaced."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Domain search performed first; main emergency page accessible; no new dated Gaza-specific release surfaced."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct retrieval failed; continuing known degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "Dec 21 WAFA casualties",
+      "Dec 20–21 hospital ambulance evacuation fuel PRCS",
+      "Dec 20–21 aid crossing water food UNRWA WFP UNICEF",
+      "Dec 20–21 displacement flooding infrastructure",
+      "Dec 20–21 Rafah detention hostages",
+      "Dec 20–21 ceasefire AP Reuters",
+      "WAFA Dec 21 domain search",
+      "Dec 21 Gaza Monday news",
+      "Al Jazeera Dec 21 domain search",
+      "UN Dec 20 humanitarian health",
+      "Arabic Dec 21 casualties crossings hospitals",
+      "Dec 20 convoy evacuation hospitals crossings"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 21,
+      "previous_heartbeat": "gaza-source-watch-20261220T204451-0800",
+      "production_ledger_rescanned": false
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177958",
+        "reason": "Dec 20 Abu Houli deaths already represented by 00-hour and 07-hour records; no material new detail."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/177989",
+        "reason": "Duplicate of WAFA 177987; same text and injury, already in 10-hour heartbeat."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+        "reason": "Prior 05/16-hour ambulance and casualty coverage; no new change established."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "reason": "Older reporting, including known cold deaths and aid constraints."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "reason": "Previously available report; no new release."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; main WHO and OCHA sources available.",
+      "December 19 heartbeats and production history not rescanned.",
+      "Search index sparse for Dec 21; no qualifying new event verified, not evidence of absence.",
+      "Completion timestamp marks research completion immediately before persistence; run began before nominal scheduled time."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

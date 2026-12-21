@@ -1,0 +1,136 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T054451-0800",
+  "scheduled_for": "2026-12-21T05:44:51-08:00",
+  "started_at": "2026-12-21T05:43:37-08:00",
+  "completed_at": "2026-12-21T05:45:22-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T04:44:32-08:00",
+    "end": "2026-12-21T05:45:22-08:00",
+    "method": "Prior persisted research completion through current research completion; bounded newly discovered recall, not proof of in-window event/publication."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261221-egypt-erc-338th-aid-convoy",
+      "canonical_source_url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586415",
+      "title": "Egypt sends 338th Gaza aid convoy carrying over 2,062 tons",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_timestamp": null,
+      "event_date": "2026-12-21",
+      "event_time": null,
+      "location": "Egypt-Gaza humanitarian supply corridor; specific crossing unknown",
+      "affected_population_system": "Egyptian Red Crescent reportedly dispatched convoy 338 with over 2,062 tons of supplies early Monday, including food, flour, medicine and fuel for essential services. Entry into Gaza, receipt by facilities and distribution not verified.",
+      "supporting_passage": "carrying more than 2,062 tons of humanitarian and relief supplies",
+      "source_type": "Established reporting citing Egyptian Red Crescent statement",
+      "classification": "new",
+      "confidence": "medium-high for attributed dispatch; low for actual delivery, not asserted",
+      "bounded_discovery_context": "Related link from Ahram casualty article opened; dated Dec 21. Dec 20 aid convoy record was a different shipment. All 29 Dec 20-21 prior heartbeats screened by title/URL. Exact dispatch and publication times unverified; recall, not proven in-window."
+    },
+    {
+      "finding_id": "gaza-20261220-who-prosthetic-rehabilitation-capacity-plaster-shortage",
+      "canonical_source_url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586293",
+      "title": "WHO warns of worsening rehabilitation crisis as 6,600 amputees in Gaza need prosthetic services",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "WHO emergency rehabilitation lead Peter Edwin Skelton reportedly estimates about 6,600 people from Gaza with amputations require rehabilitation/prosthetic care. He warns a shortage of plaster powder may stop prosthetic and orthotic manufacture within three months absent replenishment. This is a conditional capacity risk, not an observed shutdown or newly increased patient count.",
+      "supporting_passage": "could halt manufacturing within three months if new supplies were not allowed into Gaza",
+      "source_type": "Established reporting quoting named WHO emergency rehabilitation official and situational analysis",
+      "classification": "new",
+      "confidence": "medium-high for attributed WHO warning; original presentation not directly retrieved; event date unknown",
+      "bounded_discovery_context": "Ahram related article opened and dated Dec 20; not found in titles/URLs of 29 preceding Dec 20-21 heartbeat records. Newly discovered older report retained for high-value medical functioning-capacity recall. Not a verified new event or publication in this hour; historical production novelty unchecked."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest listed humanitarian report dated Dec 17 and published Dec 18."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked first; accessible main emergency page, no new dated Gaza release identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Inaccessible; pre-existing degradation."
+      }
+    ],
+    "additional_targeted_search_count": 12,
+    "additional_targeted_search_limit": 12,
+    "search_topics": [
+      "WAFA casualties and displacement",
+      "Hospital ambulance evacuation fuel",
+      "Food water aid shelter humanitarian agencies",
+      "Crossings detention hostages ceasefire Reuters AP",
+      "Al Jazeera Anadolu casualties",
+      "Infrastructure and humanitarian agencies",
+      "WAFA Dec 21",
+      "Arabic Gaza Dec 21",
+      "Gaza dated aid and hospitals",
+      "Egyptian Red Crescent convoy",
+      "Disarmament deadline",
+      "Gaza health ministry Rafah UNRWA"
+    ],
+    "dedupe": {
+      "heartbeats_directly_screened": 29,
+      "previous_heartbeat": "gaza-source-watch-20261221T044451-0800",
+      "method": "Initial oversized read batch exceeded tool-call limit without usable output; recovered using four bounded batches totaling 29 records, and reread prior and relevant negotiation record in full. Compared titles/URLs and relevant prior full record.",
+      "production_ledger_rescanned": false,
+      "older_screening_limitation": "Dec 19 and historical production not rescanned."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.timesofisrael.com/liberman-to-board-of-peace-if-hamas-not-disarmed-in-3-months-israel-will-do-so-by-all-means",
+        "reason": "90-day demand already documented on Dec 20; prior 16:44 heartbeat explicitly references earlier 13:44 record."
+      },
+      {
+        "url": "https://english.ahram.org.eg/News/586383.aspx",
+        "reason": "Overlapping incidents and cumulative figures; no distinct new casualty count verified."
+      },
+      {
+        "url": "https://apnews.com/article/b10a84fb9b0d4e5a3e0a7d70a3e9bfd7",
+        "reason": "French tents and warehouse already captured."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/egypts-president-israeli-pm-discuss-gaza-phone-call-egyptian-presidency-says-2026-12-21/",
+        "reason": "Prior Egyptian presidency finding."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival",
+        "reason": "Feature covering ongoing conditions without a sufficiently distinct dated change."
+      },
+      {
+        "url": "https://menatoday.info/news/gaza-s-rafah-crossing-with-egypt-to-reopen-on-sunday-israel-says",
+        "reason": "Likely recycled report given January photo and first-phase/last-hostage context inconsistent with prior documented crossing operation; no verified fresh change."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; existing degradation.",
+      "Both findings are newly discovered recall, exact publication hour unknown; WHO report predates window.",
+      "Convoy dispatch does not establish entry or distribution; WHO original analysis not directly retrieved.",
+      "Initial ledger read batch exceeded tool-call limit but fully recovered through bounded batches.",
+      "No historical production or Dec 19 deduplication."
+    ],
+    "material_new_degradation": false,
+    "production_authoritative": true,
+    "publication_attempted": false,
+    "approval_attempted": false,
+    "schedule_changed": false
+  }
+}

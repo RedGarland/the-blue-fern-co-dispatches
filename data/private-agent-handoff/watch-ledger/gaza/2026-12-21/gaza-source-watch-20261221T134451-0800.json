@@ -1,0 +1,44 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T134451-0800",
+  "scheduled_for": "2026-12-21T13:44:51-08:00",
+  "started_at": "2026-12-21T13:46:54-08:00",
+  "completed_at": "2026-12-21T21:48:33.272Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T12:49:30.980-08:00",
+    "end": "2026-12-21T13:48:33.272-08:00",
+    "method": "Prior persisted research completion to current research completion."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261221-deir-al-balah-rima-al-basyouni-reported-infant-cold-death",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/21/%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-11-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+      "title": "تواصل انتهاكات الاحتلال: 11 شهيدا في غزة ووفاة رضيعة جراء البرد واعتداءات للمستعمرين وإصابات وهدم في الضفة والقطاع",
+      "publisher": "WAFA",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_timestamp": "2026-12-21T23:36:00+02:00",
+      "event_date": null,
+      "event_time": null,
+      "location": "Deir al-Balah, Gaza Strip; displacement tent",
+      "affected_population_system": "WAFA reports that a two-month-old infant girl, Rima Ahmad al-Basyouni (transliteration), died inside a displacement tent amid severe cold and inadequate resources. Name, age and place differ from earlier reports of a 12-day-old infant and 38-day-old Eilaf Shallouf. Possible duplication or inconsistent reporting not ruled out; no new death added to aggregate or sixth death claimed. No hospital confirmation or revised winter total.",
+      "supporting_passage": "أُعلن عن وفاة الطفلة الرضيعة ريما أحمد البسيوني (شهران) داخل خيمة نزوح في دير البلح جراء موجة البرد الشديد ونقص الإمكانيات.",
+      "source_type": "Official Palestinian news agency, daily roundup; immediate source for this particular death unnamed",
+      "classification": "new",
+      "confidence": "medium for existence of attributed report; low for distinct fatality and event timing",
+      "bounded_discovery_context": "Direct navigation from Arabic WAFA homepage via evening agricultural-land strike article to 23:36 roundup, inspected full text lines 103–106. Publication time inferred Palestinian local UTC+02 (13:36 PST), within window. All 37 previous Dec 20–21 heartbeat contents screened by finding ID and relevant details; no named Rima record. Earlier Dec 20 infant girl reported at Al-Rantisi, subsequently identified as Eilaf, and Dec 21 younger infant already logged. The new report may be inconsistent with earlier accounts; hold for reconciliation, do not count as a separate death. Other casualty roundup details mostly duplicate previously logged incidents."
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first using two dedicated search queries and direct source pages. OCHA homepage latest report dated Dec 17, published Dec 18; WHO global page accessible, WHO EMRO situation reports inaccessible (recurring).",
+    "Exactly 12 additional targeted queries in two batches of six, plus direct source navigation. PRCS homepage accessible with latest news Nov 10; UNRWA emergency landing page inaccessible on this run, additional source coverage limitation. Indexed results primarily older or duplicate. Useful coverage recovered from Arabic WAFA direct navigation.",
+    "All 13 earlier Dec 21 and 24 Dec 20 heartbeat contents screened; first 24-file retrieval script hit per-call tool limit after 16 files; remaining eight successfully retrieved separately. Historical production records not rescanned. Excluded earlier casualty roundups, prior cold-death aggregate, police training agreement and duplicate ceasefire talks. Evening Zeitoun agricultural-land strike excluded because civilian impact and damage not established; Egyptian foreign minister call with Palestinian vice president lacked specific new Gaza ceasefire or aid development. Water communications workshop not Gaza-specific. No other qualifying finding identified.",
+    "Completion records research completion before persistence. Publication, approvals, production and scheduling unchanged."
+  ]
+}

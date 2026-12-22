@@ -1,0 +1,25 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T174451-0800",
+  "scheduled_for": "2026-12-21T17:44:51-08:00",
+  "started_at": "2026-12-21T17:43:37-08:00",
+  "completed_at": "2026-12-22T01:44:51.236Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T16:43:15.880-08:00",
+    "end": "2026-12-22T01:44:51.236Z",
+    "method": "Prior persisted research completion to current research completion; older candidates considered for material recall."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via dedicated queries and direct pages. Latest OCHA report dated Dec 17, published Dec 18 (https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026). WHO global emergency page accessible (https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt); WHO EMRO inaccessible, recurring degradation.",
+    "12 additional targeted searches (six fast and six slow) covering all requested miss classes. Results sparse, with some historical or duplicate results. Direct checks of Arabic and English WAFA, UNRWA Gaza page and PRCS homepage. Latest Arabic WAFA entry Dec 21 23:36 local (previously recorded); latest English Gaza report Dec 21 20:04 local; PRCS latest listed news Nov 10. No later qualifying dated entry.",
+    "All 17 prior Dec 21 heartbeats retrieved and screened; Dec 20 contents not rescanned directly, but preceding run documented screening all 24 Dec 20 records. Historical production not rescanned. Reuters, Al Jazeera and WAFA casualty reports duplicate existing records; UNICEF winter update previously screened; excluded historical 2023 OCHA flash update and Dec 21 WAFA agricultural-land strike report because injuries and extent of damage were unknown and no civilian impact was documented. Water-sector workshop did not establish new Gaza service-capacity change.",
+    "No qualifying new development or material new degradation observed. Research completion timestamp precedes persistence. Start precedes nominal schedule. Production, publication, approvals and scheduling unchanged."
+  ]
+}

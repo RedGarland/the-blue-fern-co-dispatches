@@ -1,0 +1,95 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T064451-0800",
+  "scheduled_for": "2026-12-22T06:44:51-08:00",
+  "started_at": "2026-12-22T06:48:52-08:00",
+  "completed_at": "2026-12-22T14:50:33.750Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T13:45:32.994Z",
+    "end": "2026-12-22T14:50:33.750Z"
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261222-toi-police-training-exit-authorization-mou-clarification",
+      "canonical_source_url": "https://www.timesofisrael.com/liberman-reveals-netanyahu-signed-secret-mou-on-training-of-new-gaza-police-force/",
+      "title": "Liberman reveals Netanyahu signed secret MOU on training of new Gaza police force",
+      "publisher": "The Times of Israel",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_time": null,
+      "event_date": "2026-12-21",
+      "location": "Gaza Strip and Egypt; ceasefire implementation negotiations",
+      "affected_population_system": "Proposed Palestinian police force and civilian governance/security transition; movement of prospective recruits across Gaza borders",
+      "supporting_passage": "Israel has not yet given the authorization necessary for the roughly 5,000 police recruits to leave the Strip.",
+      "source_type": "Established reporting quoting Israeli defense minister and an unnamed Arab official familiar with the agreement",
+      "classification": "follow-up",
+      "confidence": "medium for attributed statements; actual agreement text and authorization status not independently verified",
+      "summary": "Defense minister Avigdor Liberman disclosed on December 21 a previously undisclosed memorandum allowing police training in Egypt. An Arab official says exit authorization for approximately 5,000 recruits inside Gaza remains outstanding, while roughly 500 recruits already in Egypt are expected to start training in January. No actual training commencement or Gaza departures confirmed.",
+      "bounded_discovery_context": "Found via targeted search on Gaza police training, opened direct article; relative publication time 6:33 am on Dec 22 with timezone unstated, likely predates window. Material clarification of negotiations and implementation status rather than newly occurring hourly event. Compared against all 30 preceding Dec 21–22 ledger entries, including Dec 21 Board of Peace meeting; no matching disclosure or authorization clarification. Al Jazeera weekly summary describes approximately 400 trainees; figures not reconciled. Original MOU not retrieved."
+    },
+    {
+      "finding_id": "gaza-20261222-reuters-un-access-policy-unchanged-briefing",
+      "canonical_source_url": "https://www.reuters.com/world/middle-east/un-raises-gaza-appeal-citing-immense-needs-costly-restrictions-2026-12-22/",
+      "title": "UN raises Gaza appeal, citing immense needs and costly restrictions",
+      "publisher": "Reuters",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_time": null,
+      "event_date": "2026-12-22",
+      "location": "Gaza Strip; UN online press briefing",
+      "affected_population_system": "Gaza humanitarian aid access and civilian beneficiaries; aid organizations",
+      "supporting_passage": "requests to Israel's new government to ease access have not resulted in policy changes",
+      "source_type": "Established wire service quoting UN resident and humanitarian coordinator Ramiz Alakbarov",
+      "classification": "follow-up",
+      "confidence": "high for attributed UN assessment; independent comprehensive access audit not performed",
+      "summary": "UN humanitarian coordinator says requests to the new Israeli government to ease access have so far produced no policy changes. Reuters also records COGAT's prior assertion that it facilitated aid deliveries and service improvements. This is a new attributable policy-status assessment, not a second finding of the already logged 2027 appeal or proof that no individual shipments occurred.",
+      "bounded_discovery_context": "Discovered by targeted Reuters aid access search; direct article lines 165–176 checked. Compared against all 30 preceding Dec 21–22 entries, especially Dec 22 01:44 OCHA plan; plan figures excluded as duplicate. Exact publication/briefing time unknown; cannot establish occurrence within hourly window. Primary briefing transcript not retrieved."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "result": "checked first; official homepage and search accessible; Dec 22 2027 plan already logged, latest weekly report dated Dec 18; homepage also contains inconsistent future-dated 2027 press release listing, excluded"
+      },
+      {
+        "source": "WHO",
+        "result": "checked first alongside OCHA; WHO Health Cluster Dec 3 appeal accessible in search; EMRO OPT page inaccessible; no new verified WHO development"
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA casualties/hospital/aid/crossings",
+      "UN agencies humanitarian aid",
+      "health/medical evacuation/fuel/ambulances/PRCS/MSF/ICRC",
+      "Reuters/AP ceasefire/negotiations/hostages/detention",
+      "water/food/displacement/flooding/infrastructure",
+      "Al Jazeera/Anadolu civilian impact",
+      "WAFA English Dec 22",
+      "WAFA Arabic Dec 22",
+      "police training and housing agreement",
+      "Reuters humanitarian restrictions",
+      "ReliefWeb humanitarian updates",
+      "Anadolu Dec 22"
+    ],
+    "prior_heartbeats_screened": 30,
+    "prior_heartbeat_dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; useful other coverage remains.",
+      "Search results sparse and several recycled or unrelated items; no new casualty incident verified beyond preceding ledger.",
+      "Findings are newly captured follow-ups, not confirmed hourly events. Exact publication times unknown.",
+      "Historical production and ledgers before Dec 21 not rescanned; production novelty not certified.",
+      "OCHA homepage future date anomaly excluded."
+    ],
+    "production_mutations": false
+  }
+}

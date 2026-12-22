@@ -1,0 +1,25 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T184451-0800",
+  "scheduled_for": "2026-12-21T18:44:51-08:00",
+  "started_at": "2026-12-21T18:41:29-08:00",
+  "completed_at": "2026-12-21T18:42:41-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T17:44:51.236-08:00",
+    "end": "2026-12-21T18:42:41-08:00",
+    "method": "Prior persisted research completion to current research completion; earlier discoveries considered for material recall."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via direct pages and two dedicated queries. Latest OCHA report dated Dec 17, published Dec 18 (https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026); WHO global emergency page accessible (https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt), both WHO EMRO country and situation report links inaccessible, recurring degradation.",
+    "Exactly 12 additional targeted queries covering civilian harm, displacement, food/water, aid, infrastructure, crossings, healthcare, transport, fuel, evacuation, detention and ceasefire. Search results sparse and predominantly duplicates. Direct Arabic and English WAFA indexes, UNRWA Gaza page and PRCS homepage inspected; latest Arabic WAFA entry Dec 21 23:36 local, English Gaza roundup 20:04 local, PRCS latest listed news Nov 10.",
+    "All 18 preceding Dec 21 heartbeats retrieved and screened; Dec 20 contents not directly rescanned, but recent ledger notes document prior screening. Historical production not rescanned. WAFA casualty reports, cold death and Down syndrome care-capacity feature duplicate earlier entries. Al Jazeera Dec 21 retrospective (https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival) recycles dated OCHA figures and previously reported political developments; no verified new implementation change. WAFA report of Palestinian-Egyptian phone call does not establish a specific Gaza ceasefire or access change.",
+    "No new qualifying development or material new degradation identified. Research completion timestamp precedes persistence, and the supplied start precedes nominal scheduled time. Production, publication, approvals and scheduling unchanged."
+  ]
+}

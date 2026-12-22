@@ -1,0 +1,116 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T074451-0800",
+  "scheduled_for": "2026-12-22T07:44:51-08:00",
+  "started_at": "2026-12-22T07:47:50-08:00",
+  "completed_at": "2026-12-22T15:49:36.254Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T14:50:33.750Z",
+    "end": "2026-12-22T15:49:36.254Z"
+  },
+  "findings": [
+    {
+      "publisher": "WAFA",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "event_time": null,
+      "confidence": "medium; attributable reporting, independent confirmation unavailable",
+      "finding_id": "gaza-20261222-halawa-jabalia-death-deir-al-balah-injuries-wafa178056",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178056",
+      "title": "Palestinian woman succumbs to wounds sustained in Israeli gunfire in northern Gaza, two others injured",
+      "publication_time": null,
+      "event_date": "2026-12-22",
+      "location": "Halawa camp, Jabalia al-Balad; eastern Deir al-Balah",
+      "affected_population_system": "A woman reported dead from gunshot wounds and two Palestinians reported injured in a separate incident; individual identities and civilian status not independently verified.",
+      "supporting_passage": "the woman died from wounds sustained after being shot by Israeli forces at Halawa camp in Jabalia al-Balad.",
+      "source_type": "Palestinian official news agency citing local sources",
+      "classification": "new",
+      "summary": "WAFA reports a woman's death from wounds at Halawa camp and two injuries east of Deir al-Balah. The original wound date is unknown. Anadolu article 4166927 also reports a woman's death in Jabalia; treat as overlapping, not an additional death.",
+      "bounded_discovery_context": "WAFA weekly report page linked to direct English article, lines 52–58. Arabic WAFA 13:57 report also includes both incidents. English page displays 14:37, inferred 04:37 PST, before observation window; newly recalled, not an hourly incident. All 31 Dec 21–22 prior heartbeats screened; no match. Earlier Al-Mawasi and western Gaza City incidents excluded."
+    },
+    {
+      "publisher": "WAFA",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "event_time": null,
+      "confidence": "medium; attributable reporting, independent confirmation unavailable",
+      "finding_id": "gaza-20261222-gaza-city-al-jalaa-vehicle-strike-wafa",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/22/5-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%A7%D9%85%D8%B1%D8%A3%D8%AA%D8%A7%D9%86-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A2%D8%AE%D8%B1%D9%8A%D9%86-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9",
+      "title": "5 شهداء بينهم امرأتان وإصابة آخرين في قطاع غزة",
+      "publication_time": null,
+      "event_date": "2026-12-22",
+      "location": "Al-Jalaa Street, Gaza City",
+      "affected_population_system": "Three Palestinians including a woman reported killed, others injured; civilian status of all victims and injury totals unknown.",
+      "supporting_passage": "استشهد ثلاثة مواطنين، بينهم امرأة، وأصيب آخرون، في غارة نفذتها طائرة مسيرة إسرائيلية استهدفت مركبة في شارع الجلاء.",
+      "source_type": "Palestinian official news agency, direct Arabic report",
+      "classification": "new",
+      "summary": "WAFA reports a vehicle strike on Al-Jalaa Street killed three people, including a woman, and injured others. Distinct reported incident from the western Gaza City apartment strike. Do not add the article's five-death aggregate to other reports.",
+      "bounded_discovery_context": "Arabic WAFA latest-news index followed to direct article, lines 104–116. Displayed 13:57 Dec 22, inferred 03:57 PST, before window; newly recalled. No matching event in 31 prior Dec 21–22 heartbeats. No independent confirmation; Anadolu direct page only showed a revised headline and was not used for counts."
+    },
+    {
+      "publisher": "WAFA",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "event_time": null,
+      "confidence": "medium; attributable reporting, independent confirmation unavailable",
+      "finding_id": "gaza-20261222-hospital-casualty-report-24h-aggregate-wafa",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/22/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9-%D8%A5%D9%84%D9%89-74956",
+      "title": "ارتفاع حصيلة الشهداء في قطاع غزة إلى 74,956 والإصابات إلى 176,709 منذ بدء العدوان",
+      "publication_time": null,
+      "event_date": null,
+      "location": "Gaza Strip hospitals",
+      "affected_population_system": "Hospital intake and casualty surveillance; 9 fatalities and 32 injured reported received over previous 24 hours.",
+      "supporting_passage": "أن مستشفيات القطاع استقبلت خلال الساعات الأربع والعشرين الماضية 9 شهداء و32 مصاباً.",
+      "source_type": "Palestinian official news agency citing Gaza Ministry of Health and medical sources",
+      "classification": "follow-up",
+      "summary": "December 22 hospital intake update: 9 fatalities and 32 injured in previous 24 hours; cumulative reported totals 74,956 killed and 176,709 injured. Reporting period and individual incident overlap prevent additive counting.",
+      "bounded_discovery_context": "Arabic WAFA index and direct article lines 110–120; displayed 14:03 Dec 22, inferred 04:03 PST, before observation window. Previous Dec 21 02:44 ledger contained prior daily update, not this one. No direct Ministry bulletin retrieved. Aggregate may include previously reported incidents and is not added to incident counts."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "result": "Checked first; homepage and search accessible; Dec 22 plan and Dec 18 report already known."
+      },
+      {
+        "source": "WHO",
+        "result": "Checked first alongside OCHA; no new relevant dated WHO result; EMRO situation reports direct page inaccessible."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA casualties",
+      "aid crossings and ambulances",
+      "hospital fuel WHO cluster",
+      "displacement food water flooding UNICEF WFP",
+      "ceasefire negotiations hostage detention Reuters AP",
+      "UNRWA ICRC MSF",
+      "WAFA English",
+      "Anadolu casualties",
+      "Reuters AP Guardian",
+      "ReliefWeb UN humanitarian",
+      "WAFA Arabic",
+      "Egypt aid UNRWA ICRC"
+    ],
+    "prior_heartbeats_screened": 31,
+    "prior_heartbeat_dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; other useful coverage remains.",
+      "Anadolu article body unavailable on direct open; indexed text and revised headline conflict, excluded as standalone count.",
+      "Ledger retrieval tool call limit recovered by splitting remaining 11 reads into separate call; 31/31 files screened.",
+      "All findings newly recalled rather than shown to occur in current hour. WAFA timezone inferred but not explicit. No independent casualty verification; overlapping aggregate and incident counts not summed.",
+      "Historical production records and pre-Dec21 heartbeats not rescanned."
+    ],
+    "production_mutations": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T194451-0800",
+  "scheduled_for": "2026-12-21T19:44:51-08:00",
+  "started_at": "2026-12-21T19:44:32-08:00",
+  "completed_at": "2026-12-21T19:45:35-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T18:42:41-08:00",
+    "end": "2026-12-21T19:45:35-08:00",
+    "method": "Prior persisted research completion to current research completion; earlier discoveries considered for material recall."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first using dedicated queries; latest OCHA report dated December 17, published December 18 (https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026). WHO global emergency page accessible (https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt); WHO EMRO situation reports page remains inaccessible, a recurring limitation.",
+    "Exactly 12 additional targeted queries (eight fast, four slow), including Arabic searches, spanning civilian casualties, displacement, aid, food/water, infrastructure, hospital/ambulance/transport/fuel/evacuation, crossings, detainees/hostages and ceasefire. Results sparse and mostly duplicate or historical. Direct English and Arabic WAFA indexes and UNRWA situation report index checked; latest Arabic item Dec 21 23:36 local, latest English Gaza roundup Dec 21 20:04 local; UNRWA index returned no new December 2026 dated match.",
+    "All 19 prior December 21 heartbeat files retrieved and screened, including the 18:44 prior run. Dec 20 files and historical production not directly rescanned; earlier runs documented historical screening. WAFA casualty tally, infant deaths, Gaza City, Nuseirat, Deir al-Balah and other reported incidents already logged. Reuters reports on the UN warehouse and Board of Peace duplicate existing records. Le Monde Dec 22 edition (https://www.lemonde.fr/en/international/article/2026/12/22/france-s-foreign-minister-makes-a-brief-but-symbolic-visit-to-the-gaza-strip_6810256_4.html) describes the previously logged French aid visit; journalist/lawmaker access restriction does not establish a new humanitarian access or service change, and ambulances remain prospective. No later qualifying development confirmed.",
+    "No new material degradation relative to previous run. Research completion timestamp precedes GitHub persistence; supplied start precedes nominal scheduled time. Production, publication, approvals and scheduling unchanged."
+  ]
+}

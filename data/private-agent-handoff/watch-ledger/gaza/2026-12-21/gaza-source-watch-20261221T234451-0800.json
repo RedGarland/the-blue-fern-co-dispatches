@@ -1,0 +1,70 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T234451-0800",
+  "scheduled_for": "2026-12-21T23:44:51-08:00",
+  "started_at": "2026-12-21T23:42:11-08:00",
+  "completed_at": "2026-12-21T23:43:25-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T22:50:59-08:00",
+    "end": "2026-12-21T23:43:25-08:00",
+    "method": "Previous persisted research completion to current research completion; source-local dates retained; older newly discovered evidence flagged."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.nextcenturyfoundation.org/gaza-information-index-22-december-2026/",
+      "title": "Gaza Information Index 22 December 2026",
+      "publisher": "Next Century Foundation",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_time": null,
+      "event_period": {
+        "start": "2026-12-11",
+        "end": "2026-12-17"
+      },
+      "source_type": "NGO publication reproducing Gaza Crossings and Borders Authority weekly bulletin; underlying bulletin not independently retrieved",
+      "classification": "new",
+      "confidence": "medium; attributed weekly figures, independent verification unavailable",
+      "bounded_discovery_context": "Found through targeted December 22 Gaza search; opened article and examined attributed tables. Not present in 23 preceding December 21 PST heartbeats. Retrospective measurement newly discovered during this run, not an event in the hourly window; source publication hour and timezone unknown. December 20 ledger and production records not rescanned.",
+      "finding_id": "gaza-20261222-ncf-crossings-authority-weekly-goods-fuel-shelter-dec11-17",
+      "location": "Kerem Shalom, Zikim and Kissufim crossings, Gaza Strip",
+      "affected_population_system": "Gaza civilian supply chains. Authority figures for Dec 11–17 show 1,110 inbound trucks versus 910 preceding week, including 290 aid trucks and 68 fuel tankers (previously 238 and 51). Shelter/relief trucks declined 83 to 65, medical supply trucks rose 19 to 34, and water transport vehicles declined 9 to 0. Zikim and Kissufim closed for goods all seven days; Kerem Shalom open for goods all seven. Categories may use different denominators from UN data; no receipt/distribution inferred.",
+      "supporting_passage": "Aid trucks rose 22%, from 238 to 290"
+    },
+    {
+      "canonical_source_url": "https://www.nextcenturyfoundation.org/gaza-information-index-22-december-2026/",
+      "title": "Gaza Information Index 22 December 2026",
+      "publisher": "Next Century Foundation",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_time": null,
+      "event_period": {
+        "start": "2026-12-11",
+        "end": "2026-12-17"
+      },
+      "source_type": "NGO publication reproducing Gaza Crossings and Borders Authority weekly bulletin; underlying bulletin not independently retrieved",
+      "classification": "new",
+      "confidence": "medium; attributed weekly figures, independent verification unavailable",
+      "bounded_discovery_context": "Found through targeted December 22 Gaza search; opened article and examined attributed tables. Not present in 23 preceding December 21 PST heartbeats. Retrospective measurement newly discovered during this run, not an event in the hourly window; source publication hour and timezone unknown. December 20 ledger and production records not rescanned.",
+      "finding_id": "gaza-20261222-ncf-crossings-authority-weekly-patient-passenger-movement-dec11-17",
+      "location": "Rafah and Kerem Shalom crossings, Gaza Strip",
+      "affected_population_system": "Passenger and medical access. Authority bulletin reports 223 departures (104 patients, 116 companions and 3 evacuations) and 138 returns, versus 60 departures and 60 returns preceding week. Rafah open for passengers three days versus one, Kerem Shalom one versus zero. No assumption that all departures were medical evacuations or that access remains open.",
+      "supporting_passage": "the bulletin classifies 104 as patients and 116 as companions, with 3 evacuations"
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO searched first; OCHA publication index and global WHO emergency page retrieved. Latest OCHA report dated December 17, published December 18. WHO EMRO situation reports page inaccessible, persistent limitation.",
+    "12 additional targeted searches executed (all fast); coverage attempted across civilian casualties, displacement, healthcare, aid, food/water, fuel, infrastructure, crossings, detention and negotiations. Results sparse, often older or duplicates. WAFA homepage inaccessible but individual articles accessible.",
+    "All 23 previous December 21 heartbeat files read and screened; December 20 and historical production not rescanned. WAFA December 22 casualty article 178049, earlier December 21 aggregate, France tent shipment, UNICEF winter report and diplomatic follow-ups previously recorded. Weekly review recycled items excluded; older December 19 housing project report excluded because novelty not established. NCF attributed factual tables used, not its commentary. No verified new incident occurring in the hourly window.",
+    "Research completion time taken from local clock; run began before nominal schedule. No approval, publishing, schedule change or disabling."
+  ]
+}

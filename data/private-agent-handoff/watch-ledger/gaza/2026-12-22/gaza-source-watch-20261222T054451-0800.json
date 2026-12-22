@@ -1,0 +1,77 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T054451-0800",
+  "scheduled_for": "2026-12-22T05:44:51-08:00",
+  "started_at": "2026-12-22T05:43:55-08:00",
+  "completed_at": "2026-12-22T13:45:32.994Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T04:48:41.488-08:00",
+    "end": "2026-12-22T13:45:32.994Z",
+    "method": "Previous heartbeat completion to research close; earlier publications newly discovered treated as recall."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261222-pa-cabinet-health-insurance-gaza-patients-extension",
+      "canonical_source_url": "https://alquds.com/en/posts/531093-prime-minister-confirms-moving-forward-with-measures-to-protect-public-funds-and",
+      "title": "Prime Minister confirms moving forward with measures to protect public funds and the rule of law and its enforcement",
+      "publisher": "Al-Quds",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_time": "2026-12-22T13:08:00+02:00",
+      "event_date": "2026-12-22",
+      "event_time": null,
+      "location": "West Bank and Jerusalem hospitals; patients originating from Gaza",
+      "affected_population_system": "Gaza patients receiving treatment outside Gaza and accompanying persons; financial access to healthcare",
+      "supporting_passage": "the Cabinet approved the extension of free health insurance for patients from the Gaza Strip and their companions",
+      "source_type": "Established local newspaper reporting cabinet session 141 and government communication center statement",
+      "classification": "new",
+      "confidence": "medium-high for attributable decision; actual implementation not verified",
+      "summary": "Palestinian cabinet reportedly approved extension of free health insurance through June 2027 for Gaza patients and companions already in West Bank and Jerusalem hospitals. No new evacuation, crossing access or hospital capacity change inferred.",
+      "bounded_discovery_context": "Direct Al-Quds article lines 99–110 verified, publication at 03:08 PST before window, newly discovered during targeted water/aid search via incidental result. Compared against all 29 December 21–22 prior heartbeats; no matching decision. Primary cabinet release not directly retrieved."
+    },
+    {
+      "finding_id": "gaza-20261222-tuffah-unrwa-shelter-idf-response-followup",
+      "canonical_source_url": "https://www.timesofisrael.com/liveblog_entry/idf-denies-it-hit-un-site-in-gaza-yesterday-but-acknowledges-civilians-may-have-been-harmed-in-strike/",
+      "title": "IDF denies it hit UN site in Gaza yesterday, but acknowledges civilians may have been harmed in strike",
+      "publisher": "The Times of Israel",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_time": "2026-12-22T09:19:00+02:00",
+      "event_date": "2026-12-21",
+      "event_time": null,
+      "location": "Tuffah neighborhood, Gaza City",
+      "affected_population_system": "Displaced people sheltering at a former UNRWA distribution facility; disputed civilian impact",
+      "supporting_passage": "there was no damage to a building affiliated with UNRWA",
+      "source_type": "Established newspaper military correspondent quoting IDF and UNRWA accounts",
+      "classification": "follow-up",
+      "confidence": "high for existence of contradictory attributed accounts; unresolved underlying facts",
+      "summary": "Israeli military denies damage to a UNRWA facility in the previously recorded Tuffah incident; UNRWA reports its former distribution facility was struck. A military source acknowledges an uninvolved person was injured. No additional casualty count or resolution of conflicting accounts.",
+      "bounded_discovery_context": "Direct article lines 90–129 verified. December 22 liveblog at 09:19, Israel local offset inferred (December 21 23:19 PST). Prior December 21 01:44, 04:44 and 07:44 heartbeats logged shelter incident, UNRWA account, and military investigation; current finding is subsequent military response, not separate incident. All 29 prior files screened."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_checks": [
+      "OCHA OPT targeted search first: latest routine report dated Dec 17 published Dec 18; Dec 22 response plan already captured.",
+      "WHO targeted search first: Dec 3 Health Cluster fuel release surfaced, no current new report; direct WHO EMRO emergency reports page inaccessible."
+    ],
+    "additional_targeted_searches": 12,
+    "prior_heartbeats_screened": 29,
+    "prior_dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "deduplication": "Screened 24 December 21 and five December 22 prior heartbeat files. Excluded repeated WAFA/Anadolu attacks, Reuters Board of Peace meeting, French aid convoy, previously logged OCHA plan and stale reports. Withheld UNRWA water volume because reporting disagrees on whether 69 million liters was daily or total during Dec 1–15. Withheld cold death and incubator figures from unnamed sources without direct corroboration.",
+    "limitations": [
+      "WHO EMRO remains inaccessible; Palestine Media Agency direct water article unavailable.",
+      "Both accepted items were published before the observation window and are newly discovered recall, not confirmed hourly events. Military response is disputed and cabinet implementation not verified; direct government statement not obtained.",
+      "Historical production records and pre-Dec 21 heartbeats not rescanned. Completion timestamp denotes research close before persistence."
+    ],
+    "production_unchanged": true
+  }
+}

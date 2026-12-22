@@ -1,0 +1,78 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T094451-0800",
+  "scheduled_for": "2026-12-22T09:44:51-08:00",
+  "started_at": "2026-12-22T09:47:52-08:00",
+  "completed_at": "2026-12-22T17:49:34.104Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T08:41:53-08:00",
+    "end": "2026-12-22T17:49:34.104Z"
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261222-al-jalaa-vehicle-strike-injury-count-anadolu4166927-followup",
+      "canonical_source_url": "https://www.aa.com.tr/en/world/5-palestinians-killed-18-injured-in-fresh-israeli-attacks-in-gaza/4166927",
+      "title": "5 Palestinians killed, 18 injured in fresh Israeli attacks in Gaza",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_time": null,
+      "event_date": "2026-12-22",
+      "event_time": null,
+      "location": "Al-Jalaa Street, Gaza City",
+      "affected_population_system": "People injured in the previously recorded vehicle strike; Al-Shifa Hospital medical source reports three injured. Civilian status and severity not established.",
+      "supporting_passage": "three Palestinians, including a woman, were killed and three others injured in an Israeli strike north of Gaza City.",
+      "source_type": "Established news agency citing Al-Shifa Hospital medical source; indexed mobile article excerpt",
+      "classification": "follow-up",
+      "confidence": "medium; attributable indexed text, direct article body inaccessible; not independently verified",
+      "summary": "Specifies three injured in the previously recorded Al-Jalaa vehicle strike. Earlier WAFA report gave no injury count. No new attack or additional casualty total inferred.",
+      "bounded_discovery_context": "Targeted search for Anadolu updated headline retrieved indexed mobile version https://mobil.aa.com.tr/en/world/5-palestinians-killed-18-injured-in-fresh-israeli-attacks-in-gaza/4166927 with hospital attribution and injury count; main URL surfaced in same search. Direct mobile open failed. Compared against 07:44 heartbeat, which explicitly lacked injury count and noted Anadolu body inaccessible. Publication time unknown; event previously recorded, not a new hourly incident."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "result": "Searched first: December 22 response plan already logged; no newer situation report surfaced."
+      },
+      {
+        "source": "WHO",
+        "result": "Searched in first batch; no new relevant dated WHO result. Direct EMRO emergency situation reports page inaccessible."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA Anadolu casualties",
+      "crossings medical evacuation hospital fuel",
+      "UN UNICEF WFP UNRWA food water shelter",
+      "ceasefire negotiations detention Reuters AP",
+      "infrastructure flood civil defence",
+      "ReliefWeb MSF ICRC healthcare",
+      "Anadolu updated casualty report",
+      "WAFA afternoon reports",
+      "UN humanitarian access",
+      "ReliefWeb latest humanitarian reports",
+      "Rafah Arabic medical water fuel",
+      "Al Jazeera ceasefire aid"
+    ],
+    "prior_heartbeats_screened": 33,
+    "prior_heartbeat_dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "limitations": [
+      "WHO EMRO and Anadolu mobile article direct retrieval failed; indexed Anadolu excerpt was available.",
+      "No confirmed event newly occurring within the observation window. The only finding is a material injury-count clarification to a known incident.",
+      "December 5 Qatar Charity healthcare agreement reposted December 22 excluded as older material; already logged UNICEF and OCHA reports and UNRWA reposts excluded.",
+      "Historical production records and pre-Dec21 ledger not rescanned.",
+      "completed_at marks end of research before heartbeat persistence."
+    ],
+    "production_mutations": false
+  }
+}

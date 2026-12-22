@@ -1,0 +1,25 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T164451-0800",
+  "scheduled_for": "2026-12-21T16:44:51-08:00",
+  "started_at": "2026-12-21T16:41:59-08:00",
+  "completed_at": "2026-12-22T00:43:15.880Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T15:47:19.815-08:00",
+    "end": "2026-12-21T16:43:15.880-08:00",
+    "method": "Prior persisted research completion to current research completion; earlier candidates screened for material recall."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via dedicated queries and direct navigation. OCHA latest report dated Dec 17, published Dec 18: https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026. WHO global emergency page accessible, WHO EMRO inaccessible, persistent degradation.",
+    "12 additional targeted searches (six fast, six slow) covering requested miss classes. Results sparse, mostly duplicate or older. Arabic and English WAFA indexes had no later qualifying dated entry.",
+    "All 40 preceding Dec 20–21 heartbeats screened (24 Dec 20, 16 Dec 21). Qayd Dec 21 report https://qaydps.org/en/reports/rafah-crossing-awatef-wishah-arrested-returning-gaza-2026-12-20/ duplicates Dec 20 arrest of Awatif Washah and crossing figures; references to Dec 13 and October arrests do not establish new change. UNICEF Dec 12 winter report older; Reuters, CBS, Al Jazeera and WAFA casualties and aid reports duplicate prior findings. Historical production not rescanned.",
+    "Initial heartbeat write failed internally and subsequent branch read returned 404; retried same path to avoid duplicate. No new qualifying development or source degradation. Research completion precedes persistence; start precedes nominal schedule. Production, publication, approvals and scheduling unchanged."
+  ]
+}

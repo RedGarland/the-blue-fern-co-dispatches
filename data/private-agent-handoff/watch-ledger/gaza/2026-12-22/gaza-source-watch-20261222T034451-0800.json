@@ -1,0 +1,65 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T034451-0800",
+  "scheduled_for": "2026-12-22T03:44:51-08:00",
+  "started_at": "2026-12-22T03:40:14-08:00",
+  "completed_at": "2026-12-22T11:41:34.979Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T02:45:27-08:00",
+    "end": "2026-12-22T11:41:34.979Z",
+    "method": "Prior heartbeat research completion through current research close; recent earlier material discovered during this run classified as recall, not in-window event."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261221-icrc-sheikh-radwan-wastewater-station-restored-30000",
+      "canonical_source_url": "https://www.icrc.org/en/article/gaza-winter-flooding-turns-wastewater-public-health-hazard",
+      "title": "Gaza: Where winter flooding turns wastewater into a serious public health hazard",
+      "publisher": "International Committee of the Red Cross",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_time": null,
+      "event_date": null,
+      "location": "Sheikh Radwan, Gaza City",
+      "affected_population_system": "Approximately 30,000 people in the wastewater pumping station service area, including displaced residents; sanitation infrastructure",
+      "supporting_passage": "Ahead of this winter, repairs – supported by the International Committee of the Red Cross (ICRC) – were undertaken to return the wastewater pumping station to functionality",
+      "source_type": "Primary humanitarian organization field report",
+      "classification": "follow-up",
+      "confidence": "high",
+      "summary": "ICRC reports that CMWU-led repairs restored a wastewater pumping station ahead of winter, expected to improve sanitation for about 30,000 people. Ongoing shortages of fuel, engine oil and spare parts threaten continuity. The report distinguishes the station from the nearby stormwater catchment basin; the exact repair date and sustained current operating capacity are unknown.",
+      "discovery_context": {
+        "method": "ReliefWeb report index surfaced ICRC article; targeted source search and direct article opened; compared against all 27 December 21–22 preceding heartbeats.",
+        "discovered_at": "2026-12-22T11:41:34.979Z",
+        "window_relation": "Newly discovered December 21 report; repairs predate observation window, not a new hourly event."
+      },
+      "bounded_discovery_context": {
+        "prior_context": "Earlier UNICEF heartbeat covered stormwater basin upgrades at Sheikh Radwan and pump deployments, not this wastewater station restoration and population estimate. Historical production and earlier ledgers not rescanned."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_checks": [
+      "OCHA OPT searched first; December 17 situation report and older updates returned; no new qualifying OCHA item; 2027 response plan already recorded in prior ledger.",
+      "WHO searched first alongside OCHA; December 3 Health Cluster fuel release and general emergency page accessible; EMRO emergency situation reports URL inaccessible."
+    ],
+    "additional_targeted_searches": 12,
+    "prior_heartbeats_screened": 27,
+    "prior_dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "deduplication": "All 24 December 21 and three December 22 files screened. Excluded previously logged WAFA attacks and aggregate casualty update, UN warehouse strike, UNICEF stormwater findings and older OCHA/WHO material.",
+    "limitations": [
+      "WHO EMRO direct page inaccessible; broad search results mostly stale or duplicates.",
+      "ICRC repair occurred before winter, exact date unknown; estimate is prospective sanitation benefit, not count of people already served.",
+      "No December 20 or older heartbeat or historical production scan; novelty limited to screened ledger.",
+      "Run supplied start precedes nominal scheduled time; completion timestamp denotes research close before GitHub write."
+    ],
+    "production_unchanged": true
+  }
+}

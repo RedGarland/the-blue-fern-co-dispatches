@@ -1,0 +1,61 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T154451-0800",
+  "scheduled_for": "2026-12-22T15:44:51-08:00",
+  "started_at": "2026-12-22T15:40:29-08:00",
+  "completed_at": "2026-12-22T23:42:17.227Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T14:42:25-08:00",
+    "end": "2026-12-22T23:42:17.227Z"
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; December 22 plan and OCHA daily news repeat previously recorded plan; Dec 17 report older."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Checked second; EMRO direct access failed again; global WHO emergency page accessible but no December 2026 update found.",
+        "alternate_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA late evening casualties",
+      "UNRWA UNICEF WFP water food shelter",
+      "PRCS hospital evacuation crossing fuel ambulance",
+      "ceasefire negotiations detainees hostages",
+      "Reuters AP Al Jazeera latest",
+      "Arabic evening Gaza news",
+      "WAFA Arabic",
+      "WAFA English",
+      "MSF ICRC humanitarian",
+      "COGAT Egypt aid crossings",
+      "Anadolu AFP late news",
+      "December 23 midnight Gaza reports"
+    ],
+    "prior_heartbeats_screened": 39,
+    "prior_heartbeat_dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "prior_completed_at": "2026-12-22T14:42:25-08:00",
+    "limitations": [
+      "WHO EMRO and Palsawa full article retrieval failed; alternative coverage remained useful.",
+      "Initial combined ledger read exceeded tool-call cap; all 39 records subsequently read in smaller batches.",
+      "NCF weekly crossing/aid/fuel and evacuation data were already recorded in Dec 21 23:44 heartbeat; WAFA evening roundup and AFP vehicle strike repeated previous findings; OCHA 2027 plan already recorded; no new independently verified operational change in Palsawa indexed summary. No new qualifying development established across the covered classes.",
+      "Historical production records and pre-Dec21 ledger not rescanned. The run began before its nominal scheduled time; completed_at records observation close before heartbeat persistence."
+    ],
+    "production_mutations": false
+  }
+}

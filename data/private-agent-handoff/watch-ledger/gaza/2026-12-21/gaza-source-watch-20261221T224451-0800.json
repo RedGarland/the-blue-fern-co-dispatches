@@ -1,0 +1,62 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T224451-0800",
+  "scheduled_for": "2026-12-21T22:44:51-08:00",
+  "started_at": "2026-12-21T22:49:39-08:00",
+  "completed_at": "2026-12-22T06:50:59Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T21:48:32.051-08:00",
+    "end": "2026-12-21T22:50:59-08:00",
+    "method": "Prior persisted research completion to current research completion; source-local publication dates retained."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261222-al-mawasi-khan-yunis-rafah-injuries-wafa178045",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178045",
+      "title": "10 Palestinians injured by Israeli gunfire in southern Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_timestamp": null,
+      "event_date": "2026-12-22",
+      "event_time": null,
+      "location": "Al-Mawasi areas of Khan Yunis and Rafah, southern Gaza Strip",
+      "affected_population_system": "Ten Palestinians reportedly injured; ambulance and emergency crews attributed injuries to Israeli gunfire. Individual identities, civilian status, hospital destinations and severity unknown.",
+      "supporting_passage": "Ten Palestinians were injured by Israeli forces’ gunfire early Tuesday in al-Mawasi areas of Khan Yunis and Rafah",
+      "source_type": "Palestinian official news agency citing ambulance and emergency crews",
+      "classification": "new",
+      "confidence": "medium; directly attributable report, independent corroboration absent",
+      "bounded_discovery_context": "Discovered in targeted December 22 WAFA searches and verified on article page. Displayed publication 07:53 local on December 22, inferred 21:53 PST December 21 assuming Palestine local time; falls within window. Source does not state timezone. All 22 preceding same-day ledger entries screened; no matching finding. Earlier unverified dashboard claims excluded in prior run. Exact incident time unknown; production novelty unverified."
+    },
+    {
+      "finding_id": "gaza-20261222-west-gaza-city-residential-strike-casualties-wafa178049",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178049",
+      "title": "Palestinian killed, several injured in Israeli drone strike on apartment in Gaza City",
+      "publisher": "WAFA",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_timestamp": null,
+      "event_date": "2026-12-22",
+      "event_time": null,
+      "location": "Western Gaza City, Gaza Strip",
+      "affected_population_system": "One Palestinian reportedly killed and several injured in a strike on a residential building. Identity, civilian status, injury severity and hospital destinations unknown.",
+      "supporting_passage": "A Palestinian was killed and several others injured early Tuesday in an Israeli drone strike targeting an apartment inside a residential building",
+      "source_type": "Palestinian official news agency; medical sources cited in related WAFA report",
+      "classification": "new",
+      "confidence": "medium; attributable report, independent corroboration absent",
+      "bounded_discovery_context": "Discovered in targeted December 22 searches, verified on article page; related WAFA 178045 also mentions same incident and was not counted separately. Displayed publication 08:07 local December 22, inferred 22:07 PST December 21 assuming Palestine local time; falls within window. Source does not state timezone. All 22 prior same-day ledger entries screened; no matching finding. Exact incident time unknown; production novelty unverified."
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first via direct pages and dedicated searches. Latest OCHA situation report dated December 17 published December 18. WHO global emergency page accessible; WHO EMRO country situation reports page inaccessible, persistent limitation.",
+    "12 additional targeted searches attempted (8 fast, 4 slow); results sparse or repetitive beyond two newly published WAFA reports. Covered casualty, healthcare, aid/crossings, displacement, food/water, fuel, infrastructure, detention and negotiations classes. No verified new operational changes in other classes. Reuters preview of Eisenkot-Trump meeting excluded because no completed meeting or new agreement established.",
+    "All 22 preceding December 21 PST heartbeat files read and findings screened. December 20 files and historical production not rescanned; the two findings concern December 22 source-local events. December 21 WAFA casualty aggregate excluded as already recorded. Related WAFA coverage of western Gaza City strike deduplicated.",
+    "Publication times displayed by WAFA inferred as Palestine local time, not independently timezone-verified; event dates retained as source-local December 22. Research completion timestamp precedes persistence. No approval, publication, schedule change or task disabling."
+  ]
+}

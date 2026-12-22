@@ -1,0 +1,74 @@
+{
+  "dispatch_name": "Dispatches From Gaza",
+  "dispatch_slug": "gaza",
+  "edition_date": "2026-12-22",
+  "generated_at": "2026-12-22T17:27:11.089717+00:00",
+  "public_url": "https://dispatches.thebluefernco.com/gaza/editions/2026-12-22/",
+  "template_version": "gaza-source-record-v1",
+  "source_count": 7,
+  "story_count": 4,
+  "source_adequacy_status": "limited_source_update",
+  "source_adequacy_label": "Limited-source update",
+  "publisher_count": 3,
+  "publishers": [
+    "Al Jazeera",
+    "BBC News",
+    "The Guardian"
+  ],
+  "source_adequacy_warnings": [
+    "This is a limited-source update generated from 7 saved source records from 3 publishers. It should be read as a partial update, not a full daily briefing."
+  ],
+  "allow_post_edition_date_sources": false,
+  "post_edition_date_sources_included": false,
+  "post_edition_date_source_count": 0,
+  "free_public_artifacts": [
+    "/gaza/editions/2026-12-22/index.html",
+    "/gaza/editions/2026-12-22/curation_manifest.json",
+    "/gaza/editions/2026-12-22/edition_manifest.json",
+    "/gaza/editions/2026-12-22/sources_manifest.json"
+  ],
+  "paid_or_detail_artifacts": [],
+  "detail_artifacts_publicly_exposed": false,
+  "is_free_public": true,
+  "has_detail_tier": false,
+  "public_exposed": true,
+  "warnings": [
+    "suppressed 2 repeated/stale candidate sources via cross-edition dedupe",
+    "This is a limited-source update generated from 7 saved source records from 3 publishers. It should be read as a partial update, not a full daily briefing.",
+    "source diversity warning: rendered_story_count>=4_with_low_unique_rendered_publishers(<3), single_publisher_supplies_more_than_60_percent_of_rendered_stories"
+  ],
+  "errors": [],
+  "scheduled_run_local_time": "2026-12-22T06:00:00-08:00",
+  "actual_run_local_time": "2026-12-22T09:27:11-08:00",
+  "source_window_start_utc": "2026-12-20T12:52:34Z",
+  "source_window_end_utc": "2026-12-22T15:50:33Z",
+  "first_source_retrieved_at": "2026-12-22T17:26:56.182732Z",
+  "last_source_retrieved_at": "2026-12-22T17:26:56.182732Z",
+  "contains_later_same_day_update": false,
+  "later_same_day_update_count": 0,
+  "later_same_day_update_batch_count": 0,
+  "later_same_day_update_source_count": 0,
+  "contains_post_edition_date_update": false,
+  "post_edition_date_update_count": 0,
+  "post_edition_date_update_batch_count": 0,
+  "post_edition_date_update_source_count": 0,
+  "post_edition_date_retrieval_batches": [],
+  "retrieval_batches": [
+    {
+      "retrieved_at": "2026-12-22T17:26:56.182732Z",
+      "retrieved_at_local": "2026-12-22T09:26:56-08:00",
+      "retrieved_local_date": "2026-12-22",
+      "batch_classification": "after_scheduled_initial_batch",
+      "source_record_ids": [
+        "gaza-2026-12-22-bbc-middle-east-6b1ae3e479ff",
+        "gaza-2026-12-22-guardian-world-88fc9ab48cae",
+        "gaza-2026-12-22-aljazeera-middle-east-809fad21dc46",
+        "gaza-2026-12-22-aljazeera-middle-east-3b8fc2bdbd0b",
+        "gaza-2026-12-22-aljazeera-middle-east-3f4a11882437",
+        "gaza-2026-12-22-aljazeera-middle-east-9534b508f91c",
+        "gaza-2026-12-22-aljazeera-board-of-peace-isf-query-0573c69bf824"
+      ],
+      "source_count": 7
+    }
+  ]
+}

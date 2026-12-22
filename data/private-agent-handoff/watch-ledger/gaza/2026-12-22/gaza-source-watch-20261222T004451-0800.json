@@ -1,0 +1,25 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T004451-0800",
+  "scheduled_for": "2026-12-22T00:44:51-08:00",
+  "started_at": "2026-12-22T00:45:43-08:00",
+  "completed_at": "2026-12-22T00:46:47-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-21T23:43:25-08:00",
+    "end": "2026-12-22T00:46:47-08:00",
+    "method": "Previous persisted completion through current research clock check; final linked candidate review immediately afterward."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first. OCHA homepage and report index accessible; latest situation report dated Dec 17 and published Dec 18. WHO global search returned no new Gaza update; WHO EMRO OPT homepage remains inaccessible, an ongoing known limitation.",
+    "12 additional targeted searches across casualty, displacement, aid, food/water, health, fuel, crossing, detention, negotiation and infrastructure classes. Search recall sparse; multiple old results. Direct linked article checks supplemented search; no additional search queries.",
+    "All 24 Dec 21 PST hourly heartbeats fetched and screened, including the last completed at 23:43:25. WAFA 178045/178049, 178041, infant hypothermia, UNICEF winterization, Reuters UNRWA shelter correction and diplomatic developments already logged. Dec 22 Reuters summit preview adds timing but no actual negotiation outcome or policy change; excluded. WAFA 178050 weekly roundup and UN News syndication about Dec 10 infant death are retrospective; excluded rather than counting recycled incidents. ReliefWeb Dec 22 posting of October 19 UNRWA midyear appeal report excluded as stale. December 20 and historical production not rescanned.",
+    "No new qualifying development established. Persistent WHO EMRO restriction and sparse search recall, not newly material degradation. No approvals, publishing, schedule changes or disabling."
+  ]
+}

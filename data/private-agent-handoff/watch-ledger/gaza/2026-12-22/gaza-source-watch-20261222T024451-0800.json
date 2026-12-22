@@ -1,0 +1,66 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T024451-0800",
+  "scheduled_for": "2026-12-22T02:44:51-08:00",
+  "started_at": "2026-12-22T02:44:00-08:00",
+  "completed_at": "2026-12-22T02:45:27-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T01:48:00-08:00",
+    "end": "2026-12-22T02:45:27-08:00",
+    "method": "Previous persisted research completion through current research clock check; earlier newly discovered material detail classified as recall, not a new in-window event."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261222-unicef-abu-rashed-basin-92-percent-no-working-pump",
+      "canonical_source_url": "https://www.unicef.org/documents/unicef-state-palestine-humanitarian-situation-update-gaza-strip-and-west-bank-1",
+      "title": "UNICEF State of Palestine Humanitarian Situation Update (Gaza Strip and West Bank - Winterization) - 21 December 2026",
+      "publisher": "UNICEF State of Palestine",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_time": null,
+      "event_date": null,
+      "location": "Abu Rashed stormwater basin, Jabalia, northern Gaza",
+      "affected_population_system": "Flood-exposed displaced residents; stormwater drainage and sanitation infrastructure",
+      "supporting_passage": "Abu Rashed stormwater basin, reported at 92 per cent of capacity without a working pump.",
+      "source_type": "Official humanitarian situation report, accessed through OCHA ReliefWeb republication highlights",
+      "classification": "follow-up",
+      "confidence": "high",
+      "summary": "UNICEF's situation report identifies Abu Rashed basin at 92% capacity with no functioning pump. This is a distinct operational risk from the previously recorded deployment of eleven dewatering pumps and upgrades at Sheikh Radwan. It does not establish an overflow or new failure during this hour.",
+      "discovery_context": {
+        "method": "Targeted humanitarian and health searches followed by opening UNICEF report highlights on ReliefWeb; compared against previous UNICEF heartbeat and 26 prior ledger files.",
+        "discovered_at": "2026-12-22T02:45:27-08:00",
+        "source_document_url": "https://reliefweb.int/report/occupied-palestinian-territory/unicef-state-palestine-humanitarian-situation-update-gaza-strip-and-west-bank-winterization-21-december-2026",
+        "window_relation": "UNICEF report dated December 21; ReliefWeb posted December 22, exact posting time unknown; newly identified operational detail, not an in-window incident."
+      },
+      "bounded_discovery_context": {
+        "prior_context": "OCHA December 10 reported Abu Rashed near overflow threshold; December 21 20:44 heartbeat recorded pump deployments and Sheikh Radwan upgrades, not Abu Rashed's 92% capacity and absence of working pump. Primary UNICEF landing page inaccessible on this run; supporting passage from official ReliefWeb HTML highlights; precise measurement date and independent verification unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_checks": [
+      "OCHA OPT search and updates page: December 22 response plan already in preceding heartbeat; December 18 situation report older.",
+      "WHO search: accessible December 3 Health Cluster release; no new release found; WHO EMRO situation report page inaccessible."
+    ],
+    "additional_targeted_searches": 12,
+    "prior_heartbeats_screened": 26,
+    "prior_dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "deduplication": "All 24 December 21 and two December 22 heartbeat files read; excluded repeat WAFA December 22 casualties, AFP/Reuters December 21 strikes, French aid and diplomacy, NCF crossings bulletin, OCHA response plan and previously recorded UNICEF findings. WAFA weekly recap and older reports excluded as recycled. No additional casualty count recorded.",
+    "limitations": [
+      "WHO EMRO inaccessible; UNICEF direct landing page inaccessible but official ReliefWeb highlights available; radio syndication page inaccessible.",
+      "Several search queries yielded stale or irrelevant results; no claim of exhaustive coverage.",
+      "December 20 and older ledgers and primary production data not rescanned.",
+      "Start timestamp uses supplied run clock; completion denotes research close before GitHub persistence."
+    ],
+    "production_unchanged": true
+  }
+}

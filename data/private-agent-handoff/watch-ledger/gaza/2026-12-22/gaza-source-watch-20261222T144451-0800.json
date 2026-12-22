@@ -1,0 +1,61 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T144451-0800",
+  "scheduled_for": "2026-12-22T14:44:51-08:00",
+  "started_at": "2026-12-22T14:40:57-08:00",
+  "completed_at": "2026-12-22T14:42:25-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T13:44:36.664-08:00",
+    "end": "2026-12-22T14:42:25-08:00"
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first; index and UN plan checked; 2027 plan already logged, Dec 17 report older; inconsistent future date on appeal headline excluded."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Searched second; direct EMRO access failed; no fresh primary WHO update established."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA evening casualties",
+      "UNRWA UNICEF WFP aid water shelter",
+      "hospital evacuation PRCS fuel crossing",
+      "ceasefire detainees hostages",
+      "Reuters AP Al Jazeera",
+      "late evening Gaza news",
+      "Arabic evening Gaza news",
+      "ReliefWeb humanitarian",
+      "CARE winter",
+      "WAFA Gaza",
+      "Anadolu detention crossing aid",
+      "MSF ICRC PRCS humanitarian"
+    ],
+    "prior_heartbeats_screened": 38,
+    "prior_heartbeat_dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "prior_completed_at": "2026-12-22T21:44:36.664Z",
+    "limitations": [
+      "WHO EMRO and Palsawa direct article access failed; useful alternate coverage remained.",
+      "All 38 preceding Dec 21–22 heartbeat files successfully read in smaller batches after initial tool-call and directory-response limits.",
+      "WAFA English 178063 repeats previously logged incidents (including Arabic evening roundup); victim identity details not treated as distinct qualifying developments. CARE Dec 22 winter statement retrieved; no material new change over previously logged winter evidence. Dec 21 CARE staff article reports 20% living in tents but no newly dated change or confirmed operational capacity loss; excluded as contextual baseline. Palsawa medical relief report excluded due to unavailable full text and lack of new independently verified operational change.",
+      "No new qualifying crossing, detention, ceasefire, military civilian impact or humanitarian service change found in bounded search; absence of evidence is not evidence of absence.",
+      "Historical production records and pre-Dec21 ledger not rescanned. Run started before scheduled time; completion timestamp records last timed observation checkpoint, before persistence."
+    ],
+    "production_mutations": false
+  }
+}

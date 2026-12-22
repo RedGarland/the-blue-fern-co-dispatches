@@ -1,0 +1,84 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T104451-0800",
+  "scheduled_for": "2026-12-22T10:44:51-08:00",
+  "started_at": "2026-12-22T10:40:43-08:00",
+  "completed_at": "2026-12-22T10:42:08-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T09:49:34.104-08:00",
+    "end": "2026-12-22T10:42:08-08:00"
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261222-un-water-treatment-supplies-entry-followup-guardian",
+      "canonical_source_url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
+      "publisher": "The Guardian",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_time": "2026-12-22T13:01:00-05:00",
+      "event_date": null,
+      "event_time": null,
+      "event_date_range": {
+        "start": "2026-12-14",
+        "end": "2026-12-20",
+        "basis": "Previous calendar week relative to publication; exact date unknown"
+      },
+      "location": "Gaza Strip; crossing and facility unspecified",
+      "affected_population_system": "Water treatment and humanitarian supply access in Gaza",
+      "supporting_passage": "Some water treatment supplies were allowed in last week after particularly heavy rainfall, he added",
+      "source_type": "Established reporting quoting UN humanitarian coordinator Ramiz Alakbarov",
+      "classification": "follow-up",
+      "confidence": "medium; named UN attribution in accessible article; shipment contents and independent corroboration unavailable",
+      "summary": "Alakbarov reported that some water treatment supplies were allowed into Gaza the preceding week after prolonged negotiations on the underlying project. This qualifies the already logged overall access-policy assessment. No additional shipment, quantity, new policy, delivery to a specific facility, or restored treatment capacity inferred. Possible overlap with previously logged UNICEF equipment movements remains unresolved.",
+      "bounded_discovery_context": "Found by targeted December 22 humanitarian access searches. Direct article opened; publication 13:01 EST (10:01 PST) is within the observation window. Compared against 34 prior heartbeats dated December 21–22: prior UN briefing logged policy unchanged, UNICEF and ICRC records covered specific pumping equipment and sanitation work, but this attributed detail was not recorded. Event predates observation window; new reporting only."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "result": "Checked first; homepage lists December 22 2027 response plan already logged and December 17 situation report published December 18. Homepage also displays inconsistent future date on appeal news item; not relied upon."
+      },
+      {
+        "source": "WHO",
+        "result": "Checked in first search batch; no relevant new WHO-dated result surfaced; direct EMRO emergency situation reports page inaccessible."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA casualties",
+      "Palestinian Red Crescent evacuation hospital fuel ambulance",
+      "UN response plan aid crossings",
+      "UNICEF UNRWA water shelter displacement",
+      "WFP food aid access",
+      "Reuters AP ceasefire detention hostages",
+      "Anadolu civilian casualties",
+      "Al Jazeera humanitarian military developments",
+      "ICRC detention and hospital",
+      "MSF health capacity and supplies",
+      "COGAT Rafah Kerem Shalom crossings",
+      "UN News humanitarian access"
+    ],
+    "prior_heartbeats_screened": 34,
+    "prior_heartbeat_dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "limitations": [
+      "WHO EMRO direct retrieval failed; remaining sources provided useful coverage.",
+      "First ledger retrieval hit per-call tool limit; remaining files were recovered in separate batches; all 34 prior files screened.",
+      "The Guardian fifth infant death and nursery access, UN funding appeal, and unchanged access policy were already logged. NCF crossing figures already logged; Al Jazeera weekly recap and MSF syndicated overview not promoted.",
+      "No confirmed event newly occurring within the observation window. New water-treatment access detail is retrospective; exact date and relation to previously logged equipment deliveries unknown.",
+      "Historical production records and pre-Dec21 ledger not rescanned.",
+      "Run began before nominal scheduled slot according to supplied runtime clock; timestamps preserve observed start and end of research rather than fabricating a later completion."
+    ],
+    "production_mutations": false
+  }
+}

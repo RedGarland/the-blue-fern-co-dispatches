@@ -1,0 +1,98 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T084451-0800",
+  "scheduled_for": "2026-12-22T08:44:51-08:00",
+  "started_at": "2026-12-22T08:40:43-08:00",
+  "completed_at": "2026-12-22T08:41:53-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T15:49:36.254Z",
+    "end": "2026-12-22T08:41:53-08:00"
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261222-rafah-10-patients-12-companions-prcs-safa427319",
+      "canonical_source_url": "https://safa.ps/post/427319/22-%D9%85%D8%B1%D9%8A%D8%B6-%D8%A7-%D9%88%D9%85%D8%B1%D8%A7%D9%81%D9%82-%D8%A7-%D9%8A%D8%BA%D8%A7%D8%AF%D8%B1%D9%88%D9%86-%D8%BA%D8%B2%D8%A9-%D8%B9%D8%A8%D8%B1-%D9%85%D8%B9%D8%A8%D8%B1-%D8%B1%D9%81%D8%AD",
+      "title": "22 مريضًا ومرافقًا يغادرون غزة عبر معبر رفح",
+      "publisher": "Safa (Palestinian Press Agency)",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_time": "2026-12-22T13:30:00+02:00",
+      "event_date": "2026-12-22",
+      "event_time": null,
+      "location": "Rafah crossing, southern Gaza Strip",
+      "affected_population_system": "Medical evacuation and cross-border treatment access: 10 patients and 12 companions reportedly departed Gaza through Rafah, coordinated with WHO.",
+      "supporting_passage": "وأفاد الهلال الأحمر الفلسطيني بمغادرة 22 مسافرًا، بينهم 10 مرضى و12 مرافقًا قطاع غزة عبر معبر رفح لتلقي العلاج خارج القطاع، وذلك بالتنسيق مع منظمة الصحة العالمية.",
+      "source_type": "Palestinian news agency quoting Palestine Red Crescent Society (PRCS)",
+      "classification": "new",
+      "confidence": "medium; direct article attributes completed departures to PRCS; primary PRCS/WHO confirmation unavailable",
+      "summary": "Safa reports 22 total travelers including 10 patients and 12 companions; destination, receipt of treatment, crossing policy and exact departure time unknown. Do not infer 22 patients or sustained reopening.",
+      "bounded_discovery_context": "Targeted Egypt aid/crossing/medical evacuation search; direct Safa article lines 24–39 verified; explicitly Jerusalem publication time 13:30 (03:30 PST), earlier than current observation window, newly recalled. Distinct from prior weekly bulletin Dec 11–17 and French-linked evacuation. No match in 32 Dec 21–22 heartbeats."
+    },
+    {
+      "finding_id": "gaza-20261222-unicef-abu-rashed-measurement-date-20261118-clarification",
+      "canonical_source_url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-1",
+      "title": "Gaza Strip and West Bank Winter Situation Update and Humanitarian Response",
+      "publisher": "UNICEF State of Palestine",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_time": null,
+      "event_date": "2026-11-18",
+      "event_time": null,
+      "location": "Abu Rashed stormwater basin, Jabalia, northern Gaza",
+      "affected_population_system": "Flood-exposed residents, stormwater and sanitation infrastructure",
+      "supporting_passage": "The water level in Abu Rashed, however, remained critically high at 5.7 metres (92 per cent of capacity) on 18 November, with no pump working.",
+      "source_type": "Primary official humanitarian report landing page",
+      "classification": "follow-up",
+      "confidence": "high for UNICEF's stated measurement date; current water level unknown",
+      "summary": "Corrects temporal ambiguity in the Dec 22 02:44 heartbeat: 92% basin capacity, 5.7 metres and no working pump refer to November 18, not a verified December 21 or December 22 measurement. Current level and pump status not established by this dated measurement; not a new infrastructure failure.",
+      "bounded_discovery_context": "Targeted humanitarian access/hospital search located UNICEF's direct HTML report, lines 19 and 30–31. Prior heartbeat finding gaza-20261222-unicef-abu-rashed-basin-92-percent-no-working-pump had null event_date and unknown measurement date. Newly verified date and depth only; no duplicate incident or current measurement inferred."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "result": "Checked first; Dec 22 response plan and Dec 18 situation report remain latest visible; already logged."
+      },
+      {
+        "source": "WHO",
+        "result": "Checked first in same batch; no new relevant dated WHO result; WHO EMRO direct site inaccessible."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA civilian casualties and displacement",
+      "aid crossings ambulances hospital fuel",
+      "UNRWA UNICEF WFP water food shelter",
+      "ceasefire negotiation detention Reuters AP",
+      "PRCS MSF healthcare",
+      "flooding infrastructure ReliefWeb UN",
+      "WAFA Anadolu current casualties",
+      "humanitarian access UNICEF UNRWA WFP",
+      "Egypt aid crossings medical patients",
+      "ceasefire police detention",
+      "civil defence flooding displacement water healthcare",
+      "WAFA English current reports"
+    ],
+    "prior_heartbeats_screened": 32,
+    "prior_heartbeat_dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; PRCS and WHO original evacuation statement not recovered within bounded search.",
+      "All 32 previous heartbeats screened; connector call limit encountered after 16 reads and recovered by a separate call.",
+      "Medical evacuation publication precedes current window and is newly recalled; basin finding is a historical date clarification, not a new event.",
+      "UNRWA December 16 appeal reposted December 22 and October progress report excluded as older/reposted baseline; previously logged incidents and OCHA plan excluded.",
+      "Historical production records and pre-Dec21 ledger not rescanned.",
+      "Runtime started before nominal scheduled timestamp; completed_at reflects last observed local clock at end of research before persistence."
+    ],
+    "production_mutations": false
+  }
+}

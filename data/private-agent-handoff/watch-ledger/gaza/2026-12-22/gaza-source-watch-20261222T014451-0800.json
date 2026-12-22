@@ -1,0 +1,57 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T014451-0800",
+  "scheduled_for": "2026-12-22T01:44:51-08:00",
+  "started_at": "2026-12-22T01:46:54-08:00",
+  "completed_at": "2026-12-22T01:48:00-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T00:46:47-08:00",
+    "end": "2026-12-22T01:48:00-08:00",
+    "method": "Previous persisted completion through current research clock check; GitHub persistence follows."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261222-ocha-opt-2027-humanitarian-needs-response-plan",
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-needs-and-response-plan-2027",
+      "title": "Humanitarian Needs And Response Plan 2027",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_time": null,
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Entire estimated 2.12 million Gaza residents; humanitarian assistance, shelter, health and WASH systems",
+      "supporting_passage": "This includes all estimated 2.12 million people in Gaza, who are struggling to survive amid catastrophic conditions",
+      "source_type": "primary official humanitarian needs and response plan",
+      "classification": "new",
+      "confidence": "high",
+      "summary": "OCHA's newly posted 2027 plan estimates US$4.04 billion in Gaza-specific humanitarian requirements (88% of US$4.6 billion for the OPT) and targets all Gaza residents. The assessment also reports that 65% of Gaza is subject to Israeli deployment/access restrictions, approximately 16,400 residents per square kilometre in accessible areas, and only 47% of health service points functioning, mostly partially. These are assessment baselines, not confirmed changes within this hour or evidence of funding received.",
+      "discovery_context": {
+        "method": "OCHA OPT homepage checked first; new Dec 22 listing followed to official PDF; pages 2, 5 and 6 checked against rendered screenshots",
+        "discovered_at": "2026-12-22T01:47:38-08:00",
+        "source_document_url": "https://www.ochaopt.org/sites/default/files/OPT_HNRP_2027.pdf",
+        "window_relation": "Newly discovered publication; precise posting time and underlying measurement dates not established."
+      },
+      "bounded_discovery_context": {
+        "pages": [
+          2,
+          5,
+          6
+        ],
+        "prior_context": "All 24 Dec 21 and one Dec 22 preceding heartbeat screened; no matching plan finding. Prior production and older ledgers not rescanned. Treat plan issuance as the new development, not each baseline as a new event."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first; OCHA homepage displayed the Dec 22 HNRP and companion at-a-glance listing. Official main PDF accessible and relevant pages visually verified; companion landing page inaccessible. WHO global search yielded no new Gaza update; WHO EMRO OPT situation reports URL inaccessible (persistent limitation).",
+    "12 additional targeted searches completed across all requested miss classes; sparse and mostly recycled results. Direct WAFA homepage check showed already logged Dec 22 casualty articles 178045 and 178049; Dec 21 UNRWA warehouse reporting and WAFA 178041 excluded as duplicates.",
+    "All 24 Dec 21 and one Dec 22 prior heartbeat screened; no matching HNRP finding. Historical production records and Dec 20 or earlier ledger not rescanned. Publication hour unknown; plan is a newly discovered official assessment, not new incidents or funding disbursement. Bounded review of relevant overview pages, not exhaustive analysis of 69-page plan.",
+    "No approvals, publishing, schedule changes or disabling."
+  ]
+}

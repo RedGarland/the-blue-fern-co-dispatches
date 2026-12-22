@@ -1,0 +1,97 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T114451-0800",
+  "scheduled_for": "2026-12-22T11:44:51-08:00",
+  "started_at": "2026-12-22T11:49:46-08:00",
+  "completed_at": "2026-12-22T11:51:28-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T10:42:08-08:00",
+    "end": "2026-12-22T11:51:28-08:00"
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/22/%D9%85%D9%86%D8%B0-%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-6-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D8%B1%D8%B5%D8%A7%D8%B5-%D9%88%D9%82%D8%B5%D9%81",
+      "title": "منذ فجر اليوم: 6 شهداء ومصابون برصاص وقصف الاحتلال في قطاع غزة",
+      "publisher": "WAFA",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_time": "2026-12-22T21:22:00+02:00",
+      "event_date": "2026-12-22",
+      "event_time": null,
+      "source_type": "Official Palestinian news agency citing local sources",
+      "classification": "new",
+      "confidence": "medium; directly retrieved attributable report; no independent corroboration",
+      "bounded_discovery_context": "Arabic WAFA homepage opened following 12 targeted searches. Article displayed 21:22 local time (11:22 PST assuming UTC+02), inside observation window. Compared with 35 prior heartbeats dated Dec 21–22 and earlier WAFA 13:57 and 06:51 reports. New to screened watch ledger only; production novelty and exact event time unverified.",
+      "finding_id": "gaza-20261222-beit-hanoun-displaced-abu-ouda-death-from-wounds-wafa",
+      "location": "Gaza City; displaced from Beit Hanoun",
+      "affected_population_system": "Displaced resident; delayed fatality following earlier wounds",
+      "supporting_passage": "محمد حسن أبو عودة، وهو من نازحي بيت حانون، متأثراً بجروح",
+      "summary": "WAFA reports Muhammad Hassan Abu Ouda died from wounds sustained about a week earlier in Gaza City. Death reported December 22, exact time unknown. Not a new attack. No additive casualty arithmetic or inference of civilian status; potential overlap with hospital aggregate unknown."
+    },
+    {
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/22/%D9%85%D9%86%D8%B0-%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-6-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D8%B1%D8%B5%D8%A7%D8%B5-%D9%88%D9%82%D8%B5%D9%81",
+      "title": "منذ فجر اليوم: 6 شهداء ومصابون برصاص وقصف الاحتلال في قطاع غزة",
+      "publisher": "WAFA",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_time": "2026-12-22T21:22:00+02:00",
+      "event_date": "2026-12-22",
+      "event_time": null,
+      "source_type": "Official Palestinian news agency citing local sources",
+      "classification": "new",
+      "confidence": "medium; directly retrieved attributable report; no independent corroboration",
+      "bounded_discovery_context": "Arabic WAFA homepage opened following 12 targeted searches. Article displayed 21:22 local time (11:22 PST assuming UTC+02), inside observation window. Compared with 35 prior heartbeats dated Dec 21–22 and earlier WAFA 13:57 and 06:51 reports. New to screened watch ledger only; production novelty and exact event time unverified.",
+      "finding_id": "gaza-20261222-zeitoun-hassan-family-building-destruction-wafa",
+      "location": "Zeitoun neighborhood, southeastern Gaza City",
+      "affected_population_system": "Family building and surrounding structures",
+      "supporting_passage": "ما أدى إلى تدميره وإلحاق أضرار جسيمة بالمباني والمناطق المحيطة",
+      "summary": "WAFA cites local sources reporting destruction of a building belonging to the Hassan family and severe damage to adjacent structures. Casualties and displacement count unknown. Not the previously recorded western Gaza apartment or Al-Jalaa vehicle incident; overlap with other Zeitoun reports not independently ruled out."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "result": "Checked first. Homepage lists Dec 22 response plan already logged; Dec 17 report older."
+      },
+      {
+        "source": "WHO",
+        "result": "Checked second. No relevant new direct WHO result; EMRO OPT page inaccessible."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA evening casualties",
+      "PRCS MSF medical relief and hospital",
+      "COGAT Rafah crossings fuel",
+      "UNICEF UNRWA shelter water displacement",
+      "WFP food access",
+      "ceasefire Trump Eisenkot meeting",
+      "WAFA site casualties",
+      "Anadolu military reporting",
+      "ICRC detention and prisoners",
+      "UN News access",
+      "CARE MSF winter response",
+      "Belgium Israel humanitarian access dialogue"
+    ],
+    "prior_heartbeats_screened": 35,
+    "prior_heartbeat_dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "limitations": [
+      "WHO EMRO, CARE statement direct page, and Palsawa medical relief article inaccessible; CARE indexed text contained already known shelter baseline, Palsawa AI summary not relied on.",
+      "Dec 21 ledger retrieval reached per-call limit after 16 entries; remaining eight recovered in separate call. All 35 prior entries screened.",
+      "Belgian minister's call for access and bilateral dialogue did not establish operational access or ceasefire change; excluded. Previous UN appeal, water supplies, infant death, crossing numbers, prior attacks and revised aggregate recaps excluded.",
+      "Latest WAFA article includes previous incidents and conflicting injury details; only two distinct previously unrecorded developments retained. No aggregate added; timing of events within observation window unknown.",
+      "Historical production records and pre-Dec21 ledger not rescanned. Publication timezone inferred from Palestinian local convention."
+    ],
+    "production_mutations": false
+  }
+}

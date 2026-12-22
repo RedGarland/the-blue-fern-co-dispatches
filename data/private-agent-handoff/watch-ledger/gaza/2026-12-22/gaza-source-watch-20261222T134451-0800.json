@@ -1,0 +1,100 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T134451-0800",
+  "scheduled_for": "2026-12-22T13:44:51-08:00",
+  "started_at": "2026-12-22T13:42:28-08:00",
+  "completed_at": "2026-12-22T21:44:36.664Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T20:41:42.466Z",
+    "end": "2026-12-22T21:44:36.664Z"
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261222-gaza-city-vehicle-strike-afp-civil-defense-injury-count",
+      "canonical_source_url": "https://www.arabnews.com/middle-east/gaza-rescuers-say-five-killed-in-israeli-strikes-3017432",
+      "title": "Gaza rescuers say five killed in Israeli strikes",
+      "publisher": "AFP via Arab News",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_time": null,
+      "event_date": "2026-12-22",
+      "event_time": null,
+      "location": "Gaza City; Al-Shifa Hospital",
+      "affected_population_system": "People injured in previously recorded vehicle strike; emergency transport and hospital intake",
+      "supporting_passage": "transported at least three martyrs and 10 injured individuals to Al-Shifa Hospital in Gaza City, following an Israeli airstrike that targeted a vehicle",
+      "source_type": "Established wire reporting quoting Gaza civil defense spokesperson",
+      "classification": "follow-up",
+      "confidence": "medium; attributed report directly retrieved, conflicting earlier injury count unresolved",
+      "summary": "Civil defense spokesman Mahmud Bassal reports 10 injured transported to Al-Shifa following vehicle strike, compared with three injured reported by Anadolu earlier. No new incident or additive count inferred.",
+      "bounded_discovery_context": "Found through targeted casualty searches; Arab News direct article lines 64–69 and same AFP dispatch via Ahram Online https://english.ahram.org.eg/News/586503.aspx lines 49–54. Arab News displays 20:45 and update 20:58, timezone unspecified; likely before observation window. Compared against 37 preceding Dec 21–22 heartbeats including Dec 22 07:44 and 09:44 findings. Same-event identification probable; no independent corroboration of revised count; new to screened ledger, not necessarily newly published or new to production."
+    },
+    {
+      "finding_id": "gaza-20261222-egypt-erc-339th-convoy-launch-2220-tons",
+      "canonical_source_url": "https://english.ahram.org.eg/News/586510.aspx",
+      "title": "Egypt launches 339th Gaza convoy, carrying 2,220 tons of aid",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_time": null,
+      "event_date": "2026-12-22",
+      "event_time": null,
+      "location": "Egypt to Gaza; crossing unspecified",
+      "affected_population_system": "Humanitarian food, medical supplies, fuel and winter shelter logistics",
+      "supporting_passage": "launched on Tuesday its 339th aid convoy to Gaza, carrying 2,220 tons of humanitarian assistance",
+      "source_type": "Established Egyptian reporting on Egyptian Red Crescent operations",
+      "classification": "new",
+      "confidence": "medium; directly retrieved attributed report; entry and delivery not verified",
+      "summary": "Ahram reports Egyptian Red Crescent dispatched convoy 339 with 2,220 tons, including 521 tons of fuel; this is dispatch, not confirmed crossing or delivery.",
+      "bounded_discovery_context": "Followed related link from AFP Ahram article after bounded searches; direct article lines 42–55. Dec 21 05:44 ledger recorded convoy 338, not 339. No match among all 37 preceding Dec 21–22 heartbeats. Exact publication and launch times unknown; not established within hourly window. Primary ERC statement not directly retrieved; production not rescanned."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; Dec 22 response plan already recorded; Dec 17 situation report older. Index includes inconsistent 2027 date on appeal press release; not relied upon."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Checked second; direct EMRO page inaccessible; WHO Health Cluster Dec 3 report older; no fresh primary WHO update established."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA casualties",
+      "hospital fuel ambulances evacuation PRCS",
+      "UNRWA WFP UNICEF aid water crossings",
+      "ceasefire negotiations hostages detainees",
+      "displacement shelter infrastructure",
+      "latest Palestinian evening news",
+      "WAFA evening casualties targeted",
+      "UN PRCS health aid crossings targeted",
+      "ceasefire detainees hostages targeted",
+      "AFP civil defense injury count",
+      "Arabic WAFA evening",
+      "MSF ICRC WFP UNRWA health water fuel detention"
+    ],
+    "prior_heartbeats_screened": 37,
+    "prior_heartbeat_dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "prior_completed_at": "2026-12-22T20:41:42.466Z",
+    "limitations": [
+      "WHO EMRO direct access failed again; useful coverage remains.",
+      "Initial 37-file retrieval exceeded per-call tool limit; recovered by reading 13, 12 and 12 entries separately.",
+      "Previously logged response plan, infant death, nursery capacity, water supplies, other casualty incidents and winter report excluded. Palsawa morning medical relief figures not used because no primary corroboration or clearly new change established. No new confirmed detention, ceasefire or crossing policy change surfaced.",
+      "Both findings are newly discovered reports, not established occurrences within the hour. No cumulative casualty arithmetic. Historical production records and pre-Dec21 watch records not rescanned.",
+      "Run started before nominal scheduled time; observation window anchored to previous completed_at."
+    ],
+    "production_mutations": false
+  }
+}

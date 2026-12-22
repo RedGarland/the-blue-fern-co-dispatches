@@ -1,0 +1,61 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T124451-0800",
+  "scheduled_for": "2026-12-22T12:44:51-08:00",
+  "started_at": "2026-12-22T12:40:11-08:00",
+  "completed_at": "2026-12-22T20:41:42.466Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T11:51:28-08:00",
+    "end": "2026-12-22T20:41:42.466Z"
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "result": "Checked first; December 17 situation report and December 22 2027 response plan retrieved. Plan already logged.",
+        "url": "https://www.ochaopt.org/"
+      },
+      {
+        "source": "WHO",
+        "result": "Checked second; search returned older WHO material and OCHA secondary reporting; direct WHO EMRO situation-report page inaccessible.",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html"
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA evening casualties",
+      "PRCS hospital evacuation fuel ambulance",
+      "UNRWA UNICEF water shelter aid",
+      "COGAT Rafah crossings",
+      "WFP food access",
+      "ceasefire negotiations Reuters AP",
+      "Arabic WAFA latest",
+      "English WAFA latest",
+      "detention and ICRC",
+      "MSF CARE winter health",
+      "UN News humanitarian",
+      "Al Jazeera Anadolu civilian impact"
+    ],
+    "prior_heartbeats_screened": 36,
+    "prior_heartbeat_dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "prior_completed_at": "2026-12-22T11:51:28-08:00",
+    "limitations": [
+      "WHO EMRO direct retrieval failed again; no new primary WHO report established. Useful secondary coverage remains.",
+      "WAFA English 21:43 local December 22 report (https://english.wafa.ps/Pages/Details/178063) repeats previous Arabic 21:22 report, with names and location details; no distinct incident or materially changed casualty count verified. Publication precedes prior run completion assuming Palestine UTC+02.",
+      "CARE December 22 statement now retrieved directly (https://www.care.org/media-and-press/gaza-ends-2026-with-a-deadly-winter-and-no-respite-from-crisis/); reiterates shelter/health risks and calls for aid, no discrete new operational change or dated incident identified.",
+      "Previously logged OCHA appeal, crossings bulletin, infant death, aid-access statement, water-treatment supplies, Al-Jalaa and other casualty reports excluded as duplicates. No new confirmed policy or implementation change surfaced. No inference that no events occurred.",
+      "Historical production records and pre-Dec21 watch records not rescanned. Run began before nominal scheduled time; observation window starts at previous completed_at. End timestamp recorded in UTC with window timezone explicitly America/Los_Angeles."
+    ],
+    "production_mutations": false
+  }
+}

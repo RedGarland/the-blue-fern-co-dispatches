@@ -1,0 +1,79 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T044451-0800",
+  "scheduled_for": "2026-12-22T04:44:51-08:00",
+  "started_at": "2026-12-22T04:46:53-08:00",
+  "completed_at": "2026-12-22T12:48:41.488Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T03:41:34.979-08:00",
+    "end": "2026-12-22T12:48:41.488Z",
+    "method": "Previous heartbeat research close to current research close; newly discovered earlier reporting explicitly treated as recall."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261222-anadolu-al-mawasi-west-gaza-casualty-detail-followup",
+      "canonical_source_url": "https://h.aa.com.tr/en/middle-east/1-palestinian-killed-13-injured-in-fresh-israeli-attacks-in-gaza/4166927",
+      "title": "1 Palestinian killed, 13 injured in fresh Israeli attacks in Gaza",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_time": null,
+      "event_date": "2026-12-22",
+      "event_time": null,
+      "location": "Western Gaza City; Al-Mawasi, Rafah, southern Gaza",
+      "affected_population_system": "Residential apartment occupants and displaced people in tents; medical sources report a woman and child injured in western Gaza City and a girl among 11 injured in southern Gaza. The latter differs from WAFA's ten reported injuries across Khan Yunis and Rafah. Counts are not reconciled or added together.",
+      "supporting_passage": "11 Palestinians, including a girl, sustained varying injuries",
+      "source_type": "Established news agency citing medical sources and witnesses; indexed article text",
+      "classification": "follow-up",
+      "confidence": "medium for attributable reporting; low for reconciling injury totals",
+      "summary": "Anadolu attributes the western Gaza City injury details to a medical source at Al-Shifa Hospital, and reports 11 injured in Rafah including a girl. WAFA had previously reported ten across Khan Yunis and Rafah. Treat as overlapping reports with newly discovered population and hospital details, not as a separate attack or additional casualty total.",
+      "bounded_discovery_context": "Surfaced by targeted December 22 casualty search; indexed text contains attributed details, but both direct URL variants failed to open. Compared against all 28 prior December 21–22 heartbeats, specifically December 21 22:44 WAFA findings. Publication hour unknown; events predate or cannot be established within hourly window. No independent reconciliation or historical production deduplication."
+    },
+    {
+      "finding_id": "gaza-20261222-lemonde-french-aid-500-tents-ambulance-delay-followup",
+      "canonical_source_url": "https://www.lemonde.fr/en/international/article/2026/12/22/france-s-foreign-minister-makes-a-brief-but-symbolic-visit-to-the-gaza-strip_6810256_4.html",
+      "title": "France's foreign minister makes brief but symbolic visit to the Gaza Strip",
+      "publisher": "Le Monde",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_time": "2026-12-22T03:29:00+01:00",
+      "event_date": "2026-12-21",
+      "event_time": null,
+      "location": "Kerem Shalom crossing, Gaza Strip",
+      "affected_population_system": "Displaced households needing tents and winter supplies; ambulance availability and transport capacity. Seven previously logged aid trucks included 500 tents; French foreign minister said ambulances awaiting entry for two years might cross in coming days.",
+      "supporting_passage": "including 500 tents and winter supplies",
+      "source_type": "Established newspaper, on-site correspondent citing French foreign minister",
+      "classification": "follow-up",
+      "confidence": "medium-high for reported convoy contents; prospective ambulance entry unconfirmed",
+      "summary": "Le Monde quantifies the previously recorded seven-truck shipment as including 500 tents and identifies the ambulance entry backlog as two years. No new convoy, ambulance entry or recipient distribution claimed.",
+      "bounded_discovery_context": "Direct article lines 205–231 verified; first published Dec 22 03:29 Paris (Dec 21 18:29 PST), updated 10:22 Paris (Dec 22 01:22 PST). Both precede observation window. Prior Dec 21 04:44 heartbeat logged seven trucks and prospective ambulances, not 500 tents or length of ambulance delay; Dec 21 06:44 logged evacuation arrangement. Newly discovered quantitative follow-up only."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_checks": [
+      "OCHA OPT homepage and targeted search checked first; latest routine report dated Dec 17, published Dec 18; Dec 22 response plan already logged. Homepage also showed anomalous future-dated Dec 22 2027 appeal listing, excluded.",
+      "WHO targeted search checked first; Dec 3 Health Cluster fuel release returned; WHO EMRO emergency situation reports direct URL inaccessible."
+    ],
+    "additional_targeted_searches": 12,
+    "prior_heartbeats_screened": 28,
+    "prior_dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "deduplication": "All 24 December 21 and four December 22 prior files screened in two batches after first batch hit tool-call cap. Excluded recycled OCHA/WHO data, WAFA attacks already logged, previously captured UNICEF and ICRC findings, previously captured French convoy/evacuation as separate events, stale and wrong-year results.",
+    "limitations": [
+      "WHO EMRO inaccessible, as in prior runs; Anadolu direct page inaccessible, indexed text only.",
+      "Both findings are material follow-ups to earlier events, not verified new incidents within this observation window.",
+      "Differing geographical scope and injury totals between WAFA and Anadolu prevent reconciliation; no incremental casualties counted.",
+      "French ambulance entry is prospective, not confirmed; no new aid convoy counted.",
+      "Historical production records and pre-Dec 21 heartbeats not rescanned. Completion timestamp denotes research close before write."
+    ],
+    "production_unchanged": true
+  }
+}

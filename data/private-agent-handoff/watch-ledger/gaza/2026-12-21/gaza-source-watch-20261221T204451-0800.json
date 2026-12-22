@@ -1,0 +1,111 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261221T204451-0800",
+  "scheduled_for": "2026-12-21T20:44:51-08:00",
+  "started_at": "2026-12-21T20:42:50-08:00",
+  "completed_at": "2026-12-21T20:44:20-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-21",
+    "start": "2026-12-21T19:45:35-08:00",
+    "end": "2026-12-21T20:44:20-08:00",
+    "method": "Previous persisted research completion to current research completion; material recall also screened."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.unicef.org/documents/unicef-state-palestine-humanitarian-situation-update-gaza-strip-and-west-bank-1",
+      "title": "UNICEF State of Palestine Humanitarian Situation Update (Gaza Strip and West Bank - Winterization) - 21 December 2026",
+      "publisher": "UNICEF State of Palestine",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_time": null,
+      "source_type": "primary humanitarian situation report",
+      "confidence": "high",
+      "classification": "follow-up",
+      "discovery_context": {
+        "method": "12-query supplementary watch; detailed report text accessed via official UNICEF landing page; no matching Dec 21 ledger finding",
+        "discovered_at": "2026-12-21T20:44:20-08:00",
+        "source_document_url": "https://www.unicef.org/media/187586/file/UNICEF-State-of-Palestine-Humanitarian-Situation-Update(Gaza-Strip-and-West-Bank-Winterization)-21-December-2026.pdf",
+        "window_relation": "material recall; exact initial publication time unknown; report predates current window or cannot be shown to fall within it"
+      },
+      "finding_id": "gaza-20261221-unicef-four-hospitals-imminent-fuel-generator-maintenance",
+      "event_date": null,
+      "location": "Gaza Strip; Nasser, Al Aqsa, Al Shifa and Al Rantisi hospitals",
+      "affected_population_system": "Hospital patients; neonatal, intensive and emergency care; Ministry of Health generators",
+      "supporting_passage": "20 of 47 Ministry of Health generators are already overdue for maintenance.",
+      "summary": "UNICEF warns that four named hospitals face imminent fuel exhaustion without new deliveries; 20 of 47 Ministry of Health generators overdue for maintenance. This is a risk warning, not a confirmed outage. Specific current maintenance count adds detail beyond earlier general fuel warnings.",
+      "bounded_discovery_context": {
+        "page": 1,
+        "prior_context": "WHO Health Cluster Dec 3 fuel appeal; UNICEF Dec 12 warning; no matching Dec 21 heartbeat finding."
+      }
+    },
+    {
+      "canonical_source_url": "https://www.unicef.org/documents/unicef-state-palestine-humanitarian-situation-update-gaza-strip-and-west-bank-1",
+      "title": "UNICEF State of Palestine Humanitarian Situation Update (Gaza Strip and West Bank - Winterization) - 21 December 2026",
+      "publisher": "UNICEF State of Palestine",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_time": null,
+      "source_type": "primary humanitarian situation report",
+      "confidence": "high",
+      "classification": "follow-up",
+      "discovery_context": {
+        "method": "12-query supplementary watch; detailed report text accessed via official UNICEF landing page; no matching Dec 21 ledger finding",
+        "discovered_at": "2026-12-21T20:44:20-08:00",
+        "source_document_url": "https://www.unicef.org/media/187586/file/UNICEF-State-of-Palestine-Humanitarian-Situation-Update(Gaza-Strip-and-West-Bank-Winterization)-21-December-2026.pdf",
+        "window_relation": "material recall; exact initial publication time unknown; report predates current window or cannot be shown to fall within it"
+      },
+      "finding_id": "gaza-20261221-unicef-family-tent-partial-delivery-dec16",
+      "event_date": "2026-12-16",
+      "location": "Egypt corridor, Kerem Shalom and Rafah",
+      "affected_population_system": "Displaced households needing emergency shelter; aid logistics",
+      "supporting_passage": "1,788 were received",
+      "summary": "More than 3,100 tents due Dec 9 were delayed by slow Egypt corridor movement and reduced crossing operations. Only 1,788 arrived on Dec 16; the remainder were sent back at Rafah awaiting renewed manifests. No distribution of that batch confirmed as of Dec 17. Separate from French aid visit.",
+      "bounded_discovery_context": {
+        "page": 2,
+        "prior_context": "Prior French tent delivery and general shelter shortages already logged; this is a separate dated shipment."
+      }
+    },
+    {
+      "canonical_source_url": "https://www.unicef.org/documents/unicef-state-palestine-humanitarian-situation-update-gaza-strip-and-west-bank-1",
+      "title": "UNICEF State of Palestine Humanitarian Situation Update (Gaza Strip and West Bank - Winterization) - 21 December 2026",
+      "publisher": "UNICEF State of Palestine",
+      "source_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_time": null,
+      "source_type": "primary humanitarian situation report",
+      "confidence": "high",
+      "classification": "follow-up",
+      "discovery_context": {
+        "method": "12-query supplementary watch; detailed report text accessed via official UNICEF landing page; no matching Dec 21 ledger finding",
+        "discovered_at": "2026-12-21T20:44:20-08:00",
+        "source_document_url": "https://www.unicef.org/media/187586/file/UNICEF-State-of-Palestine-Humanitarian-Situation-Update(Gaza-Strip-and-West-Bank-Winterization)-21-December-2026.pdf",
+        "window_relation": "material recall; exact initial publication time unknown; report predates current window or cannot be shown to fall within it"
+      },
+      "finding_id": "gaza-20261221-unicef-all-eleven-dewatering-pumps-deployed",
+      "event_date": null,
+      "location": "Gaza Strip; Sheikh Radwan stormwater basin",
+      "affected_population_system": "Flood-prone displaced communities; water and sanitation infrastructure",
+      "supporting_passage": "UNICEF has deployed all 11 of its recently approved dewatering pumps",
+      "summary": "UNICEF reports all eleven pumps deployed and both new motors at Sheikh Radwan connected and under test; 400 of 2,000 metres of pipeline laid. Planned capacity increase from roughly 2,000 to 4,000 cubic metres hourly is not yet operational. This advances earlier OCHA reporting on equipment entry and planned upgrades.",
+      "bounded_discovery_context": {
+        "page": [
+          1,
+          2
+        ],
+        "prior_context": "OCHA Dec 10 documented entry; Dec 17 described pumping upgrade target; report documents deployment and repair progress."
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT and WHO checked first through dedicated searches and direct pages. OCHA latest situation report dated Dec 17, published Dec 18; WHO main emergency page accessible; WHO EMRO country page inaccessible (persistent limitation).",
+    "12 additional targeted searches (eight fast, four slow) covering all requested miss classes; direct Arabic/English WAFA indexes show no later qualifying item. Reuters, AP, Al Jazeera, WAFA casualty, cold death, aid and ceasefire stories duplicate earlier reports; no new casualty totals counted.",
+    "All 20 prior Dec 21 heartbeat contents read and findings screened; Dec 20 ledger not directly reread this run (prior runs documented screening). Earlier run notes mention UNICEF winter update screening, but no matching specific findings were present in today's ledger. Retained three materially actionable report details rather than repeating general warnings or infant death totals. Historical production not rescanned; potential production overlap remains.",
+    "UNICEF official report full extracted text available; screenshot requests for both pages failed. The findings rely on plain-text passages, not visual interpretation. Exact event dates and initial publication times unknown unless explicitly stated. This is same-day material recall rather than verified within-window event occurrence.",
+    "Research completion time precedes GitHub persistence; supplied execution start precedes nominal scheduled time. No approval, publication or schedule changes."
+  ]
+}

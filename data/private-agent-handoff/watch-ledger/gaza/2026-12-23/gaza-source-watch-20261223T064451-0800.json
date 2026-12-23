@@ -1,0 +1,60 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T064451-0800",
+  "scheduled_for": "2026-12-23T06:44:51-08:00",
+  "started_at": "2026-12-23T06:46:55-08:00",
+  "completed_at": "2026-12-23T06:47:53-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-23T13:42:10.374Z",
+    "end": "2026-12-23T06:47:53-08:00"
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first and retrieved homepage. Latest situation report dated December 17; December 22 humanitarian response plan and appeal already screened in preceding run. Homepage has inconsistent future year for appeal headline, not relied upon."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Searched second, attempted regional landing page and emergency reports page; both inaccessible. Subsequent WHO-domain search did not surface a new primary update."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "UNICEF UNRWA WFP winter aid",
+      "hospital fuel ambulance medical evacuation PRCS",
+      "aid crossings water food COGAT",
+      "WAFA casualties displacement",
+      "ceasefire negotiations detention hostages",
+      "MSF ICRC healthcare",
+      "general Gaza latest",
+      "WAFA domain",
+      "UNICEF domain",
+      "WHO domain",
+      "UN humanitarian domain",
+      "ReliefWeb domain"
+    ],
+    "additional_search_results": "No distinct new qualifying change verified. Reuters, Al Jazeera and WAFA casualty reports overlap existing ministry aggregate and recorded incidents; Anadolu infant evacuation case already recorded. Hamas statement reiterates existing ceasefire position; Reuters and Al Jazeera reporting on Trump/Eisenkot meeting and demilitarization did not establish a new implementation change since preceding check. OCHA plan and appeal previously logged. Searches for non-casualty miss classes produced mostly older, low-relevance material. No new crossing, aid, food/water, hospital capacity, infrastructure, displacement or detention/hostage change established.",
+    "prior_heartbeats_screened": 6,
+    "prior_heartbeat_dates": [
+      "2026-12-23"
+    ],
+    "prior_completed_at": "2026-12-23T13:42:10.374Z",
+    "limitations": [
+      "WHO EMRO primary pages remain inaccessible; materially incomplete direct health surveillance.",
+      "Non-casualty search recall limited by sparse current results.",
+      "Six latest heartbeats directly reread; preceding heartbeat documents screening 29 records across Dec 22–23. Older records not independently rescanned this run; authoritative production records not rescanned.",
+      "Completion timestamp marks observation close before durable write."
+    ],
+    "production_mutations": false
+  }
+}

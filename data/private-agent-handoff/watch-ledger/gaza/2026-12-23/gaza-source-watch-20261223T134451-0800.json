@@ -1,0 +1,62 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T134451-0800",
+  "scheduled_for": "2026-12-23T13:44:51-08:00",
+  "started_at": "2026-12-23T13:40:59-08:00",
+  "completed_at": "2026-12-23T21:42:11.535Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-23T20:44:02.159Z",
+    "end": "2026-12-23T21:42:11.535Z",
+    "basis": "Prior heartbeat observation close to current observation close; material new evidence distinguished from older reports."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first; latest relevant results December 22 appeal and December 17 situation report; no new in-window report verified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched second; global emergency page accessible, regional EMRO news endpoint inaccessible; no new WHO primary update identified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA evening casualties",
+      "hospital fuel ambulance medical evacuation oxygen",
+      "aid crossings food water UNRWA WFP",
+      "displacement flooding infrastructure UNICEF",
+      "detainees hostages ceasefire Reuters AP",
+      "MSF ICRC PRCS health",
+      "late developments after 20 UTC",
+      "WAFA domain",
+      "Anadolu domain",
+      "UN News domain",
+      "ReliefWeb domain",
+      "ministry hospital developments"
+    ],
+    "prior_heartbeats_screened": 17,
+    "prior_heartbeat_dates": [
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "prior_completed_at": "2026-12-23T20:44:02.159Z",
+    "limitations": [
+      "WHO EMRO endpoint inaccessible; UN News domain blocked by robots.txt; WHO global page and direct Gaza Ministry of Health archive partially mitigate coverage gap.",
+      "All 13 same-day prior heartbeats and four latest previous-day heartbeats directly screened; remaining previous-day records and historical production not rescanned.",
+      "Direct Ministry of Health archive ends with already logged Al-Rantisi generator failure. WAFA central casualty, UNICEF child casualty and Reuters healthcare worker reports overlap earlier findings. UNICEF winter situation report originally dated December 21 and reposted December 22 was excluded as out-of-window older material; no newly timed change established.",
+      "No distinct qualifying new development verified in any priority class; absence not inferred. Search results mostly older material.",
+      "Completion timestamp records observation close before persistence."
+    ],
+    "production_mutations": false
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T124451-0800",
+  "scheduled_for": "2026-12-23T12:44:51-08:00",
+  "started_at": "2026-12-23T12:42:41-08:00",
+  "completed_at": "2026-12-23T20:44:02.159Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-23T19:45:13.560Z",
+    "end": "2026-12-23T20:44:02.159Z",
+    "basis": "Prior heartbeat observation close to current observation close; older discoveries retained only when materially new and deduplicated."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first; homepage confirmed latest appeal December 22 and situation report December 18; no in-window update."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched second; global page accessible, regional EMRO emergency reports endpoint inaccessible; no new primary WHO update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA casualties",
+      "hospital oxygen fuel ambulance evacuation",
+      "UNICEF winter displacement",
+      "UNRWA WFP food water crossings",
+      "ceasefire hostages detainees",
+      "MSF ICRC PRCS",
+      "late news after 19 UTC",
+      "winter emergency committee",
+      "ministry hospital statements",
+      "UN humanitarian aid water fuel shelter",
+      "detainees Reuters AP",
+      "Al Jazeera attacks"
+    ],
+    "prior_heartbeats_screened": 12,
+    "prior_heartbeat_dates": [
+      "2026-12-23"
+    ],
+    "prior_completed_at": "2026-12-23T19:45:13.560Z",
+    "limitations": [
+      "WHO EMRO endpoint inaccessible; global WHO and Ministry of Health archive partially mitigate.",
+      "All 12 existing same-day heartbeats directly screened. Prior-day full-ledger retrieval exceeded tool-call limit; historical production not rescanned.",
+      "Search returns predominantly earlier material; prior casualty, winter emergency committee, healthcare worker, Rantisi generator, and southern evening strike reports excluded as duplicates. No new in-window ministry archive statement beyond previously logged Rantisi statement.",
+      "No distinct new crossing, detention, ceasefire, displacement, food/water, or healthcare operational change verified. Absence not inferred.",
+      "Completion timestamp denotes observation close before persistence."
+    ],
+    "production_mutations": false
+  }
+}

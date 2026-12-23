@@ -1,0 +1,61 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T084451-0800",
+  "scheduled_for": "2026-12-23T08:44:51-08:00",
+  "started_at": "2026-12-23T08:40:02-08:00",
+  "completed_at": "2026-12-23T16:41:33.149Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-23T15:41:22.942Z",
+    "end": "2026-12-23T16:41:33.149Z"
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Checked first; latest surfaced situation report dated Dec 17; Dec 22 appeal already logged."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Checked second; regional page inaccessible. Global emergency page accessible but no December 2026 text match."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA casualties",
+      "UNRWA UNICEF WFP aid food water",
+      "hospital ambulance fuel evacuation MSF ICRC",
+      "crossings COGAT",
+      "ceasefire negotiations hostages detainees",
+      "displacement shelter infrastructure",
+      "WAFA domain",
+      "Reuters AP casualties",
+      "UNICEF domain",
+      "UN domain",
+      "WHO domain",
+      "Palestinian Red Crescent detention"
+    ],
+    "additional_search_results": "No distinct new development verified. Reuters and WAFA casualties, health worker deaths and ceasefire positions overlap prior reports. JNS repeated Dec 22 COGAT announcement and cumulative figures already in prior Demócrata source; original linked COGAT post inaccessible. A Dec 22 Al Massae report of 10 patients and 12 companions evacuated via Rafah was outside window and lacked confirmed novelty against Dec 22 ledger; no primary PRCS/WHO statement retrieved. Gaza News Live search snippet claimed release of 18 detainees; direct page inaccessible and no corroboration, so excluded. UN appeal repost excluded.",
+    "prior_heartbeats_screened": 9,
+    "prior_heartbeat_dates": [
+      "2026-12-23",
+      "2026-12-22"
+    ],
+    "prior_completed_at": "2026-12-23T15:41:22.942Z",
+    "limitations": [
+      "WHO EMRO inaccessible, materially limiting primary healthcare coverage.",
+      "All eight same-day heartbeats and one previous-day crossing heartbeat read; attempted wider Dec 22 screening exceeded tool-call limit; production not rescanned.",
+      "Sparse non-casualty results and inaccessible candidate sources limit recall; no inference of absence.",
+      "Completion timestamp records observation close before persistence; run began before nominal scheduled time."
+    ],
+    "production_mutations": false
+  }
+}

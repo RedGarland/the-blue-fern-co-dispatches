@@ -1,0 +1,98 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T234451-0800",
+  "scheduled_for": "2026-12-22T23:44:51-08:00",
+  "started_at": "2026-12-22T23:42:05-08:00",
+  "completed_at": "2026-12-22T23:43:39-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-23T06:45:35.664Z",
+    "end": "2026-12-23T07:43:39Z"
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261223-wafa-central-gaza-three-named-fatalities-178065",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178065",
+      "title": "Three Palestinians killed, others injured in Israeli strikes across central Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_time": null,
+      "event_date": "2026-12-23",
+      "event_time": null,
+      "location": "Al-Maghazi refugee camp, western al-Nuseirat refugee camp, and al-Zawayda, central Gaza Strip",
+      "affected_population_system": "Palestinian residents and people injured in central Gaza; individual civilian status not independently established",
+      "supporting_passage": "Three Palestinians were killed and others injured on Wednesday in Israeli strikes targeting several areas across the central Gaza Strip.",
+      "source_type": "Palestinian official news agency citing local sources",
+      "classification": "new",
+      "confidence": "medium for attributed reports; independent confirmation and overlap with earlier casualty aggregates unresolved",
+      "summary": "WAFA identifies three people reported killed in three separate central Gaza incidents on Wednesday, December 23: Moumen Abu Aayed, Mohammad Fathi Suleiman al-Hafi, and Atiya Abu Awwad. At least three injuries are reported. Do not add these figures to earlier aggregates; civilian status and exact event times are unverified.",
+      "bounded_discovery_context": "Directly retrieved WAFA article via related-news link from December 22 roundup; article lines 42–50 display December 23 08:57 AM, likely Palestine local time (December 22 22:57 PST if UTC+2; timezone not explicitly stated). No matching named incidents in 23 same-date prior heartbeats screened. Pmedia December 23 07:04 roundup reports three fatalities south of Deir al-Balah without identifying them; possible overlap unresolved. Earlier Al Jazeera December 22 roundup concerns different described incidents; no independent confirmation that WAFA casualties are additional to Pmedia or other aggregates."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; 2027 plan and appeal already logged; latest situation report dated December 17, posted December 18; homepage appeal date anomaly (2027). No new in-window development identified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Checked second; EMRO inaccessible. WHO Health Cluster country page accessible; no newly dated qualifying item in retrieved text."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA overnight casualties",
+      "hospital fuel ambulance evacuation",
+      "crossings aid water displacement",
+      "ceasefire hostages detention Reuters AP",
+      "infant cold deaths",
+      "WAFA latest",
+      "Al Jazeera latest",
+      "ReliefWeb health aid",
+      "Anadolu latest",
+      "Reuters latest",
+      "AP latest",
+      "Israeli government crossing aid"
+    ],
+    "additional_search_results": "First four-query batch returned useful results; second eight-query batch yielded only sparse pooled Reuters result. Direct follow-up WAFA link recovered named central Gaza incident report. OCHA appeal, December 22 casualty aggregates, fifth infant hypothermia death and CARE winter context were earlier or overlapping. Pmedia meningitis report recycles December 3 OCHA data (429 admissions, 73% infants); no independently supported new capacity change. No new verified crossing, aid, detention, infrastructure or negotiation developments identified.",
+    "prior_heartbeats_screened": 23,
+    "prior_heartbeat_dates": [
+      "2026-12-22"
+    ],
+    "prior_completed_at": "2026-12-23T06:45:35.664Z",
+    "direct_source_checks": [
+      {
+        "url": "https://healthcluster.who.int/countries-and-regions/occupied-palestinian-territory",
+        "result": "Accessible; dashboard iframe values not retrieved."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178063",
+        "result": "Earlier December 22 roundup; followed related article 178065."
+      },
+      {
+        "url": "https://pmedia.ps/2026/12/23/death-toll-in-gaza-rises-to-74956-amid-field-escalations-and-us-statements/?lang=en",
+        "result": "Earlier hospital aggregate previously logged; possible overlap with new WAFA report."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza",
+        "result": "Earlier December 22 roundup; not a match to three newly named individuals."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO unavailable; primary healthcare coverage incomplete.",
+      "Sparse pooled search results, including eight-query batch returning only earlier Reuters article, limit recall.",
+      "All 23 earlier same-date heartbeats screened; previous dates and production not rescanned.",
+      "Started_at from run context; completed_at marks observation close before persistence. Scheduled timestamp retained despite early execution."
+    ],
+    "production_mutations": false
+  }
+}

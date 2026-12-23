@@ -1,0 +1,75 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T034451-0800",
+  "scheduled_for": "2026-12-23T03:44:51-08:00",
+  "started_at": "2026-12-23T03:43:53-08:00",
+  "completed_at": "2026-12-23T11:45:39.428Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-23T10:44:09.247Z",
+    "end": "2026-12-23T11:45:39.428Z"
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; most recent situation report dated December 17, published December 18; December 22 humanitarian appeal previously recorded. Historical reports with matching calendar dates excluded."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "WHO search checked second. Regional URLs /palestine/ and /opt/ inaccessible. Global WHO emergency page accessible, no December 2026 text match. Search returned December 3 fuel appeal and December 17 fuel warning, outside window."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA casualties",
+      "humanitarian aid water food WFP UNICEF",
+      "hospital ambulance fuel evacuation PRCS",
+      "crossing COGAT Rafah aid",
+      "displacement shelter demolitions",
+      "ceasefire negotiations detainees hostages",
+      "UNRWA report 241",
+      "WAFA domain casualties",
+      "medical aid Palestinian reports",
+      "UNRWA water health December",
+      "Reuters AP ceasefire crossings",
+      "health ministry casualty update"
+    ],
+    "additional_search_results": "No qualifying new development verified. WAFA 178065, Anadolu 4168128, AP bec382f82f7c4c127cb72b0f628f8e50 and December 22 health ministry totals overlap prior records. UNRWA report 241 reposted on ReliefWeb December 23 but originally published December 17 and describes events/data through December 15; excluded as recycled rather than a new event. December 22 UN appeal, prior cold-related death reports and ceasefire position were already covered or outside window.",
+    "direct_source_checks": [
+      {
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/unrwa-situation-report-241-humanitarian-crisis-occupied-palestinian-territory-gaza-strip-and-west-bank-including-east-jerusalem-enar",
+        "result": "Original publication December 17; ReliefWeb repost December 23. Full HTML highlights reviewed; older flooding, meningitis, health facility damage and shelter data excluded as recycled."
+      },
+      {
+        "url": "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-241-humanitarian-crisis-gaza-strip-and-west-bank",
+        "result": "Original report page confirms December 17 publication."
+      },
+      {
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "No December 2026 text match."
+      }
+    ],
+    "prior_heartbeats_screened": 4,
+    "prior_heartbeat_dates": [
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "prior_completed_at": "2026-12-23T10:44:09.247Z",
+    "limitations": [
+      "WHO EMRO unavailable; primary healthcare verification incomplete.",
+      "Pooled search results were sparse; not all topics returned a distinct timely result.",
+      "Full 27-file ledger screen attempted but tool-call ceiling prevented completion. Four latest heartbeats retrieved and inspected; latest prior heartbeat reports screening 26 earlier records. Historical production records not rescanned.",
+      "Completion timestamp is observation close immediately before persistence."
+    ],
+    "production_mutations": false
+  }
+}

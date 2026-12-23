@@ -51,7 +51,7 @@ from bluefern_dispatches.care_line_sources import (
     validate_pressure_source_registry as validate_care_line_pressure_registry,
 )
 from bluefern_dispatches.gaza_sources import filter_recent_duplicate_sources
-from bluefern_dispatches.gaza_layout import apply_gaza_archive_layout, apply_gaza_home_layout
+from bluefern_dispatches.gaza_layout import _add_record_attributes, apply_gaza_archive_layout, apply_gaza_home_layout
 from bluefern_dispatches.public_site_visuals import validate_public_site_visuals
 from bluefern_dispatches.public_prose import html_contains_public_prose_violations
 from bluefern_dispatches.source_based_retrospective_archive import (
@@ -2907,15 +2907,21 @@ def _gaza_insert_date_ordered_list_item(
     list_end = document.index("</ul>", list_start)
     row_matches = list(re.finditer(r"<li\b.*?</li>", document[list_start:list_end], re.DOTALL | re.IGNORECASE))
     insert_at = list_end
+    row_indent = ""
     for match in row_matches:
         row_date = _gaza_history_date_for_entry(match.group(0))
         if row_date and row_date < edition_date:
             insert_at = list_start + match.start()
             break
-    prefix = document[:insert_at]
+    line_start = document.rfind("\n", list_start, insert_at) + 1
+    indent_match = re.match(r"[ \t]*", document[line_start:insert_at])
+    if indent_match:
+        row_indent = indent_match.group(0)
+    prefix = document[:insert_at].rstrip(" \t")
     if not prefix.endswith("\n"):
         prefix += "\n"
-    return prefix + new_row + "\n" + document[insert_at:]
+    clean_row = new_row.rstrip(" \t\r\n")
+    return prefix + row_indent + clean_row + "\n" + row_indent + document[insert_at:]
 
 
 def _gaza_insert_date_ordered_rss_item(rss: str, new_item: str, edition_date: str) -> str:
@@ -2930,10 +2936,14 @@ def _gaza_insert_date_ordered_rss_item(rss: str, new_item: str, edition_date: st
         channel_close = rss.find("</channel>")
         if channel_close >= 0:
             insert_at = channel_close
-    prefix = rss[:insert_at]
+    line_start = rss.rfind("\n", 0, insert_at) + 1
+    indent_match = re.match(r"[ \t]*", rss[line_start:insert_at])
+    item_indent = indent_match.group(0) if indent_match else ""
+    prefix = rss[:insert_at].rstrip(" \t")
     if not prefix.endswith("\n"):
         prefix += "\n"
-    return prefix + new_item + "\n" + rss[insert_at:]
+    clean_item = new_item.rstrip(" \t\r\n")
+    return prefix + item_indent + clean_item + "\n" + item_indent + rss[insert_at:]
 
 
 def _gaza_month_key(heading: str) -> tuple[int, int] | None:
@@ -3044,7 +3054,9 @@ def _gaza_aggregate_render_from_pages_history(
         rendered = {"index.html": index, "archive.html": archive, "rss.xml": rss}
     else:
         row = ("daily", edition_date)
-        archive_row = render_briefing_archive_row(briefing_presentation_for_edition(site_root, dispatch, edition_date))
+        archive_row = _add_record_attributes(
+            render_briefing_archive_row(briefing_presentation_for_edition(site_root, dispatch, edition_date))
+        )
         # A catch-up publication is a separate route, not the latest daily.
         # Correction/no-update dates remain conservative latest-entry blockers.
         baseline_latest_date = max(
@@ -3109,8 +3121,8 @@ def _gaza_aggregate_render_from_pages_history(
         if rss_description is None:
             raise ValueError("Gaza RSS baseline has no channel description")
         rss = _gaza_insert_date_ordered_rss_item(rss, rss_item, edition_date)
-        if "</head>" in archive and "<body>" in archive:
-            archive = apply_gaza_archive_layout(archive)
+        # Preserve the authoritative archive bytes; only the inserted row gets
+        # new layout metadata. Re-layout of the full baseline causes history drift.
         if "</head>" in index and "<body>" in index:
             index = apply_gaza_home_layout(index)
         rendered = {"index.html": index, "archive.html": archive, "rss.xml": rss}

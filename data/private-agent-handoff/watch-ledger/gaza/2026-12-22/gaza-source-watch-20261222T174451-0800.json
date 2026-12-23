@@ -1,0 +1,60 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T174451-0800",
+  "scheduled_for": "2026-12-22T17:44:51-08:00",
+  "started_at": "2026-12-22T17:40:11-08:00",
+  "completed_at": "2026-12-23T01:42:20.294Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T16:48:46.051-08:00",
+    "end": "2026-12-23T01:42:20.294Z"
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; December 22 response plan and appeal previously recorded; December 17 situation report older. Homepage appeal date anomaly (2027) not treated as new."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Checked second; EMRO landing page and emergency situation reports inaccessible. WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible, no December 2026 match; targeted WHO searches yielded no new verified update."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA casualties",
+      "aid crossings fuel",
+      "hospital medical evacuation PRCS",
+      "water food WFP UNICEF UNRWA",
+      "displacement infrastructure ICRC MSF",
+      "ceasefire negotiations hostages detention",
+      "Dec 23 WAFA dawn",
+      "evening established reporting",
+      "UN humanitarian aid",
+      "WHO domain evacuation",
+      "Arabic late Gaza medical/casualty reports",
+      "prisoner release crossing"
+    ],
+    "prior_heartbeats_screened": 41,
+    "prior_heartbeat_dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "prior_completed_at": "2026-12-23T00:48:46.051Z",
+    "limitations": [
+      "WHO EMRO retrieval remains blocked; alternative WHO global page and other sources accessible.",
+      "WAFA https://english.wafa.ps/Pages/Details/178063 repeats earlier recorded incidents; no additional casualties inferred. AP updated report https://www.timesunion.com/business/article/trump-due-to-meet-with-new-israeli-leader-22592986.php predates window and repeats known strike and diplomatic developments. CARE statement https://www.care.org/media-and-press/gaza-ends-2026-with-a-deadly-winter-and-no-respite-from-crisis/ successfully retrieved; general existing winter conditions without distinct new operational change. OCHA appeal, crossing figures, convoy, hospital aggregate and prior diplomatic statement excluded as already recorded.",
+      "FiMED https://fimed.tr/en/post?id=37930&slug=gaza-21-deaths-from-cold-since-start-of-weather-depression-medicine-shortage-exceeds-52 attributes further statistics to Gaza health official; no exact publication time, direct primary statement or established independent corroboration recovered. Not accepted as a new qualifying finding. Historical production and pre-Dec21 records not rescanned.",
+      "Execution started before nominal scheduled time according to supplied run clock. Observation closes at heartbeat preparation; no future coverage implied."
+    ],
+    "production_mutations": false
+  }
+}

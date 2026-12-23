@@ -1,0 +1,119 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T014451-0800",
+  "scheduled_for": "2026-12-23T01:44:51-08:00",
+  "started_at": "2026-12-23T01:46:48-08:00",
+  "completed_at": "2026-12-23T09:49:02.287Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-23T08:48:59.782Z",
+    "end": "2026-12-23T09:49:02.287Z"
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261223-anadolu-hanan-medical-referral-4168246",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/3-month-old-baby-in-gaza-awaiting-evacuation-abroad-for-treatment-of-fluid-buildup-in-brain/4168246",
+      "title": "3-month-old baby in Gaza awaiting evacuation abroad for treatment of fluid buildup in brain",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_time": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Khan Younis; Nasser Hospital, Gaza Strip",
+      "affected_population_system": "Infant requiring specialized neurosurgery; displaced family; pediatric referral and medical evacuation",
+      "supporting_passage": "An urgent medical referral has thus been issued for her to get treatment outside the devastated Gaza Strip",
+      "source_type": "Established news agency; reporting with family interview and attributed medical information",
+      "classification": "new",
+      "confidence": "medium; specific referral reported, primary medical record and date not independently verified",
+      "summary": "Anadolu reports an underweight three-month-old infant has an urgent referral for specialized neurosurgery abroad and remains in Gaza. The mother reports unavailable shunts at Nasser Hospital. No actual evacuation, systemwide suspension or new crossing policy is established.",
+      "bounded_discovery_context": "Found in mandatory WHO-related search and direct article retrieval, lines 52–66. Exact publication hour and referral date unavailable; newly discovered during this run, not a confirmed in-window event. No match in 25 prior heartbeats covering Dec 22 and first Dec 23 run."
+    },
+    {
+      "finding_id": "gaza-20261223-anadolu-health-worker-abu-awwad-4168266",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-2-gaza-health-workers-in-less-than-24-hours/4168266",
+      "title": "Israeli attacks kill 2 Gaza health workers in less than 24 hours",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_time": null,
+      "event_date": "2026-12-23",
+      "event_time": null,
+      "location": "Gaza Strip; Al-Shifa Medical Complex (workplace); Sheikh Radwan Health Center vicinity (prior nurse incident)",
+      "affected_population_system": "Gaza Ministry of Health workforce and hospital services",
+      "supporting_passage": "one of its engineers, Atiya Salem Abu Awwad, was killed in an Israeli strike while on his way to work",
+      "source_type": "Established news agency citing Gaza Ministry of Health statement",
+      "classification": "follow-up",
+      "confidence": "medium for attributed occupational identification; direct ministry statement not retrieved",
+      "summary": "Gaza Health Ministry reportedly identifies Atiya Salem Abu Awwad as an engineer traveling to work at Al-Shifa when killed, and reports a nurse killed the preceding day near Sheikh Radwan Health Center. Abu Awwad appears to be the same fatality already recorded by WAFA in al-Zawayda; do not count again. The nurse's identity and overlap with December 22 reports are unresolved. No additive fatality count or quantified loss of service capacity inferred.",
+      "bounded_discovery_context": "Direct related-news link from Anadolu infant story, lines 52–58. WAFA 178065 and Anadolu 4168128 in previous two heartbeats already cover central Gaza fatalities. New occupational detail is the basis for retaining this finding; exact publication hour unavailable."
+    },
+    {
+      "finding_id": "gaza-20261223-winter-emergency-committee-shelter-response-4168100",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/death-toll-from-cold-weather-in-gaza-rises-to-21-including-5-children/4168100",
+      "title": "Death toll from cold weather in Gaza rises to 21, including 5 children",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_time": null,
+      "event_date": "2026-12-23",
+      "event_time": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Displaced residents, winter shelter, flood response and municipal rescue capacity",
+      "supporting_passage": "The committee called for the initial entry of 100,000 mobile homes and 10,000 tons of cement and construction materials",
+      "source_type": "Established news agency citing Gaza Winter Emergency Committee assessment; supplementary local reporting",
+      "classification": "follow-up",
+      "confidence": "medium for attributed requests; supplementary infrastructure statistics lower confidence because full local article and original committee statement unavailable",
+      "summary": "The committee's assessment requests 100,000 mobile homes and 10,000 tonnes of cement and construction materials and warns of very high risk through March 2027. Naba Palestine 24 search extract additionally attributes 451 high-risk flood sites housing over 400,000 people, destruction of 90% of rescue vehicles and only five water suction tankers to the committee. These additional estimates are not independently confirmed. The 21 cold-related deaths and five children were already reported December 22; no additional death count or actual supply delivery inferred.",
+      "bounded_discovery_context": "Found via additional targeted searches 9 and 12; direct Anadolu article lines 52–61. Naba extract https://naba24.ps/en/post?id=27729&slug=gaza-winter-emergency-committee-warns-of-catastrophe-and-calls-for-entry-of-100000-caravans retrieved, direct open failed and weekday/date inconsistent; operational details supplementary only. Prior Dec 22 cold toll coverage excluded as duplicate. Exact publication hour and assessment reference dates unknown; newly discovered, not necessarily in-window changes."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Checked first; latest retrieved situation report published Dec 18, and Dec 22 appeal already recorded."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Checked second; direct EMRO access failed. WHO Health Cluster Dec 3 fuel notice retrieved; no newer primary WHO update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA casualties",
+      "hospital ambulance fuel evacuation",
+      "aid water food crossings UNRWA WFP",
+      "displacement flooding infrastructure shelter",
+      "ceasefire negotiations detainees hostages Reuters AP",
+      "PRCS MSF medical evacuation",
+      "Palestinian news casualties medical",
+      "WAFA domain",
+      "Anadolu domain",
+      "COGAT crossing aid",
+      "UN humanitarian health",
+      "Winter Emergency Committee"
+    ],
+    "additional_search_results": "Sparse results; three retained developments or follow-ups. Prior WAFA fatalities, cold death totals and UN appeal excluded as duplicate; no separate verified aid delivery, crossing, detention, hostage or negotiation change.",
+    "prior_heartbeats_screened": 25,
+    "prior_heartbeat_dates": [
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; healthcare primary-source coverage incomplete.",
+      "Several targeted searches yielded few or no relevant current results; exact publication times unavailable.",
+      "Original ministry and winter committee statements not independently retrieved; Naba direct page inaccessible.",
+      "Historical production records and dates before Dec 22 not rescanned.",
+      "Observation close recorded immediately before persistence."
+    ],
+    "production_mutations": false
+  }
+}

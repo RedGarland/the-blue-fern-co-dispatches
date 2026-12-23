@@ -1,0 +1,82 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T144451-0800",
+  "scheduled_for": "2026-12-23T14:44:51-08:00",
+  "started_at": "2026-12-23T14:42:27-08:00",
+  "completed_at": "2026-12-23T22:43:50.172Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-23T13:42:11.535-08:00",
+    "end": "2026-12-23T14:43:24.401-08:00",
+    "basis": "Previous heartbeat completion to current observation close; supplementary recall allows previously missed evidence with date/timing caveat."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261223-guardian-medical-evacuation-corridor-court-extension",
+      "canonical_source_url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
+      "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
+      "publisher": "The Guardian",
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_time": "2026-12-23T16:29:00-05:00",
+      "event_date": "2026-12-23",
+      "event_time": null,
+      "location": "Gaza Strip; East Jerusalem and occupied West Bank medical facilities",
+      "affected_population_system": "Critically ill patients needing specialized care; medical referral and evacuation corridor",
+      "supporting_passage": "instead it asked for an extension and the court gave it until 21 January.",
+      "source_type": "Established reporting; exclusive review of senators' letter and attributed legal-policy account",
+      "classification": "follow-up",
+      "confidence": "Medium-high for reported letter and attributed court extension; original court order and letter not independently retrieved.",
+      "summary": "More than 20 US Democratic senators led by Peter Welch reportedly delivered a letter asking Israel's prime minister to restore medical evacuations to East Jerusalem and West Bank hospitals. The article also reports that the Israeli government obtained a court extension until January 21, 2027 to update its position on the existing ban. The extension date is reported, not independently verified; the date of the court decision itself is unknown. No reopening, actual evacuation or change in crossing capacity established.",
+      "bounded_discovery_context": "Retrieved via mandatory WHO search and targeted medical evacuation search, full Guardian article lines 58–90. Published 13:29 Pacific and modified 13:41 Pacific, immediately before prior heartbeat completion; newly discovered during this run, not confirmed publication within observation window. Letter delivery on Dec 23 inferred from article describing delivery the day after Dec 22 meeting. No match in 14 same-day and four latest previous-day heartbeats. Official Senate-domain search did not surface original letter."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest situation report dated Dec 17 and Dec 22 appeal; no new in-window primary report."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked second; global emergency page accessible; EMRO situation report endpoint inaccessible; WHO amputation report from Dec 18 excluded as older."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "evening aid hospital fuel ambulance",
+      "WAFA casualties displacement",
+      "medical evacuation senators letter",
+      "UN aid water shelter WFP UNICEF",
+      "ceasefire detention hostages",
+      "PRCS ICRC MSF",
+      "WAFA late date",
+      "Anadolu evening",
+      "Welch Senate official letter",
+      "ReliefWeb humanitarian",
+      "UN briefing",
+      "late aid crossing hospital electricity"
+    ],
+    "prior_heartbeats_screened": 18,
+    "prior_heartbeat_dates": [
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "prior_completed_at": "2026-12-23T21:42:11.535Z",
+    "limitations": [
+      "WHO EMRO endpoint inaccessible; UN noon briefing direct retrieval failed although indexed excerpt available.",
+      "All 14 same-day and four latest previous-day heartbeats screened; remaining previous-day and production records not rescanned.",
+      "Gaza Ministry of Health archive and WAFA hospital/casualty coverage overlap earlier findings. UNICEF winter report and OCHA appeal are older. No distinct new verified incident or operational change found in other priority classes.",
+      "Official letter and court order not independently retrieved; Guardian article predates observation start by minutes and is retained as supplementary recall.",
+      "Run began before nominal scheduled timestamp as supplied by execution context. Completion records observation close before persistence."
+    ],
+    "production_mutations": false
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T054451-0800",
+  "scheduled_for": "2026-12-23T05:44:51-08:00",
+  "started_at": "2026-12-23T05:40:41-08:00",
+  "completed_at": "2026-12-23T13:42:10.374Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-23T12:43:33.813Z",
+    "end": "2026-12-23T13:42:10.374Z"
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Checked first; latest surfaced situation report Dec 17. 2027 humanitarian needs and response plan and appeal previously logged."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Checked second via targeted WHO query and direct regional page; regional page inaccessible. WHO Health Cluster Dec 3 fuel alert surfaced in subsequent targeted search, and Dec 17 WHO fuel warning surfaced in reporting; neither is newly dated."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "UNICEF UNRWA WFP aid shelter",
+      "hospitals evacuation fuel ambulances",
+      "water food crossings aid",
+      "WAFA casualties displacement evacuation",
+      "ceasefire negotiations hostages detainees",
+      "ICRC MSF health",
+      "general Gaza humanitarian latest",
+      "WAFA domain",
+      "UNICEF domain winter",
+      "WHO domain medical evacuation",
+      "COGAT crossing aid",
+      "Palestinian Red Crescent hospital evacuation"
+    ],
+    "additional_search_results": "No distinct new development verified. Reuters Dec 23 and Al Jazeera updated casualty reports overlap prior ministry daily aggregate and named personnel/incidents. Guardian Dec 22 cold-death and aid article and UNICEF winter figures overlap previously screened coverage; no new independently verified capacity change. OCHA 2027 plan and appeal already logged. No distinct new aid, crossing, water/food, health functioning, displacement, infrastructure, detention/hostage or ceasefire implementation change surfaced. Low-yield bundled search results limit recall.",
+    "prior_heartbeats_screened": 29,
+    "prior_heartbeat_dates": [
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "prior_completed_at": "2026-12-23T12:43:33.813Z",
+    "limitations": [
+      "WHO EMRO inaccessible; regional primary coverage incomplete.",
+      "Search results sparse for non-casualty topics; absence of findings is not evidence of absence.",
+      "All 29 available heartbeats for Dec 22–23 read; older ledger and authoritative production records not independently rescanned.",
+      "Completion timestamp is observation close before commit; scheduled run started early according to supplied run context."
+    ],
+    "production_mutations": false
+  }
+}

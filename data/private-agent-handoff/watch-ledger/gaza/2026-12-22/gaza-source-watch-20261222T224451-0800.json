@@ -1,0 +1,78 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T224451-0800",
+  "scheduled_for": "2026-12-22T22:44:51-08:00",
+  "started_at": "2026-12-22T22:43:49-08:00",
+  "completed_at": "2026-12-23T06:45:35.664Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-23T05:50:56.201Z",
+    "end": "2026-12-23T06:45:35.664Z"
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first. December 22 2027 response plan and appeal already logged. Latest situation report dated December 17 published December 18. Homepage appeal date anomaly (2027) noted; no newer qualifying publication verified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Checked second. WHO EMRO inaccessible; global WHO conflict page accessible but no December 2026 text match."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA overnight casualties",
+      "hospital ambulance fuel evacuation",
+      "UN UNICEF WFP food water displacement",
+      "Reuters AP ceasefire crossing hostage",
+      "Al Jazeera Anadolu shelling civilian impact",
+      "COGAT PRCS crossing evacuation",
+      "WAFA overnight December 23",
+      "WAFA December 22 casualties",
+      "UN aid and hospital",
+      "Al Jazeera latest",
+      "Anadolu latest",
+      "Reuters aid crossing ceasefire"
+    ],
+    "additional_search_results": "Two six-query batches yielded sparse pooled results; no qualifying in-window event verified. December 22 Al Jazeera casualty roundup overlaps earlier ledger entries for Al-Jalaa strike, Halawa/Jabalia, Deir al-Balah and death from previous wounds; no additional casualty count inferred. Reuters appeal and access-policy assessment already recorded. No new crossing, infrastructure, aid, detention or ceasefire development verified.",
+    "prior_heartbeats_screened": 22,
+    "prior_heartbeat_dates": [
+      "2026-12-22"
+    ],
+    "prior_completed_at": "2026-12-23T05:50:56.201Z",
+    "direct_source_checks": [
+      {
+        "url": "https://english.wafa.ps/",
+        "result": "Latest Gaza roundup December 22 21:43 local, previously covered."
+      },
+      {
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible, no December 2026 text match."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza",
+        "result": "Duplicate December 22 casualty reporting."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/un-raises-gaza-appeal-citing-immense-needs-costly-restrictions-2026-12-22/",
+        "result": "Duplicate appeal/access assessment."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; primary healthcare coverage incomplete.",
+      "Sparse overnight search retrieval limits recall; pooled results do not establish a separate response for each query.",
+      "All 22 earlier same-date heartbeats screened; earlier dates and production not rescanned.",
+      "Started_at uses supplied run context; completed_at is observation close before persistence."
+    ],
+    "production_mutations": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T154451-0800",
+  "scheduled_for": "2026-12-23T15:44:51-08:00",
+  "started_at": "2026-12-23T15:46:56-08:00",
+  "completed_at": "2026-12-23T23:48:25.691Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-23T14:43:24.401-08:00",
+    "end": "2026-12-23T23:48:25.691Z",
+    "basis": "Prior heartbeat observation close to current observation close; earlier material discoveries eligible only if substantively new."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT searched first; latest homepage updates dated Dec 22 (2027 response plan and appeal), latest situation report dated Dec 17/published Dec 18; no newer Gaza release identified. https://www.ochaopt.org/",
+    "WHO checked second; direct EMRO emergency situation reports URL remained inaccessible; WHO-related search returned older fuel warning and previously recorded medical cases. https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+    "12 additional targeted searches executed across casualties/displacement, medical evacuation and hospital services, UN aid/food/water, WFP/ICRC/MSF/crossings, negotiations/detention, infrastructure, WHO domain, WAFA, Al Jazeera/Anadolu, PRCS/MoH, humanitarian shelter, detainees/crossing logistics. Direct OCHA and ministry archive retrieval also performed.",
+    "All 15 expected same-day prior heartbeats (00–14 Pacific) and four latest Dec 22 heartbeats (20–23 Pacific) read successfully; previous-day earlier files and historical production records not rescanned.",
+    "Duplicate exclusions: Dec 23 WAFA evening casualties (178079), pediatric generator failure, UNICEF child casualty update, Reuters health-worker/casualty report, Anadolu infant referral, Guardian medical evacuation corridor court extension. No distinct new development verified.",
+    "Latest WAFA news index retrieved: https://english.wafa.ps/Pages/LastNews; latest Gaza report already logged. Ministry public archive retrieved: https://t.me/s/mohmediagaza. No newer qualifying item identified.",
+    "No approval, production publication, schedule alteration or other repository changes authorized or undertaken."
+  ]
+}

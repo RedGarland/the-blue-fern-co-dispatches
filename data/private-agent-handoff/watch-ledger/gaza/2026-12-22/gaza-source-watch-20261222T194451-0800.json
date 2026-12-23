@@ -1,0 +1,82 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T194451-0800",
+  "scheduled_for": "2026-12-22T19:44:51-08:00",
+  "started_at": "2026-12-22T19:48:35-08:00",
+  "completed_at": "2026-12-23T03:49:49.930Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T18:43:55.062-08:00",
+    "end": "2026-12-23T03:49:49.930Z"
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; Dec 22 response plan and appeal already covered, Dec 17 situation report predates window. Appeal listing has inconsistent year; not treated as new."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Checked second; EMRO access failed. WHO global emergency page retrieved; no December 2026 match."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA overnight casualties",
+      "Reuters/AP overnight strikes",
+      "PRCS hospital ambulance evacuation fuel",
+      "Rafah crossings aid Egypt COGAT",
+      "UNICEF WFP UNRWA food water displacement",
+      "ceasefire detention hostages",
+      "Arabic overnight casualties",
+      "WAFA English December 23",
+      "Anadolu hospital December 23",
+      "UN humanitarian briefing",
+      "December 22 late evening strikes and aid",
+      "WHO emergency evacuation"
+    ],
+    "additional_search_results": "Six queries submitted in first batch with limited returned material (NCF weekly index); second six-query batch returned no tool response. No further search queries submitted; direct source pages used to partially recover coverage.",
+    "prior_heartbeats_screened": 8,
+    "prior_heartbeat_dates": [
+      "2026-12-22"
+    ],
+    "prior_completed_at": "2026-12-23T02:43:55.062Z",
+    "direct_source_checks": [
+      {
+        "url": "https://english.wafa.ps/",
+        "result": "Most recent Gaza roundup Dec 22 21:43 local, previously covered."
+      },
+      {
+        "url": "https://www.wafa.ps/",
+        "result": "Latest Gaza headlines repeat prior casualty reports and statements."
+      },
+      {
+        "url": "https://www.palestinercs.org/en",
+        "result": "Latest listed news Nov 10; no new dated operational update."
+      },
+      {
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no December 2026 text match."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/un-raises-gaza-appeal-citing-immense-needs-costly-restrictions-2026-12-22/",
+        "result": "Appeal already recorded in preceding watch history."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; six-query batch returned no response, materially limiting overnight coverage despite direct-source recovery.",
+      "NCF crossing and evacuation statistics for Dec 11–17 already recorded per 15:44 heartbeat; December 22 health ministry totals, AP strike coverage and OCHA appeal already recorded or predate window.",
+      "Eight preceding heartbeat files (11:44–18:44) reviewed; earlier ledger and production records not independently rescanned. No new qualifying development verified in available results; this is not evidence no events occurred.",
+      "completed_at marks observation close before heartbeat persistence."
+    ],
+    "production_mutations": false
+  }
+}

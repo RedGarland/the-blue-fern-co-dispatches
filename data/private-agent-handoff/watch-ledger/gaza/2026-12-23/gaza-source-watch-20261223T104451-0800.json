@@ -1,0 +1,137 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T104451-0800",
+  "scheduled_for": "2026-12-23T10:44:51-08:00",
+  "started_at": "2026-12-23T10:48:02-08:00",
+  "completed_at": "2026-12-23T10:49:27-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-23T09:47:05-08:00",
+    "end": "2026-12-23T10:49:27-08:00"
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_time": null,
+      "event_date": "2026-12-23",
+      "event_time": null,
+      "location": "Al-Rantisi Children's Hospital, Gaza City",
+      "finding_id": "gaza-20261223-moh-rantisi-generator-oxygen-failure-7856",
+      "canonical_source_url": "https://t.me/MOHMediaGaza/7856",
+      "title": "Urgent press statement: Al-Rantisi specialized children's hospital generator failure",
+      "publisher": "Palestinian Ministry of Health – Gaza Strip",
+      "affected_population_system": "Pediatric and neonatal intensive care; oxygen production, electricity, heating and monitoring",
+      "supporting_passage": "أدى خروج المولّدين الرئيسيين عن الخدمة إلى التوقف الكامل لمحطة توليد الأكسجين داخل مستشفى الرنتيسي",
+      "source_type": "Primary official ministry statement; WAFA hospital-source reporting corroborates",
+      "classification": "new",
+      "confidence": "High for attributed hospital status; independent onsite verification unavailable",
+      "summary": "Ministry reports both main generators out of service after maintenance oil and filters ran out. One smaller generator supplies only 15% of electricity needs; oxygen production stopped, neonatal and pediatric intensive-care heating and some monitors switched off. No resulting deaths or complete hospital closure established.",
+      "bounded_discovery_context": "WAFA link from domain search result https://english.wafa.ps/Pages/Details/178078 displayed 19:11 Dec 23, timezone unstated; ministry channel archive https://t.me/s/mohmediagaza lines 304–319 contains original statement and links to post 7856. Exact posting time zone not verified. Newly discovered in this run, may precede observation window. No match in ten same-day heartbeats."
+    },
+    {
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_time": null,
+      "event_date": "2026-12-23",
+      "event_time": null,
+      "location": "Khan Younis and Rafah, southern Gaza Strip",
+      "finding_id": "gaza-20261223-wafa-evening-khan-younis-rafah-casualties-178079",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178079",
+      "title": "Israel’s latest strikes kill two Palestinians in Khan Younes, Rafah",
+      "publisher": "WAFA",
+      "affected_population_system": "Palestinians killed or injured; individual civilian status not independently established",
+      "supporting_passage": "The latest Israeli strikes on Wednesday night resulted in the killing of two Palestinians in Khan Younis and Rafah",
+      "source_type": "Palestinian official news agency, correspondent report",
+      "classification": "new",
+      "confidence": "Medium; reported incident locations and casualties, no independent corroboration or individual status verification",
+      "summary": "WAFA reports two deaths and further injuries in evening strikes in southern Gaza. These are geographically distinct from earlier central Gaza incidents; do not add to existing daily aggregates without reconciliation.",
+      "bounded_discovery_context": "Followed related-news link from WAFA UNICEF result. Article displayed Dec 23 20:06 local time with no explicit zone (approximately 10:06 Pacific if Palestine local time). Earlier same-day ledger has no matching evening incidents. Event time not independently verified."
+    },
+    {
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_time": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip",
+      "finding_id": "gaza-20261223-wafa-unicef-child-casualty-update-178076",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178076",
+      "title": "UNICEF says 31 children killed in Israeli attacks across Gaza since Nov. 1, 2026",
+      "publisher": "WAFA",
+      "affected_population_system": "Children in Gaza; child protection and winter exposure",
+      "supporting_passage": "Thirty-one children had been killed in Israeli attacks across the genocide-stricken Gaza Strip since November 1, 2026",
+      "source_type": "Official news agency reporting UNICEF statement; original statement not retrieved",
+      "classification": "follow-up",
+      "confidence": "Medium for attributed aggregate; exact primary statement and time not retrieved",
+      "summary": "WAFA attributes to UNICEF 31 children killed in attacks since November 1 and 387 since the October 2025 ceasefire. Seven weather-related child deaths and five hypothermia deaths also reported; those figures overlap earlier reports and are not additive. Aggregate update only, not newly occurring deaths.",
+      "bounded_discovery_context": "WAFA domain search, article dated Dec 23 with displayed time 18:41 and no explicit zone. Reuters Dec 23 corroborates weather-related figures but not the 31/387 figures in retrieved text. No match for these child attack aggregates in ten same-day heartbeats; previous-day coverage incomplete."
+    },
+    {
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_time": "2026-12-23T11:12:00-05:00",
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip",
+      "finding_id": "gaza-20261223-guardian-wck-kitchen-closures",
+      "canonical_source_url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+      "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+      "publisher": "The Guardian",
+      "affected_population_system": "Food assistance, community kitchens, people dependent on cooked meals",
+      "supporting_passage": "cost has forced it to close some kitchens.",
+      "source_type": "Established reporting, direct interview with WCK founder",
+      "classification": "follow-up",
+      "confidence": "High for attributed statement; closure locations, count and dates unspecified",
+      "summary": "WCK founder reports just over 300,000 meals daily and some kitchen closures caused by cost; cooking and repair supply constraints remain. No new policy change or specific number of closures established.",
+      "bounded_discovery_context": "Found via WHO search and targeted aid-access search; Guardian full article lines 59–83. Published at 08:12 Pacific before window, newly retrieved operational detail. WCK official Dec 23 interview recap https://wck.org/news/chef-jose-andres-on-meet-the-press-now-every-day-is-one-day-too-late-for-the-people-in-gaza/ confirms recent visit but does not establish closures. No match in same-day findings; previous-day coverage incomplete."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest relevant listings December 22 appeal and December 17 situation report; earlier appeal duplicate. Homepage has inconsistent year on appeal listing; not used as evidence."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Checked second via WHO search and direct EMRO landing page, which was inaccessible. Additional WHO domain search did not yield new primary updates."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WCK food access and kitchen closures",
+      "displacement flooding water sanitation",
+      "hospital fuel ambulance evacuation",
+      "crossings aid food WFP UNRWA",
+      "UNICEF children hypothermia",
+      "detention hostages ceasefire",
+      "WCK domain",
+      "WAFA domain",
+      "UN domain",
+      "ReliefWeb domain",
+      "UNICEF UNRWA ICRC domains",
+      "WHO domain"
+    ],
+    "prior_heartbeats_screened": 10,
+    "prior_heartbeat_dates": [
+      "2026-12-23"
+    ],
+    "prior_completed_at": "2026-12-23T09:47:05-08:00",
+    "limitations": [
+      "WHO EMRO inaccessible; primary healthcare coverage degraded, partly mitigated by direct ministry channel.",
+      "All ten same-day heartbeats directly screened. Attempt to screen previous-day 24 entries exceeded tool-call limit; no complete prior-day duplicate assurance. Historical production records not rescanned.",
+      "WAFA and ministry publication timezone not explicit. WCK article published before window; retained as newly retrieved operational evidence, not an in-window change. UNICEF primary source not retrieved.",
+      "No distinct qualifying crossing, detention, ceasefire or displacement update verified beyond findings; absence not inferred.",
+      "Completion timestamp records observation close before persistence."
+    ],
+    "production_mutations": false
+  }
+}

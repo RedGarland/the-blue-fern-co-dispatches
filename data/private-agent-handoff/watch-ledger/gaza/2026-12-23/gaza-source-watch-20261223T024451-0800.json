@@ -1,0 +1,79 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T024451-0800",
+  "scheduled_for": "2026-12-23T02:44:51-08:00",
+  "started_at": "2026-12-23T02:42:54-08:00",
+  "completed_at": "2026-12-23T10:44:09.247Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-23T09:49:02.287Z",
+    "end": "2026-12-23T10:44:09.247Z"
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest situation report dated Dec 17, published Dec 18. Dec 22 plan/appeal already recorded; homepage lists anomalous 2027 date for appeal."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Checked second; regional direct retrieval failed. Global WHO emergency page accessible, no December 2026 match. Search returned older Dec 17 fuel warning and already-recorded health worker casualties."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA casualties",
+      "hospital fuel evacuation ambulance",
+      "UN aid crossings food water",
+      "displacement flooding shelters",
+      "ceasefire negotiations hostages detainees",
+      "MSF PRCS ICRC",
+      "WAFA domain",
+      "Anadolu health aid",
+      "Arabic Gaza hospital casualties",
+      "Al Jazeera Reuters AP",
+      "COGAT crossing medical aid",
+      "UNICEF WFP UNRWA health"
+    ],
+    "additional_search_results": "Pooled searches returned sparse relevant current results. AP corroborates the previously logged central Gaza fatalities and adds Israeli military says it is looking into reports; not a new casualty or operational change. AP also reports Eisenkot reiterating support for the ceasefire plan including Moroccan and Ugandan security forces and contingency planning if Hamas disarmament fails; reaffirmation, no new deployment or agreement verified. Earlier UN appeal, Dec 22 aggregate, cold-related deaths, CARE statement, Anadolu injuries and health-worker reports excluded as previously recorded or outside the observation window. No new qualifying event or materially distinct follow-up verified.",
+    "prior_heartbeats_screened": 26,
+    "prior_heartbeat_dates": [
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "prior_completed_at": "2026-12-23T09:49:02.287Z",
+    "direct_source_checks": [
+      {
+        "url": "https://english.wafa.ps/",
+        "result": "Latest Gaza headline repeats Dec 23 08:57 central Gaza casualty report."
+      },
+      {
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "No December 2026 text match."
+      },
+      {
+        "url": "https://apnews.com/article/mideast-lebanon-hezbollah-israel-23-december-2026-bec382f82f7c4c127cb72b0f628f8e50",
+        "result": "Corroboration of previously logged incidents and ceasefire position; no material new operational change verified."
+      },
+      {
+        "url": "https://gazatlm.gov.ps/en",
+        "result": "Search extract shows Dec 22 aggregate; direct page stale July 2026; excluded."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; primary healthcare verification incomplete.",
+      "Pooled search retrieval sparse, especially second six-query batch; cannot establish separate successful results for every query.",
+      "Earlier dates and historical production records not rescanned.",
+      "Completion timestamp is observation close immediately before persistence."
+    ],
+    "production_mutations": false
+  }
+}

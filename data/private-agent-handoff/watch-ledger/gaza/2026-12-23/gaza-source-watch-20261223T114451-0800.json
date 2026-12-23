@@ -1,0 +1,83 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T114451-0800",
+  "scheduled_for": "2026-12-23T11:44:51-08:00",
+  "started_at": "2026-12-23T11:43:40-08:00",
+  "completed_at": "2026-12-23T19:45:13.560Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-23T10:49:27-08:00",
+    "end": "2026-12-23T19:45:13.560Z",
+    "basis": "Since prior heartbeat completion; older evidence eligible only when materially new and identified as such."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261223-anadolu-updated-asdaa-tent-deir-al-balah-4168128",
+      "canonical_source_url": "https://aa.com.tr/en/middle-east/israeli-army-kills-8-gazans-in-new-violation-of-ceasefire/4168128",
+      "title": "Israeli army kills 8 Gazans in new violation of ceasefire",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_time": null,
+      "event_date": "2026-12-23",
+      "event_time": null,
+      "location": "Near Asdaa City, north of Khan Younis; south of Deir al-Balah; Gaza Strip",
+      "affected_population_system": "Displaced Palestinians sheltering in a tent; Palestinian residents, hospital casualty intake",
+      "supporting_passage": "An Israeli strike also targeted a tent housing displaced Palestinians near Asdaa City, north of Khan Younis",
+      "source_type": "Established news agency citing Nasser Medical Complex and other hospital medical sources",
+      "classification": "follow-up",
+      "confidence": "Medium for attributed incident details; exact times, individual status and independent incident confirmation unavailable",
+      "summary": "Anadolu has updated the previously logged article (same numeric article ID, original headline reported three fatalities). Newly retrieved details include the reported death of Youssef Abu Abed and injury of an elderly woman in a strike on a displacement tent near Asdaa City, plus the reported death of Youssef Tayeh and injuries to three others south of Deir al-Balah. The revised eight-fatality roundup overlaps previously logged central and southern incidents and includes a person who died of earlier injuries; not eight additional deaths. Previously logged Khan Younis and Rafah evening reports and ministry aggregate are not re-counted.",
+      "bounded_discovery_context": "Targeted Anadolu and casualty searches returned conflicting old and updated headlines for article 4168128; direct retrieval of updated canonical slug supplied full article lines 49–76. Earlier same-day 00:44 heartbeat captured three-fatality version and nine injuries/demolitions; 10:44 heartbeat covered two southern evening deaths. No matching Asdaa tent incident or named Deir al-Balah casualty in the 11 same-day and three latest prior-day heartbeats screened. Al Jazeera earlier roundup reports strikes in Deir al-Balah and Khan Younis but does not independently establish these specific incident details. Exact update timestamp unavailable; newly discovered detail, not established as occurring in the observation window."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; Dec 22 appeal and Dec 17 situation report (published Dec 18) predates window; no new in-window primary update located."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked second; global page accessible, EMRO emergency reports endpoint inaccessible, no new primary WHO Gaza update identified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "casualties WAFA civil defence",
+      "hospital fuel ambulance evacuation",
+      "aid crossings food water",
+      "displacement floods infrastructure",
+      "detention hostages ceasefire",
+      "UNICEF ICRC MSF",
+      "WAFA domain",
+      "Anadolu domain",
+      "UN domain",
+      "ReliefWeb domain",
+      "Reuters AP late updates",
+      "prisoner releases and medical crossings"
+    ],
+    "prior_heartbeats_screened": 14,
+    "prior_heartbeat_dates": [
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "prior_completed_at": "2026-12-23T10:49:27-08:00",
+    "limitations": [
+      "WHO EMRO inaccessible; global WHO and direct ministry channel partially mitigate gap.",
+      "WAFA prior southern article direct retrieval failed on this run; prior ledger retained its details for comparison.",
+      "All eleven same-day and three latest previous-day heartbeats directly screened; remaining earlier ledger and production records not rescanned.",
+      "Exact Anadolu revision time and incident times unavailable; retained only material new details, not additive counts.",
+      "No distinct new crossing, detention, ceasefire, displacement movement, food or water access, or healthcare capacity change verified beyond previously logged material. Absence not inferred.",
+      "Completion timestamp denotes observation close before persistence."
+    ],
+    "production_mutations": false
+  }
+}

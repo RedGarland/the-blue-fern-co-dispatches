@@ -1,0 +1,100 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T044451-0800",
+  "scheduled_for": "2026-12-23T04:44:51-08:00",
+  "started_at": "2026-12-23T04:41:43-08:00",
+  "completed_at": "2026-12-23T12:43:33.813Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-23T11:45:39.428Z",
+    "end": "2026-12-23T12:43:33.813Z"
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261223-moh-daily-hospital-casualties-7853",
+      "canonical_source_url": "https://t.me/MOHMediaGaza/7853",
+      "title": "Daily statistical report on casualties arriving at Gaza Strip hospitals during the past 24 hours",
+      "publisher": "Palestinian Ministry of Health – Gaza Strip",
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_time": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Hospital casualty intake; Palestinians killed or injured; individual civilian status not independently established",
+      "supporting_passage": "6 martyrs (5 newly reported martyrs and 1 who succumbed to previous injuries).\n23 injuries.",
+      "source_type": "Primary official ministry statement on its public channel",
+      "classification": "follow-up",
+      "confidence": "High that ministry reported these figures; independent verification of individual casualties and overlap not established",
+      "summary": "The December 23 daily report records six fatalities (five newly reported, one died of previous injuries) and 23 injuries arriving at hospitals in the preceding 24 hours; cumulative totals 74,962 fatalities and 176,732 injuries. Reuters separately reports five killed Wednesday. Earlier three-fatality and nine-injury incident reports overlap potentially; do not add these totals. This is a newly retrieved aggregate, not six new deaths during the watch hour.",
+      "bounded_discovery_context": "Found in mandatory WHO-related search and confirmed directly in ministry channel archive https://t.me/s/mohmediagaza lines 285–317; Arabic post https://t.me/MOHMediaGaza/7852 and English post 7853. Reuters corroboration https://www.reuters.com/world/middle-east/israeli-strikes-kill-five-people-gaza-health-ministry-says-2026-12-23/ and Al Jazeera https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza. Gaza News Live https://gazanews.live/en/news/8459 displays 12:07 local (timezone not specified). Publication likely predates observation window; exact time not verified. Prior Dec 23 heartbeats and Dec 22 23:44 heartbeat did not contain this aggregate; earlier historical files not individually rescanned."
+    },
+    {
+      "finding_id": "gaza-20261223-moh-nurse-hiyam-identification",
+      "canonical_source_url": "https://t.me/s/mohmediagaza",
+      "title": "Statement Issued by the Ministry of Health: loss of engineering personnel and nurse",
+      "publisher": "Palestinian Ministry of Health – Gaza Strip",
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_time": null,
+      "event_date": "2026-12-22",
+      "event_time": null,
+      "location": "Gaza Strip; Sheikh Radwan Health Center (nurse's workplace)",
+      "affected_population_system": "Healthcare workforce; nursing personnel",
+      "supporting_passage": "following the tragic killing of nurse Hiyam Zummat.",
+      "source_type": "Primary ministry statement, corroborated by Reuters",
+      "classification": "follow-up",
+      "confidence": "High for attributed identification; independent circumstances and transliteration uncertain",
+      "summary": "Original ministry statement now retrieved identifies the previously reported nurse as Hiyam Zummat; Reuters names Hiyam Ahmed Zamlot and reports she worked at Sheikh Radwan Health Center and was killed Tuesday. This is identification and primary-source confirmation of an already logged death, not an additional fatality. The engineer's death likewise remains a duplicate.",
+      "bounded_discovery_context": "Ministry archive lines 268–283, dated December 23; Reuters article lines 168–176 corroborate. Earlier 01:44 heartbeat explicitly lacked nurse identity and original ministry statement. Exact posting time and spelling equivalence not independently verified; newly discovered evidence rather than in-window incident."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; most recent situation report dated Dec 17, posted Dec 18. Dec 22 humanitarian plan/appeal previously logged; homepage appeal date anomaly."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Checked second; regional page inaccessible. Global emergency page accessible but no December 2026 text match; prior Dec 17 fuel warning excluded."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA ministry casualty aggregate",
+      "aid crossings fuel hospital evacuation",
+      "displacement food water UNICEF UNRWA",
+      "ceasefire hostages detention Reuters AP",
+      "infrastructure and civilian incidents",
+      "23 injuries exact date",
+      "Reuters five killed",
+      "WAFA domain",
+      "Anadolu humanitarian",
+      "ReliefWeb",
+      "PRCS MSF ICRC",
+      "COGAT crossings"
+    ],
+    "additional_search_results": "Two follow-ups retained: new daily hospital aggregate and primary-source confirmation with newly identified nurse. No separately verified new crossing, aid, displacement, infrastructure, detention, hostage or negotiation implementation change. Previous central Gaza incident, cold-weather committee, UN appeal and ceasefire positions excluded as duplicates or insufficiently distinct.",
+    "prior_heartbeats_screened": 5,
+    "prior_heartbeat_dates": [
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "prior_completed_at": "2026-12-23T11:45:39.428Z",
+    "limitations": [
+      "WHO EMRO inaccessible; regional primary-source coverage incomplete.",
+      "Five latest heartbeats inspected; earlier Dec 22 files and historical production not rescanned. Prior run reported earlier screening.",
+      "Exact publication timezone/hour and event-level overlap unknown; findings are supplementary newly discovered evidence, not confirmed events within observation hour.",
+      "Completion timestamp represents observation close before persistence."
+    ],
+    "production_mutations": false
+  }
+}

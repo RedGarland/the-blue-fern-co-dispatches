@@ -1,0 +1,89 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T204451-0800",
+  "scheduled_for": "2026-12-22T20:44:51-08:00",
+  "started_at": "2026-12-22T20:48:01-08:00",
+  "completed_at": "2026-12-23T04:49:23.202Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T19:49:49.930-08:00",
+    "end": "2026-12-23T04:49:23.202Z"
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; Dec 22 plan already logged at 01:44, appeal already covered; Dec 17 situation report published Dec 18; inconsistent 2027 date on appeal listing not treated as new."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Checked second; regional page inaccessible. WHO global emergency page accessible but no December 2026 match; Health Cluster Dec 3 fuel statement predates window."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA December 23 casualties",
+      "hospital ambulance evacuation fuel",
+      "aid crossings food water displacement",
+      "ceasefire negotiations detainees hostages Reuters/AP",
+      "WAFA December 23 site",
+      "PRCS civil defense",
+      "Arabic overnight casualties",
+      "overnight strikes and live coverage",
+      "UN humanitarian briefing",
+      "UNICEF winter aid",
+      "Anadolu December 23",
+      "Rafah crossing and evacuation COGAT"
+    ],
+    "additional_search_results": "Both six-query batches returned some results; mostly older, recycled, duplicate or off-topic material. Second batch surfaced NCF weekly bulletin already covered. No confirmed newly reported development since prior observation close.",
+    "prior_heartbeats_screened": 20,
+    "prior_heartbeat_dates": [
+      "2026-12-22"
+    ],
+    "prior_completed_at": "2026-12-23T03:49:49.930Z",
+    "direct_source_checks": [
+      {
+        "url": "https://english.wafa.ps/",
+        "result": "Latest Gaza roundup Dec 22 21:43 local; previously covered."
+      },
+      {
+        "url": "https://www.wafa.ps/",
+        "result": "Headlines repeat Dec 22 casualty reports and aid advocacy."
+      },
+      {
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "No December 2026 text match."
+      },
+      {
+        "url": "https://www.palestinercs.org/en",
+        "result": "Most recent listed news Nov 10, no current operational update."
+      },
+      {
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/unicef-state-palestine-humanitarian-situation-update-gaza-strip-and-west-bank-winterization-21-december-2026",
+        "result": "Dec 22 repost of Dec 21 UNICEF report already covered, including Abu Rashed measurement-date correction."
+      },
+      {
+        "url": "https://www.timesunion.com/business/article/trump-due-to-meet-with-new-israeli-leader-22592986.php",
+        "result": "Dec 22 19:09 update predates observation window; Gaza vehicle strike and diplomacy already covered."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-22-december-2026/",
+        "result": "Dec 11–17 crossing statistics previously screened; no newly confirmed crossing development."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO regional retrieval remains inaccessible, limiting primary healthcare verification. Searches returned limited current overnight reporting; absence of verified new findings is not evidence no events occurred.",
+      "All 20 expected Dec 22 hourly files from 00:44 to 19:44 retrieved and screened; Dec 21 and older ledger and production records not independently rescanned.",
+      "Completed_at represents observation close before heartbeat persistence."
+    ],
+    "production_mutations": false
+  }
+}

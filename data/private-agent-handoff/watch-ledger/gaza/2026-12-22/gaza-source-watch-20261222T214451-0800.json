@@ -1,0 +1,95 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T214451-0800",
+  "scheduled_for": "2026-12-22T21:44:51-08:00",
+  "started_at": "2026-12-22T21:49:28-08:00",
+  "completed_at": "2026-12-23T05:50:56.201Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-23T04:49:23.202Z",
+    "end": "2026-12-23T05:50:56.201Z"
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261222-cogat-127-dual-nationals-kerem-shalom-jordan",
+      "canonical_source_url": "https://www.democrata.es/en/international/israel-announces-the-departure-of-127-gazans-with-dual-nationality-through-kerem-shalom/",
+      "title": "Israel announces the departure of 127 Gazans with dual nationality through Kerem Shalom",
+      "publisher": "Demócrata (Agencias)",
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_time": null,
+      "event_date": "2026-12-21",
+      "event_time": null,
+      "location": "Gaza Strip; Kerem Shalom crossing; Jordan transit",
+      "affected_population_system": "Dual-national Gazans and escorts; civilian exit arrangements",
+      "supporting_passage": "127 Gazans with dual nationality, along with their escorts",
+      "source_type": "News outlet reporting an attributable COGAT announcement; underlying official statement not directly retrieved",
+      "classification": "new",
+      "confidence": "medium for attributed announcement; independent confirmation and exact escort count unavailable",
+      "summary": "COGAT reportedly announced on Tuesday Dec 22 that dual-national Gazans and escorts left on Monday Dec 21 via Kerem Shalom and traveled through Jordan. This is not a medical evacuation count or confirmation of broader crossing access.",
+      "bounded_discovery_context": "Newly discovered through targeted crossing search in this run; direct article lines 198–210 and 328–335. Displayed publication Dec 23 01:02, likely Spanish local time (Dec 22 16:02 PST if CET), timezone not explicit. Event date derived from article's explicit Tuesday announcement and preceding-day departure. Publication and event likely predate hourly window; retained as supplementary recall miss, not a new hourly incident. No matching specific 127-person announcement in 21 Dec 22 and 10 most recent Dec 21 heartbeats screened. Possible overlap with French-facilitated departures not established. No official COGAT post retrieved; no inference of 127 patients."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first; latest Dec 22 needs/response plan and appeal already logged; direct homepage shows date anomaly for appeal; no later qualifying publication verified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Searched second; regional page inaccessible. Global WHO conflict page retrieved, no December 2026 match; prior fuel warnings excluded."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA casualties and strikes",
+      "hospital ambulance evacuation fuel",
+      "aid crossings water food displacement",
+      "ceasefire negotiations hostages detainees",
+      "UNRWA UNICEF WFP ICRC aid",
+      "Arabic Gaza overnight",
+      "Arabic WAFA dated",
+      "Reuters AFP Anadolu overnight",
+      "PRCS civil defense infrastructure",
+      "UN humanitarian briefing",
+      "Rafah Kerem Shalom COGAT",
+      "WHO site health evacuation"
+    ],
+    "additional_search_results": "Results predominantly older or duplicate. Crossing search surfaced attributed COGAT announcement not seen in screened ledger; publication likely predates window. No development confirmed to have occurred within the latest observation window.",
+    "prior_heartbeats_screened": 31,
+    "prior_heartbeat_dates": [
+      "2026-12-22",
+      "2026-12-21"
+    ],
+    "prior_completed_at": "2026-12-23T04:49:23.202Z",
+    "direct_source_checks": [
+      {
+        "url": "https://english.wafa.ps/",
+        "result": "Latest Gaza roundup Dec 22 21:43 local, previously covered."
+      },
+      {
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no December 2026 text match."
+      },
+      {
+        "url": "https://www.ochaopt.org/",
+        "result": "Latest needs plan and appeal previously screened."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible; primary healthcare verification incomplete.",
+      "All 21 earlier Dec 22 heartbeats and 10 most recent Dec 21 heartbeats screened; older records and production not rescanned.",
+      "New finding is a recall discovery, not a verified in-window event or publication.",
+      "Completed_at is observation close before persistence."
+    ],
+    "production_mutations": false
+  }
+}

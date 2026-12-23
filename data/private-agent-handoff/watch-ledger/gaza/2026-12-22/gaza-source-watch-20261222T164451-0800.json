@@ -1,0 +1,80 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261222T164451-0800",
+  "scheduled_for": "2026-12-22T16:44:51-08:00",
+  "started_at": "2026-12-22T16:46:58-08:00",
+  "completed_at": "2026-12-23T00:48:46.051Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-22",
+    "start": "2026-12-22T15:42:17.227-08:00",
+    "end": "2026-12-23T00:48:46.051Z"
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261222-trump-eisenkot-conditional-us-support-military-action-reuters",
+      "canonical_source_url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/",
+      "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
+      "publisher": "Reuters",
+      "source_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_time": null,
+      "event_date": "2026-12-22",
+      "event_time": null,
+      "location": "Mar-a-Lago, Palm Beach, Florida; Gaza Strip",
+      "affected_population_system": "Gaza ceasefire implementation, disarmament negotiations, civilian protection and reconstruction prospects",
+      "supporting_passage": "I wouldn't have to support it, but I would support them going in and taking care of Hamas if that did happen",
+      "source_type": "Established wire service quoting public presidential remarks; corroborated by Guardian live reporting",
+      "classification": "follow-up",
+      "confidence": "high for attributable statement; no new military action or formal change to ceasefire terms established",
+      "summary": "Following talks with Israeli prime minister Gadi Eisenkot, President Trump said he would support Israeli military action against Hamas if it refuses to disarm, while deferring to Eisenkot. This is a new public US position statement following the previously logged December 21 Board of Peace meeting, not confirmation of a new operation or altered agreement.",
+      "bounded_discovery_context": "Targeted ceasefire and diplomatic searches; direct Reuters article lines 163–173 verified. Guardian liveblog https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates records the same remarks at 18:47 EST (15:47 PST), inside observation window; exact Reuters publication time and actual statement time unknown. Compared against all 40 preceding Dec 21–22 heartbeat findings. No White House transcript retrieved. The Dec 21 Board of Peace statement is not counted again."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest 2027 response plan and aid appeal already recorded, Dec 17 situation report older. Homepage appeal date appears anomalous; not treated as a new event."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Checked second; direct EMRO page inaccessible. Targeted WHO search returned older material, no verified new update."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_topics": [
+      "WAFA civilian strikes",
+      "PRCS hospital ambulance evacuation",
+      "UN aid crossings fuel food water",
+      "ceasefire hostages negotiations AP Reuters",
+      "displacement infrastructure",
+      "WHO domain medical evacuation",
+      "Trump Eisenkot remarks",
+      "Dec 23 midnight Gaza",
+      "UNRWA MSF ICRC",
+      "late ceasefire prisoners crossings",
+      "White House transcript",
+      "Arabic late news"
+    ],
+    "prior_heartbeats_screened": 40,
+    "prior_heartbeat_dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "prior_completed_at": "2026-12-22T23:42:17.227Z",
+    "limitations": [
+      "WHO EMRO direct retrieval failed; alternative reporting remains useful.",
+      "Initial 24-file ledger read exceeded tool-call limit; all 24 files subsequently read in two batches, plus 16 December 22 files.",
+      "OCHA plan, weekly crossing data, casualty totals, infant deaths, and vehicle strike were already recorded. Hamas roadmap statement reiterates positions without establishing a new negotiated change; excluded. No new verified humanitarian operational or casualty incident identified.",
+      "Historical production records and pre-Dec21 ledgers not rescanned. Completed_at is observation close before heartbeat persistence."
+    ],
+    "production_mutations": false
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T004451-0800",
+  "scheduled_for": "2026-12-23T00:44:51-08:00",
+  "started_at": "2026-12-23T00:47:35-08:00",
+  "completed_at": "2026-12-23T08:48:59.782Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-23T07:43:39Z",
+    "end": "2026-12-23T08:48:59.782Z"
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261223-anadolu-followup-injuries-tuffah-halawa-demolitions-4168128",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/israeli-army-kills-3-gazans-in-new-violation-of-ceasefire/4168128",
+      "title": "Israeli army kills 3 Gazans in new violation of ceasefire",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_time": null,
+      "event_date": "2026-12-23",
+      "event_time": null,
+      "location": "Central Gaza; Al-Tuffah, Gaza City; Halawa displacement camp east of Jabalia; eastern Gaza City",
+      "affected_population_system": "Palestinian residents, displaced people, residential infrastructure; individual civilian status not independently established",
+      "supporting_passage": "9 Palestinians also injured amid extensive demolitions of residential buildings, attack on displacement camps",
+      "source_type": "Established news agency citing hospital medical sources and witnesses",
+      "classification": "follow-up",
+      "confidence": "medium for attributed additional injuries and residential demolitions; exact publication time and overlap with other aggregates unverified",
+      "summary": "Anadolu reports nine injuries in its roundup of the same three central Gaza fatalities logged in the previous heartbeat. It provides additional reports of injuries in Al-Tuffah and Halawa displacement camp, injuries in Nuseirat not described in the prior WAFA article, and extensive residential demolitions in eastern Gaza City. Do not count the three fatalities again or treat the nine injuries as wholly additional. QNA separately describes injuries in Al-Tuffah and Halawa camp and demolitions east of Gaza City.",
+      "bounded_discovery_context": "Found during mandatory WHO-related search, then direct Anadolu article retrieval and targeted casualty search; Anadolu article dated December 23, exact publication hour not shown, discovery occurred during current observation window. WAFA article https://english.wafa.ps/Pages/Details/178065 is already in prior heartbeat gaza-source-watch-20261222T234451-0800; overlapping fatalities excluded as new. QNA corroborating report https://qna.org.qa/en/news/news-details?date=23%2F12%2F2026&id=2-palestinians-martyred-others-injured-by-israeli-occupation-forces-fire-in-gaza-strip ; QNA covers an earlier partial fatality count. Six latest prior heartbeats screened; earlier duplication cannot be fully excluded."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "result": "Checked first; latest retrieved situation report published December 18; December 22 UN appeal previously recorded."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Checked second; EMRO direct page inaccessible. WHO global emergency page indexed; no newly dated primary healthcare item retrieved."
+      }
+    ],
+    "additional_targeted_searches": 11,
+    "additional_search_topics": [
+      "WAFA casualty/shelter",
+      "hospital fuel ambulance evacuation",
+      "aid crossings water food",
+      "ceasefire negotiations hostages detainees",
+      "displacement flooding infrastructure",
+      "WHO domain health emergency",
+      "cold deaths",
+      "UN humanitarian access",
+      "medical evacuation fuel hospital MSF PRCS",
+      "COGAT crossing aid",
+      "Reuters AP Al Jazeera latest"
+    ],
+    "additional_search_results": "New casualty follow-up from Anadolu with QNA corroboration. Earlier UN appeal, infant hypothermia report, CARE statement, December 22 casualty aggregates and older WHO fuel reporting excluded as previously covered or outside window. Hamas roadmap statement dated December 22 lacks confirmed in-window publication or material policy change. Recycled MENA Today stories excluded based on inconsistent chronology. No new verified crossing, health capacity, aid, detention or negotiation change found.",
+    "prior_heartbeats_screened": 6,
+    "prior_heartbeat_dates": [
+      "2026-12-22"
+    ],
+    "prior_completed_at": "2026-12-23T07:43:39Z",
+    "limitations": [
+      "WHO EMRO inaccessible; primary healthcare coverage incomplete.",
+      "Full 24-file prior-day ledger screen hit a tool-call limit; six most recent heartbeats successfully read instead.",
+      "Anadolu publication hour unknown; supplementary recall follow-up, not proof of a newly occurring incident during hourly window.",
+      "Historical production records not rescanned.",
+      "Observation close recorded immediately before persistence."
+    ],
+    "production_mutations": false
+  }
+}

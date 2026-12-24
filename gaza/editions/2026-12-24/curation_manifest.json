@@ -1,0 +1,251 @@
+[
+  {
+    "story_id": "gaza-story-2026-12-24-004",
+    "title": "Israeli strike kills two in Gaza as children's hospital generator fails",
+    "summary": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
+    "category": "conflict",
+    "story_scope": "core_gaza",
+    "score": 76,
+    "scoring_reasons": [
+      "civilian_harm",
+      "health_infrastructure",
+      "source_reliability",
+      "date_confidence"
+    ],
+    "candidate_score_breakdown": {
+      "humanitarian_impact": 0,
+      "aid_access": 0,
+      "ceasefire_diplomacy": 0,
+      "civilian_harm": 12,
+      "displacement": 0,
+      "health_infrastructure": 8,
+      "accountability_legal": 0,
+      "source_reliability": 14,
+      "date_confidence": 18
+    },
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-24-aljazeera-middle-east-020498d813f7"
+    ],
+    "source_ids": [
+      "gaza-2026-12-24-aljazeera-middle-east-020498d813f7"
+    ],
+    "source_urls": [
+      "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss"
+    ],
+    "publisher_names": [
+      "Al Jazeera"
+    ],
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-24-aljazeera-middle-east-020498d813f7",
+        "title": "Israeli strike kills two in Gaza as children's hospital generator fails",
+        "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+        "publisher": "Al Jazeera",
+        "summary_or_snippet": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
+        "published_at": "2026-12-24T10:46:42+00:00",
+        "modified_at": null,
+        "event_date_precision": "unknown",
+        "event_date_basis": null,
+        "event_date": "",
+        "location": "Gaza",
+        "development_type": "primary_report",
+        "affected_system": "conflict",
+        "attribution": "Al Jazeera",
+        "uncertainty": "reported source",
+        "casualty_counts": {}
+      }
+    ],
+    "generated_at": "2026-12-24T14:00:55.700701+00:00",
+    "relevance_terms_matched": [
+      "gaza",
+      "palestin"
+    ],
+    "top_story_relevance_score": 76,
+    "substantive_ground": true,
+    "flotilla_only": false,
+    "attribution_mode": "reported_public_source",
+    "claim_status": "reported_public_source",
+    "context_only": false,
+    "core_ground_development": true,
+    "development_type": "primary_report",
+    "affected_system": "conflict",
+    "location": "Gaza",
+    "event_date": "",
+    "attribution": "Al Jazeera",
+    "uncertainty": "reported source",
+    "casualty_counts": {},
+    "include_decision": "include",
+    "public_rendered": true,
+    "prior_story_matched": null,
+    "prior_edition_date": null,
+    "dedupe_classification": "new",
+    "dedupe_reasons": []
+  },
+  {
+    "story_id": "gaza-story-2026-12-24-001",
+    "title": "World Central Kitchen chef Jos\u00e9 Andr\u00e9s presses Israel to ease import restrictions in Gaza",
+    "summary": "After visiting Gaza, World Central Kitchen founder Jos\u00e9 Andr\u00e9s urged Israel to ease restrictions on imported supplies. He told The Guardian the group was preparing more than 300,000 meals a day in Gaza, but rising costs had forced some kitchens to close. Andr\u00e9s said he discussed the restrictions with Israel's foreign minister without getting a firm commitment or timetable.",
+    "category": "conflict",
+    "story_scope": "core_gaza",
+    "score": 35,
+    "scoring_reasons": [
+      "humanitarian_impact",
+      "source_reliability",
+      "date_confidence"
+    ],
+    "candidate_score_breakdown": {
+      "humanitarian_impact": 12,
+      "aid_access": 0,
+      "ceasefire_diplomacy": 0,
+      "civilian_harm": 0,
+      "displacement": 0,
+      "health_infrastructure": 0,
+      "accountability_legal": 0,
+      "source_reliability": 14,
+      "date_confidence": 10
+    },
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-24-guardian-world-7efa35ac42ed"
+    ],
+    "source_ids": [
+      "gaza-2026-12-24-guardian-world-7efa35ac42ed"
+    ],
+    "source_urls": [
+      "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza"
+    ],
+    "publisher_names": [
+      "The Guardian"
+    ],
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-24-guardian-world-7efa35ac42ed",
+        "title": "World Central Kitchen chef Jos\u00e9 Andr\u00e9s presses Israel to ease import restrictions in Gaza",
+        "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+        "publisher": "The Guardian",
+        "summary_or_snippet": "After visiting Gaza, World Central Kitchen founder Jos\u00e9 Andr\u00e9s urged Israel to ease restrictions on imported supplies. He told The Guardian the group was preparing more than 300,000 meals a day in Gaza, but rising costs had forced some kitchens to close. Andr\u00e9s said he discussed the restrictions with Israel's foreign minister without getting a firm commitment or timetable.",
+        "published_at": "2026-12-23T16:12:28+00:00",
+        "modified_at": null,
+        "event_date_precision": "unknown",
+        "event_date_basis": null,
+        "event_date": "",
+        "location": "Gaza",
+        "development_type": "primary_report",
+        "affected_system": "conflict",
+        "attribution": "The Guardian",
+        "uncertainty": "reported source",
+        "casualty_counts": {}
+      }
+    ],
+    "generated_at": "2026-12-24T14:00:55.700701+00:00",
+    "relevance_terms_matched": [
+      "gaza"
+    ],
+    "top_story_relevance_score": 35,
+    "substantive_ground": true,
+    "flotilla_only": false,
+    "attribution_mode": "reported_public_source",
+    "claim_status": "reported_public_source",
+    "context_only": false,
+    "core_ground_development": true,
+    "development_type": "primary_report",
+    "affected_system": "conflict",
+    "location": "Gaza",
+    "event_date": "",
+    "attribution": "The Guardian",
+    "uncertainty": "reported source",
+    "casualty_counts": {},
+    "include_decision": "include",
+    "public_rendered": true,
+    "prior_story_matched": null,
+    "prior_edition_date": null,
+    "dedupe_classification": "new",
+    "dedupe_reasons": [],
+    "event_account_overview": "World Central Kitchen says rising costs are forcing it to close some Gaza kitchens, and its founder is asking Israel to ease restrictions on supplies."
+  },
+  {
+    "story_id": "gaza-story-2026-12-24-005",
+    "title": "Board of Peace adviser expects international force in Gaza by February",
+    "summary": "Josh Gruenbaum, a senior adviser to the U.S.-backed Board of Peace, told Al Jazeera he expected an international stabilization force to begin deploying in Gaza by February 2027. He was describing an expected timeline, not announcing that the force had arrived.",
+    "category": "conflict",
+    "story_scope": "core_gaza",
+    "score": 38,
+    "scoring_reasons": [
+      "source_reliability",
+      "date_confidence"
+    ],
+    "candidate_score_breakdown": {
+      "humanitarian_impact": 0,
+      "aid_access": 0,
+      "ceasefire_diplomacy": 0,
+      "civilian_harm": 0,
+      "displacement": 0,
+      "health_infrastructure": 0,
+      "accountability_legal": 0,
+      "source_reliability": 14,
+      "date_confidence": 18
+    },
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-24-aljazeera-middle-east-d8b0db88b387"
+    ],
+    "source_ids": [
+      "gaza-2026-12-24-aljazeera-middle-east-d8b0db88b387"
+    ],
+    "source_urls": [
+      "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss"
+    ],
+    "publisher_names": [
+      "Al Jazeera"
+    ],
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-24-aljazeera-middle-east-d8b0db88b387",
+        "title": "International Stabilisation Force to deploy in Gaza by February",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
+        "publisher": "Al Jazeera",
+        "summary_or_snippet": "Josh Gruenbaum, a senior adviser to the U.S.-backed Board of Peace, told Al Jazeera he expected an international stabilization force to begin deploying in Gaza by February 2027. He was describing an expected timeline, not announcing that the force had arrived.",
+        "published_at": "2026-12-24T10:44:22+00:00",
+        "modified_at": null,
+        "event_date_precision": "unknown",
+        "event_date_basis": null,
+        "event_date": "",
+        "location": "Gaza",
+        "development_type": "primary_report",
+        "affected_system": "conflict",
+        "attribution": "Al Jazeera",
+        "uncertainty": "reported source",
+        "casualty_counts": {}
+      }
+    ],
+    "generated_at": "2026-12-24T14:00:55.700701+00:00",
+    "relevance_terms_matched": [
+      "gaza"
+    ],
+    "top_story_relevance_score": 38,
+    "substantive_ground": false,
+    "flotilla_only": false,
+    "attribution_mode": "reported_public_source",
+    "claim_status": "reported_public_source",
+    "context_only": false,
+    "core_ground_development": false,
+    "development_type": "primary_report",
+    "affected_system": "conflict",
+    "location": "Gaza",
+    "event_date": "",
+    "attribution": "Al Jazeera",
+    "uncertainty": "reported source",
+    "casualty_counts": {},
+    "include_decision": "include",
+    "public_rendered": true,
+    "prior_story_matched": null,
+    "prior_edition_date": null,
+    "dedupe_classification": "new",
+    "dedupe_reasons": [],
+    "event_account_overview": "A Board of Peace adviser told Al Jazeera he expects an international force in Gaza by February; deployment has not been confirmed by that account."
+  }
+]

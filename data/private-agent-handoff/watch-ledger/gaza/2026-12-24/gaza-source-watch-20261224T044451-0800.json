@@ -1,0 +1,66 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T044451-0800",
+  "scheduled_for": "2026-12-24T04:44:51-08:00",
+  "started_at": "2026-12-24T04:49:23-08:00",
+  "completed_at": "2026-12-24T12:51:39.073Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T03:51:26.050-08:00",
+    "end": "2026-12-24T12:51:39.073Z",
+    "basis": "Previous heartbeat observation close to current observation close; dated substantive recall misses admitted when not demonstrably published in the hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261224-moh-daily-casualties-7858",
+      "canonical_source_url": "https://t.me/MOHMediaGaza/7858",
+      "title": "Daily statistical report of the total number of victims who arrived in the hospitals of the Gaza Strip during the past 24 hours",
+      "publisher": "Palestinian Ministry of Health – Gaza Strip",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "publication_time": null,
+      "event_date": null,
+      "event_time": null,
+      "event_period": "24 hours preceding the December 24 ministry report; exact boundaries unknown",
+      "location": "Gaza Strip hospitals",
+      "affected_population_system": "People killed or injured; hospital casualty surveillance; civilian/combatant breakdown unspecified",
+      "supporting_passage": "Six new martyrs.\n18 injuries.",
+      "source_type": "Primary official ministry media-office statistical bulletin (English version)",
+      "classification": "follow-up",
+      "confidence": "High for attributed figures and date; independent casualty verification and precise reporting cutoff unavailable.",
+      "summary": "Ministry reports six newly reported deaths and 18 injuries in its latest 24-hour hospital-arrival bulletin, increasing reported totals since October 11, 2025 to 1,829 deaths and 6,601 injuries. Do not add to separately recorded individual incidents without reconciliation. The December 23 bulletin had six deaths (including one who succumbed to earlier wounds) and 23 injuries.",
+      "bounded_discovery_context": "Retrieved ministry channel archive https://t.me/s/mohmediagaza lines 295–325; English message permalink verified at /7858, Arabic /7857. The archive displays 10:10 and 10:24 without verified timezone. Local reports at https://khbrpress.ps/post/439668 and Al Kofiya repeat the same numbers, not independent corroboration. Newly recovered bulletin, not necessarily released during the current hour. Earlier ledger contains December 23 bulletin, not this one."
+    },
+    {
+      "finding_id": "gaza-20261224-aj-rantisi-gaza-eye-oxygen-supply",
+      "canonical_source_url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails",
+      "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "publication_time": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Al-Rantisi Children's Hospital and Gaza Eye Hospital, northern Gaza Strip",
+      "affected_population_system": "Hospital oxygen supply network; patients requiring oxygen at the Gaza Eye Hospital and pediatric services at Al-Rantisi",
+      "supporting_passage": "The power failure has shut an oxygen station supplying al-Rantisi and the Gaza Eye Hospital in the north of the Strip",
+      "source_type": "Established reporting, attributed to Al Jazeera correspondent Shady Shamiya",
+      "classification": "follow-up",
+      "confidence": "Medium: direct report, but dependent facility impact not independently confirmed; no evidence of complete closure of either hospital.",
+      "summary": "Newly recovered scope extension: the previously recorded Al-Rantisi oxygen production shutdown also affects a supply station serving Gaza Eye Hospital, according to Al Jazeera. The generator failure itself was already logged December 23 and is not counted again. No confirmed patient deaths or exact degree of disruption at the eye hospital.",
+      "bounded_discovery_context": "Direct article lines 74–78; compared with prior December 23 10:44 heartbeat gaza-20261223-moh-rantisi-generator-oxygen-failure-7856, which only identified Al-Rantisi and did not mention the eye hospital. Same article repeats Hamdan family incident; excluded that incident and did not reconcile conflicting tent injury counts. Exact publication hour unknown."
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT searched first; homepage lists December 24 October monitoring report, previously logged. WHO searched second; global emergency page accessible; regional Palestine news endpoint inaccessible. No fresh primary WHO release verified.",
+    "12 additional targeted searches covering casualty, hospital/oxygen/medical disruption, food/water/aid, crossing/evacuation, detention/hostages/ceasefire, infrastructure/displacement and humanitarian organizations; direct source opens separate. Some searches returned stale or sparse material.",
+    "December 23 and 24 ledger directories enumerated (28 prior heartbeats). First retrieval pass hit tool call limit after returning findings through December 23 11:44; remaining December 23 hours 12–23 and all four December 24 entries retrieved in subsequent calls. Historical production not independently rescanned.",
+    "WFP December 23 situation report already reviewed in prior heartbeat; not promoted as new. FT evacuation lead previously identified; no new direct primary confirmation. Middle East Monitor hospital capacity article relies on undated figures and repeats earlier disruptions; excluded. Al Jazeera and WAFA Hamdan reports overlap prior finding.",
+    "Completion timestamp is observation close before persistence. No production, approval, publication or schedule changes."
+  ]
+}

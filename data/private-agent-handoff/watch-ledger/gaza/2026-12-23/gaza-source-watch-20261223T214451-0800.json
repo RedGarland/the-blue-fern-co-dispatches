@@ -1,0 +1,28 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T214451-0800",
+  "scheduled_for": "2026-12-23T21:44:51-08:00",
+  "started_at": "2026-12-23T21:46:29-08:00",
+  "completed_at": "2026-12-24T05:48:13.660Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-23T20:51:04.428-08:00",
+    "end": "2026-12-24T05:48:13.660Z",
+    "basis": "Previous heartbeat completion to current observation completion; earlier reports considered only for distinct, previously missed substantive developments."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT checked first: https://www.ochaopt.org/ and https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026 (published December 18); December 22 response plan and appeal previously assessed. No newly dated qualifying development located.",
+    "WHO checked second: https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; https://www.emro.who.int/opt/ inaccessible. WHO amputation analysis published December 18, posted December 20, predates window. Regional primary-source coverage degraded.",
+    "Exactly 12 additional targeted queries issued in two batches: Gaza December 23–24 casualties/displacement; aid/crossings/food/water/fuel; hospital/ambulance/evacuation; UNICEF/UNRWA winter shelter; ceasefire/negotiations/hostages/detention; WAFA civilian infrastructure; December 24 WAFA casualties; ReliefWeb; UNICEF; UNRWA; ICRC; Financial Times/WHO evacuation reporting. Results were sparse and frequently stale or overlapping.",
+    "All 21 preceding same-day heartbeat files (00–20 PT) successfully fetched and parsed in batches; previous-day ledger and historical production records not independently rescanned.",
+    "Reuters and Al Jazeera December 23 strike and health worker reports overlap previously recorded findings; no additive casualty count inferred. December 22 appeal and winter conditions previously assessed.",
+    "Potential follow-up lead withheld from findings: Financial Times, https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c, indexed December 23, reports WHO estimates of roughly 21,500 awaiting medical evacuation, including over 6,000 priority cases. Full article inaccessible; exact publication time, underlying WHO dataset date, and whether figures represent a new change versus earlier estimates not verified. Guardian December 23 article (already in ledger) cites approximately 20,000 needing evacuation: https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter. Do not interpret different estimates as a measured increase. No confirmed new operational development.",
+    "No approval, publication, production or scheduling changes."
+  ]
+}

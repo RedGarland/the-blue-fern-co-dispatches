@@ -1,0 +1,48 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T004451-0800",
+  "scheduled_for": "2026-12-24T00:44:51-08:00",
+  "started_at": "2026-12-24T00:45:10-08:00",
+  "completed_at": "2026-12-24T08:46:33.643Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-23T23:50:31.108-08:00",
+    "end": "2026-12-24T00:46:33.643-08:00",
+    "basis": "Previous heartbeat observation close to current observation close; substantive newly recovered developments included if exact publication hour is unknown."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261224-anadolu-abu-safiya-detention-appeal-4169288",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/gaza-hospital-director-s-health-worsens-amid-abuse-in-israeli-prison-lawyer/4169288",
+      "title": "Gaza hospital director’s health worsens amid abuse in Israeli prison: Lawyer",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-24",
+      "publication_time": null,
+      "event_date": "2026-12-23",
+      "event_time": null,
+      "location": "Israel (detention and Supreme Court hearing); Kamal Adwan Hospital, northern Gaza Strip (professional affiliation)",
+      "affected_population_system": "Detained hospital director Hussam Abu Safiya; Gaza healthcare personnel and detainee medical access",
+      "supporting_passage": "Israel’s Supreme Court held a closed-door hearing Wednesday on an appeal against a decision to extend his detention by another six months.",
+      "source_type": "Established wire reporting attributed to named lawyer Nasser Odeh and family statement",
+      "classification": "follow-up",
+      "confidence": "Medium: hearing and reported worsening health attributed to family and lawyer; court records, medical assessment and allegations not independently verified",
+      "summary": "Anadolu reports a December 23 closed hearing challenging a six-month detention extension; the lawyer alleges worsening health, inadequate medical care, abuse and denial of family and ICRC visits. No ruling reported. New procedural development, not a finding that the detention or allegations began this hour.",
+      "bounded_discovery_context": "Recovered through WHO-focused search, then targeted detention searches and direct full Anadolu text retrieval. Roya News also reports the dated family statement and hearing outcome not made public: https://en.royanews.tv/news/77572/%27Israel%E2%80%99s%27-top-court-hears-appeal-for-detained-Gaza-doctor-Abu-Safiya . Same underlying family source, not independent corroboration. December 24 publication date verified; exact publication hour unknown. No matching finding in all 24 December 23 ledger entries; historical production not independently rescanned."
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT searched first; https://www.ochaopt.org/ directly checked, latest listed update December 22 response plan and December 17 situation report published December 18. No newer update listed.",
+    "WHO checked second; global emergency page accessible at https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt ; regional EMRO situation reports URL https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html inaccessible. Regional coverage degraded.",
+    "12 additional targeted searches (8 + 3 + 1), covering casualties, displacement, shelter, aid, food, water, health, fuel, ambulance, evacuation, infrastructure, crossings, detention, hostages, ceasefire, UN and NGO reporting. Direct URL retrievals separate. Several search returns stale or sparse.",
+    "All 24 preceding December 23 PT heartbeat findings reviewed in three batches following an oversized attempt that exceeded call limit. No older ledger or historical production rescan; novelty relative to reviewed watch ledger only.",
+    "December 24 news.net casualty story is recycled December 23 Ministry of Health tally (six deaths including one from earlier injuries and 23 injuries), verified from dated source https://t.me/s/MOHMediaGaza; excluded. Reuters and Anadolu casualty reports and Al-Rantisi generator statement overlap existing ledger entries.",
+    "Financial Times evacuation waiting-list figures remain previously identified lead without independent underlying WHO data; excluded. December 23 hearing retained as substantive procedural update rather than unsupported social claim; named lawyer and established reporting, no independently retrieved court ruling.",
+    "No approval, publication, production or schedule changes. Completion timestamp is observation close before persistence."
+  ]
+}

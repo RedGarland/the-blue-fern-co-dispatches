@@ -1,0 +1,102 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T154451-0800",
+  "scheduled_for": "2026-12-24T15:44:51-08:00",
+  "started_at": "2026-12-24T15:49:34-08:00",
+  "completed_at": "2026-12-24T23:51:19.469Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T14:50:39.202-08:00",
+    "end": "2026-12-24T23:51:19.469Z",
+    "basis": "Previous observation close through current observation close; newly recovered earlier dated substantive evidence qualifies as supplementary recall, not as an hourly event."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261224-wfp-sitrep102-monthly-assistance-gap",
+      "canonical_source_url": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-emergency-response-external-situation-report-102-23-december-2026-reporting-period-1-15-december-2026",
+      "title": "WFP Palestine Emergency Response External Situation Report #102, 23 December 2026 (Reporting period: 1-15 December 2026)",
+      "publisher": "World Food Programme (via ReliefWeb)",
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "event_period": {
+        "start": "2026-12-01",
+        "end": "2026-12-15"
+      },
+      "location": "Gaza Strip",
+      "affected_population_system": "Food assistance recipients and humanitarian cargo access",
+      "exact_supporting_passage": "funding shortfalls have already left 500,000 people in Gaza without monthly assistance since October, with further cuts expected in 2027",
+      "source_type": "Primary official humanitarian situation report landing page",
+      "classification": "follow-up",
+      "confidence": "High for attributed WFP figures; no independent recipient-level verification",
+      "summary": "WFP reports 500,000 people without monthly assistance since October due to funding shortages, and identifies Kerem Shalom as the sole operational cargo crossing for the reporting period. OCHA's December 24 update reports about 600,000 people reached in the first half of December. These are historical reported program measures, not a new cut or crossing closure within the observation hour. The 48% hunger and retailer stock figures were already logged at 14:44 and are not counted again.",
+      "bounded_discovery_context": "Targeted humanitarian protection query surfaced the December 24 OCHA full-text briefing, lines 105–109, which links to the December 23 WFP report. WFP landing page directly retrieved, lines 24–35. No equivalent finding in all 39 preceding December 23–24 heartbeat files read this run. Historical production and earlier dates not independently checked. Exact publication hour unknown; original report predates the hourly window.",
+      "corroborating_urls": [
+        "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory"
+      ]
+    },
+    {
+      "finding_id": "gaza-20261224-independent-uk-unfpa-maternity-funding-4m",
+      "canonical_source_url": "https://www.independent.co.uk/news/world/middle-east/uk-funding-women-gaza-maternity-b3107579.html",
+      "title": "UK announces £4m funding for mothers and newborn babies in Gaza and the West Bank",
+      "publisher": "The Independent",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "publication_timestamp": "2026-12-24T01:00:00-08:00",
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip and West Bank (combined programme)",
+      "affected_population_system": "Maternal and neonatal healthcare; reproductive health and protection services",
+      "exact_supporting_passage": "the programme is expected to support 3,000 safe baby deliveries and provide antenatal and postnatal care for 4,000 women.",
+      "source_type": "Established reporting quoting UK development minister and UNFPA executive director",
+      "classification": "new",
+      "confidence": "Medium-high for attributed funding announcement and targets; original government statement not retrieved",
+      "summary": "UK announced a £4 million UNFPA allocation for maternal/newborn and protection services in Gaza and the West Bank, part of a previously announced £98 million commitment. Programme targets include 3,000 safe deliveries, care before and after birth for 4,000 women, and five health/protection points. Combined territory targets; Gaza-only allocation unknown. No proof that funds or supplies have reached facilities or that services have begun.",
+      "bounded_discovery_context": "Final targeted UNFPA query surfaced article; direct full text retrieved lines 58–105 with explicit 09:00 GMT publication December 24. No equivalent finding in 39 prior December 23–24 heartbeat files. Newly recovered earlier announcement, not an hourly development. Original government release not retrieved within search cap.",
+      "corroborating_urls": []
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; December 24 October monitoring already recorded. Direct site and report accessible."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Checked second; regional site retrieval failed; additional WHO domain search found no newly verified primary report."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "civilian casualties and ceasefire",
+      "hospital functioning and evacuation",
+      "aid and water access",
+      "detention and negotiations",
+      "WHO domain",
+      "evening WAFA incidents",
+      "UN humanitarian protection",
+      "Rafah medical evacuation",
+      "hospital service capacity",
+      "late ceasefire and aid crossings",
+      "UN protection briefing",
+      "UNFPA services"
+    ],
+    "deduplication": "All 15 earlier December 24 and 24 December 23 heartbeat files retrieved and parsed. Production and older dates not independently rescanned.",
+    "excluded": [
+      "Previously logged casualty reports, Rantisi generator and hospital capacity reports, Egypt evacuation denials, Guardian cargo investigation, OCHA October monitoring and WFP hunger metrics. UNFPA child marriage statistics in December 24 OCHA briefing trace to December 17 UNFPA publication and were not promoted as new. Unverified 19-hospital headline not promoted."
+    ],
+    "limitations": "WHO EMRO and UN spokesperson direct page unavailable; alternative OCHA official briefing accessible. Neither finding was published in the current hourly window; both are newly recovered earlier evidence. No new hourly incident independently established.",
+    "production_changes": "None."
+  }
+}

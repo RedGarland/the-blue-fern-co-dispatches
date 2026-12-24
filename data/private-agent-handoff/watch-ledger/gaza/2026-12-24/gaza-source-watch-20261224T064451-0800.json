@@ -1,0 +1,96 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T064451-0800",
+  "scheduled_for": "2026-12-24T06:44:51-08:00",
+  "started_at": "2026-12-24T06:44:25-08:00",
+  "completed_at": "2026-12-24T14:46:31.812Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T05:44:48.913-08:00",
+    "end": "2026-12-24T14:46:31.812Z",
+    "basis": "Prior heartbeat completion to current search completion; newly recovered earlier reports may qualify, with publication timing caveats."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261224-wafa-deir-al-balah-strike-178092",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178092",
+      "title": "Palestinian killed, others wounded in Israeli drone strike in central Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "publication_timestamp": null,
+      "event_date": "2026-12-24",
+      "event_timestamp": null,
+      "location": "Al-Heker Street, south of Deir al-Balah, Gaza Strip",
+      "affected_population_system": "Palestinian residents; individual civilian/combatant status not established",
+      "exact_supporting_passage": "Local sources said an Israeli drone targeted al-Heker Street, south of Deir al-Balah, killing one Palestinian and wounding several others.",
+      "source_type": "established reporting; Palestinian official news agency citing local sources",
+      "classification": "new",
+      "confidence": "medium",
+      "summary": "One reported fatality and several injuries in a separate central Gaza incident; not an additive count against the daily ministry aggregate.",
+      "bounded_discovery_context": "Additional targeted WAFA-domain search and direct full-text retrieval, article displays 15:15 on Dec 24 with no explicit timezone (05:15 Pacific if Palestine local time). This is newly recovered earlier reporting rather than necessarily an in-window incident. No matching Dec 24 incident in earlier same-day heartbeats. No independent corroboration retrieved."
+    },
+    {
+      "finding_id": "gaza-20261224-wafa-gaza-city-port-injuries-178094",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178094",
+      "title": "Several Palestinians injured in Israeli drone strike west of Gaza City",
+      "publisher": "WAFA",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "publication_timestamp": null,
+      "event_date": "2026-12-24",
+      "event_timestamp": null,
+      "location": "Port area west of Gaza City, Gaza Strip",
+      "affected_population_system": "Palestinians in port area; exact number and individual civilian/combatant status not established",
+      "exact_supporting_passage": "Several Palestinians were injured on Thursday evening when an Israeli drone bombed the port area west of Gaza City.",
+      "source_type": "established reporting; Palestinian official news agency",
+      "classification": "new",
+      "confidence": "medium",
+      "summary": "Several reported injuries in a distinct Gaza City port-area strike. The article's daily aggregate overlaps previously logged incidents and is not counted again.",
+      "bounded_discovery_context": "Additional targeted WAFA-domain search and direct full-text retrieval. Article displays 16:35 Dec 24 without explicit timezone (06:35 Pacific if Palestine local time), consistent with the observation window. No matching same-day prior heartbeat; independent corroboration not retrieved."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; latest listed Oct response monitoring already logged at 03:44, other items older."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no newly dated December 2026 item verified on emergency landing page."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct retrieval failed; degraded coverage."
+      }
+    ],
+    "additional_targeted_searches": 11,
+    "search_budget": 12,
+    "search_topics": [
+      "casualties and strikes",
+      "healthcare fuel and evacuation",
+      "aid water displacement winter storms",
+      "crossings and ICRC",
+      "ceasefire negotiations and detention",
+      "UN infrastructure",
+      "senate evacuation letter",
+      "hospital functioning",
+      "WAFA domain",
+      "Anadolu domain",
+      "Welch Senate domain"
+    ],
+    "deduplication": "Both Dec 23 and Dec 24 directories listed (30 prior files); all six Dec 24 and nine late Dec 23 heartbeats explicitly retrieved successfully; earlier Dec 23 findings through 14:44 also screened, but batch tool call limit prevented final count confirmation for that batch. Historical production records not independently rescanned.",
+    "excluded": "Previously recorded Khan Younis couple, casualty bulletin, generator failure, Guardian aid-truck analysis and evacuation corridor letter. Official Welch release https://www.welch.senate.gov/welch-leads-twenty-senators-in-urging-israeli-pm-eisenkot-to-prioritize-medical-evacuations-for-civilians-in-gaza/ now retrieved and confirms prior letter; no reopening or additional material policy change, so excluded as standalone finding. FT article remains paywalled. Secondary hospital-count report lacks dated original data and differs from older OCHA counts, so not classified as capacity change. No other qualifying new development verified.",
+    "limitations": "WHO EMRO inaccessible, source times not explicitly zoned, casualty status and independent corroboration unavailable. Prior ledger screening limited by tool call cap; no historical production rescan.",
+    "production_changes": "None."
+  }
+}

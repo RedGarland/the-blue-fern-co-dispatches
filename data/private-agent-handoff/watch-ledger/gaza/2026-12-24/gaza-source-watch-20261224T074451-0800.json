@@ -1,0 +1,97 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T074451-0800",
+  "scheduled_for": "2026-12-24T07:44:51-08:00",
+  "started_at": "2026-12-24T07:47:03-08:00",
+  "completed_at": "2026-12-24T15:49:17.819Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T06:46:31.812-08:00",
+    "end": "2026-12-24T15:49:17.819Z",
+    "basis": "Previous heartbeat completion to current observation close; newly recovered substantive dated evidence can qualify even if published before the observation window, not represented as a new incident in this hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261224-anadolu-winter-committee-22-deaths-flood-response-4170121",
+      "canonical_source_url": "https://aa.com.tr/en/middle-east/winter-storms-cold-kill-22-palestinians-in-gaza-as-flooding-threatens-400-000-more/4170121",
+      "title": "Winter storms, cold kill 22 Palestinians in Gaza as flooding threatens 400,000 more",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "publication_time": null,
+      "event_date": "2026-12-24",
+      "event_time": null,
+      "location": "Gaza Strip, 451 flood-prone sites",
+      "affected_population_system": "Displaced people, winter-weather casualties, flood rescue and municipal response capacity",
+      "supporting_passage": "Emergency crews reached just 29% of the 326 sites affected by the season’s third winter storm.",
+      "source_type": "Established wire reporting of dated Winter Emergency Committee press conference",
+      "classification": "follow-up",
+      "confidence": "Medium-high for attributed official update; original committee dataset and independent confirmation unavailable.",
+      "summary": "Committee reports 22 cumulative winter-related deaths, up from 21 Wednesday, and more than 400,000 people at flood risk across 451 sites. Five floodwater pumping trucks available; crews reached 29% of 326 sites affected by third storm. Date of additional death unknown. Not a new death count for the observation hour.",
+      "bounded_discovery_context": "Targeted winter storm query, direct Anadolu full text lines 35–58. Prior Dec 23 Anadolu report https://www.aa.com.tr/en/middle-east/death-toll-from-cold-weather-in-gaza-rises-to-21-including-5-children/4168100 gives baseline of 21. TRT World repeats Anadolu; not independent corroboration. Syndication displays 17:09 without explicit timezone; canonical article shows date only. Newly recovered this run, not necessarily first published this hour. No equivalent finding in 13 directly read recent heartbeat records."
+    },
+    {
+      "finding_id": "gaza-20261224-guardian-neonatal-incubator-capacity-al-sahaba",
+      "canonical_source_url": "https://www.theguardian.com/global-development/2026/dec/24/life-death-hope-on-gaza-neonatal-ward",
+      "title": "‘We had to put three babies in one incubator’: life, death and hope on a Gaza neonatal ward",
+      "publisher": "The Guardian",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "publication_time": "2026-12-24T04:00:00-08:00",
+      "event_date": null,
+      "event_time": null,
+      "location": "Al-Sahaba hospital and neonatal units across Gaza Strip",
+      "affected_population_system": "Newborns requiring intensive care, neonatal incubator and ventilation capacity",
+      "supporting_passage": "The unit has nine incubators and just one ventilator, with glass-walled separate rooms for the most critical cases.",
+      "source_type": "Established on-site reporting with named clinicians and attributed UNICEF and Medical Aid for Palestinians data",
+      "classification": "follow-up",
+      "confidence": "Medium-high for direct hospital reporting; underlying UNICEF and MAP datasets not independently retrieved.",
+      "summary": "Guardian documents full occupancy at Al-Sahaba's nine-incubator, one-ventilator neonatal unit, a newborn waiting for intensive care, and clinician reports of sharing incubators and rationing oxygen. UNICEF data cited show 134 incubators across Gaza versus 178 before war, with 51 intensive-care capable; MAP data cited show neonatal admissions up 49% year over year. Newly recovered evidence of functioning capacity, published before the observation window; exact observation dates unknown.",
+      "bounded_discovery_context": "Found in hospital capacity targeted query, direct Guardian text lines 63–96. Published 07:00 EST (04:00 PST); no matching evidence in 13 recent ledger files. Not an assertion of an hourly capacity change; distinct from previously logged Al-Rantisi oxygen-station failure."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; latest October response monitoring dated Dec 24 already logged at 03:44; other listed updates older."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "WHO-focused search second; global landing page accessible and WHO Health Cluster Dec 3 fuel warning recovered, not new."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed, degraded."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WHO domain medical evacuation",
+      "WAFA casualties",
+      "hospital fuel ambulance evacuation",
+      "aid water food crossings UN WFP UNICEF",
+      "displacement flood shelter ICRC",
+      "ceasefire negotiations hostages detainees",
+      "FT evacuation figures",
+      "latest Al Jazeera Anadolu WAFA",
+      "hospital functioning ministry",
+      "UN MSF PRCS humanitarian",
+      "Abu Safiya hearing",
+      "winter storm death update"
+    ],
+    "deduplication": "All seven Dec 24 previous heartbeat files and six late Dec 23 files (18:44–23:44) successfully read. Earlier Dec 23 records and production not independently rescanned.",
+    "excluded": "Abu Safiya hearing and reported health decline already logged at 00:44; Guardian aid investigation and MoH bulletin already logged; older WAFA Dec 23 strike reports not treated as new; FT evacuation report paywalled, only search summary available, excluded; Middle East Monitor 19 hospitals out of service secondary report lacks dated underlying figures, excluded. No other qualifying development verified.",
+    "limitations": "WHO EMRO inaccessible; exact storm publication time and individual event dates unknown; neonatal article published earlier today and included as recall miss rather than an hourly event; limited prior-day dedup and no production rescan.",
+    "production_changes": "None."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T084451-0800",
+  "scheduled_for": "2026-12-24T08:44:51-08:00",
+  "started_at": "2026-12-24T08:47:15-08:00",
+  "completed_at": "2026-12-24T16:49:13.469Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T15:49:17.819Z",
+    "end": "2026-12-24T16:49:13.469Z",
+    "basis": "Prior heartbeat completion to observation close; newly recovered dated substantive evidence may qualify as recall, not necessarily an hourly incident."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/?page=0",
+        "result": "Checked first; October monitoring already logged, other updates older."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "WHO-focused search second, direct EMRO retrieval failed; WHO-attributed secondary reporting and prior UN Geneva WHO briefing surfaced."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "medical evacuations and Senate letter",
+      "casualties WAFA Reuters AP",
+      "aid food water crossings WFP UNICEF",
+      "hospital ambulance fuel MSF ICRC",
+      "ceasefire negotiations detainees hostages",
+      "displacement flood shelter",
+      "FT evacuation statistics",
+      "WHO domain evacuation statistics",
+      "Senate official evacuation statement",
+      "WAFA latest",
+      "UN humanitarian update",
+      "Abu Safiya detention"
+    ],
+    "deduplication": "All eight previous December 24 heartbeats read; six December 23 heartbeats (13:44–18:44) read. Full prior-day batch exceeded connector call limit. Historical production not independently rescanned.",
+    "excluded": "Abu Safiya hearing and health allegations logged at 00:44; Hamdan family, MoH bulletin, WAFA central Gaza and port strikes, Guardian aid data, OCHA October monitoring, winter emergency and neonatal capacity already logged. Dec 23 Senate letter and court extension previously logged at 14:44; official Senate press release https://www.welch.senate.gov/welch-leads-twenty-senators-in-urging-israeli-pm-eisenkot-to-prioritize-medical-evacuations-for-civilians-in-gaza/ corroborates without establishing a new development. FT evacuation backlog article https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c remains paywalled; search summary only, no independent verification; excluded consistently with prior watch. Older reports and syndications excluded.",
+    "limitations": "WHO EMRO unavailable; FT full text inaccessible; complete prior-day deduplication blocked by connector call limit. No new qualifying finding verified; not proof that no development occurred.",
+    "production_changes": "None."
+  }
+}

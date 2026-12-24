@@ -1,0 +1,50 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T034451-0800",
+  "scheduled_for": "2026-12-24T03:44:51-08:00",
+  "started_at": "2026-12-24T03:49:51-08:00",
+  "completed_at": "2026-12-24T11:51:26.050Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T02:40:52-08:00",
+    "end": "2026-12-24T11:51:26.050Z",
+    "basis": "Previous heartbeat observation close to current observation close; newly discovered dated evidence eligible when exact publication time is unknown."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261224-ocha-october-response-monitoring-water-site-management",
+      "canonical_source_url": "https://www.ochaopt.org/content/flash-appeal-response-monitoring-october-2026",
+      "title": "Flash Appeal Response Monitoring | October 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "publication_time": null,
+      "event_date": null,
+      "event_time": null,
+      "event_period": {
+        "start": "2026-10-01",
+        "end": "2026-10-31"
+      },
+      "location": "Gaza Strip",
+      "affected_population_system": "Domestic water users and displaced populations receiving site management services",
+      "supporting_passage": "Production, treatment, distribution and storage of domestic water | 496,159 | N/A",
+      "source_type": "Primary official humanitarian monitoring dashboard",
+      "classification": "follow-up",
+      "confidence": "High for published figures; medium for month-to-month interpretation because reporting coverage and category labels may change.",
+      "summary": "OCHA's newly listed October response monitoring reports 496,159 people reached by domestic water activities, versus 749,111 in September (approximately 34% lower), and site management reach of 707,216 versus 1,058,764 (approximately 33% lower). OCHA describes domestic water and site management as non-cumulative monthly indicators. October drinking-water reach was 2,070,493 versus 1,969,887 in September. These are reported reach indicators, not proof of permanent service loss, water quality, volume, or present-day coverage; site-management subcategory labels differ between editions. New publication of historical measurement, not a new incident in this hour.",
+      "bounded_discovery_context": "OCHA homepage listed the report dated December 24; direct report retrieved, lines 639–708; September comparison directly retrieved at https://www.ochaopt.org/content/flash-appeal-response-monitoring-september-2026 lines 796–903. Exact publication hour unknown; newly listed compared with previous heartbeat notes. No duplicate in nine directly retrieved recent heartbeats. Earlier production records not independently checked."
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT searched first; homepage and new December 24 October monitoring report retrieved directly. WHO checked second; global emergency page accessible at https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt but regional situation reports endpoint https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html returned access error.",
+    "11 additional targeted searches covered casualty, displacement, aid, food/water, health, fuel, ambulance, evacuation, infrastructure, crossings, detention, hostages, ceasefire and humanitarian reports. Direct URL retrievals and September comparator are separate. Some search returns stale or sparse.",
+    "Directly reviewed all three preceding December 24 heartbeats and six most recent December 23 heartbeats. Earlier ledger and historical production were not rescanned; prior heartbeat notes describe broader earlier reviews.",
+    "AP corroboration of Hamdan family incident and Guardian aid investigation overlap prior findings; not counted again. Middle East Monitor hospital closure article cites unspecified dated health data and older fuel events, so no independently established capacity change. UNICEF totals overlap prior reporting; primary statement not retrieved. WFP December 23 report and UNRWA December 17 report reposted December 23 primarily describe earlier developments; not promoted as new in this run without wider historical deduplication. FT evacuation figures remain previously identified lead.",
+    "Completion is observation close before persistence. No production, approval, publication or schedule changes."
+  ]
+}

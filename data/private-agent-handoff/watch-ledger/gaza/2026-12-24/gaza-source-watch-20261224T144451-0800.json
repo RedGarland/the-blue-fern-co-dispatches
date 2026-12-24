@@ -1,0 +1,77 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T144451-0800",
+  "scheduled_for": "2026-12-24T14:44:51-08:00",
+  "started_at": "2026-12-24T14:49:12-08:00",
+  "completed_at": "2026-12-24T22:50:39.202Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T21:49:38.235Z",
+    "end": "2026-12-24T22:50:39.202Z",
+    "basis": "Previous heartbeat observation close through this observation close; earlier same-day substantive recall explicitly distinguished from newly occurring events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261224-un-wfp-november-hunger-retailer-stock",
+      "canonical_source_url": "https://www.un.org/sg/fr/node/401528",
+      "title": "Noon briefing of 24 December 2026",
+      "publisher": "United Nations Secretary-General spokesperson, citing World Food Programme",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Surveyed households and food retailers; household food access",
+      "exact_supporting_passage": "Forty-eight per cent said they had gone to bed hungry at least once in the previous month.",
+      "source_type": "Official UN briefing, directly indexed excerpt; full page retrieval failed",
+      "classification": "follow-up",
+      "confidence": "Medium: explicit WFP-attributed measurements in indexed official UN text; original survey and full briefing not independently retrieved",
+      "summary": "The December 24 UN noon briefing reports that 48% of surveyed households had gone to bed hungry at least once in the previous month, and more than two thirds of surveyed retailers reported below-normal inventories. The 72% market access figure is already in the December 17 OCHA report and is not separately promoted. Newly recovered quantified food-access evidence from an earlier briefing, not proof that hunger increased within the observation hour or that the underlying survey was newly conducted.",
+      "bounded_discovery_context": "Official UN result surfaced in mandatory WHO search; exact excerpt and date available in search index. Direct opening of the French-hosted English-language briefing and alternate English highlights URL failed; a targeted exact-phrase corroboration query did not return relevant matches. WFP emergency page and OCHA December 17 report confirm broader food-access problems but not these exact two metrics. All 14 earlier December 24 heartbeats screened; December 23 hours 19–23 checked, including the prior WFP cooking-fuel finding, which is distinct. Prior-day full screen incomplete; historical production not independently rescanned.",
+      "corroborating_urls": []
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; December 24 October response monitoring already logged; no newer dated entry identified."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Checked second via search and direct regional report index; direct access failed. No newly verified WHO primary report found."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "casualties WAFA Reuters AP",
+      "aid crossings fuel evacuation hospitals",
+      "WFP food water displacement",
+      "detainees hostages ceasefire negotiations",
+      "Abu Safiya detention",
+      "UNICEF ICRC UNRWA infrastructure",
+      "WFP households hunger retailer stocks",
+      "evening humanitarian attacks",
+      "UN briefing protection",
+      "WHO medical evacuation",
+      "COGAT Rafah crossing access",
+      "exact phrase hunger corroboration"
+    ],
+    "deduplication": "14/14 earlier same-day heartbeat files successfully parsed; five late December 23 heartbeats checked. Full previous-day batch exceeded connector call cap. Production records not independently rescanned.",
+    "excluded": [
+      "Earlier logged casualty incidents, hospital closures and capacity warnings, Abu Safiya detention, Guardian truck investigation, OCHA October monitoring, WFP cooking fuel metrics, Senate letter, and Egypt medical evacuation refusal.",
+      "UNRWA #241 reposted December 23 but originally published December 17; treated as recycled, not new. FT evacuation full text paywalled; 19-hospital headline could not be verified in body. WFP emergency page undated changes not promoted."
+    ],
+    "limitations": "WHO EMRO and full UN noon briefing unavailable on direct retrieval; FT paywall and inaccessible Middle East Monitor hospital article. Official UN indexed excerpt supports a narrowly qualified finding but exact original survey period and release time are unknown. No verified incident within the hourly window. Full previous-day screening incomplete.",
+    "production_changes": "None."
+  }
+}

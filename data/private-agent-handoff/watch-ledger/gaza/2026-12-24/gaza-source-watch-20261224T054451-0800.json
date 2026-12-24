@@ -1,0 +1,46 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T054451-0800",
+  "scheduled_for": "2026-12-24T05:44:51-08:00",
+  "started_at": "2026-12-24T05:42:49-08:00",
+  "completed_at": "2026-12-24T13:44:48.913Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T04:51:39.073-08:00",
+    "end": "2026-12-24T13:44:48.913Z",
+    "basis": "Previous heartbeat observation close to this observation close; newly recovered dated substantive developments not necessarily occurring or first published within the hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261223-amal-rifi-release-18-detainees",
+      "canonical_source_url": "https://www.middleeastmonitor.com/20261224-released-palestinian-cancer-patient-describes-suffering-in-israeli-prisons-calls-for-daughters-release/",
+      "title": "Released Palestinian cancer patient describes suffering in Israeli prisons, calls for daughter’s release",
+      "publisher": "Middle East Monitor",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "publication_time": null,
+      "event_date": "2026-12-23",
+      "event_time": null,
+      "location": "Nasser Medical Complex, Khan Younis, Gaza Strip; return via Kerem Shalom crossing",
+      "affected_population_system": "Released Palestinian detainees, cancer patient Amal al-Rifi and her detained daughter Yasmin; continuity of cancer treatment",
+      "supporting_passage": "She said she had been transferred between Ashkelon and Damon prisons before being released on Wednesday evening, while her daughter remained in detention.",
+      "source_type": "News reporting of direct patient testimony, corroborated by local news and dated news footage",
+      "classification": "follow-up",
+      "confidence": "High for release and return; medium for medical and detention-condition allegations; conflicting age and original arrest-crossing details excluded.",
+      "summary": "Amal al-Rifi, a Palestinian cancer patient detained while returning from treatment in Egypt, was released December 23 and reached Nasser Hospital; daughter Yasmin remains detained according to her testimony. Local reporting and APA Images footage identify a group of 18 released detainees including al-Rifi. Resumption of chemotherapy not verified. This is newly recovered, not a current-hour event.",
+      "bounded_discovery_context": "December 24 Middle East Monitor article lines 146–155; corroboration by December 23 Safa report https://safa.ps/post/427440 and APA Images dated video caption https://apaimages.com/video/APA-VD-2026-002559 (18 released detainees transferred to Nasser by Red Cross teams). Earlier detention documented by Guardian December 18 https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones . No duplicate found among 29 prior December 23–24 heartbeat records screened. One additional verification search exceeded the requested search cap by one."
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT searched first; latest indexed December 24 October response monitoring report already logged. WHO searched second; global emergency page accessible; WHO EMRO regional OPT page inaccessible again.",
+    "13 additional targeted search queries executed (requested maximum 12 exceeded by one corroboration query); no further searches after detecting overrun. Covered casualty/displacement, healthcare, aid/food/water, crossings, detention, negotiations and infrastructure.",
+    "29 prior heartbeats (24 December 23 and five December 24) individually read and screened after initial bulk retrieval hit tool-call limit; historical production records and older ledgers not independently rescanned.",
+    "Excluded duplicate Hamdan strike, December 23 WAFA strikes, Guardian aid investigation, OCHA monitoring, Abu Safiya detention, Egypt evacuation restriction, and undated hospital-capacity figures. FT full text remains paywalled; previously identified lead not promoted. December 23 international force timetable not promoted because current-hour novelty and actual deployment not established.",
+    "Observation closed before persistence; run initiated slightly before nominal scheduled timestamp per supplied runtime context. No approval, publication, production or schedule changes."
+  ]
+}

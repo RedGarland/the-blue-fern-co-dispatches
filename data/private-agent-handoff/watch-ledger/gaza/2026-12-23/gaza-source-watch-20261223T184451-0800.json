@@ -1,0 +1,28 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T184451-0800",
+  "scheduled_for": "2026-12-23T18:44:51-08:00",
+  "started_at": "2026-12-23T18:46:29-08:00",
+  "completed_at": "2026-12-23T18:47:28-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-24T01:50:06.706Z",
+    "end": "2026-12-23T18:47:28-08:00",
+    "basis": "Previous heartbeat observation close to current observation close; older discoveries eligible only if substantively new."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT checked first; latest indexed situation report dated December 17, https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026 ; homepage shows December 22 response plan launch. No newer qualifying report found.",
+    "WHO checked second; regional emergency situation reports page https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html inaccessible. Global WHO emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt and Health Cluster country and fuel pages accessible; no new dated operational change found. Regional primary-source gap persists; alternate useful coverage remains.",
+    "12 additional targeted searches issued covering WHO global, WAFA Dec 24, healthcare and transport/fuel/evacuation, UN agencies and food/water/displacement, crossings/detention/ceasefire, PRCS/MSF/ICRC, Dec 24 Palestinian news, UNRWA #241, major news agencies, shelter/infrastructure, UNRWA primary domain and WAFA domain. Several grouped searches returned predominantly older or generic material; retrieval is not exhaustive.",
+    "UNRWA #241 newly indexed on ReliefWeb December 23 is a republication, originally published December 17 (https://www.unrwa.org/news-reports/reports/unrwa-situation-report-241-humanitarian-crisis-gaza-strip-and-west-bank ; https://reliefweb.int/report/occupied-palestinian-territory/unrwa-situation-report-241-humanitarian-crisis-occupied-palestinian-territory-gaza-strip-and-west-bank-including-east-jerusalem-enar). Excluded as recycled, rather than treating older shelter, infrastructure and health observations as new.",
+    "All 18 preceding same-day heartbeats (00–17 PT) retrieved and parsed; previous-day files and historical production records not independently rescanned.",
+    "Reuters December 23 casualty and health worker report https://www.reuters.com/world/middle-east/israeli-strikes-kill-five-people-gaza-health-ministry-says-2026-12-23/ and Guardian medical evacuation report https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter overlap recorded findings. WAFA central Gaza casualty report https://english.wafa.ps/Pages/Details/178065 likewise overlaps prior records. No verified distinct in-window development or substantive newly discovered follow-up established.",
+    "No production, publication, approval or scheduling changes undertaken."
+  ]
+}

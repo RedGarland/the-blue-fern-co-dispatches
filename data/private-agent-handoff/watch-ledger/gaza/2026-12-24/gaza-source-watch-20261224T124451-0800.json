@@ -1,0 +1,100 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T124451-0800",
+  "scheduled_for": "2026-12-24T12:44:51-08:00",
+  "started_at": "2026-12-24T12:43:10-08:00",
+  "completed_at": "2026-12-24T12:44:23-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T11:45:02.549-08:00",
+    "end": "2026-12-24T12:44:23-08:00",
+    "basis": "Prior heartbeat completion through present observation close; newly recovered earlier substantive evidence eligible if not previously recorded."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261224-sawa-al-aqsa-admission-capacity-warning",
+      "canonical_source_url": "https://palsawa.com/en/palestinian-news/2026/12/24/al-aqsa-martyrs-hospital-unable-to-admit-wounded-appeals-for-field-hospitals",
+      "title": "Al-Aqsa Martyrs Hospital unable to admit wounded, urges urgent field hospitals",
+      "publisher": "Sawa news agency",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "publication_timestamp": null,
+      "event_date": "2026-12-24",
+      "event_timestamp": null,
+      "location": "Al-Aqsa Martyrs Hospital, central Gaza Strip",
+      "affected_population_system": "Hospital admission capacity; wounded and sick patients, including patients with infectious diseases",
+      "exact_supporting_passage": "the facility is unable to admit more wounded and sick people due to an acute shortage of resources",
+      "source_type": "Established local news reporting attributed to hospital spokesperson; corroborating interview reporting by Al Jazeera",
+      "classification": "new",
+      "confidence": "medium",
+      "summary": "Hospital spokesperson reports inability to admit additional wounded and sick patients due to shortages and calls for field hospitals, fuel, medicines and consumables. This is a reported capacity warning, not verified complete closure, actual refusal of specific patients or measured change in beds.",
+      "bounded_discovery_context": "Recovered via final targeted healthcare/late developments search; Sawa displays December 24 09:14 AM without verified timezone. Al Jazeera separately attributes a broader admissions warning to the hospital spokesperson; both may derive from the same interview. Distinct from previously logged Rantisi generator failure and neonatal unit report. No equivalent finding in all 36 retrieved December 23–24 prior heartbeats. Exact event and publication times unknown; earlier same-day recall, not established as current-hour development.",
+      "corroborating_urls": [
+        "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails"
+      ]
+    },
+    {
+      "finding_id": "gaza-20261224-sawa-rantisi-director-24-hour-closure-warning",
+      "canonical_source_url": "https://palsawa.com/en/palestinian-news/2026/12/24/gaza-s-rantisi-children-s-hospital-faces-closure-within-24-hours-over-fuel-shortage",
+      "title": "Gaza's Rantisi Children's Hospital risks shutdown in 24 hours over fuel shortage",
+      "publisher": "Sawa news agency",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "publication_timestamp": null,
+      "event_date": "2026-12-24",
+      "event_timestamp": null,
+      "location": "Al-Rantisi Specialized Children's Hospital, Gaza City",
+      "affected_population_system": "Pediatric hospital service continuity and patients requiring electricity-dependent care",
+      "exact_supporting_passage": "the hospital risks shutting down and being forced to close within 24 hours if fuel, lubricants, and essential supplies are not allowed in.",
+      "source_type": "Local reporting of hospital director interview with Al Jazeera",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "summary": "Director gives an explicit conditional 24-hour closure horizon, extending the previously logged generator and oxygen failure. No confirmed shutdown, new equipment failure or patient death. Warning horizon cannot be converted into an exact deadline because interview time is unknown.",
+      "bounded_discovery_context": "Final targeted search surfaced dated Sawa article body (not its AI summary) and Quds News Network republication attributing warning to same Al Jazeera interview. Sawa displays 09:34 AM without verified timezone. Original interview not directly retrieved. Compared with Dec 23 10:44 MoH generator finding and Dec 24 04:44 eye-hospital oxygen follow-up; neither recorded explicit 24-hour closure warning. Earlier same-day recall, not a confirmed current-hour change.",
+      "corroborating_urls": [
+        "https://countercurrents.org/2026/12/gazas-only-childrens-hospital-faces-shutdown-as-babies-lives-are-at-risk/"
+      ]
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; homepage lists December 24 October monitoring already logged; other reports older."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Checked second; EMRO inaccessible. Global WHO conflict page accessible, no new dated primary update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "WHO medical evacuation FT",
+      "aid crossings water fuel",
+      "hospital ambulance PRCS MSF",
+      "displacement flooding UNICEF UNRWA",
+      "ceasefire negotiations detainees hostages",
+      "Al Jazeera Anadolu latest",
+      "WAFA evening",
+      "Senate evacuation letter",
+      "WFP UN ICRC updates",
+      "WHO hospital capacity evacuation",
+      "late humanitarian hospital shelter strikes"
+    ],
+    "deduplication": "All 12 preceding December 24 and 24 December 23 heartbeats fetched and findings screened; prior no-findings exclusions reviewed. Historical production not independently rescanned.",
+    "excluded": [
+      "OCHA October monitoring, previously logged Hamdan/tent, Deir al-Balah, port and Nuseirat casualties, daily MoH bulletin, winter deaths, neonatal report, aid shortfalls, Egypt refusal of 260 patients and Senate evacuation letter already recorded. FT article remains paywalled; indexed summary alone insufficient. Conflicting injury counts not established as a dated revision. Other older or syndicated material excluded."
+    ],
+    "limitations": "WHO EMRO remains inaccessible. Hospital warnings reported earlier on December 24; no verified current-hour event or direct original interview. Historical production records not independently rescanned. No complete hospital closures confirmed.",
+    "production_changes": "None."
+  }
+}

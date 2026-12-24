@@ -1,0 +1,28 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T164451-0800",
+  "scheduled_for": "2026-12-23T16:44:51-08:00",
+  "started_at": "2026-12-23T16:47:11-08:00",
+  "completed_at": "2026-12-24T00:48:23.072Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-23T23:48:25.691Z",
+    "end": "2026-12-24T00:48:23.072Z",
+    "basis": "Previous heartbeat observation close to current observation close; earlier discoveries eligible only if substantively new."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT searched first and homepage retrieved; latest release Dec 22 response plan and appeal, latest situation report Dec 17 published Dec 18. https://www.ochaopt.org/",
+    "WHO checked second, direct EMRO situation reports retrieval failed; WHO-domain search returned older Health Cluster material. https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html . Material primary healthcare coverage limitation; useful alternative coverage remained.",
+    "12 additional targeted searches executed: WAFA casualties; hospital/ambulance/fuel/evacuation; aid/crossings/food/water; displacement/shelter/infrastructure; ceasefire/detention/hostages; WHO domain; OCHA domain; evening Palestinian reporting; UN/UNICEF/MSF/ICRC; PRCS; Anadolu/WAFA; Reuters/AP humanitarian reporting.",
+    "All 16 same-day preceding heartbeats (00–15 Pacific) fetched and parsed. Previous-day files and historical production records not independently rescanned in this run.",
+    "Direct WAFA latest index https://english.wafa.ps/Pages/LastNews and Gaza Ministry of Health archive https://t.me/s/mohmediagaza retrieved; latest relevant reports already logged (evening casualties, Al-Rantisi generator failure, daily hospital aggregate and healthcare worker fatalities).",
+    "Reuters casualty and cold-weather reporting repeated prior findings. MAP call for release of Dr Abu Safiya describes previously reported detention extension in November, not a new detention decision. Board of Peace coverage describes existing positions and commentary without a verified new implementation change during this window. No independently traceable distinct new event established.",
+    "No production, publication, approval or schedule changes undertaken."
+  ]
+}

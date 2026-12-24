@@ -1,0 +1,47 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T014451-0800",
+  "scheduled_for": "2026-12-24T01:44:51-08:00",
+  "started_at": "2026-12-24T01:43:28-08:00",
+  "completed_at": "2026-12-24T09:45:13.858Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T00:46:33.643-08:00",
+    "end": "2026-12-24T09:45:13.858Z",
+    "basis": "Previous heartbeat observation close to current observation close; newly discovered evidence eligible where publication hour is unknown."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261224-anadolu-hamdan-family-tent-strikes-4169597",
+      "canonical_source_url": "https://aa.com.tr/en/middle-east/israeli-strike-kills-palestinian-couple-wounds-their-2-children-in-southern-gaza/4169597",
+      "title": "Israeli strike kills Palestinian couple, wounds their 2 children in southern Gaza",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "publication_time": null,
+      "event_date": "2026-12-24",
+      "event_time": null,
+      "location": "Khan Younis refugee camp and Khan Younis, southern Gaza Strip",
+      "affected_population_system": "Hamdan family, including two children; displaced Palestinians sheltering in a tent",
+      "supporting_passage": "A separate Israeli strike on a tent housing displaced people in the same city wounded four other Palestinians, the source said.",
+      "source_type": "Established wire reporting citing a Nasser Hospital medical source and witnesses",
+      "classification": "new",
+      "confidence": "Medium: direct article retrieved and named family identified by attributed hospital source; no independent confirmation or exact publication time.",
+      "summary": "Anadolu reports Wael Youssef Hamdan and Reda Mahmoud Hamdan were killed in a strike on their home early Thursday; their two children were injured. Four others were injured in a separate strike on a displacement tent. Earlier December 23 southern Gaza incidents appear distinct; do not add to ministry aggregates without reconciliation. Witness-reported demolitions in eastern Gaza City were not treated as a distinct new finding because overlap with previous reporting is uncertain.",
+      "bounded_discovery_context": "Found in mandatory WHO-focused search, then direct retrieval of full Anadolu article (lines 41–64). Article dated December 24, describing early Thursday; exact publication and event hours unknown. Newly discovered since prior heartbeat, not necessarily an incident within the observation hour. No matching named family or December 24 incident in reviewed December 23/24 watch ledger. Targeted corroboration searches did not establish independent confirmation."
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT checked first; homepage directly retrieved, latest listed releases December 22 (2027 response plan) and December 18 (December 17 situation report). No newer update listed.",
+    "WHO checked second; global emergency page accessible, regional EMRO home and situation report page inaccessible. Regional health coverage remains degraded.",
+    "12 additional targeted searches across casualty, displacement, aid, food/water, hospital, ambulance, fuel, medical evacuation, infrastructure, crossings, detention, hostages, ceasefire and UN/NGO sources. Some results stale or sparse; direct URL retrievals separate.",
+    "Prior December 24 heartbeat and preceding December 23 ledger screened in bounded batches; initial oversized batch hit connector call limit, remaining entries retrieved separately. Historical production and older ledger not independently rescanned.",
+    "Financial Times waiting-list lead remains previously identified and not independently verified from primary WHO data; December 23 casualty reports, detention hearing and winter deaths excluded as duplicates. No additive casualty totals inferred.",
+    "No production, approval, publication or schedule changes. Completion timestamp is observation close before heartbeat persistence."
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T024451-0800",
+  "scheduled_for": "2026-12-24T02:44:51-08:00",
+  "started_at": "2026-12-24T02:40:03-08:00",
+  "completed_at": "2026-12-24T02:40:52-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T01:45:13.858-08:00",
+    "end": "2026-12-24T02:40:52-08:00",
+    "basis": "Previous heartbeat completion to observation close; scheduled execution triggered early."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261224-guardian-cogat-weekly-truck-shortfall-may-november",
+      "canonical_source_url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+      "title": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
+      "publisher": "The Guardian",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "publication_time": "2026-12-24T02:28:00-08:00",
+      "event_date": null,
+      "event_time": null,
+      "event_period": {
+        "start": "2026-05",
+        "end": "2026-11"
+      },
+      "location": "Gaza Strip",
+      "affected_population_system": "Civilian population; humanitarian and commercial supply access, food, health, shelter and water infrastructure",
+      "supporting_passage": "it has not reached or even approached that target any week between May and the end of November.",
+      "source_type": "Established investigative reporting based on nonpublic Israeli military data shared with international partners",
+      "classification": "follow-up",
+      "confidence": "Medium: direct article retrieved with explicit publication time and data provenance; underlying data not independently accessible and COGAT disputes accuracy.",
+      "summary": "Guardian analysis reports no week from May through November reached the ceasefire plan benchmark of 4,200 trucks carrying humanitarian aid and commercial goods per week; shipments were below two-thirds of that benchmark for most of the period. COGAT disputed the accuracy of the data and asserted that Israel meets its humanitarian commitments. The earlier Haaretz report was published in November; the Guardian extends the analysis through the end of November and gives a weekly rather than monthly conclusion.",
+      "bounded_discovery_context": "Discovered in targeted aid/crossings search, direct article retrieved, lines 35–60. Published December 24 at 05:28 EST (02:28 PST), inside the observation window. Compared with November reporting attributed to Haaretz (https://en.safa.news/post/9689/Haaretz-Gaza-Aid-Deliveries-Fall-Far-Short-of-Ceasefire-Commitments), which covered only part of November. No matching finding in 26 prior December 23–24 heartbeats. Not a new physical incident; new evidence on historical access restrictions."
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT searched first; December 17 situation report published December 18 and December 22 humanitarian response plan surfaced; no newer situation report verified.",
+    "WHO searched second; WHO global emergency page accessible; WHO EMRO regional situation report endpoint returned access error. Regional healthcare coverage degraded.",
+    "12 additional targeted searches conducted covering specified miss classes, including a prior-report check on truck data. Some results stale or sparse.",
+    "26 prior heartbeats reviewed (24 from December 23 and two from December 24); initial batch reached connector call cap and remaining files were successfully retrieved separately. Historical production records and older ledger not independently rescanned.",
+    "Previously reported Hamdan family strikes, December 23 casualties, cooking fuel, detention and medical evacuation stories not repeated. A separate liveblog casualty report lacked sufficient distinction from known incidents and was not counted.",
+    "Completion timestamp represents observation close before final targeted comparison and persistence. Production, publication, approvals and schedule unchanged."
+  ]
+}

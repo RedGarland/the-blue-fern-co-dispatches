@@ -1,0 +1,28 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T224451-0800",
+  "scheduled_for": "2026-12-23T22:44:51-08:00",
+  "started_at": "2026-12-23T22:47:42-08:00",
+  "completed_at": "2026-12-24T06:50:06.285Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-23T21:48:13.660-08:00",
+    "end": "2026-12-24T06:50:06.285Z",
+    "basis": "Prior heartbeat completion to current observation close; earlier discoveries eligible only if substantively new."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT checked first: https://www.ochaopt.org/ and https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026 (published December 18), with December 22 response plan launch already assessed. No new qualifying report.",
+    "WHO checked second: global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; regional EMRO page https://www.emro.who.int/opt/ inaccessible. This remains a material regional primary healthcare coverage gap.",
+    "Exactly 12 additional targeted searches issued in two batches: December 24 casualties/strikes/displacement; hospital/ambulance/fuel/evacuation; aid/crossings/food/water; ceasefire/detention/hostages; UNICEF/UNRWA/WFP; PRCS/MSF; WAFA late reporting; Al Jazeera/Anadolu late reporting; Reuters/AP aid/infrastructure; WHO evacuation figures; UN humanitarian briefing; Rafah/border/detention. Some queries returned sparse or stale material; not exhaustive.",
+    "All 22 preceding same-day heartbeats (00–21 PT) retrieved and parsed across three successful batches; previous-day ledger and historical production records not independently rescanned.",
+    "WAFA southern Gaza strikes https://english.wafa.ps/Pages/Details/178079 already logged at 10 PT; Reuters and Al Jazeera December 23 casualties and health-worker reports overlap prior entries. No additive casualty count inferred. UNRWA #241 republication and December 22 UN appeal are older and already assessed; Guardian evacuation letter and court extension are duplicates.",
+    "Financial Times https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c again inaccessible on direct retrieval; indexed approximately 21,500 awaiting medical evacuation and 6,000 priority cases remain a previously identified unverified lead, not a confirmed new operational change. No independent WHO dataset date or comparable baseline verified.",
+    "No qualifying new development verified. No approval, publication, production or scheduling changes. Completion timestamp records observation close before persistence."
+  ]
+}

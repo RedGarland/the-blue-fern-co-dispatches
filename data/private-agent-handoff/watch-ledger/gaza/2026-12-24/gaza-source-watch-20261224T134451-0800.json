@@ -1,0 +1,78 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T134451-0800",
+  "scheduled_for": "2026-12-24T13:44:51-08:00",
+  "started_at": "2026-12-24T13:48:23-08:00",
+  "completed_at": "2026-12-24T21:49:38.235Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T12:44:23-08:00",
+    "end": "2026-12-24T21:49:38.235Z",
+    "basis": "Prior heartbeat observation close through current observation close; earlier same-day substantive recall may qualify if not previously logged, with timing caveat."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261224-rantisi-director-icu-neonatal-capacity-12-at-risk",
+      "canonical_source_url": "https://www.middleeastmonitor.com/20261224-12-children-at-risk-of-dying-within-hours-as-gaza-hospital-generators-lack-fuel/",
+      "title": "12 children at risk of dying within hours as Gaza hospital generators lack fuel",
+      "publisher": "Middle East Monitor (Anadolu reporting)",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "publication_timestamp": null,
+      "event_date": "2026-12-24",
+      "event_timestamp": null,
+      "location": "Al-Rantisi Specialized Children's Hospital, Gaza City",
+      "affected_population_system": "Pediatric intensive care and neonatal patients; electricity-dependent hospital services",
+      "exact_supporting_passage": "The neonatal unit, meanwhile, can operate only nine of its 29 incubators, all of which are also occupied.",
+      "source_type": "News agency interview with hospital director, republished by Middle East Monitor",
+      "classification": "follow-up",
+      "confidence": "medium-high for attributed capacity figures; independent onsite verification unavailable",
+      "summary": "Director Ayman al-Zahar tells Anadolu that only three of ten intensive-care beds and nine of 29 neonatal incubators can operate, all occupied; a power outage would put those 12 children at immediate risk. He reports departmental operational capacity of 20–30% and 95 current patients. This adds specific quantified functional capacity and patient exposure to the already logged generator, oxygen and conditional 24-hour closure warning. No actual complete shutdown or resulting deaths established.",
+      "bounded_discovery_context": "Targeted search for 12 children and generator fuel surfaced the dated full-text republication; opened and read lines 144–176. Original Anadolu URL not established. All 13 earlier Dec 24 heartbeat findings screened, plus Dec 23 10:44 primary generator-failure record. Dec 24 12:44 warning does not include this specific ICU/incubator denominator and occupancy breakdown. Earlier same-day recall possible; exact publication and interview hour unknown. DPA reporting in Oman Observer independently repeats imminent closure warning, not the new numerical details.",
+      "corroborating_urls": [
+        "https://www.omanobserver.om/article/1201629/world/region/gaza-hospitals-warn-of-shutdown-amid-fuel-medical-supply-shortages"
+      ]
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first by search and direct homepage. December 24 October response monitoring already logged; no new dated update."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Checked second; regional site inaccessible. Global WHO situation report index surfaced without new dated Gaza update; FT reporting inaccessible in full."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "latest evening casualties WAFA Anadolu",
+      "aid crossing fuel water food",
+      "hospital ambulance medical evacuation WHO MSF PRCS",
+      "displacement flooding shelter UNICEF UNRWA",
+      "ceasefire negotiations hostages detainees",
+      "infrastructure sewage water electricity damage",
+      "12 children generator fuel",
+      "WAFA evening",
+      "UN News humanitarian",
+      "Anadolu latest",
+      "WHO domain evacuation",
+      "Reuters AP hospital fuel"
+    ],
+    "deduplication": "13/13 earlier Dec 24 heartbeats fetched and screened; Dec 23 10:44 original generator record separately retrieved. Attempt to screen entire Dec 23 day exceeded connector tool-call limit; historical production not independently rescanned.",
+    "excluded": [
+      "Previously logged OCHA monitoring, Hamdan family and tent strike, Deir al-Balah and port/Nuseirat incidents, MoH daily figures, Abu Safiya detention, winter mortality, neonatal Guardian report, truck shortfalls and hospital closure warnings; prior 12:44 heartbeat confirms earlier Senate letter and Egypt refusal already recorded. FT medical evacuation report full text inaccessible; indexed summary excluded. Older OCHA reports and unrelated/opinion results excluded."
+    ],
+    "limitations": "WHO EMRO inaccessible; UN News search blocked by robots.txt; FT full text unavailable. Prior-day full reread incomplete due to connector call limit. No verified current-hour event time; newly recovered quantified hospital warning may be earlier on Dec 24.",
+    "production_changes": "None."
+  }
+}

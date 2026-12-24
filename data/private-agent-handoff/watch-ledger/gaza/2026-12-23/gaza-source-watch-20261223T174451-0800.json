@@ -1,0 +1,28 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T174451-0800",
+  "scheduled_for": "2026-12-23T17:44:51-08:00",
+  "started_at": "2026-12-23T17:48:43-08:00",
+  "completed_at": "2026-12-24T01:50:06.706Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-24T00:48:23.072Z",
+    "end": "2026-12-24T01:50:06.706Z",
+    "basis": "Previous heartbeat observation close to current observation close; older discoveries eligible only if substantively new."
+  },
+  "findings": [],
+  "coverage_notes": [
+    "OCHA OPT searched first; latest indexed humanitarian situation report dated Dec 17 and published Dec 18; homepage lists Dec 22 humanitarian response plan launch. Report retrieved directly: https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026 . No newer qualifying OCHA item located.",
+    "WHO searched second. WHO global emergency page accessible (https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt); direct EMRO Palestine news page inaccessible (https://www.emro.who.int/pse/palestine-news/index.html). WHO amputation assessment dated Dec 18 and mirrored Dec 20 is older. Material primary regional healthcare coverage gap; useful alternative coverage remains.",
+    "12 additional targeted searches completed: Dec 24 WAFA/Anadolu casualties; hospital/ambulance/fuel/evacuation/medical workers; UN/UNICEF/UNRWA shelter and displacement; WFP food/water/crossings; ICRC detention/hostages; Reuters/AP ceasefire; WAFA Dec 24; Anadolu late Dec 23; ReliefWeb; UNICEF; MSF; infrastructure/crossings/displacement Dec 24. Some targeted queries yielded only older or generic results.",
+    "All 17 preceding same-day heartbeats (00–16 PT) fetched and parsed successfully. Previous-day files and historical production records not independently rescanned.",
+    "Reuters Dec 23 report on five deaths and health ministry employees, UNICEF winter deaths and Al Jazeera Dec 23 casualty report overlap prior ledger entries or previously reported incidents; no independently established distinct new casualty. https://www.reuters.com/world/middle-east/israeli-strikes-kill-five-people-gaza-health-ministry-says-2026-12-23/ ; https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza .",
+    "Reuters linked Dec 22 Trump/Eisenkot meeting and Dec 21 Board of Peace report confirm older negotiation statements rather than newly implemented ceasefire changes; Hamas response and conditional weapons custody position did not establish a new agreement or verified implementation. Previously recorded medical evacuation letter and court extension excluded as duplicate. No distinct verified new development identified.",
+    "No production, publication, approval or scheduling changes undertaken."
+  ]
+}

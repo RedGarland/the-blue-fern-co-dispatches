@@ -1,0 +1,67 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261223T234451-0800",
+  "scheduled_for": "2026-12-23T23:44:51-08:00",
+  "started_at": "2026-12-23T23:48:51-08:00",
+  "completed_at": "2026-12-24T07:50:31.108Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-23",
+    "start": "2026-12-24T06:50:06.285Z",
+    "end": "2026-12-24T07:50:31.108Z",
+    "basis": "Prior heartbeat completion to current observation close; earlier publications included only as substantive recall misses."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261223-ocha-wfp-cooking-fuel-waste-november",
+      "canonical_source_url": "https://www.unocha.org/news/todays-top-news-haiti-occupied-palestinian-territory-sudan-ukraine-afghanistan-fiji",
+      "title": "Today's top news: Haiti, Occupied Palestinian Territory, Sudan, Ukraine, Afghanistan, Fiji",
+      "publisher": "UN OCHA, citing WFP",
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_time": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Palestinian households; cooking fuel, food preparation and environmental health",
+      "supporting_passage": "about 82 per cent of Palestinian families in Gaza are resorting to burning waste for cooking",
+      "source_type": "Primary official UN humanitarian briefing citing WFP monitoring",
+      "classification": "follow-up",
+      "confidence": "High for attributed WFP figures; underlying dataset not separately retrieved",
+      "summary": "November monitoring showed worsening reliance on waste for cooking versus October. Only 8% of households reported access to cooking gas in November; gas prices doubled over the preceding year.",
+      "bounded_discovery_context": "OCHA occupied Palestinian territory page linked December 23 briefing, Gaza section lines 113–116. Earlier than or not demonstrably within hourly window; newly recovered substantive measurement. No match in 23 earlier same-day findings; production and previous-day records not rescanned."
+    },
+    {
+      "finding_id": "gaza-20261223-mee-egypt-rafah-medical-evacuation-denials",
+      "canonical_source_url": "https://www.middleeasteye.net/live-blog/live-blog-update/egypt-refuses-entry-hundreds-approved-urgent-medical-evacuation-gaza",
+      "title": "Egypt refuses entry to hundreds approved for urgent medical evacuation from Gaza",
+      "publisher": "Middle East Eye",
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_time": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip; Rafah crossing into Egypt",
+      "affected_population_system": "Patients approved by Palestinian health ministry for urgent evacuation; WHO-coordinated medical convoys",
+      "supporting_passage": "At least 260 patients approved for evacuation by the Palestinian health ministry are currently blocked from travelling to Egypt",
+      "source_type": "Established reporting reproduced with attribution; patient interviews and WHO spokesperson response",
+      "classification": "new",
+      "confidence": "Medium: traceable original link and reproduced reporting, original page inaccessible; exact count and Egyptian decisions not independently verified",
+      "summary": "MEE reports at least 260 ministry-approved patients blocked from entering Egypt. The report includes patient interviews and a WHO response about its limited role. This is a reported obstruction distinct from the previously logged Israeli restrictions on West Bank referrals; not a verified new Egyptian policy or crossing closure.",
+      "bounded_discovery_context": "Discovered via targeted evacuation query and December 23 reproductions at https://www.anixneuseis.gr/egypt-refuses-entry-to-hundreds-approved-urgent-medical-evacuation-from-gaza/ (full attributed text) and https://www.war-watch.com/article/cmy0cdmddiyewuf84kdaqpqm4 (original link); latter link and Press Time Daily independently point to the same inaccessible MEE URL. Actual reproduction URL retrieved: https://www.anixneuseis.gr/egypt-refuses-entry-to-hundreds-approved-for-urgent-medical-evacuation-from-gaza/. These are not independent corroboration. Earlier publication recovered as recall miss; no same-day prior finding matches."
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT searched first: https://www.ochaopt.org/; latest listed December 22 response plan, no new situation report. OCHA global December 23 briefing additionally retrieved.",
+    "WHO checked second: https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible; https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html inaccessible; regional coverage degraded.",
+    "11 additional targeted searches issued (seven in first batch, four in second); targeted casualty, displacement, aid, health, fuel, water, food, crossings, detention, ceasefire and official humanitarian reporting. Some returned sparse or stale results. Source link retrievals separate from search count.",
+    "23 preceding same-day heartbeat files (00–22 PT) successfully parsed in three batches after a preliminary oversized request failed. Previous-day and historical production records not independently rescanned; novelty relative to supplementary ledger only.",
+    "Prior Reuters/Al Jazeera casualties, health-worker deaths, winter casualties, December 22 appeal and Guardian medical referral court story overlap previously logged developments. FT 21,500 waitlist remains a prior lead; no independent underlying WHO data retrieved.",
+    "OCHA UNRWA water distribution (69 million litres first half of December) is retrospective service volume without verified change; not separately promoted. WFP cooking fuel monitoring explicitly reports deterioration and is promoted.",
+    "MEE source directly inaccessible on two linked attempts; reproduced reporting is attributed, not independent confirmation. Recycled versions not separately counted. No approval, publishing, production or schedule changes. Completion timestamp is observation close before persistence."
+  ]
+}

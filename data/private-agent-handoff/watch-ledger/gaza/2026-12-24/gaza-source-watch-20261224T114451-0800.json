@@ -1,0 +1,101 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T114451-0800",
+  "scheduled_for": "2026-12-24T11:44:51-08:00",
+  "started_at": "2026-12-24T11:43:36-08:00",
+  "completed_at": "2026-12-24T19:45:02.549Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T10:42:46-08:00",
+    "end": "2026-12-24T19:45:02.549Z",
+    "basis": "Prior watch observation close through this observation close; earlier dated substantive recall eligible only if not previously recorded."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261224-wafa-nuseirat-al-awda-four-injured-178096",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178096",
+      "title": "Six Palestinians injured in Israeli airstrikes across Gaza Strip",
+      "publisher": "WAFA",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "publication_timestamp": null,
+      "event_date": "2026-12-24",
+      "event_timestamp": null,
+      "location": "Egyptian Camp (5), north of Nuseirat refugee camp, central Gaza Strip",
+      "affected_population_system": "People at a civilian gathering; four injured patients received by Al-Awda Health and Community Association",
+      "exact_supporting_passage": "Al-Awda Health and Community Association said it had received four injured Palestinians",
+      "source_type": "Established reporting; official Palestinian news agency citing healthcare provider",
+      "classification": "new",
+      "confidence": "medium",
+      "summary": "Four people reportedly injured in an airstrike on a civilian gathering north of Nuseirat, separate from previously recorded Gaza City port and Deir al-Balah incidents. Arabic WAFA specifies Egyptian Camp (5).",
+      "bounded_discovery_context": "WAFA-domain search then targeted Al-Awda/Nuseirat corroboration search. English WAFA displays 19:13 Dec 24 (timezone unspecified; 09:13 PT if local). Arabic WAFA displays 18:52 and Yaffa News reproduces provider account; Sawa also cites Al-Awda. Original provider statement not directly retrieved. All eleven earlier same-day heartbeats reviewed; no matching incident. Newly recovered earlier report, not verified as occurring in the current hour. Do not add to daily totals without reconciliation.",
+      "corroborating_urls": [
+        "https://www.wafa.ps/news/2026/12/24/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AC%D8%B1%D8%A7%D8%A1-%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%BA%D8%B2%D8%A9-%D9%88%D9%85%D8%AE%D9%8A%D9%85",
+        "https://yaffaps.com/en/page-152445.html"
+      ]
+    },
+    {
+      "finding_id": "gaza-20261224-wafa-port-six-injured-followup-178096",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178096",
+      "title": "Six Palestinians injured in Israeli airstrikes across Gaza Strip",
+      "publisher": "WAFA",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "publication_timestamp": null,
+      "event_date": "2026-12-24",
+      "event_timestamp": null,
+      "location": "Near port, west of Gaza City",
+      "affected_population_system": "Six injured Palestinians, some seriously injured; individual status unverified",
+      "exact_supporting_passage": "six Palestinians, including some who sustained serious injuries, were wounded",
+      "source_type": "Established reporting; official Palestinian news agency citing ambulance and emergency services",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "summary": "Previously recorded port incident now has a specific injury count of six and reported serious injuries; not a second attack or additive casualty count.",
+      "bounded_discovery_context": "Same WAFA article as Nuseirat finding; compared against 06:44 heartbeat finding gaza-20261224-wafa-gaza-city-port-injuries-178094, which explicitly left number unknown. Anadolu updated report also specifies six. Publication hour not independently verified; supplementary recall, not necessarily in-window.",
+      "corroborating_urls": [
+        "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-3-palestinians-including-couple-wound-12-others-in-gaza/4169597"
+      ]
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; October response monitoring already logged; remaining listed releases older."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Checked second; EMRO inaccessible. WHO global conflict page accessible via later domain search, but no new dated primary update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA latest casualties",
+      "UN WFP UNICEF aid crossings water food",
+      "WHO healthcare ambulance fuel evacuation",
+      "ceasefire negotiations detainees Reuters AP",
+      "displacement flooding infrastructure",
+      "Senate evacuation letter",
+      "WHO domain health evacuation",
+      "Al Jazeera latest",
+      "WAFA evening casualties",
+      "MSF ICRC PRCS",
+      "Anadolu crossings ceasefire",
+      "Al-Awda Nuseirat casualties"
+    ],
+    "deduplication": "Read all eleven earlier December 24 heartbeats; prior-day and historical production not independently rescanned. Prior 08:44–10:44 notes reviewed for rejected candidates.",
+    "excluded": [
+      "OCHA October report, Hamdan family, MoH daily bulletin, Rantisi generator/oxygen disruption, winter emergency, aid data, neonatal capacity, Senate letter and previously logged Deir al-Balah incident; no duplicate findings. FT evacuation story summary previously rejected because full article inaccessible; no new underlying verification in this run. Board of Peace deployment announcement dated Dec 23; no verified new change. Other older or undated reports excluded."
+    ],
+    "limitations": "WHO EMRO inaccessible; provider original and independent verification of reported injuries not obtained; earlier day production not independently rescanned. Both findings are newly recovered evidence rather than verified in-window events.",
+    "production_changes": "None."
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T094451-0800",
+  "scheduled_for": "2026-12-24T09:44:51-08:00",
+  "started_at": "2026-12-24T09:41:48-08:00",
+  "completed_at": "2026-12-24T09:43:17-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T08:49:13.469-08:00",
+    "end": "2026-12-24T09:43:17-08:00",
+    "basis": "Previous heartbeat completion through observation close; run invoked before nominal scheduled time. Older substantive recall eligible only when traceable and not previously logged."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first. October response monitoring dated Dec 24 already logged at 03:44; other listed updates older."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "WHO-focused search second; direct EMRO retrieval returned inaccessible error. Additional WHO-domain search and WHO-attributed coverage yielded no verified new primary update."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WHO domain evacuation",
+      "WAFA casualties and hospital fuel",
+      "UN UNICEF WFP aid crossings water food displacement",
+      "Senate medical evacuation letter",
+      "ceasefire negotiations hostages detainees",
+      "hospital functioning ambulance",
+      "MSF ICRC PRCS",
+      "WAFA latest",
+      "19 hospitals out of service",
+      "UN humanitarian updates",
+      "Reuters AFP AP strikes",
+      "Rafah evacuations crossings"
+    ],
+    "deduplication": "Read all nine previous December 24 heartbeats and eleven December 23 heartbeats (13:44–23:44). Earlier December 23 heartbeats and production records not rescanned.",
+    "excluded": [
+      {
+        "url": "https://www.middleeastmonitor.com/20261224-19-hospitals-in-gaza-out-of-service-as-patients-face-risk-of-death/",
+        "reason": "Article cites Palestinian health data via an RT correspondent, but no dated underlying measurement or verified change in hospital functioning; not promoted as new."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Full article still paywalled; search summary alone insufficient; same candidate screened in preceding run."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178079",
+        "reason": "December 23 evening article, outside window; no demonstrated new evidence in this run and older coverage may overlap."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-22-december-2026/",
+        "reason": "December 22 retrospective weekly bulletin, underlying primary document not independently accessed; no new update established."
+      }
+    ],
+    "limitations": "WHO EMRO access remains unavailable. Full FT article inaccessible. Earlier prior-day and production deduplication incomplete; no new qualifying development verified, not proof none occurred.",
+    "production_changes": "None."
+  }
+}

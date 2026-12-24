@@ -1,0 +1,74 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T104451-0800",
+  "scheduled_for": "2026-12-24T10:44:51-08:00",
+  "started_at": "2026-12-24T10:41:24-08:00",
+  "completed_at": "2026-12-24T10:42:46-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T09:43:17-08:00",
+    "end": "2026-12-24T10:42:46-08:00",
+    "basis": "Prior heartbeat completion through observation close; earlier dated substantive evidence eligible as supplementary recall only if not previously recorded. Invoked before nominal scheduled time."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/?page=0",
+        "result": "Checked first; latest listed Dec 24 October response monitoring already recorded at 03:44. Other updates older."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "WHO-focused search second; direct EMRO access failed. WHO Health Cluster domain result dated Dec 3, not new."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA Reuters AP casualties",
+      "WFP UNICEF aid crossings water food",
+      "MSF ICRC PRCS hospital ambulance fuel evacuation",
+      "ceasefire negotiations hostages detainees",
+      "displacement shelter flooding infrastructure",
+      "WHO domain medical evacuation",
+      "WAFA latest casualties",
+      "latest afternoon strikes aid",
+      "UN News humanitarian",
+      "Rafah crossings medical evacuations",
+      "PRCS hospital ambulance",
+      "Reuters Anadolu ceasefire"
+    ],
+    "deduplication": "Read all ten earlier Dec 24 heartbeats and eleven Dec 23 heartbeats (13:44–23:44); earlier Dec 23 and historical production not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://www.azernews.az/region/269806.html",
+        "reason": "Repetition of Middle East Eye's report of 260 patients refused entry by Egypt, already logged Dec 23 23:44."
+      },
+      {
+        "url": "https://clashreport.com/world/articles/gaza-s-sole-children-s-hospital-loses-main-generator-as-egypt-blocks-evacuations-xpkmh16tgml",
+        "reason": "Repeats prior Egypt evacuation obstruction and Rantisi generator/oxygen failure. Linked MEE source unavailable on this attempt."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Full article inaccessible; search summary insufficient, previously screened."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails",
+        "reason": "Previously logged Hamdan family, tent strike and oxygen supply failure; conflicting tent injury figures not established as an independently dated revision."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178094",
+        "reason": "Previously recorded port-area strike and overlapping aggregate."
+      }
+    ],
+    "limitations": "Persistent WHO EMRO and FT access failures; UN News domain blocked by robots.txt; linked MEE article inaccessible in this run but prior ledger confirms duplicate. Remaining coverage useful; no verified new qualifying development, not proof none occurred. No new material reduction in overall watch capability identified.",
+    "production_changes": "None."
+  }
+}

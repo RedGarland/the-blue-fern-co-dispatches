@@ -1,0 +1,78 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T104451-0800",
+  "scheduled_for": "2026-12-25T10:44:51-08:00",
+  "started_at": "2026-12-25T10:44:32-08:00",
+  "completed_at": "2026-12-25T18:46:32.340Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-25T09:43:54-08:00",
+    "end": "2026-12-25T18:46:32.340Z",
+    "basis": "Previous heartbeat completion through observation close; older traceable substantive recall eligible only if not already logged."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "First search and homepage check; latest listing December 24 October response monitoring already logged; no new update."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "WHO-focused search second; both regional homepage and situation reports inaccessible. Global WHO emergency overview retrieved as fallback; no new dated Gaza update listed."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "casualties hospital fuel",
+      "WAFA injuries and crossings",
+      "humanitarian aid water displacement",
+      "ceasefire negotiations detention hostages",
+      "UNICEF WFP UNRWA MSF ICRC",
+      "Arabic casualties hospital crossings",
+      "WAFA latest casualties",
+      "Al-Rantisi ambulance fuel",
+      "COGAT crossings aid trucks",
+      "rain flooding shelter civil defense",
+      "Al Jazeera Reuters AP Middle East Eye",
+      "detainee releases ceasefire talks"
+    ],
+    "deduplication": "Independently retrieved and screened all 24 December 24 and all 10 preceding December 25 heartbeats. Historical production records and older ledger dates not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://tribune.com.pk/story/2647359/12-children-at-risk-of-dying-within-hours-as-gaza-hospital-generators-lack-fuel",
+        "reason": "December 25 republication of Anadolu interview with hospital director on Thursday; 12 children, 3 ICU beds, 9 incubators, 20–30% capacity and conditional shutdown warning already recorded December 24 12:44 and 13:44. No evidence of subsequent shutdown."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "December 24 FT article paywalled; indexed summary only. Same candidate previously withheld December 24 09:44; no newly verifiable evidence."
+      },
+      {
+        "url": "https://www.un.org/sg/fr/node/401528",
+        "reason": "December 24 UN briefing food-access metrics already logged December 24 14:44; direct retrieval failed, indexed text available."
+      },
+      {
+        "url": "https://apnews.com/article/3fca42eebe76f34017d905e028e1c84a",
+        "reason": "Hostage investigation and Jabaliya displacement already logged December 25 01:44."
+      },
+      {
+        "url": "https://www.arabnews.com/middle-east/us-senators-urge-israeli-pm-to-lift-medical-evacuation-ban-on-palestinians-3017754",
+        "reason": "Medical referral court extension already logged December 25 08:44."
+      },
+      {
+        "url": "https://www.muslimnetwork.tv/winter-storms-kill-22-palestinians-in-gaza-as-israeli-blockade-deepens-flood-crisis/",
+        "reason": "Winter storm cumulative deaths already logged December 24 07:44."
+      }
+    ],
+    "limitations": "Persistent WHO EMRO retrieval failure, FT paywall and UN briefing direct-access failure; useful OCHA, WHO global and reporting coverage remains. Some targeted searches returned stale or irrelevant results. No newly qualifying evidence verified; not proof no developments occurred. No additional material deterioration relative to prior degraded runs.",
+    "production_changes": "None."
+  }
+}

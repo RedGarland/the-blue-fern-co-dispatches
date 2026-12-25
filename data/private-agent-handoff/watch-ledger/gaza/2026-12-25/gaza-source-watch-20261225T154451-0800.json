@@ -1,0 +1,108 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T154451-0800",
+  "scheduled_for": "2026-12-25T15:44:51-08:00",
+  "started_at": "2026-12-25T15:40:50-08:00",
+  "completed_at": "2026-12-25T15:42:13-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-25T14:42:54-08:00",
+    "end": "2026-12-25T15:42:13-08:00",
+    "basis": "Previous persisted completion to current observation close; scheduler invoked before nominal scheduled time. Earlier recall admitted only for distinct newly recovered evidence."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261225-dropsite-church-area-housing-loss-estimate",
+      "canonical_source_url": "https://www.dropsitenews.com/p/gaza-christmas-church-israel-strikes-displacement",
+      "title": "Israel Bombs Homes Near Gaza’s Holy Family Church on Christmas Eve",
+      "publisher": "Drop Site News",
+      "source_date": "2026-12-25",
+      "publication_date": "2026-12-25",
+      "event_date": "2026-12-24",
+      "publication_timestamp": null,
+      "event_timestamp": null,
+      "location": "Al-Fawakhir neighborhood near Holy Family Catholic Church, Gaza City",
+      "affected_population_system": "Residents and previously displaced households; residential shelter",
+      "supporting_passage": "He estimated that 15 to 16 homes were destroyed.",
+      "source_type": "Original on-the-ground journalism with named resident testimony; directly retrieved article",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "summary": "A resident interviewed by Drop Site estimates 15–16 homes were destroyed in the church-area strike and says his children slept outdoors overnight. This adds specific housing-loss and post-strike displacement evidence to the already logged incident; the number is a witness estimate, not an independently verified damage assessment.",
+      "discovery_context": {
+        "query": "Gaza December 25 2026 displacement flooding homes shelter",
+        "article_lines": "16–23",
+        "classification_basis": "December 24 23:44 heartbeat gaza-20261224-alaraby-church-area-strike-civilian-injuries-building-fuel-fire documented minor injuries and destruction of one residential building, not the number of homes or overnight exposure. December 25 01:44 Jabaliya housing loss is geographically distinct. All 39 prior December 24–25 heartbeat findings screened. Newly recovered earlier reporting, not a confirmed event or publication within the latest hour.",
+        "corroborating_sources": [
+          {
+            "url": "https://www.alaraby.com/news/عشية-الميلاد-غارة-إسرائيلية-قرب-كنيسة-دير-اللاتين-في-غزة",
+            "publisher": "Alaraby TV",
+            "publication_date": "2026-12-24",
+            "note": "Earlier ledger documents correspondent reporting of residential damage in same general church area, but does not establish number of homes. Neighborhood labels differ."
+          }
+        ],
+        "unknowns": "Exact event and publication hour, independently verified number of homes, displaced household count, precise neighborhood boundary."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first and directly retrieved homepage. Latest listed report December 24 October flash appeal monitoring already logged."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Searched second; regional page direct retrieval failed. Global WHO emergency overview retrieved as fallback; no fresh Gaza-specific primary release surfaced."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "queries": [
+      "Gaza December 25 2026 killed injured strike WAFA Anadolu",
+      "Gaza December 25 2026 displacement flooding homes shelter",
+      "Gaza December 25 2026 aid crossings food water fuel",
+      "Gaza December 25 2026 hospital ambulance medical evacuation",
+      "Gaza December 25 2026 ceasefire negotiations detainees hostages",
+      "Gaza December 25 2026 UN UNICEF UNRWA WFP MSF ICRC",
+      "غزة 25 ديسمبر 2026 قصف إصابات مستشفى معبر",
+      "Gaza December 25 2026 latest Reuters AP Al Jazeera",
+      "Gaza December 25 2026 Palestine Red Crescent ambulance",
+      "Gaza December 25 2026 crossings authority trucks Rafah",
+      "Gaza December 25 2026 water sanitation municipality fuel",
+      "Gaza December 25 2026 detainees released ceasefire talks"
+    ],
+    "deduplication": "All 39 December 24–25 prior heartbeats read across batches; first batch hit connector call cap after 16 reads, remaining 23 read separately. Latest completion confirmed. Historical production not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Already considered and withheld in prior heartbeat; no newly verified primary evidence."
+      },
+      {
+        "url": "https://www.arabnews.com/middle-east/us-senators-urge-israeli-pm-to-lift-medical-evacuation-ban-on-palestinians-3017754",
+        "reason": "Already logged December 25 08:44."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178092",
+        "reason": "December 24 Deir al-Balah strike already logged."
+      },
+      {
+        "url": "https://clashreport.com/world/articles/gaza-s-sole-children-s-hospital-loses-main-generator-as-egypt-blocks-evacuations-xpkmh16tgml",
+        "reason": "Earlier generator and evacuation reporting already logged; not verified as new outage."
+      },
+      {
+        "url": "https://www.dropsitenews.com/p/gaza-christmas-church-israel-strikes-displacement",
+        "reason": "Do not separately count already logged Jabalia displacement or earlier fatalities; Caritas-adjacent strike lacks verified new humanitarian service impact; crop damage testimony not promoted separately."
+      }
+    ],
+    "limitations": "Persistent WHO regional access failure; witness estimate not independently confirmed; exact publication and event hour unavailable; historical production not independently screened.",
+    "notification_decision": "Notify for new housing-loss follow-up evidence.",
+    "production_changes": "None."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T124451-0800",
+  "scheduled_for": "2026-12-25T12:44:51-08:00",
+  "started_at": "2026-12-25T12:41:57-08:00",
+  "completed_at": "2026-12-25T20:43:20.031Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-25T19:43:03.351Z",
+    "end": "2026-12-25T20:43:20.031Z",
+    "basis": "Previous heartbeat completion to observation close; earlier recall only for newly verified distinct developments."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "First search; indexed homepage latest December 24 October response monitoring, already logged according to previous heartbeat."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Second search; direct regional situation reports inaccessible; no newly dated Gaza-specific official update surfaced."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "casualties and strikes WAFA Anadolu",
+      "hospital ambulance fuel evacuation",
+      "aid crossings food water WFP",
+      "displacement flooding shelter infrastructure",
+      "ceasefire negotiations detention hostages",
+      "UNRWA UNICEF ICRC",
+      "Friday injuries",
+      "Arabic casualties crossings hospitals",
+      "Reuters AP Al Jazeera",
+      "WAFA",
+      "medical evacuation",
+      "crossing authority aid"
+    ],
+    "deduplication": "Independently retrieved all 12 earlier December 25 heartbeats; prior 11:44 heartbeat documents screening all 24 December 24 heartbeats and 11 earlier December 25 records. Attempt to independently re-read December 24 directory failed; subsequent batch hit tool-call cap. Relied on previous verified screening for older items. Production records not rescanned.",
+    "excluded": [
+      {
+        "url": "https://aa.com.tr/en/middle-east/12-children-at-risk-of-dying-within-hours-as-gaza-hospital-generators-lack-fuel/4170536",
+        "reason": "Prior 11:44 heartbeat confirms Thursday interview and previously recorded conditional warning; no newly confirmed shutdown."
+      },
+      {
+        "url": "https://www.arabnews.com/middle-east/israeli-strikes-across-gaza-leave-some-families-homeless-3017749",
+        "reason": "AP Jabaliya displacement already logged 01:44; updated timestamp does not establish new facts."
+      },
+      {
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza",
+        "reason": "Same three-area strikes and damage already covered; no distinct new impact in accessible text."
+      },
+      {
+        "url": "https://www.arabnews.com/middle-east/us-senators-urge-israeli-pm-to-lift-medical-evacuation-ban-on-palestinians-3017754",
+        "reason": "Already logged 08:44."
+      },
+      {
+        "url": "https://egyptian-gazette.com/world/israel-restricted-gaza-aid-despite-ceasefire-deal-report/",
+        "reason": "Guardian analysis already logged December 24, as confirmed by previous heartbeat."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/24/gaza-154-aid-and-goods-trucks-enter-via-kerem-shalom-as-two-crossings-remain-closed",
+        "reason": "Already logged 06:44."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178092",
+        "reason": "December 24 Deir al-Balah incident already covered per previous heartbeat."
+      },
+      {
+        "url": "https://mereja.com/index/840802",
+        "reason": "Convoy dispatch report only, not confirmed entry or delivery; no independent primary corroboration."
+      },
+      {
+        "url": "https://www.saba.ye/en/news3867794.htm",
+        "reason": "Individual case not independently corroborated in bounded results."
+      }
+    ],
+    "limitations": "Persistent WHO EMRO retrieval failure and sparse date-specific results; prior-day independent rescan incomplete. No new qualifying development verified; not proof of absence. No material change to core coverage from prior degraded run.",
+    "notification_decision": "Suppress if heartbeat persisted; no new qualifying development or materially worsened core coverage.",
+    "production_changes": "None."
+  }
+}

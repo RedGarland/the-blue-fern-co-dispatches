@@ -1,0 +1,75 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T114451-0800",
+  "scheduled_for": "2026-12-25T11:44:51-08:00",
+  "started_at": "2026-12-25T11:40:36-08:00",
+  "completed_at": "2026-12-25T19:43:03.351Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-25T18:46:32.340Z",
+    "end": "2026-12-25T19:43:03.351Z",
+    "basis": "Previous heartbeat completion to observation close; older substantive recall eligible only if newly verified and not previously recorded."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "First targeted search and direct homepage check; latest posting December 24 October response monitoring opened and already recorded December 24 03:44."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "WHO-focused search second; EMRO situation reports direct retrieval failed. WHO global emergency situation reports available, no new dated Gaza-specific report surfaced."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "casualties and displacement",
+      "hospital and ambulance fuel",
+      "crossings aid water and food",
+      "ceasefire detention hostages",
+      "UN humanitarian agencies and ICRC",
+      "Arabic injuries hospital crossings",
+      "WAFA latest casualties",
+      "PRCS Al-Rantisi fuel",
+      "COGAT and crossings authority",
+      "Reuters AP ceasefire military",
+      "Arabic casualties water displacement",
+      "Arabic Al-Rantisi fuel restoration"
+    ],
+    "deduplication": "Retrieved and screened all 24 December 24 heartbeats and 11 preceding December 25 heartbeats (35 total). Prior 10:44 heartbeat confirms earlier exclusions and duplicate history. Older ledger dates and production records were not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty",
+        "reason": "Direct report describes ongoing refuge of at least 300 Christians at Holy Family Church and Christmas observances, not a newly established displacement or capacity change; church-area strike already recorded December 24 23:44."
+      },
+      {
+        "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+        "reason": "Opened original report; truck shortfall already recorded December 24 02:44. No new update since previous watch."
+      },
+      {
+        "url": "https://en.yenisafak.com/world/israeli-attacks-kill-3-palestinians-including-couple-wound-12-in-gaza-3727146",
+        "reason": "December 25 republication of Anadolu reporting about Thursday December 24 Khan Younis, Deir al-Balah and Gaza City port attacks; incidents already recorded December 24 01:44, 06:44 and 11:44."
+      },
+      {
+        "url": "https://aa.com.tr/en/middle-east/12-children-at-risk-of-dying-within-hours-as-gaza-hospital-generators-lack-fuel/4170536",
+        "reason": "Direct original article confirms director interview was Thursday; ICU capacity and conditional shutdown warning already recorded December 24 12:44 and 13:44. No new shutdown verified."
+      },
+      {
+        "url": "https://www.arab48.com/",
+        "reason": "December 25 timestamped liveblog summarizes December 24 ministry toll, winter emergency committee figures, Deir al-Balah strikes and Abu Safiya appeal already recorded. No distinct new event confirmed; article dated Thursday coverage."
+      }
+    ],
+    "limitations": "Persistent WHO EMRO direct retrieval failure; useful OCHA, global WHO and established reporting coverage remains. Several search queries yielded sparse or stale results; no new qualifying evidence verified, not proof of absence. No material deterioration from prior degraded check.",
+    "notification_decision": "Suppress: no new qualifying findings and no newly material degradation beyond persistent WHO regional retrieval limitation, provided heartbeat persistence succeeds.",
+    "production_changes": "None."
+  }
+}

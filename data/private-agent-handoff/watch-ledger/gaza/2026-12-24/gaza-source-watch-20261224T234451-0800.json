@@ -1,0 +1,107 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T234451-0800",
+  "scheduled_for": "2026-12-24T23:44:51-08:00",
+  "started_at": "2026-12-24T23:41:25-08:00",
+  "completed_at": "2026-12-25T07:43:01.180Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-25T06:50:56.855Z",
+    "end": "2026-12-25T07:43:01.180Z",
+    "basis": "Previous persisted observation completion to current search close; earlier reports eligible only for newly recovered material evidence, not assumed to be events within this hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261224-alaraby-church-area-strike-civilian-injuries-building-fuel-fire",
+      "canonical_source_url": "https://www.alaraby.com/news/عشية-الميلاد-غارة-إسرائيلية-قرب-كنيسة-دير-اللاتين-في-غزة",
+      "title": "عشية الميلاد.. غارة إسرائيلية قرب كنيسة دير اللاتين في غزة",
+      "publisher": "Alaraby TV",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "location": "Residential area near Holy Family Catholic Church, Gaza City (Alaraby identifies al-Zaytoun)",
+      "affected_population_system": "Residents and displaced people; residential housing and nearby fuel retail infrastructure; civil defense response.",
+      "supporting_passage": "وأضاف أنّ عددًا من المواطنين أصيبوا بجروح طفيفة، ويجري تقديم الرعاية الطبية لهم.",
+      "source_type": "Established broadcaster, attributed correspondent reporting; full article accessible",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "summary": "Alaraby's correspondent reports several people sustained minor injuries, a multistory residential building was completely destroyed, and a fire broke out at a nearby fuel sales point following an Israeli strike and evacuation order near the Holy Family church during Christmas Eve. Civil defense teams were reportedly on their way. No exact injury count, verified displacement count, church damage, or independently verified extent of fuel disruption.",
+      "discovery_context": {
+        "classification_basis": "Prior 21:44 heartbeat explicitly excluded the AP church-area strike because it did not establish injuries or material service disruption. Newly recovered full Arabic report supplies specific injury and infrastructure evidence; incident itself is not new to the watch, nor established to have occurred within the latest observation interval.",
+        "corroborating_sources": [
+          {
+            "url": "https://madar.news/غارة-لجيش-الاحتلال-قرب-كنيسة-دير-اللات/",
+            "publisher": "Madar News",
+            "publication_date": "2026-12-25",
+            "note": "Indexed report confirms residential-block strike and evacuation order; does not independently confirm injury details."
+          }
+        ],
+        "unknowns": "Exact event/publication time, number and civilian status of injured persons, independent injury and damage confirmation, displaced household count, duration of fuel disruption."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "checked",
+        "note": "First search and direct homepage accessible; December 24 October response monitoring already logged, December 22 response plan and December 17 situation report older."
+      },
+      {
+        "source": "WHO",
+        "status": "degraded",
+        "note": "Second search and direct EMRO OPT page attempted; inaccessible. Additional WHO-domain query yielded no fresh primary WHO update."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_topics": [
+      "December 25 WAFA casualties",
+      "December 25 aid water fuel crossings displacement",
+      "December 25 hospital evacuation ambulance",
+      "December 25 ceasefire detention hostages",
+      "WHO primary health evacuation",
+      "December 25 overnight Palestinian news",
+      "Date-filtered Gaza news",
+      "Arabic Gaza strikes and injuries",
+      "Arabic aid hospitals crossings",
+      "Anadolu December 25",
+      "WAFA December 25",
+      "UN UNICEF WFP ICRC aid"
+    ],
+    "duplicate_screening": {
+      "same_day_prior_heartbeats_independently_read": 9,
+      "prior_full_screening_relied_on": "21:44 heartbeat documents screening 21 earlier same-day files; 22:44 had no findings; relevant earlier hospital and casualty exclusions reviewed.",
+      "limitations": "Full independent 23-file batch exceeded connector limit; previous-day and production archives not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/12-children-at-risk-of-dying-within-hours-as-gaza-hospital-generators-lack-fuel/4170536",
+        "reason": "Recycled December 24 warning; capacity already logged and later restart recorded."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ak2-K3OZoro",
+        "reason": "Indexed Al Jazeera Arabic video description indicates continuing hospital equipment disruption despite restart, but direct retrieval failed and chronology unverified; not promoted."
+      },
+      {
+        "url": "https://www.reuters.com/world/us/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-reset-ties-2026-12-25/",
+        "reason": "Reaffirmation of plan; no concrete ceasefire/access change established."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Previously screened indexed article; no new primary verification."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO remains inaccessible.",
+      "Same-day deduplication relies partly on prior completed screening.",
+      "Finding is newly recovered earlier reporting, not verified current-hour occurrence.",
+      "Full video retrieval failed; excluded rather than treating as verified."
+    ],
+    "scope": "Supplementary private handoff only; no production, approval, publication or schedule changes."
+  }
+}

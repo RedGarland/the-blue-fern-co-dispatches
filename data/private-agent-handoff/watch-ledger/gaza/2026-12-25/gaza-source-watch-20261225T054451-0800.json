@@ -1,0 +1,93 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T054451-0800",
+  "scheduled_for": "2026-12-25T05:44:51-08:00",
+  "started_at": "2026-12-25T05:41:15-08:00",
+  "completed_at": "2026-12-25T05:42:15-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-25T04:46:54-08:00",
+    "end": "2026-12-25T05:42:15-08:00",
+    "basis": "Prior persisted completion to current search close; earlier evidence eligible only if materially new and adequately sourced."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "status": "checked",
+        "url": "https://www.ochaopt.org/",
+        "note": "Homepage retrieved; newest listing December 24 October response monitoring previously logged; December 22 plan and December 17 situation report older."
+      },
+      {
+        "source": "WHO",
+        "status": "partial",
+        "url": "https://www.emro.who.int/opt/",
+        "note": "Regional website inaccessible; global emergency page retrieved at https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt; no matching December 2026 text or fresh dated update established."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_cap": 12,
+    "queries": [
+      "Gaza December 25 2026 Friday wounded killed WAFA",
+      "غزة الجمعة 25 ديسمبر 2026 إصابة شهيد",
+      "Gaza December 25 2026 hospital ambulance fuel medical evacuation",
+      "Gaza December 25 2026 aid convoy crossings water food",
+      "Gaza December 25 2026 displacement flooding shelter infrastructure",
+      "Gaza December 25 2026 ceasefire negotiations hostages detainees",
+      "Gaza Friday December 25 2026 Darabiya drone injury Shifa",
+      "site:english.wafa.ps Gaza December 25 2026 injuries",
+      "Gaza December 25 2026 Palestinian Red Crescent hospital wounded",
+      "Egypt Gaza 340th convoy December 25 2026 aid Red Crescent",
+      "Gaza December 25 2026 UNICEF WFP ICRC UN humanitarian",
+      "غزة 25 ديسمبر 2026 وزارة الصحة التقرير اليومي معبر"
+    ],
+    "duplicate_screen": {
+      "prior_heartbeats_independently_read": 5,
+      "dates": [
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "note": "Both dated directories listed (24 and 5 files). Initial 29-file request hit tool-call cap; five same-day records subsequently retrieved and read, including immediately preceding run documenting independent screening of all 28 then-existing heartbeats. Previous-day screening relied on predecessor records; historical production not rescanned."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178096",
+        "reason": "December 24 port and Nuseirat injuries already logged."
+      },
+      {
+        "url": "https://refugeesps.net/post/38303/",
+        "reason": "December 25 indexed report attributes six port and four Nuseirat injuries to local and medical sources, matching counts/locations of December 24 WAFA reporting despite different date framing; direct retrieval failed, no clearly distinct incident established."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Previously screened medical evacuation reporting; no new update established."
+      },
+      {
+        "url": "https://www.un.org/sg/fr/node/401528?ut=",
+        "reason": "December 24 food security figures already recorded."
+      },
+      {
+        "url": "https://www.muslimnetwork.tv/winter-storms-kill-22-palestinians-in-gaza-as-israeli-blockade-deepens-flood-crisis/",
+        "reason": "Previously logged winter committee tally."
+      },
+      {
+        "url": "https://palinfo.com/news/2026/12/25/1127189/",
+        "reason": "Prior run held Darabiya injury as unverified; targeted searches this run did not establish corroboration."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO access remains degraded, unchanged from previous run.",
+      "Search results sparse, including no additional returned results for several targeted queries; absence of qualifying evidence is not proof no incidents occurred.",
+      "Independent duplicate screening limited to five same-day records; prior day relies on immediately preceding run's documented full review.",
+      "Nominal scheduled time later than supplied execution clock; actual timestamps retained."
+    ],
+    "notification": "No new qualifying findings and no newly material deterioration in watch coverage; suppress routine notification if heartbeat is persisted.",
+    "scope": "Supplementary private handoff only; no production, publication, approval or schedule changes."
+  }
+}

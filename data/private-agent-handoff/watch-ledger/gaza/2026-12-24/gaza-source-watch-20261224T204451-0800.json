@@ -1,0 +1,93 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T204451-0800",
+  "scheduled_for": "2026-12-24T20:44:51-08:00",
+  "started_at": "2026-12-24T20:49:08-08:00",
+  "completed_at": "2026-12-25T04:50:17.664Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-25T03:40:42.293Z",
+    "end": "2026-12-25T04:50:17.664Z",
+    "basis": "Previous recorded completion to current observation close; earlier same-day newly discovered evidence eligible, not presumed to have occurred in this interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261224-qatar-first-fuel-grant-delivery-214000l",
+      "canonical_source_url": "https://alquds.com/en/posts/532299-first-batch-of-qatari-fuel-grant-enters-gaza",
+      "title": "First batch of Qatari fuel grant enters Gaza",
+      "publisher": "Al-Quds",
+      "source_date": "2026-12-25",
+      "publication_date": "2026-12-25T00:13:00+02:00",
+      "event_date": "2026-12-24",
+      "location": "Gaza Strip",
+      "affected_population_system": "Hospital and health-center power generation; other essential services; specific hospital allocations unknown.",
+      "supporting_passage": "The first batch of the grant arrived, consisting of six trucks carrying 214,000 liters of fuel.",
+      "source_type": "Established local reporting with corroboration by direct attributed reporting and footage",
+      "classification": "follow-up",
+      "confidence": "high",
+      "summary": "Six trucks carrying 214,000 liters of fuel arrived on December 24 as the first installment of a previously announced 2.7-million-liter Qatari grant implemented with UNOPS. Delivery is not proof of distribution to Al-Rantisi or restored hospital capacity.",
+      "discovery_context": {
+        "classification_basis": "Actual first delivery, distinct from December 17 grant announcement; no matching finding in 20 same-day heartbeat files. Exact arrival time unverified; publication predates current window.",
+        "corroborating_sources": [
+          {
+            "url": "https://www.reutersconnect.com/item/qatar-delivers-first-shipment-of-fuel-aid-to-gaza-amid-shortages/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIyNDQzNDQ5OTc1",
+            "publisher": "Anadolu Agency via Reuters Connect",
+            "event_date": "2026-12-24"
+          },
+          {
+            "url": "https://www.aljazeera.net/news/2026/12/25/%D9%82%D8%B7%D8%B1-%D8%BA%D8%B2%D8%A9-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D9%88%D9%82%D9%88%D8%AF-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9",
+            "publisher": "Al Jazeera Arabic",
+            "source_date": "2026-12-25",
+            "note": "Quotes Qatari reconstruction committee spokesperson confirming six trucks and volume."
+          },
+          {
+            "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/17/qatar-provides-2.7-million-liters-of-fuel-grant-to-support-humanitarian-services-and-health-sector-in-gaza",
+            "publisher": "Qatar Ministry of Foreign Affairs",
+            "source_date": "2026-12-17",
+            "note": "Original grant announcement; not evidence of delivery."
+          }
+        ],
+        "unknowns": "Arrival time, facility-level allocation, actual generator restoration, further shipments."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "result": "First search; December 24 monitoring and December 22 response plan surfaced. Earlier monitoring already logged."
+      },
+      {
+        "source": "WHO",
+        "result": "Second search; EMRO emergency reports direct URL inaccessible. Global health cluster indexed; no newly verified primary WHO update."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA Dec 25 casualties",
+      "Dec 24–25 strikes and hospital",
+      "aid crossings water displacement",
+      "ceasefire detention hostages",
+      "WHO evacuation fuel",
+      "ICRC hospital evacuation",
+      "Dec 25 overnight news",
+      "UNFPA gender violence",
+      "water sanitation aid",
+      "Rafah evacuation detention",
+      "Qatari fuel first batch",
+      "Qatari fuel WHO trucks"
+    ],
+    "deduplication": "All 20 same-day files read and findings screened; previous-day directory listed (24 files), attempted full read exceeded connector tool-call limit. Prior production not independently rescanned.",
+    "excluded": [
+      "Prior Hamdan family strike, port injuries, Rantisi generator and capacity warning, WFP food figures, Guardian aid truck analysis and Senate evacuation request already logged or previously screened; older OCHA reports not treated as new. FT indexed evacuation metrics not promoted without full verification."
+    ],
+    "limitations": "WHO EMRO access failure; previous-day deduplication incomplete; discovery of earlier same-day fuel delivery, not a verified event within latest hour.",
+    "production_changes": "None."
+  }
+}

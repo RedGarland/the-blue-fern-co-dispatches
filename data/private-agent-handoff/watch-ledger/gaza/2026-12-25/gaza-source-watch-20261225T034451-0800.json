@@ -1,0 +1,125 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T034451-0800",
+  "scheduled_for": "2026-12-25T03:44:51-08:00",
+  "started_at": "2026-12-25T03:42:29-08:00",
+  "completed_at": "2026-12-25T03:43:58-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-25T02:50:41-08:00",
+    "end": "2026-12-25T03:43:58-08:00",
+    "basis": "Prior persisted completion to current search close; earlier reporting eligible as newly recovered evidence not previously logged."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261225-egypt-medical-evacuation-denials-260",
+      "canonical_source_url": "https://tob.news/egypt-denies-travel-permission-to-critically-ill-gaza-patients/",
+      "title": "Egypt denies travel permission to critically ill Gaza patients",
+      "publisher": "Daily Times of Bangladesh (reporting attributed to Middle East Eye)",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "event_date": null,
+      "location": "Gaza Strip; Rafah crossing, Egypt",
+      "affected_population_system": "At least 260 patients approved by Gaza's Ministry of Health for WHO-coordinated medical evacuation; cross-border medical referrals",
+      "supporting_passage": "At least 260 patients whose evacuations were approved by the Palestinian Ministry of Health remain unable to cross the Rafah border checkpoint",
+      "source_type": "Secondary reporting attributed to established news outlet, full text retrieved; original inaccessible",
+      "classification": "new",
+      "confidence": "medium",
+      "summary": "Newly recovered December 24 reporting alleges Egyptian travel restrictions prevent at least 260 approved patients from crossing Rafah for care. WHO spokesperson quoted clarifying that WHO coordinates transfers but does not select patients. No independent official confirmation of the count or new denial within the observation interval; Egyptian response not reported.",
+      "discovery_context": {
+        "query": "Gaza Friday December 25 2026 medical evacuation Egypt 260",
+        "published_at": null,
+        "original_reporting_url": "https://www.middleeasteye.net/live-blog/live-blog-update/egypt-refuses-entry-hundreds-approved-urgent-medical-evacuation-gaza-0",
+        "original_retrieval": "failed",
+        "corroborating_sources": [
+          {
+            "url": "https://clashreport.com/world/articles/gaza-s-sole-children-s-hospital-loses-main-generator-as-egypt-blocks-evacuations-xpkmh16tgml",
+            "publisher": "Clash Report",
+            "publication_date": "2026-12-24",
+            "independence": "Same Middle East Eye reporting, not independent confirmation"
+          }
+        ],
+        "classification_basis": "No matching finding in all 24 preceding-day and 3 same-day heartbeats independently retrieved. Earlier evidence newly recovered; production history not independently screened."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "status": "checked",
+        "url": "https://www.ochaopt.org/",
+        "note": "Latest December 24 October monitoring already logged; no new dated update identified."
+      },
+      {
+        "source": "WHO",
+        "status": "partial",
+        "url": "https://www.emro.who.int/opt/",
+        "note": "Direct regional site inaccessible; global WHO emergency page accessible; no new dated primary update established."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_cap": 12,
+    "queries": [
+      "Gaza December 25 2026 Friday latest casualties WAFA Anadolu",
+      "Gaza December 25 2026 Friday hospital ambulance medical fuel evacuation",
+      "Gaza December 25 2026 Friday aid convoy water food crossings",
+      "Gaza December 25 2026 Friday displacement infrastructure winter flooding",
+      "Gaza December 25 2026 Friday negotiations ceasefire hostages detention",
+      "Gaza December 25 2026 UNICEF UNRWA WFP ICRC humanitarian",
+      "غزة اليوم الجمعة 25 ديسمبر 2026 شهيد مصاب مساعدات",
+      "site:english.wafa.ps Gaza December 25 2026",
+      "site:aa.com.tr Gaza 25 December 2026 aid killed",
+      "Egypt Gaza 340th aid convoy December 25 2026 Red Crescent",
+      "site:who.int Gaza December 2026 evacuation",
+      "Gaza Friday December 25 2026 medical evacuation Egypt 260"
+    ],
+    "duplicate_screen": {
+      "prior_heartbeats_read": 27,
+      "dates": [
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "note": "Initial oversized request exceeded tool-call cap; recovered by smaller batches and independently read all 27 files. Earlier dates and historical production not rescanned."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.arabnews.com/middle-east/israeli-strikes-hit-across-gaza-3017749",
+        "reason": "AP republication; Jabaliya displacement already logged."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/12-children-at-risk-of-dying-within-hours-as-gaza-hospital-generators-lack-fuel/4170536",
+        "reason": "Previously recorded capacity warning and later generator restart."
+      },
+      {
+        "url": "https://en.yenisafak.com/world/israeli-attacks-kill-3-palestinians-including-couple-wound-12-in-gaza-3727146",
+        "reason": "Previously recorded December 24 incidents."
+      },
+      {
+        "url": "https://menatoday.info/news/israel-and-hamas-diverge-over-ceasefire-with-first-phase-set-to-expire",
+        "reason": "Recycled historical ceasefire narrative inconsistent with current timeline."
+      },
+      {
+        "url": "https://alquds.com/en/posts/532356-gaza-patients-between-death-on-waiting-lists-and-medical-evacuation-complexities",
+        "reason": "Opinion."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Previously screened older report with incomplete retrieval."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO direct access remains unavailable.",
+      "Middle East Eye original inaccessible; two secondary publications cite same reporting, not independent evidence.",
+      "Egypt aid convoy candidate visible only as linked headline on inaccessible Ahram page; delivery or novelty not verified.",
+      "Nominal scheduled time slightly later than observed execution clock; actual timestamps retained.",
+      "Historical production not rescanned."
+    ],
+    "scope": "Supplementary private handoff; no production, publishing, approval or schedule changes."
+  }
+}

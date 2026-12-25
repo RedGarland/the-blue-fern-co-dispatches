@@ -1,0 +1,71 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T174451-0800",
+  "scheduled_for": "2026-12-24T17:44:51-08:00",
+  "started_at": "2026-12-24T17:43:08-08:00",
+  "completed_at": "2026-12-25T01:44:15.644Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T16:50:19-08:00",
+    "end": "2026-12-25T01:44:15.644Z",
+    "basis": "Previous recorded observation close to current search completion; earlier substantive recall eligible only if sufficiently verified and nonduplicate."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "First search; homepage accessible and latest dated listing is December 24 October monitoring, already in 03:44 ledger."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Second search; global emergency page accessible; EMRO OPT direct access failed again. No new verified primary update."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "casualties",
+      "hospital fuel and ambulance capacity",
+      "aid crossings displacement flooding water",
+      "ceasefire negotiations detention hostages",
+      "UN protection and gender-based violence",
+      "WAFA late incidents",
+      "Anadolu late incidents",
+      "UN briefing protection verification",
+      "Reuters/AP late developments",
+      "hospital functionality figures",
+      "medical evacuation backlog",
+      "UNRWA UNICEF ICRC updates"
+    ],
+    "deduplication": "All 17 earlier same-day heartbeats fetched and parsed; prior 16:44 heartbeat documents previous-day screening limitations and Senate letter already recorded. Older production and previous-day files not independently rescanned this run.",
+    "excluded": [
+      {
+        "url": "https://www.middleeastmonitor.com/20261224-19-hospitals-in-gaza-out-of-service-as-patients-face-risk-of-death/",
+        "reason": "Full text cites unspecified-date Palestinian health data secondhand via RT, gives 38-hospital denominator without a reconciled baseline, and describes December 18 generator outage. No verified current-window capacity change."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Previously reviewed indexed summary; no new primary confirmation of metrics recovered."
+      },
+      {
+        "url": "https://www.un.org/sg/fr/node/401528",
+        "reason": "Previously logged food survey; direct page again inaccessible, indexed gender-based violence statement lacks specific new incident or service metric."
+      },
+      {
+        "url": "https://www.unocha.org/publications/report/occupied-palestinian-territory/occupied-palestinian-territory-humanitarian-needs-and-response-plan-2027-issued-december-2026",
+        "reason": "December 22 planning report, historical baseline rather than new hourly development; not independently screened against older production."
+      },
+      "December 24 casualty incidents, hospital warnings, food assistance cuts, aid-truck analysis and December 23 Senate letter repeat already screened reporting. December 25 targeted searches returned stale or unrelated results."
+    ],
+    "limitations": "Persistent WHO EMRO and UN briefing direct access failures; some searches returned stale material. Useful coverage remains, no newly demonstrated material deterioration in watch coverage relative to prior run. No qualifying finding verified; not evidence of absence.",
+    "production_changes": "None."
+  }
+}

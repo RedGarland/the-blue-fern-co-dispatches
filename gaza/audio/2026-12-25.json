@@ -1,0 +1,17 @@
+{
+  "dispatch_slug": "gaza",
+  "edition_date": "2026-12-25",
+  "generated_at": "2026-12-25T23:27:12.107190Z",
+  "audio_status": "audio_file_ready",
+  "audio_file": "2026-12-25.mp3",
+  "audio_url": "/gaza/audio/2026-12-25.mp3",
+  "audio_mime_type": "audio/mpeg",
+  "tts_provider": "openai",
+  "tts_model": "gpt-4o-mini-tts",
+  "tts_voice": "alloy",
+  "audio_duration_seconds": 70.704,
+  "audio_file_size_bytes": 1131264,
+  "transcript_url": "https://dispatches.thebluefernco.com/gaza/audio/2026-12-25-transcript.html",
+  "edition_url": "https://dispatches.thebluefernco.com/gaza/editions/2026-12-25/",
+  "script_text": "This is the Gaza Dispatch audio briefing for December 25, 2026.\n\nHere are the key source-backed developments from today's edition.\n\n1. Gaza's widows: Between motherhood, trauma and endless responsibilities. Al Jazeera spoke with widowed Palestinian mothers in Gaza about caring for their children while grieving and struggling to make ends meet. This was reported by Al Jazeera.\n\n2. Israel finds its military most likely killed captive soldier in Gaza. Al Jazeera reported that an Israeli military inquiry found that Tamir Nimrodi, a soldier held captive in Gaza, was most likely killed in an Israeli airstrike on October 9, 2023. This was reported by Al Jazeera.\n\n3. 'We pray to stop war': Gaza's Christians mark Christmas amid uncertainty. Al Jazeera reported that dozens gathered at Gaza's Holy Family Church for Christmas as members of the Christian community spoke of wanting ordinary life to return. This was reported by Al Jazeera.\n\nFor the full source-backed dispatch, read the December 25, 2026 Gaza edition at dispatches.thebluefernco.com."
+}

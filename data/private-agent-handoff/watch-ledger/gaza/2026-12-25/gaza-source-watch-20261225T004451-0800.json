@@ -1,0 +1,87 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T004451-0800",
+  "scheduled_for": "2026-12-25T00:44:51-08:00",
+  "started_at": "2026-12-25T00:49:00-08:00",
+  "completed_at": "2026-12-25T08:51:16.082Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-25T07:43:01.180Z",
+    "end": "2026-12-25T08:51:16.082Z",
+    "basis": "Previous heartbeat completion to current search close; earlier events only eligible when materially new evidence recovered."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "checked",
+        "url": "https://www.ochaopt.org/",
+        "note": "Latest listed December 24 October response monitoring already logged at 03:44; December 22 response plan and December 17 situation report older."
+      },
+      {
+        "source": "WHO",
+        "status": "degraded",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "note": "Direct regional reports inaccessible; WHO global emergency page https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt accessible, no fresh dated Gaza report visible."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "hospital fuel ambulance evacuation WHO UNICEF",
+      "aid crossings food water displacement",
+      "ceasefire negotiations detainees Reuters AP",
+      "Palestinian Red Crescent hospital evacuation",
+      "Friday casualties",
+      "December 24 couple strike",
+      "UN WFP UNICEF aid",
+      "Arabic Gaza casualties hospital",
+      "Al Jazeera latest strikes",
+      "medical evacuation WHO",
+      "infrastructure flooding crossing detention"
+    ],
+    "duplicate_screening": {
+      "previous_day_heartbeats_independently_read": 24,
+      "previous_day_date": "2026-12-24",
+      "limitations": "Historical production and earlier dates not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails",
+        "reason": "Previously logged Khan Younis couple and displacement tent casualties, Deir al-Balah and port incidents, oxygen failure, and Al-Aqsa capacity warning."
+      },
+      {
+        "url": "https://en.yenisafak.com/world/israeli-attacks-kill-3-palestinians-including-couple-wound-12-in-gaza-3727146",
+        "reason": "Anadolu republication of known December 24 incidents; victim name detail does not establish a new incident or material impact; conflicting aggregate not reconciled."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/12-children-at-risk-of-dying-within-hours-as-gaza-hospital-generators-lack-fuel/4170536",
+        "reason": "Earlier capacity warning already logged; later generator restart previously recorded."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Previously screened indexed report; full article remains paywalled, no new primary verification."
+      },
+      {
+        "url": "https://alquds.com/en/posts/532299-first-batch-of-qatari-fuel-grant-enters-gaza",
+        "reason": "Previously logged first fuel delivery."
+      },
+      {
+        "url": "https://www.un.org/sg/fr/node/401528",
+        "reason": "Previously logged survey findings."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO direct reports remain inaccessible; global WHO overview accessible but no new dated report identified.",
+      "FT full text unavailable.",
+      "No qualifying new development identified within bounded coverage; not proof no events occurred."
+    ],
+    "scope": "Supplementary private handoff only; no production, approval, publication or schedule changes."
+  }
+}

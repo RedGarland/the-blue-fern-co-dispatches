@@ -1,0 +1,67 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T164451-0800",
+  "scheduled_for": "2026-12-24T16:44:51-08:00",
+  "started_at": "2026-12-24T16:48:57-08:00",
+  "completed_at": "2026-12-24T16:50:19-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T15:51:19.469-08:00",
+    "end": "2026-12-24T16:50:19-08:00",
+    "basis": "Previous recorded observation close to current observation close; earlier newly recovered substantive evidence eligible only if not already recorded."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; December 24 October monitoring already recorded. Homepage and report accessible."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Checked second; global emergency page accessible, regional EMRO OPT page inaccessible; no newly verified primary update in search results."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "casualties",
+      "hospital capacity and fuel",
+      "displacement and crossings",
+      "ceasefire and detention",
+      "infrastructure and sanitation",
+      "food access",
+      "senators and evacuation",
+      "late WAFA incidents",
+      "stabilization force",
+      "WHO evacuation backlog",
+      "UN protection",
+      "official Senate letter"
+    ],
+    "deduplication": "All 16 earlier December 24 heartbeats fetched and parsed. December 23 full-day batch exceeded connector call limits; prior conversation retrieval confirmed December 23 Senate evacuation letter and court extension already logged. Older production not rescanned.",
+    "excluded": [
+      {
+        "url": "https://www.welch.senate.gov/wp-content/uploads/2026/12/Eisenkot-Letter-Medical-Evac-Corridor-from-Gaza-FINAL.pdf",
+        "reason": "Original December 23 signed letter recovered and visually checked; confirms previously reported evacuation request, not a new change to actual access. No reopening verified."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official",
+        "reason": "December 23 interview reiterates previously announced deployment timeline; no actual deployment verified; prior-day exact deduplication incomplete."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Full text paywalled; indexed summary insufficient to verify new evacuation metrics against previous records."
+      },
+      "OCHA October monitoring, Guardian cargo analysis, Hamdan family and tent strikes, Deir al-Balah and port injuries, Rantisi generator/oxygen and Al-Aqsa admission warnings, UN food survey and WFP funding gap already recorded."
+    ],
+    "limitations": "WHO EMRO unavailable, FT full text paywalled, previous-day ledger batch exceeded tool-call limit. No independently verified current-window development or sufficiently established nonduplicate supplementary finding. Search coverage remains useful.",
+    "production_changes": "None."
+  }
+}

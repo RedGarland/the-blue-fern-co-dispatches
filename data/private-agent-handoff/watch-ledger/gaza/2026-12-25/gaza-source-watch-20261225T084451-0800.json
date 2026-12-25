@@ -1,0 +1,116 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T084451-0800",
+  "scheduled_for": "2026-12-25T08:44:51-08:00",
+  "started_at": "2026-12-25T08:43:47-08:00",
+  "completed_at": "2026-12-25T08:45:47.494-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-25T07:48:06.878-08:00",
+    "end": "2026-12-25T08:45:47.494-08:00",
+    "basis": "Previous persisted completion to current check close; earlier recovered evidence distinguished from within-window events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261225-medical-evacuation-west-bank-court-extension",
+      "canonical_source_url": "https://www.arabnews.com/middle-east/us-senators-urge-israeli-pm-to-lift-medical-evacuation-ban-on-palestinians-3017754",
+      "title": "US senators urge Israeli PM to lift medical evacuation ban on Palestinians",
+      "publisher": "Arab News (reporting attributed to The Guardian and Gisha); Senator Peter Welch (primary corroboration of letter)",
+      "source_date": "2026-12-25",
+      "publication_date": "2026-12-25",
+      "event_date": null,
+      "location": "Gaza Strip; East Jerusalem and West Bank hospitals; Israel",
+      "affected_population_system": "Patients requiring specialist medical evacuation; referral corridor to Palestinian hospitals",
+      "exact_supporting_passage": "It instead requested an extension, which was granted by the court for Jan. 21 next year.",
+      "source_type": "Established news reporting attributed to named legal advocacy organization; official Senate release corroborates separate appeal",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "summary": "Arab News reports Israel's government requested and received an extension until January 21, 2027 to file an update in the High Court proceedings over its ban on Gaza medical evacuations to East Jerusalem and the West Bank. The December 23 official release confirms Senator Peter Welch and twenty colleagues urged urgent reopening of the corridor. This is a distinct referral route from the previously logged Rafah/Egypt restriction. No reopening or actual evacuation established. Court order date and exact time unknown; earlier recovered reporting, not confirmed within-hour event.",
+        "supporting_urls": [
+          "https://www.welch.senate.gov/welch-leads-twenty-senators-in-urging-israeli-pm-eisenkot-to-prioritize-medical-evacuations-for-civilians-in-gaza/"
+        ],
+        "official_letter_publication_date": "2026-12-23",
+        "reported_court_filing_deadline": "2027-01-21",
+        "limitations": "Primary court order not obtained; extension attributed to reporting citing Gisha. Senate release establishes the appeal, not the court extension or implementation. Arab News publication timezone not specified. No exact event date verified."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "status": "checked",
+        "url": "https://www.ochaopt.org/",
+        "note": "Searched first; retrieved homepage and December 24 October monitoring item; monitoring data and other older reporting already covered or outside window."
+      },
+      {
+        "source": "WHO",
+        "status": "partial",
+        "url": "https://www.emro.who.int/opt/",
+        "note": "Searched second; direct EMRO retrieval failed; WHO-attributed reporting accessible, including earlier FT and Arab News reports."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_cap": 12,
+    "queries": [
+      "Gaza December 25 2026 strikes civilians casualties displacement today",
+      "Gaza December 25 2026 aid crossings water food UN humanitarian",
+      "Gaza December 25 2026 hospital ambulance fuel evacuation health ministry",
+      "Gaza December 25 2026 ceasefire negotiations detention hostages",
+      "Gaza December 25 2026 UNICEF WFP UNRWA ICRC MSF",
+      "Gaza US senators medical evacuation letter December 25 2026",
+      "site:theguardian.com Gaza aid Israeli data 600 trucks December 2026 December 25",
+      "site:senate.gov Gaza medical evacuations Eisenkot December 2026 senators",
+      "Gaza December 25 2026 WAFA killed injured Gaza Friday",
+      "Gaza December 25 2026 Egypt 340th aid convoy winter garments crossing",
+      "غزة 25 ديسمبر 2026 مستشفى مياه شهداء اليوم",
+      "Gaza December 25 2026 Reuters AP Anadolu ceasefire civilian aid latest"
+    ],
+    "duplicate_screen": {
+      "prior_heartbeats_independently_read": 32,
+      "dates": [
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "note": "All 24 previous-day and eight current-day records retrieved and screened. Historical production records not independently rescanned."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+        "reason": "Already logged December 24 at 02:44."
+      },
+      {
+        "url": "https://en.yenisafak.com/world/israeli-attacks-kill-3-palestinians-including-couple-wound-12-in-gaza-3727146",
+        "reason": "Anadolu syndication of previously logged December 24 Hamdan family, tent, central Gaza and port strikes; no additional distinct verified impact."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/flash-appeal-response-monitoring-october-2026",
+        "reason": "Previously logged December 24 at 03:44."
+      },
+      {
+        "url": "https://www.arabnews.com/middle-east/israeli-strikes-hit-across-gaza-3017749",
+        "reason": "AP displacement report already logged December 25 at 01:44."
+      },
+      {
+        "url": "https://mereja.com/index/840802",
+        "reason": "Earlier Egyptian convoy dispatches reported via secondary aggregation; actual Gaza entry not established; withheld."
+      },
+      {
+        "url": "https://menatoday.info/news/israeli-pm-netanyahu-to-hold-security-meeting-after-delegation-returns-from-cairo",
+        "reason": "Internally inconsistent recycled historical story."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO direct retrieval remains inaccessible.",
+      "Court order not independently obtained; no confirmed current-hour event.",
+      "Historical production not rescanned."
+    ],
+    "scope": "Supplementary private handoff only; no production, approval, publication or schedule changes."
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T024451-0800",
+  "scheduled_for": "2026-12-25T02:44:51-08:00",
+  "started_at": "2026-12-25T02:49:16-08:00",
+  "completed_at": "2026-12-25T02:50:41-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-25T09:49:10Z",
+    "end": "2026-12-25T10:50:41Z",
+    "basis": "Prior persisted completion to current search close; earlier material eligible only if newly recovered and not duplicate."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "status": "checked",
+        "url": "https://www.ochaopt.org/content/flash-appeal-response-monitoring-october-2026",
+        "note": "December 24 October monitoring already logged; December 22 appeal and December 17 situation report older than interval."
+      },
+      {
+        "source": "WHO",
+        "status": "partial",
+        "url": "https://www.emro.who.int/opt/news/index.html",
+        "note": "WHO EMRO direct access returned internal error; WHO domain search and Health Cluster December 3 release accessible in index, no fresh primary update established."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_cap": 12,
+    "queries": [
+      "Gaza December 25 2026 today casualties strikes WAFA Anadolu",
+      "Gaza December 25 2026 hospital ambulance fuel medical evacuation",
+      "Gaza December 25 2026 aid crossings water food UN humanitarian",
+      "Gaza December 25 2026 displacement flooding infrastructure winter",
+      "Gaza December 25 2026 ceasefire negotiations hostages detention",
+      "site:ochaopt.org December 24 2026 Gaza humanitarian update",
+      "site:english.wafa.ps Gaza 25 December 2026",
+      "site:aa.com.tr Gaza 25.12.2026",
+      "site:who.int Gaza December 2026 medical evacuation",
+      "site:un.org Gaza December 25 2026 humanitarian",
+      "Gaza December 25 2026 latest Palestinian killed Friday",
+      "Gaza December 25 2026 PRCS hospital Friday Gaza"
+    ],
+    "duplicate_screen": {
+      "dates": [
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "prior_heartbeats_read": 26,
+      "note": "All 24 previous-day and 2 same-day files read in two batches. Initial batch hit tool-call cap after 16 files; remaining 10 retrieved separately. Historical production and December 23 ledger not independently rescanned."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://en.yenisafak.com/world/israeli-attacks-kill-3-palestinians-including-couple-wound-12-in-gaza-3727146",
+        "reason": "Syndicated Anadolu recap of December 24 Khan Younis, port and Deir al-Balah incidents; original article already cited in December 24 ledger. No new incident established."
+      },
+      {
+        "url": "https://apnews.com/article/3fca42eebe76f34017d905e028e1c84a",
+        "reason": "Jabaliya displacement and hostage investigation logged in previous run."
+      },
+      {
+        "url": "https://www.muslimnetwork.tv/winter-storms-kill-22-palestinians-in-gaza-as-israeli-blockade-deepens-flood-crisis/",
+        "reason": "December 24 winter committee tally already recorded."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Older medevac report, search summary available but full text paywalled; underlying figures and novelty not adequately verified. Not promoted."
+      }
+    ],
+    "limitations": [
+      "Direct WHO EMRO access remains unavailable; alternative indexed WHO sources did not establish a fresh update.",
+      "FT full text unavailable; older medevac candidate not promoted.",
+      "No claim that no developments occurred; only no qualifying new evidence within bounded search."
+    ],
+    "notification_basis": "No new qualifying development. WHO direct access remains degraded; no production changes."
+  }
+}

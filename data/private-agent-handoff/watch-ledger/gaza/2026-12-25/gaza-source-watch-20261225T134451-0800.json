@@ -1,0 +1,87 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T134451-0800",
+  "scheduled_for": "2026-12-25T13:44:51-08:00",
+  "started_at": "2026-12-25T13:40:12-08:00",
+  "completed_at": "2026-12-25T13:40:58-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-25T12:43:20.031-08:00",
+    "end": "2026-12-25T13:40:58-08:00",
+    "basis": "Prior heartbeat completion through search close; earlier recall eligible only for substantively new verified evidence."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/?page=0",
+        "result": "Checked first; latest listed publication December 24 October flash appeal monitoring, previously logged."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Checked second; EMRO direct retrieval failed again. Global WHO emergency overview retrieved; no newly dated Gaza-specific official update surfaced."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "Friday strike casualties",
+      "hospital ambulance fuel evacuation",
+      "crossing aid trucks food water",
+      "displacement flooding infrastructure",
+      "ceasefire negotiations detainees hostages",
+      "WAFA",
+      "Anadolu",
+      "Al Jazeera",
+      "UN humanitarian",
+      "Reuters",
+      "AP",
+      "UNICEF PRCS WFP MSF ICRC"
+    ],
+    "deduplication": "Retrieved December 25 09:44 through 12:44 heartbeat records directly (4); relied on their documented prior screening of December 24–25 records and visible earlier findings. Full historical production and ledger not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty",
+        "reason": "Ongoing church refuge and Christmas observances, already screened at 11:44; no newly documented displacement change."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Previously withheld, paywall confirmed again; indexed summary does not provide newly verifiable evidence."
+      },
+      {
+        "url": "https://en.yenisafak.com/world/israeli-attacks-kill-3-palestinians-including-couple-wound-12-in-gaza-3727146",
+        "reason": "December 24 incidents previously screened and logged."
+      },
+      {
+        "url": "https://truthout.org/articles/5-babies-have-died-of-hypothermia-as-gaza-faces-winter-under-israeli-blockade/",
+        "reason": "December 18–21 deaths and cumulative five infant deaths, already reported by UNICEF and Reuters on December 23; not a newly reported death."
+      },
+      {
+        "url": "https://www.un.org/sg/fr/node/401528",
+        "reason": "December 24 food access metrics previously logged; direct retrieval remains inaccessible."
+      },
+      {
+        "url": "https://www.arabnews.com/middle-east/us-senators-urge-israeli-pm-to-lift-medical-evacuation-ban-on-palestinians-3017754",
+        "reason": "Already logged 08:44."
+      },
+      {
+        "url": "https://www.jns.org/news/israel-news/three-mobile-medical-clinics-enter-gaza-in-coordinated-aid-initiative",
+        "reason": "Already logged 07:44."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178117",
+        "reason": "Papal appeal, no distinct operational humanitarian change."
+      }
+    ],
+    "limitations": "Persistent regional WHO retrieval failure; FT paywall and UN briefing direct retrieval failure; useful OCHA and established reporting coverage remains. Date-specific search results sparse. No verified new qualifying finding; not proof of absence. No newly material deterioration relative to prior check.",
+    "notification_decision": "Suppress if heartbeat persisted; no new qualifying development or materially worsened core coverage.",
+    "production_changes": "None."
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T074451-0800",
+  "scheduled_for": "2026-12-25T07:44:51-08:00",
+  "started_at": "2026-12-25T07:45:45-08:00",
+  "completed_at": "2026-12-25T07:48:06.878-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-25T06:42:06-08:00",
+    "end": "2026-12-25T07:48:06.878-08:00",
+    "basis": "Previous persisted completion to current check close; earlier recovered reports separately classified."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261225-cogat-imc-three-mobile-clinics-entry",
+      "canonical_source_url": "https://www.jns.org/news/israel-news/three-mobile-medical-clinics-enter-gaza-in-coordinated-aid-initiative",
+      "title": "Three mobile medical clinics enter Gaza in coordinated aid initiative",
+      "publisher": "JNS (headline); COGAT (attributed underlying statement)",
+      "source_date": "2026-12-25",
+      "publication_date": null,
+      "event_date": "2026-12-24",
+      "location": "Gaza Strip",
+      "affected_population_system": "Civilian healthcare access and mobile medical services",
+      "exact_supporting_passage": "Yesterday, three mobile medical clinics entered the Gaza Strip as part of an @IMC_Worldwide initiative, in coordination with COGAT.",
+      "source_type": "Official agency statement reproduced in indexed and retrieved third-party mirrors; matching news headline",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "summary": "COGAT reports three mobile clinics entered Gaza on December 24 as part of an International Medical Corps initiative. New to the screened watch ledger; not a confirmed within-hour event. Entry is not proof of commissioning or treatment capacity.",
+        "supporting_urls": [
+          "https://www.sotwe.com/cogatonline?lang=en",
+          "https://lakewoodjournal.com/on-x-ocean-county-tops-4-5-inches-of-rain-as-storm-sets-new-jersey-records-dec-25/",
+          "https://www.teapaw.org/cogatonline"
+        ],
+        "official_profile_url": "https://x.com/cogatonline",
+        "limitations": "Direct X and JNS retrieval failed. JNS indexed headline agrees; displayed article date conflicts with crawl date, so publication_date is null. Quotation is from retrieved mirror of named official account and dated indexed reproduction; no independent IMC confirmation, exact announcement time, location, staffing or operational status verified. Mirrors are not independent sources."
+      }
+    },
+    {
+      "finding_id": "gaza-20261224-aj-rantisi-restart-capacity-disputed",
+      "canonical_source_url": "https://www.youtube.com/watch?v=ak2-K3OZoro",
+      "title": "قصف إسرائيلي يستهدف بناية سكنية بعد إخلائها في حي الدرج بمدينة غزة",
+      "publisher": "Al Jazeera Arabic",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "event_date": null,
+      "location": "Al-Rantisi Children's Hospital, Gaza City",
+      "affected_population_system": "Pediatric hospital power and critical clinical equipment",
+      "exact_supporting_passage": "الأزمة لا تزال قائمة رغم إعلان وزارة الصحة بشأن إعادة تشغيل المولد، مشيراً إلى أن المستشفى يعتمد حالياً على مولد صغير للإضاءة فقط مما تسبب في توقف الأجهزة الرئيسية",
+      "source_type": "Established news organization's verified video channel, indexed description of correspondent report",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "summary": "Al Jazeera Arabic correspondent report explicitly says the crisis persisted despite the ministry's announcement of restart, reporting reliance on a small generator for lighting only and major equipment stopped. Distinct from earlier generator failure and official restart claims; raises a discrepancy in functional restoration, not a verified subsequent failure. Newly recovered Dec 24 reporting.",
+        "related_prior_finding_id": "gaza-20261224-moh-rantisi-main-generator-restart-7859",
+        "related_official_source": "https://t.me/MOHMediaGaza/7859",
+        "limitations": "Exact reporting time and chronology of observed equipment state versus actual restart not verified. Video description retrieved; no independent confirmation of current status. No claim that main generator definitely failed again."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "status": "checked",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+        "note": "Searched first; Dec 17 report and OCHA territory index surfaced; Dec 24 monitoring item already logged."
+      },
+      {
+        "source": "WHO",
+        "status": "partial",
+        "url": "https://www.emro.who.int/opt/",
+        "note": "Searched second, direct EMRO retrieval failed; WHO-attributed FT report previously screened."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_cap": 12,
+    "queries": [
+      "Gaza December 25 2026 casualties displacement WAFA Anadolu today",
+      "Gaza December 25 2026 medical clinics COGAT WHO hospital fuel ambulance",
+      "Gaza December 25 2026 aid water food crossings UN UNICEF WFP",
+      "Gaza December 25 2026 ceasefire talks detainees hostages Reuters AP",
+      "mobile medical clinics Gaza December 24 2026 COGAT",
+      "غزة 25 ديسمبر 2026 وزارة الصحة إصابات قصف اليوم",
+      "Gaza December 25 2026 Palestinian Red Crescent aid convoy clinics",
+      "Gaza December 25 2026 water sanitation UNRWA UNICEF",
+      "three mobile medical clinics Gaza COGAT December 25 2026",
+      "Gaza Al Rantisi generator small lighting only December 24 2026 Al Jazeera",
+      "Gaza December 25 2026 latest casualties hospital strike today",
+      "site:internationalmedicalcorps.org Gaza mobile clinics December 2026"
+    ],
+    "duplicate_screen": {
+      "prior_heartbeats_independently_read": 31,
+      "dates": [
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "note": "All 24 previous-day and seven current-day records independently read in batches. Historical production records not rescanned."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://naba24.ps/en/post?id=27897&slug=israeli-strike-on-western-gaza-leaves-several-injured-one-in-critical-condition",
+        "reason": "Previously held eyewitness-only candidate; no independent corroboration found."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/24/gaza-154-aid-and-goods-trucks-enter-via-kerem-shalom-as-two-crossings-remain-closed",
+        "reason": "Already logged crossing breakdown."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails",
+        "reason": "Earlier generator outage, oxygen impact and strikes already logged."
+      },
+      {
+        "url": "https://apnews.com/article/3fca42eebe76f34017d905e028e1c84a",
+        "reason": "Already logged displacement and hostage investigation."
+      },
+      {
+        "url": "https://menatoday.info/news/israeli-pm-netanyahu-to-hold-security-meeting-after-delegation-returns-from-cairo",
+        "reason": "Internally inconsistent recycled historical ceasefire story."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO direct retrieval failed.",
+      "COGAT original post and full JNS article unavailable; no IMC confirmation.",
+      "Hospital status discrepancy not independently resolved.",
+      "Neither finding established as an event in the latest hour.",
+      "Historical production not rescanned."
+    ],
+    "scope": "Supplementary private handoff only; no production, approval, publication or schedule changes."
+  }
+}

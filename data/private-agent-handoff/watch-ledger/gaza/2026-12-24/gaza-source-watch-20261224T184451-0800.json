@@ -1,0 +1,74 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T184451-0800",
+  "scheduled_for": "2026-12-24T18:44:51-08:00",
+  "started_at": "2026-12-24T18:47:38-08:00",
+  "completed_at": "2026-12-25T02:48:35.826Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-24T17:44:15.644-08:00",
+    "end": "2026-12-25T02:48:35.826Z",
+    "basis": "Previous heartbeat completion through current search completion; date-indexed searches include December 25 local to Gaza; older recall eligible only if substantively new and verified."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first; homepage accessible; latest December 24 October response monitoring already logged at 03:44."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Searched second; global page accessible; regional EMRO situation reports URL inaccessible again; no new primary dated update identified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "December 25 casualties WAFA",
+      "hospital fuel medical evacuation ambulance",
+      "aid crossings water displacement",
+      "ceasefire detention hostages Reuters AP",
+      "WAFA site late incidents",
+      "Anadolu site late incidents",
+      "UNICEF UNRWA ICRC",
+      "MSF health",
+      "Arabic late casualties",
+      "UN OCHA late aid and water",
+      "WHO hospital evacuation",
+      "flooding infrastructure"
+    ],
+    "deduplication": "All 18 preceding same-day heartbeat files fetched and parsed; compared prior findings and latest run's documented exclusions. Previous-day and historical production not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-prime-minister-reaffirms-government-s-commitment-to-trump-s-gaza-plan/4170521",
+        "reason": "December 25 local-dated report of Thursday phone call reaffirms existing position; no concrete change to ceasefire terms, negotiations, or humanitarian access established."
+      },
+      {
+        "url": "https://reliefweb.int/map/occupied-palestinian-territory/shelter-flood-and-storm-impact-exposure-analysis-gaza-governorate-imagery-analysis-11122026-published-18122026-v1",
+        "reason": "December 24 repost of December 18 original analysis of December 11 imagery; no new event established."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails",
+        "reason": "Hamdan family and hospital oxygen disruption already captured."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261224-19-hospitals-in-gaza-out-of-service-as-patients-face-risk-of-death/",
+        "reason": "Previously screened at 17:44; no newly dated operational change."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Previously reviewed indexed summary; no new verification of underlying metrics."
+      }
+    ],
+    "limitations": "Persistent WHO EMRO access failure; several late-date searches returned older material. No newly demonstrated material degradation relative to prior run. No qualifying new development verified; not evidence of absence.",
+    "production_changes": "None."
+  }
+}

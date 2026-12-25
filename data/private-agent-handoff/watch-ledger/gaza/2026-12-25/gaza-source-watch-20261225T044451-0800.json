@@ -1,0 +1,102 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T044451-0800",
+  "scheduled_for": "2026-12-25T04:44:51-08:00",
+  "started_at": "2026-12-25T04:45:31-08:00",
+  "completed_at": "2026-12-25T04:46:54-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-25T03:43:58-08:00",
+    "end": "2026-12-25T04:46:54-08:00",
+    "basis": "Prior persisted completion to current search close; newly recovered earlier evidence eligible only if sufficiently sourced and not previously logged."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "status": "checked",
+        "url": "https://www.ochaopt.org/",
+        "note": "Homepage latest dated December 24 October monitoring already logged; December 22 response plan older."
+      },
+      {
+        "source": "WHO",
+        "status": "partial",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "note": "Regional reports page inaccessible again. Global emergency page accessible at https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt; no new dated primary development established."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "additional_search_cap": 12,
+    "queries": [
+      "Gaza December 25 2026 Friday killed injured WAFA Anadolu",
+      "Gaza December 25 2026 humanitarian aid convoy crossings water food",
+      "Gaza December 25 2026 hospital ambulance fuel medical evacuation",
+      "Gaza December 25 2026 displacement tents flooding infrastructure",
+      "Gaza December 25 2026 ceasefire talks hostages detention",
+      "Gaza December 25 2026 UNICEF UNRWA WFP ICRC aid",
+      "غزة الجمعة 25 ديسمبر 2026 شهيد إصابة مساعدات",
+      "Gaza Friday December 25 2026 Darabiya drone critically wounded WAFA Shifa",
+      "site:english.wafa.ps Gaza December 25 2026 wounded",
+      "Egypt Gaza aid convoy December 25 2026 Red Crescent",
+      "Gaza December 25 2026 latest Reuters AP Al Jazeera strikes aid",
+      "Gaza December 25 2026 ministry health daily report wounded"
+    ],
+    "duplicate_screen": {
+      "prior_heartbeats_read": 28,
+      "dates": [
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "note": "All 24 previous-day and four same-day hourly JSON files independently retrieved, using smaller batches after initial call cap. Historical production not rescanned."
+    },
+    "excluded_candidates": [
+      {
+        "url": "https://palinfo.com/news/2026/12/25/1127189/",
+        "reason": "December 25 Palestinian Information Center report of one critical injury near Darabiya roundabout, western Gaza City, with reported transfer to Al-Shifa. Full text retrieved but no named witness, medical or official attribution for this incident; targeted corroboration not found. Aggregate injury count in same article lower than preceding recorded ministry figure. Hold as unverified rather than qualifying finding.",
+        "supporting_passage": "وأُصيب مواطن بجروح حرجة، إثر استهدافه من طائرة مسيّرة إسرائيلية بالقرب من دوار درابية غربي مدينة غزة، حيث جرى نقله إلى مجمع الشفاء الطبي لتلقي العلاج."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178096",
+        "reason": "December 24 port and Nuseirat injuries already logged at 11:44; indexed text accessible, direct retrieval failed."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178094",
+        "reason": "December 24 port injury incident previously logged."
+      },
+      {
+        "url": "https://clashreport.com/world/articles/gaza-s-sole-children-s-hospital-loses-main-generator-as-egypt-blocks-evacuations-xpkmh16tgml",
+        "reason": "Generator failure and 260 medical evacuation denials already logged; restart subsequently reported."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails",
+        "reason": "Previously logged December 24 attacks and hospital disruption."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Older report previously screened; no independently established new update."
+      },
+      {
+        "url": "https://www.un.org/sg/fr/node/401528?ut=",
+        "reason": "December 24 food security findings already logged."
+      },
+      {
+        "url": "https://alquds.com/en/posts/532356-gaza-patients-between-death-on-waiting-lists-and-medical-evacuation-complexities",
+        "reason": "Opinion."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO regional reports page remains inaccessible; no newly established loss of coverage relative to prior run.",
+      "WAFA duplicate article direct access failed; indexed text available.",
+      "Some targeted searches returned stale or sparse results; absence of qualifying findings is not proof that no incidents occurred.",
+      "No historical production rescan."
+    ],
+    "scope": "Supplementary private handoff only; no production, publishing, approval or schedule changes.",
+    "notification": "No qualifying development or materially worsened watch coverage relative to previous run; suppress routine zero-result alert if heartbeat persisted."
+  }
+}

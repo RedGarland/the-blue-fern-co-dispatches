@@ -1,0 +1,144 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T014451-0800",
+  "scheduled_for": "2026-12-25T01:44:51-08:00",
+  "started_at": "2026-12-25T01:48:14-08:00",
+  "completed_at": "2026-12-25T09:49:10Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-25T08:51:16.082Z",
+    "end": "2026-12-25T09:49:10Z",
+    "basis": "Prior persisted completion to current search close; earlier reports eligible only for newly recovered material evidence."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261225-ap-jabaliya-displacement-christmas-eve-strikes",
+      "canonical_source_url": "https://apnews.com/article/3fca42eebe76f34017d905e028e1c84a",
+      "title": "Israel says soldier likely killed by Israeli strikes after abducted by Hamas, and other Mideast news",
+      "publisher": "Associated Press",
+      "source_date": "2026-12-25",
+      "publication_date": "2026-12-25",
+      "event_date": "2026-12-24",
+      "location": "Jabaliya, northern Gaza",
+      "affected_population_system": "Nearly 10 households reportedly rendered homeless; housing and shelter",
+      "supporting_passage": "In Jabaliya, in northern Gaza, nearly 10 families were left homeless, according to locals who said they were unable to salvage any belongings.",
+      "source_type": "Established wire service; indexed full report, direct retrieval failed",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "summary": "AP reports newly quantified displacement associated with overnight strikes; Israeli military says it targeted Hamas facilities. No casualties were reported by AP for these strikes. Not a new strike established within the observation hour.",
+      "discovery_context": {
+        "published_at": "2026-12-25T09:46:12Z",
+        "classification_basis": "New indexed AP report within observation window adds Jabaliya household displacement beyond prior church-area Gaza City impact; prior day screening relied on predecessor ledger.",
+        "independent_confirmation": null
+      }
+    },
+    {
+      "finding_id": "gaza-20261225-idf-nimrodi-investigation",
+      "canonical_source_url": "https://www.idf.il/en/mini-sites/idf-press-releases-israel-at-war/december-26-pr/summary-of-the-investigation-into-the-circumstances-of-the-death-of-staff-sergeant-tamir-nimrod/",
+      "title": "Summary of the Investigation into the Circumstances of the Death of Staff Sergeant Tamir Nimrod",
+      "publisher": "Israel Defense Forces",
+      "source_date": "2026-12-25",
+      "publication_date": "2026-12-25",
+      "event_date": "2023-10-09",
+      "location": "Northern Gaza",
+      "affected_population_system": "Hostages; family of Israeli soldier Tamir Nimrodi",
+      "supporting_passage": "The findings indicate that Tamir was most likely killed as a result of an IDF aerial strike on October 9th, 2023",
+      "source_type": "Primary official military investigation statement",
+      "classification": "follow-up",
+      "confidence": "high",
+      "summary": "Military released its completed investigation finding that the abducted soldier was most likely killed by an Israeli strike in October 2023. Family informed December 24, 2026. Confidence applies to the official finding, not independent proof of the underlying event.",
+      "discovery_context": {
+        "published_at": null,
+        "classification_basis": "Newly recovered official finding regarding historical death, not a new casualty; AP report at 09:46:12 UTC within window confirms announcement.",
+        "corroborating_sources": [
+          {
+            "url": "https://apnews.com/article/3fca42eebe76f34017d905e028e1c84a",
+            "publisher": "Associated Press",
+            "publication_date": "2026-12-25"
+          },
+          {
+            "url": "https://www.timesofisrael.com/tamir-nimrodi-abducted-alive-on-oct-7-killed-2-days-later-in-israeli-strike-idf-confirms/",
+            "publisher": "Times of Israel",
+            "publication_date": "2026-12-25"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "gaza-20261225-crossings-partial-kerem-shalom",
+      "canonical_source_url": "https://shehabnews.net/en/post?id=173977&slug=gunfire-and-explosions-in-gaza-as-israel-keeps-crossings-closed",
+      "title": "Gunfire and Explosions in Gaza as Israel Keeps Crossings Closed",
+      "publisher": "Shehab News Agency",
+      "source_date": "2026-12-25",
+      "publication_date": "2026-12-25",
+      "event_date": "2026-12-25",
+      "location": "Kerem Abu Salem (Kerem Shalom), Rafah, Zikim, Kissufim crossings",
+      "affected_population_system": "Humanitarian and commercial access, civilian movement",
+      "supporting_passage": "the Kerem Abu Salem crossing will operate partially today, Friday, while the Rafah land crossing and the Zikim and Kissufim crossings remain closed.",
+      "source_type": "Local news agency citing crossings authority; direct page retrieved",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "summary": "Daily crossing operational update: partial operation planned at Kerem Abu Salem; three other crossings remain closed. No actual truck throughput or new closure decision verified.",
+      "discovery_context": {
+        "published_at": "2026-12-25T08:55:00+02:00",
+        "classification_basis": "Earlier same-day local report newly recovered; publication predates current observation interval; no assertion of change from preceding day.",
+        "primary_authority_statement_url": null,
+        "actual_throughput": null
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "checked",
+        "url": "https://www.ochaopt.org/",
+        "note": "Latest December 24 October monitoring previously logged; December 22 plan and December 17 situation report older."
+      },
+      {
+        "source": "WHO",
+        "status": "degraded",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "note": "Direct regional page inaccessible; global WHO emergency overview reachable."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "hospital ambulance fuel evacuation",
+      "aid crossings water displacement",
+      "ceasefire negotiations hostages detention",
+      "UN UNICEF WFP humanitarian",
+      "Arabic casualties hospital",
+      "Friday WAFA Gaza strikes aid",
+      "Friday Palestinian news crossings",
+      "Arabic Friday Gaza",
+      "Nimrodi investigation",
+      "crossings authority partial opening",
+      "Jabaliya displacement AP"
+    ],
+    "duplicate_screening": {
+      "prior_heartbeats_independently_read": 2,
+      "prior_run": "gaza-source-watch-20261225T004451-0800",
+      "note": "Prior run documents screening 24 preceding-day heartbeats. No full historical production rescan."
+    },
+    "exclusions": [
+      "Al Jazeera December 24 casualties and hospital warnings already logged; Anadolu Rantisi warning recycled.",
+      "Older WHO medical evacuation report and December 22 OCHA appeal not newly established.",
+      "Unattributed overnight military activity without documented new civilian impact excluded.",
+      "Live dashboard entries with ambiguous timestamps or insufficient source attribution not promoted."
+    ],
+    "limitations": [
+      "WHO EMRO direct retrieval failed.",
+      "AP direct retrieval failed; full indexed wire text available.",
+      "Prior-day deduplication relies on previous run's documented screening.",
+      "Crossing update is earlier recovered information, not established change during the latest hour."
+    ],
+    "scope": "Supplementary private handoff only; no production, approval, publication or schedule changes."
+  }
+}

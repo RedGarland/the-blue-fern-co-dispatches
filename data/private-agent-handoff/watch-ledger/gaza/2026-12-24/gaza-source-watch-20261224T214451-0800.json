@@ -1,0 +1,95 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T214451-0800",
+  "scheduled_for": "2026-12-24T21:44:51-08:00",
+  "started_at": "2026-12-24T21:41:18-08:00",
+  "completed_at": "2026-12-25T05:42:46.769Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-25T04:50:17.664Z",
+    "end": "2026-12-25T05:42:46.769Z",
+    "basis": "Previous recorded observation close to current search completion; execution dispatched before nominal scheduled time. Newly recovered earlier evidence eligible if substantively new and nonduplicate."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261224-moh-rantisi-main-generator-restart-7859",
+      "canonical_source_url": "https://t.me/MOHMediaGaza/7859",
+      "title": "Ministry of Health announces restart of main generator at Al-Rantisi Children's Hospital",
+      "publisher": "Gaza Ministry of Health",
+      "source_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "location": "Al-Rantisi Specialized Children's Hospital, Gaza City",
+      "affected_population_system": "Pediatric patients, hospital electricity and continuity of medical services; previously reported intensive-care and neonatal patients at risk.",
+      "supporting_passage": "تُعلن وزارة الصحة عن إعادة تشغيل المولد الكهربائي الرئيسي بمستشفى الرنتيسي للأطفال، عقب توريد منظمة الأمم المتحدة للطفولة (اليونيسف) كمية من الزيوت اللازمة لإعادة تشغيله",
+      "source_type": "Official health authority statement on its identifiable media channel, corroborated by attributed local reporting",
+      "classification": "follow-up",
+      "confidence": "high",
+      "summary": "The ministry reports restarting the main generator after UNICEF supplied engine oil, restoring electricity and enabling continued pediatric care. This addresses an immediate need only; ongoing oil and spare-parts shortages remain unresolved. Neither oxygen plant restoration nor return to full ICU/incubator capacity, nor linkage to Qatari fuel, is established.",
+      "discovery_context": {
+        "classification_basis": "Newly recovered December 24 report of actual generator restart, distinct from failure, 24-hour warning, capacity losses and Qatari fuel entry logged earlier. Screened 21 prior same-day heartbeats; not an event proven to have occurred during this observation window.",
+        "corroborating_sources": [
+          {
+            "url": "https://palsawa.com/en/palestinian-news/2026/12/24/main-generator-restarts-at-gaza-s-rantisi-children-s-hospital-with-unicef-support",
+            "publisher": "Sawa",
+            "source_date": "2026-12-24",
+            "note": "Published 7:56 PM as displayed, timezone unverified; attributes restart to ministry."
+          },
+          {
+            "url": "https://t.me/s/mohmediagaza",
+            "publisher": "Gaza Ministry of Health",
+            "source_date": "2026-12-24",
+            "note": "Channel view contains full dated statement and link to post 7859; displayed time 17:50, timezone unverified."
+          }
+        ],
+        "unknowns": "Exact restart timestamp, durability of power supply, which main generator, oxygen production, current bed/incubator capacity, patient outcomes; no direct UNICEF confirmation retrieved."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "checked",
+        "note": "Latest indexed situation report dated December 17; October response monitoring published December 24 already logged."
+      },
+      {
+        "source": "WHO",
+        "status": "degraded",
+        "note": "WHO search and global situation report index checked; direct WHO EMRO OPT page inaccessible. No new primary WHO release recovered."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_topics": [
+      "WAFA casualties/displacement",
+      "Rantisi generator restart",
+      "aid/crossings/water/fuel",
+      "ceasefire/hostages/detention",
+      "hospital/ambulance/evacuation",
+      "flooding/shelter/food",
+      "December 25 strikes",
+      "WHO primary evacuation updates",
+      "Rantisi official corroboration",
+      "December 25 humanitarian access",
+      "December 25 negotiations/detainees",
+      "US senators medical evacuation letter"
+    ],
+    "duplicate_screening": {
+      "same_day_prior_heartbeats_reviewed": 21,
+      "previous_day_reviewed": false,
+      "production_reviewed": false
+    },
+    "exclusions": "Recycled casualties, previously logged food and aid reports, and hospital warnings excluded. Bus operator registration not evidence of operating routes. AP church-area strike report did not establish injuries or material service disruption; medical evacuation advocacy not confirmed as a new operational change.",
+    "limitations": [
+      "WHO EMRO inaccessible; useful OCHA, official health ministry and established reporting coverage remains.",
+      "Prior-day and historical production records not rescanned.",
+      "Publication/event exact times not verified; date-indexed search results do not establish current-hour occurrence."
+    ],
+    "scope": "Supplementary private handoff only; no approvals, publication, production changes or schedule changes."
+  }
+}

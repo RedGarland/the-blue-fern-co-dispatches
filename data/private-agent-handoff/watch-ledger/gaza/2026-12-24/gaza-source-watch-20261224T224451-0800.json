@@ -1,0 +1,89 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261224T224451-0800",
+  "scheduled_for": "2026-12-24T22:44:51-08:00",
+  "started_at": "2026-12-24T22:49:54-08:00",
+  "completed_at": "2026-12-25T06:50:56.855Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-24",
+    "start": "2026-12-25T05:42:46.769Z",
+    "end": "2026-12-25T06:50:56.855Z",
+    "basis": "Prior persisted observation completion to current search close; December 25 Gaza-local reporting included."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_checks": [
+      {
+        "source": "OCHA OPT",
+        "status": "checked",
+        "note": "First search; indexed homepage and report excerpts accessible; direct homepage open failed. December 24 October monitoring already logged; December 17 situation report older."
+      },
+      {
+        "source": "WHO",
+        "status": "degraded",
+        "note": "Second search and direct WHO EMRO OPT open attempted; direct page inaccessible. Additional targeted WHO-domain query yielded no verified fresh primary update."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_topics": [
+      "December 25 overnight casualties and aid",
+      "December 24 crossings and medical evacuation",
+      "OCHA October monitoring",
+      "WAFA casualties",
+      "Anadolu ceasefire and aid",
+      "UN humanitarian protection",
+      "December 25 morning casualties",
+      "December 25 aid water crossings hospital",
+      "December 25 ceasefire detention hostages",
+      "WAFA December 25",
+      "WHO primary evacuation",
+      "December 24 water sanitation ambulance fuel"
+    ],
+    "duplicate_screening": {
+      "same_day_prior_heartbeats_independently_read": 3,
+      "prior_full_screening_relied_on": "21:44 heartbeat documents review of 21 prior same-day files; 19:44 and 20:44 records also reviewed.",
+      "limitations": "Attempt to refetch 21 files exceeded connector call limit; previous-day and production archives not rescanned."
+    },
+    "exclusions": [
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/12-children-at-risk-of-dying-within-hours-as-gaza-hospital-generators-lack-fuel/4170536",
+        "reason": "Recycled December 24 warning; later generator restart already logged at 21:44."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-3-palestinians-including-couple-wound-12-others-in-gaza/4169597",
+        "reason": "Earlier incidents already screened in prior runs."
+      },
+      {
+        "url": "https://www.israelnationalnews.com/news/439518",
+        "reason": "December 25 publication repeats earlier Senate medical evacuation letter; no actual corridor reopening."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/flash-appeal-response-monitoring-october-2026",
+        "reason": "Already logged monitoring report."
+      },
+      {
+        "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+        "reason": "Prior heartbeat confirms previously logged."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Previously screened indexed reporting; no new primary verification."
+      },
+      {
+        "url": "https://www.un.org/sg/fr/node/401528",
+        "reason": "Earlier UN food briefing already screened."
+      }
+    ],
+    "limitations": [
+      "Persistent WHO EMRO access failure; direct OCHA homepage open also failed but indexed OCHA content remained usable.",
+      "Full independent same-day rescreen exceeded connector limit; relied on latest prior screening.",
+      "No verified newly qualifying development; not proof of absence."
+    ],
+    "scope": "Supplementary private handoff only; no approval, publication, production or schedule changes."
+  }
+}

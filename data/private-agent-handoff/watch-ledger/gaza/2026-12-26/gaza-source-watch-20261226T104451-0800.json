@@ -1,0 +1,107 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T104451-0800",
+  "scheduled_for": "2026-12-26T10:44:51-08:00",
+  "started_at": "2026-12-26T10:48:11-08:00",
+  "completed_at": "2026-12-26T18:50:13.634Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T09:44:37.096-08:00",
+    "end": "2026-12-26T18:50:13.634Z",
+    "basis": "Prior persisted completion to current search close; new evidence for previously recorded incidents only, no additional casualty count."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261226-ap-evening-gaza-city-fatality-attribution-followup",
+      "canonical_source_url": "https://www.sfgate.com/news/world/article/israeli-fire-kills-at-least-four-people-in-gaza-22597866.php",
+      "title": "Israeli fire kills at least 10 people in Gaza, and other Mideast news",
+      "publisher": "Associated Press (via SFGATE)",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": "2026-12-26T10:47:00-08:00",
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "location": "Gaza City; exact location unspecified by AP",
+      "affected_population_system": "Shifa Hospital confirmed one evening airstrike fatality; Israeli military said it targeted a senior Hamas militant. The claim does not establish the deceased person's status. Possible overlap with previously recorded Al-Tayaran fatality; no new death counted.",
+      "exact_supporting_passage": "Shifa hospital said an airstrike killed one person in Gaza City. Israel’s military said it targeted a senior Hamas militant.",
+      "source_type": "Established wire service reporting hospital and military statements, retrieved via syndication",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "WHO Gaza health December 26 2026; opened AP syndication result and inspected update",
+        "source_lines": "SFGATE lines 76–78, 120",
+        "related_finding_id": "gaza-20261226-wafa-al-tayaran-fatality-178137",
+        "corroborating_urls": [
+          "https://english.wafa.ps/Pages/Details/178137"
+        ],
+        "summary": "AP updated at displayed 10:47 a.m. local California time. Hospital report is compatible with the earlier WAFA evening fatality but location and identity are not established as matching; military targeting assertion is attributed and unverified.",
+        "window_note": "Update within window assuming SFGATE Pacific time; original publication time and exact event time unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications",
+        "result": "Direct listing accessible; latest displayed publication December 22. No new within-window update verified; previous ledger indicated December 24 on homepage, so index freshness may vary."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Direct page and targeted search accessible; no new official update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "hospital ambulance fuel evacuation PRCS",
+      "aid crossings food water displacement UNRWA WFP UNICEF",
+      "ceasefire negotiations detention hostages Reuters AP",
+      "infrastructure shelter flooding civil defense",
+      "MSF ICRC ReliefWeb",
+      "Khan Younis al-Iqlimi WAFA Anadolu",
+      "health ministry casualties aid",
+      "UN News humanitarian",
+      "Al Jazeera",
+      "Anadolu casualties",
+      "WAFA hospital aid detention"
+    ],
+    "deduplication": "All ten previous December 26 heartbeat files 00–09 fetched and parsed. Earlier-date and production records not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178137",
+        "reason": "Al-Iqlimi and Al-Tayaran already recorded; no new incident."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+        "reason": "Previously screened aggregate and older political developments."
+      },
+      {
+        "url": "https://aa.com.tr/en/middle-east/over-6-500-miscarriages-recorded-in-gaza-in-9-months-amid-fallout-from-israeli-genocide/4171642",
+        "reason": "Maternal health figures already recorded."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Older evacuation report, no new revision verified."
+      },
+      {
+        "url": "https://www.sfgate.com/news/world/article/israeli-fire-kills-at-least-four-people-in-gaza-22597866.php",
+        "reason": "Aggregate ten and other incidents overlap earlier ledger. AP photo caption gives ages 19 and 23 for deceased cousins, whereas earlier AP-derived report gave 19 and 21 for two Beit Lahia deaths; identity linkage and correct age unresolved, no revision adopted."
+      }
+    ],
+    "limitations": "WHO EMRO and direct AP access failed; AP syndication available. Search results sparse for humanitarian categories. Exact incident times, location linkage and civilian status unverified. No production rescan. Completion timestamp marks search/record close before GitHub write verification.",
+    "production_changes": "None."
+  }
+}

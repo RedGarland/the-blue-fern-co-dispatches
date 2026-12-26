@@ -1,0 +1,150 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T134451-0800",
+  "scheduled_for": "2026-12-26T13:44:51-08:00",
+  "started_at": "2026-12-26T13:43:48-08:00",
+  "completed_at": "2026-12-26T21:45:29.545Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T12:48:21.821-08:00",
+    "end": "2026-12-26T21:45:29.545Z",
+    "basis": "Previous persisted search close through this search close; newly reported morning events are not represented as occurring during the hourly window."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://wafa.ps/news/2026/12/26/%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B9%D9%85%D8%B1%D9%8A%D9%86-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1",
+      "title": "تواصل انتهاكات الاحتلال والمستعمرين: شهداء وإصابات واعتقالات واقتحامات وقطع أشجار واعتداءات",
+      "publisher": "WAFA",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": "2026-12-26T23:40:00+02:00",
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "source_type": "Palestinian official news agency, directly retrieved Arabic daily roundup",
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20261226-wafa-deir-al-balah-older-woman-injured",
+      "location": "East of Deir al-Balah, central Gaza Strip",
+      "affected_population_system": "An older woman reportedly injured by Israeli gunfire during the morning; severity and identity unknown.",
+      "exact_supporting_passage": "أصيبت امرأة مسنة، صباح اليوم، برصاص قوات الاحتلال، شرق مدينة دير البلح وسط قطاع غزة.",
+      "bounded_discovery_context": {
+        "query": "Gaza December 26 2026 latest Safa WAFA 11 Palestinians evening",
+        "source_lines": "74–104; specific passage line 102",
+        "discovery_route": "Followed WAFA Arabic article link to 23:40 daily roundup.",
+        "corroborating_urls": [],
+        "window_note": "Roundup posted at 13:40 PT if displayed local time is Palestine time; report describes earlier morning event. No match in 13 earlier same-date heartbeats; primary production not checked."
+      }
+    },
+    {
+      "canonical_source_url": "https://wafa.ps/news/2026/12/26/%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B9%D9%85%D8%B1%D9%8A%D9%86-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1",
+      "title": "تواصل انتهاكات الاحتلال والمستعمرين: شهداء وإصابات واعتقالات واقتحامات وقطع أشجار واعتداءات",
+      "publisher": "WAFA",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": "2026-12-26T23:40:00+02:00",
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "source_type": "Palestinian official news agency, directly retrieved Arabic daily roundup",
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20261226-wafa-east-gaza-city-building-demolitions",
+      "location": "Eastern Gaza City",
+      "affected_population_system": "Built environment; WAFA reports ongoing building demolitions since dawn. Number, use, ownership, displacement and associated casualty impact not specified.",
+      "exact_supporting_passage": "واصلت قوات الاحتلال عمليات نسف المباني شرقي مدينة غزة، منذ فجر اليوم",
+      "bounded_discovery_context": {
+        "query": "Gaza December 26 2026 latest Safa WAFA 11 Palestinians evening",
+        "source_lines": "74–90",
+        "discovery_route": "WAFA Arabic daily roundup, linked from casualty article.",
+        "corroborating_urls": [],
+        "window_note": "Newly recovered infrastructure damage report; earlier event, not newly timed damage. No independent corroboration or production comparison."
+      }
+    },
+    {
+      "finding_id": "gaza-20261226-wafa-arabic-saftawi-three-fatalities-followup",
+      "canonical_source_url": "https://wafa.ps/news/2026/12/26/3-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A5%D8%AB%D8%B1-%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%AA%D8%AC%D9%85%D8%B9%D8%A7",
+      "title": "3 شهداء ومصابون إثر قصف الاحتلال تجمعا للمواطنين شمال مدينة غزة",
+      "publisher": "WAFA",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": "2026-12-26T14:16:00+02:00",
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "location": "Al-Saftawi Roundabout, northern Gaza City",
+      "affected_population_system": "Medical source reports three fatalities and multiple injuries, some critical. Corroborates previously logged Safa report of three versus WAFA English two; no additional casualty counted.",
+      "exact_supporting_passage": "وأفاد مصدر طبي، بوصول ثلاثة شهداء وعدد من المصابين بعضهم بحالة حرجة",
+      "source_type": "Palestinian official news agency, directly retrieved Arabic report citing medical source",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 26 2026 latest casualties WAFA Safa civil defense",
+        "source_lines": "74–83",
+        "corroborating_urls": [
+          "https://wafa.ps/news/2026/12/26/%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B9%D9%85%D8%B1%D9%8A%D9%86-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1",
+          "https://english.wafa.ps/Pages/Details/178129"
+        ],
+        "window_note": "New source version corroborates earlier ledger discrepancy. Original publication earlier; revision timestamp unknown. English WAFA still reports at least two; Arabic roundup repeats three."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; most recent listed item December 24, no hourly update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Inaccessible on direct retrieval."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; search and page check no new official update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA/Safa/Civil Defense casualties",
+      "aid crossings displacement tents water UNRWA",
+      "hospital ambulance fuel evacuation MoH PRCS",
+      "ceasefire negotiations detention hostages Reuters AP",
+      "infrastructure flooding food WFP UNICEF",
+      "Arabic casualties",
+      "WAFA site",
+      "Al Jazeera site",
+      "Anadolu site",
+      "UN humanitarian site",
+      "ICRC MSF UNRWA sites",
+      "WAFA Safa latest"
+    ],
+    "deduplication": "All 13 earlier December 26 ledger files retrieved and parsed. Earlier dates and production not independently checked.",
+    "excluded": [
+      {
+        "url": "https://aa.com.tr/en/middle-east/over-6-500-miscarriages-recorded-in-gaza-in-9-months-amid-fallout-from-israeli-genocide/4171642",
+        "reason": "Already recorded at 02 slot."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+        "reason": "Previously recorded, no distinct new incident."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178137",
+        "reason": "Al-Iqlimi and Al-Tayaran previously recorded."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Earlier report, outside window and previously screened."
+      }
+    ],
+    "limitations": "WHO EMRO, AP direct and WAFA API mirror inaccessible; other coverage useful. WAFA displayed local timezone inferred, exact event and revision times unavailable. Single-source new findings; conflicting aggregate counts excluded. No production comparison. Completion timestamp is record close before commit verification.",
+    "production_changes": "None."
+  }
+}

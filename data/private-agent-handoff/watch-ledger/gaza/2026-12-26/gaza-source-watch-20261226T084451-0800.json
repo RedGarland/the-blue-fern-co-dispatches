@@ -1,0 +1,91 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T084451-0800",
+  "scheduled_for": "2026-12-26T08:44:51-08:00",
+  "started_at": "2026-12-26T08:44:59-08:00",
+  "completed_at": "2026-12-26T16:46:31.841Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T07:49:26.078-08:00",
+    "end": "2026-12-26T16:46:31.841Z",
+    "basis": "Prior persisted completion through current search close; older or untimed articles require materially new information."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Initial OCHA-targeted search and direct homepage retrieval; newest listed publication dated December 24, no newer update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Direct page and WHO-focused search; no new official update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA latest casualties",
+      "aid crossings water food displacement",
+      "hospital evacuation fuel ambulance health",
+      "ceasefire negotiations detention hostages",
+      "Reuters AP latest attacks",
+      "UNRWA UNICEF WFP ICRC aid",
+      "WAFA English latest casualties",
+      "Safa Arabic casualties",
+      "displacement tents rain infrastructure",
+      "Palestinian Red Crescent ambulance medical evacuation",
+      "ReliefWeb UN News MSF aid",
+      "Arabic water fuel crossings hospital"
+    ],
+    "deduplication": "All eight earlier December 26 scheduled ledger files (00–07) retrieved and parsed; all findings compared. Earlier dates not independently rescanned; prior ledger explicitly records Deir al-Balah woman injury as previously covered. Production records not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+        "reason": "Direct article repeats Civil Defense daily aggregate previously screened; no new distinct incident or verified extra casualty; policy developments predate window."
+      },
+      {
+        "url": "https://english.wafa.ps/",
+        "reason": "Latest homepage Gaza articles already logged; newer listed articles concern non-Gaza topics. Prior Khan Younis article now directly accessible but previously recorded."
+      },
+      {
+        "url": "https://apnews.com/article/d7a6af6987eec5bfa5d93818ef3c0b5a",
+        "reason": "Direct access failed; indexed text repeats known incidents."
+      },
+      {
+        "url": "https://www.sfgate.com/news/world/article/israeli-fire-kills-at-least-four-people-in-gaza-22597866.php",
+        "reason": "Direct access failed; indexed caption discrepancy in age already flagged by prior run; no independently established correction."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+        "reason": "Direct article repeats known casualties and maternal conference; local-source report of gunfire near civilian shelters lacks verified new casualty, displacement or damage and precise timing; not counted as new. Aggregate totals potentially overlap."
+      },
+      {
+        "url": "https://safa.ps/post/427621",
+        "reason": "Indexed variants repeat previously logged incidents and previously reported Deir al-Balah injury."
+      },
+      {
+        "url": "https://aa.com.tr/en/middle-east/over-6-500-miscarriages-recorded-in-gaza-in-9-months-amid-fallout-from-israeli-genocide/4171642",
+        "reason": "Same maternal health and neonatal capacity conference already recorded."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Medical evacuation report published two days earlier; no newly observed revision established."
+      }
+    ],
+    "limitations": "WHO EMRO, AP and syndicated AP direct retrieval failed; useful OCHA, WHO global, WAFA, Reuters and Al Jazeera coverage remains. Humanitarian search returns sparse, some results duplicate or stale. No claim of exhaustive coverage; no production rescan.",
+    "production_changes": "None."
+  }
+}

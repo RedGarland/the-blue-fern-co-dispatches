@@ -1,0 +1,104 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T114451-0800",
+  "scheduled_for": "2026-12-26T11:44:51-08:00",
+  "started_at": "2026-12-26T11:46:40-08:00",
+  "completed_at": "2026-12-26T11:48:04-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T10:50:13.634-08:00",
+    "end": "2026-12-26T11:48:04-08:00",
+    "basis": "Prior persisted search close to current search close; newly recovered material distinguished from newly occurring events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261226-reuters-hamas-official-identity-attribution-followup",
+      "canonical_source_url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+      "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed",
+      "publisher": "Reuters",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; specific incident location unverified",
+      "affected_population_system": "Casualty attribution and civilian-status assessment of previously recorded Gaza City fatality; Hamas says a leadership bureau member was killed, but Reuters does not establish whether he was the previously recorded casualty. No additional death counted.",
+      "exact_supporting_passage": "Hamas said Shakib al-Awiwi, a member of the group's leadership bureau in the West Bank, was killed.",
+      "source_type": "Established wire service, directly retrieved, reporting attributed Hamas statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 26 2026 Reuters AP AFP Hamas official killed",
+        "source_lines": "152–165",
+        "related_finding_id": "gaza-20261226-ap-evening-gaza-city-fatality-attribution-followup",
+        "summary": "New named attribution in revised Reuters article; earlier same-day ledger screened earlier version without this detail. AP previously recorded a military assertion of targeting a senior Hamas militant. Linkage between the named official and Al-Tayaran or AP's evening fatality remains unverified. This is contextual follow-up only, not a distinct civilian incident or confirmed identity of the prior victim.",
+        "window_note": "Date verified; exact revision and event times unknown. Newly recovered during current search, not verified within-hour publication."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Direct homepage accessible; newest listed update December 24, no within-window update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Direct page accessible and WHO-focused search completed; no new official update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "hospital ambulance fuel evacuation",
+      "humanitarian aid displacement flooding water",
+      "crossings food UNRWA WFP UNICEF",
+      "ceasefire negotiations hostages detainees",
+      "PRCS MSF hospital",
+      "WAFA evening casualties",
+      "Anadolu casualties",
+      "Reuters AP AFP",
+      "UN humanitarian aid access",
+      "infrastructure flood shelter",
+      "Rafah crossing detainees evacuation"
+    ],
+    "deduplication": "All eleven earlier December 26 heartbeat files (00–10) retrieved and parsed; findings compared. Prior dates and production records not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178137",
+        "reason": "Al-Iqlimi and Al-Tayaran fatalities already recorded."
+      },
+      {
+        "url": "https://edition.mv/world/56907",
+        "reason": "AFP reports Al-Shifa received four bodies associated with previously recorded Beit Lahia and Al-Shati incidents; no distinct casualty or material new impact established."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Earlier medical evacuation report already screened."
+      },
+      {
+        "url": "https://www.arabnews.pk/middle-east/us-senators-urge-israeli-pm-to-lift-medical-evacuation-ban-on-palestinians-3011051",
+        "reason": "Published December 25, outside window; no new implementation change verified."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+        "reason": "Conflicting daily aggregate totals and earlier negotiation developments excluded; only newly named attribution retained."
+      }
+    ],
+    "limitations": "WHO EMRO inaccessible, humanitarian search results sparse. Exact Reuters revision time and relationship of named official to prior casualty unverified. No production rescan. Completion timestamp is search/record close before persistence verification.",
+    "production_changes": "None."
+  }
+}

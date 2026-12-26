@@ -1,0 +1,165 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T034451-0800",
+  "scheduled_for": "2026-12-26T03:44:51-08:00",
+  "started_at": "2026-12-26T03:45:02-08:00",
+  "completed_at": "2026-12-26T11:47:14.107Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T02:46:02.021-08:00",
+    "end": "2026-12-26T11:47:14.107Z",
+    "basis": "Prior persisted completion through current search close. Newly recovered items may predate the window; article update times and exact event times not established."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "finding_id": "gaza-20261226-safa-al-shati-fatalities-injuries-427621",
+      "canonical_source_url": "https://safa.ps/post/427621/4-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%88%D8%B3%D8%B7-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+      "title": "4 شهداء ومصابون بقصف إسرائيلي وسط تواصل إطلاق النار في قطاع غزة",
+      "publisher": "Safa (Palestinian Press Agency)",
+      "publication_timestamp": "2026-12-25T21:44:00-08:00",
+      "location": "Al-Shati refugee camp, western Gaza City",
+      "affected_population_system": "Two people reported killed and others injured in a strike on a residence; identities and civilian status not verified. Distinct from Beit Lahia fatalities.",
+      "exact_supporting_passage": "باستشهاد مواطنين اثنين، وإصابة آخرين",
+      "source_type": "Directly retrieved news agency correspondent report; corroborating WAFA medical-source search extract and AP search summary",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza Shati Sheikh Radwan December 26 2026 killed drone Safa WAFA",
+        "source_lines": "Safa lines 36–39",
+        "summary": "Updated version of previously screened Safa article 427621; prior version covered Beit Lahia and Deir al-Balah only. WAFA indexed medical-source report at 12:40 Gaza time (02:40 PT) also records two fatalities and multiple injuries. Antigua News published 03:35 PT citing health officials and AP; AP direct page inaccessible.",
+        "corroborating_urls": [
+          "https://wafa.ps/news/2026/12/26/3-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%85%D8%AE%D9%8A%D9%85",
+          "https://antigua.news/2026/12/26/gaza-beit-lahia-israeli-strikes-december-26",
+          "https://apnews.com/article/d7a6af6987eec5bfa5d93818ef3c0b5a"
+        ],
+        "window_note": "Original Safa timestamp predates window; precise update time unknown. WAFA indexed timestamp slightly predates prior completion; Antigua corroboration published within window. No exact event time."
+      }
+    },
+    {
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "finding_id": "gaza-20261226-safa-sheikh-radwan-critical-injury-427621",
+      "canonical_source_url": "https://safa.ps/post/427621/4-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%88%D8%B3%D8%B7-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+      "title": "4 شهداء ومصابون بقصف إسرائيلي وسط تواصل إطلاق النار في قطاع غزة",
+      "publisher": "Safa (Palestinian Press Agency)",
+      "publication_timestamp": "2026-12-25T21:44:00-08:00",
+      "location": "Sheikh Radwan neighborhood, Gaza City",
+      "affected_population_system": "One person reportedly critically injured in a separate strike. Identity and civilian status unverified.",
+      "exact_supporting_passage": "مواطنًا أصيب بحالة حرجة",
+      "source_type": "Directly retrieved news agency correspondent report; corroborating WAFA indexed extract",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza Shati Sheikh Radwan December 26 2026 killed drone Safa WAFA",
+        "source_lines": "Safa line 39",
+        "corroborating_urls": [
+          "https://wafa.ps/news/2026/12/26/3-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%85%D8%AE%D9%8A%D9%85"
+        ],
+        "window_note": "Newly recovered material in updated Safa article; original timestamp predates window and update time unknown. WAFA direct retrieval failed."
+      }
+    },
+    {
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "finding_id": "gaza-20261226-wafa-safa-nuseirat-casualties",
+      "canonical_source_url": "https://wafa.ps/news/2026/12/26/3-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%85%D8%AE%D9%8A%D9%85",
+      "title": "3 شهداء ومصابون بقصف طيران الاحتلال مخيم الشاطئ والنصيرات",
+      "publisher": "WAFA",
+      "publication_timestamp": "2026-12-26T02:40:00-08:00",
+      "location": "Nuseirat refugee camp, central Gaza",
+      "affected_population_system": "WAFA indexed article reports one person killed and others injured. Directly retrieved Safa reports two injuries received by Al-Awda Medical Complex. Possible overlap; no combined casualty total asserted. Fatality is provisional.",
+      "exact_supporting_passage": "استشهد مواطن وأصيب آخرون",
+      "source_type": "Official Palestinian news agency indexed extract (direct retrieval failed); directly retrieved Safa report citing hospital",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "غزة مخيم الشاطئ الشيخ رضوان 26 ديسمبر 2026 شهيدان",
+        "corroborating_urls": [
+          "https://safa.ps/post/427621/4-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%88%D8%B3%D8%B7-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9"
+        ],
+        "summary": "Safa line 45 supports injury admissions, not fatality. WAFA article has an apparent updated headline/body; direct retrieval failed. The injury evidence is stronger than the fatality evidence, which remains single-source.",
+        "window_note": "WAFA displayed original timestamp 12:40 Gaza time; six minutes before prior completion. Actual update and incident times unknown. Newly recovered, not a verified within-hour event."
+      }
+    },
+    {
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "finding_id": "gaza-20261226-antigua-ap-beit-lahia-ages-followup",
+      "canonical_source_url": "https://antigua.news/2026/12/26/gaza-beit-lahia-israeli-strikes-december-26",
+      "title": "Israeli fire kills four Palestinians in Gaza, health officials say",
+      "publisher": "Antigua News",
+      "publication_timestamp": "2026-12-26T03:35:00-08:00",
+      "location": "Beit Lahia, northern Gaza",
+      "affected_population_system": "New demographic details: injured girl reportedly 12, two previously recorded deceased men aged 19 and 21. No additional casualties counted. Israeli military disputed circumstances; exact correspondence to casualties and civilian status unclear.",
+      "exact_supporting_passage": "Two men aged 19 and 21 were killed in Beit Lahia on Saturday and a 12-year-old girl was wounded",
+      "source_type": "Directly retrieved news report quoting AP's hospital sourcing; AP direct retrieval failed",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 26 2026 al Shati camp killed time",
+        "source_lines": "Antigua News lines 35–42, 53",
+        "related_finding_id": "gaza-20261226-anadolu-beit-lahia-girl-gunfire-4171587",
+        "corroborating_urls": [
+          "https://apnews.com/article/d7a6af6987eec5bfa5d93818ef3c0b5a"
+        ],
+        "window_note": "Antigua publication explicitly 07:35 UTC−4, equivalent to 03:35 PT. Incident time unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first; indexed homepage latest update Dec 24, October monitoring; no new update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Inaccessible on direct retrieval; WHO-specific search completed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no verified new dated WHO Gaza update surfaced."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA Safa casualties",
+      "aid crossing displacement food water UNRWA WFP UNICEF",
+      "hospital ambulance fuel evacuation PRCS MSF",
+      "ceasefire negotiations hostages detention AP Reuters",
+      "infrastructure shelter flooding",
+      "WHO child injuries claim",
+      "al-Shati timing",
+      "Arabic casualty coverage",
+      "WAFA date-specific",
+      "Al Jazeera Anadolu Reuters",
+      "Shati Sheikh Radwan corroboration",
+      "Arabic Shati Sheikh Radwan"
+    ],
+    "deduplication": "Independently retrieved prior 4 heartbeats (Dec 25 23:44, Dec 26 00:44, 01:44, 02:44); older heartbeats rely on prior run's reported 26-file review. Production history not independently rescanned. Previously logged Beit Lahia casualties and Deir al-Balah injury not counted again.",
+    "excluded": [
+      "Prior maternal and neonatal capacity report, older OCHA reports and UN briefing, recycled Beit Lahia and Deir al-Balah casualties, unsupported aggregator claims, generic military activity without documented impact; English WAFA five-fatality headline inaccessible and not separately counted."
+    ],
+    "limitations": "WHO EMRO inaccessible; AP and WAFA direct article retrieval failed; Safa directly retrieved. Some new information may predate the strict window, and update timestamps are unknown. Nuseirat fatality provisional. Production records not independently reviewed.",
+    "production_changes": "None."
+  }
+}

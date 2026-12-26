@@ -1,0 +1,109 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T044451-0800",
+  "scheduled_for": "2026-12-26T04:44:51-08:00",
+  "started_at": "2026-12-26T04:41:10-08:00",
+  "completed_at": "2026-12-26T12:42:32.201Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T03:47:14.107-08:00",
+    "end": "2026-12-26T12:42:32.201Z",
+    "basis": "Previous persisted completion through current search close; newly recovered updates distinguished from within-window publications."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261226-wafa-al-saftawi-critical-injuries-178129",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178129",
+      "title": "Several Palestinians injured in Israeli drone strike north of Gaza City",
+      "publisher": "Palestinian News and Information Agency (WAFA)",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": "2026-12-26T14:20:00+02:00",
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "location": "Near al-Saftawi Roundabout, north of Gaza City",
+      "affected_population_system": "Several people reportedly admitted to hospitals, some in critical condition. Exact number, identities, civilian status and treating hospitals unknown.",
+      "exact_supporting_passage": "several injured people, some in critical condition, were brought to hospitals",
+      "source_type": "Official Palestinian news agency citing medical sources; article directly retrieved",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "site:wafa.ps Gaza December 26 2026 killed injured Nuseirat; followed related WAFA article link",
+        "source_lines": "48–53",
+        "publication_timestamp_pacific": "2026-12-26T04:20:00-08:00",
+        "summary": "Distinct reported location and afternoon incident; no equivalent in the five prior heartbeats directly reviewed. Single-source reporting, no exact injury count or event time established.",
+        "window_note": "Publication within search window."
+      }
+    },
+    {
+      "finding_id": "gaza-20261226-wafa-nuseirat-fatality-tally-conflict-178125",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178125",
+      "title": "UPDATE: Four Palestinians killed in Israeli drone strikes across Gaza since dawn",
+      "publisher": "WAFA",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": "2026-12-26T13:23:00+02:00",
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "location": "Nuseirat refugee camp, central Gaza",
+      "affected_population_system": "Previously reported provisional fatality; directly retrieved updated article retains fatality claim but revises aggregate tally from five to four. No additional casualty counted.",
+      "exact_supporting_passage": "In al-Nuseirat camp, one Palestinian was killed and others were injured",
+      "source_type": "Official Palestinian news agency; directly retrieved article and indexed earlier version",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "site:wafa.ps Gaza December 26 2026 killed injured Nuseirat",
+        "source_lines": "48–61",
+        "related_finding_id": "gaza-20261226-wafa-safa-nuseirat-casualties",
+        "summary": "Indexed version says five deaths; directly retrieved UPDATE says four and still retains Nuseirat fatality in body. Internal inconsistency prevents confirming fifth fatality. Prior watch flagged the claim as provisional; retain that status and do not sum.",
+        "window_note": "Original publication 03:23 PT before window, update time unknown; newly recovered correction/conflict."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first; homepage accessible, newest listed update Dec 24 October monitoring; no new hourly update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; WHO-specific search completed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no December 2026 text match on overview."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA/Safa casualties",
+      "aid crossings water food fuel UNRWA WFP UNICEF",
+      "medical evacuation hospitals ambulance PRCS MSF",
+      "displacement shelter flooding infrastructure",
+      "ceasefire negotiations hostages detention Reuters AP",
+      "Al Jazeera latest",
+      "WAFA Nuseirat",
+      "Safa Arabic Nuseirat",
+      "health ministry death toll",
+      "UN humanitarian aid restrictions",
+      "Rafah crossing hospital fuel Arabic",
+      "ceasefire detainees humanitarian"
+    ],
+    "deduplication": "Five prior persisted heartbeat JSONs directly reviewed (Dec 25 23:44 and Dec 26 00:44–03:44). Older deduplication relies on prior ledger reviews; production records not independently rescanned.",
+    "excluded": [
+      "Previously logged maternal healthcare statistics, Beit Lahia, Deir al-Balah, al-Shati and Sheikh Radwan casualties; older OCHA and evacuation reporting; recycled ceasefire claims and weak aggregator reporting without verified primary attribution."
+    ],
+    "limitations": "WHO EMRO and direct AP article inaccessible. Search returns often stale or sparse. WAFA new injury report single-source; civilian status unknown. Nuseirat tally conflict unresolved. Older production and ledger history not independently rescanned. Actual start ahead of nominal scheduled slot.",
+    "production_changes": "None."
+  }
+}

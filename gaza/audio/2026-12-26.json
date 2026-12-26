@@ -1,0 +1,17 @@
+{
+  "dispatch_slug": "gaza",
+  "edition_date": "2026-12-26",
+  "generated_at": "2026-12-26T16:42:05.528834Z",
+  "audio_status": "audio_file_ready",
+  "audio_file": "2026-12-26.mp3",
+  "audio_url": "/gaza/audio/2026-12-26.mp3",
+  "audio_mime_type": "audio/mpeg",
+  "tts_provider": "openai",
+  "tts_model": "gpt-4o-mini-tts",
+  "tts_voice": "alloy",
+  "audio_duration_seconds": 27.912,
+  "audio_file_size_bytes": 446592,
+  "transcript_url": "https://dispatches.thebluefernco.com/gaza/audio/2026-12-26-transcript.html",
+  "edition_url": "https://dispatches.thebluefernco.com/gaza/editions/2026-12-26/",
+  "script_text": "This is the Gaza Dispatch audio briefing for December 26, 2026.\n\nHere are the key source-backed developments from today's edition.\n\n1. Al Jazeera reports deadly attacks in Gaza. Al Jazeera reported that Israeli attacks in Gaza killed Palestinians and injured a girl. This was reported by Al Jazeera.\n\nFor the full source-backed dispatch, read the December 26, 2026 Gaza edition at dispatches.thebluefernco.com."
+}

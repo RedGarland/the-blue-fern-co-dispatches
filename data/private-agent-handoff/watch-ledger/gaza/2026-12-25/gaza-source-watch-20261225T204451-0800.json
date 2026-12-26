@@ -1,0 +1,59 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T204451-0800",
+  "scheduled_for": "2026-12-25T20:44:51-08:00",
+  "started_at": "2026-12-25T20:43:14-08:00",
+  "completed_at": "2026-12-26T04:45:14Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-26T03:43:44.584Z",
+    "end": "2026-12-26T04:45:14Z",
+    "basis": "Previous persisted completion through current search close; earlier reporting considered only for materially new evidence."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; official homepage accessible, latest listed update December 24 October flash appeal monitoring; latest situation report December 17, published December 18. No fresh update."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Checked second; direct EMRO retrieval failed. Indexed results yielded older WHO-related reporting, no verified fresh primary update."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "December 26 WAFA/Safa casualties",
+      "December 25 hospital ambulance fuel medical evacuation",
+      "aid trucks crossings food water WFP",
+      "displacement floods infrastructure",
+      "ceasefire negotiations hostages detention",
+      "Reuters AP civilian injuries",
+      "WAFA injuries",
+      "Arabic December 26 casualties",
+      "Arabic December 25 hospital fuel crossings",
+      "UN ICRC MSF humanitarian updates",
+      "health ministry casualty update",
+      "Anadolu Al Jazeera ceasefire"
+    ],
+    "search_execution": "Two batches of six queries returned sparse results; direct Guardian article accessible, FT paywalled, UN briefing direct retrieval failed but indexed text available.",
+    "deduplication": "All 44 listed prior heartbeat files for December 24–25 retrieved and screened (24 and 20 respectively); historical production records not independently rescanned.",
+    "excluded": [
+      "AP Jabalia displacement and Guardian aid-truck investigation already logged; UN December 24 briefing and OCHA flash appeal update already logged.",
+      "FT evacuation backlog reporting from December 24 is paywalled and was considered in prior run; no new evidence verified in current window.",
+      "UNRWA December 17 report reposted December 23, UNICEF December 21 update, older WHO fuel briefing and winter storm reporting not fresh.",
+      "No qualifying new or materially updated development verified."
+    ],
+    "limitations": "WHO EMRO inaccessible; sparse search results; direct UN briefing inaccessible and FT paywalled. No claim of completeness.",
+    "production_changes": "None."
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T064451-0800",
+  "scheduled_for": "2026-12-26T06:44:51-08:00",
+  "started_at": "2026-12-26T06:46:34-08:00",
+  "completed_at": "2026-12-26T14:48:23.683Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T05:48:34.114-08:00",
+    "end": "2026-12-26T14:48:23.683Z",
+    "basis": "Prior persisted completion to current search close, including materially changed older articles with unknown update time."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261226-wafa-khan-younis-al-mawasi-fatality-178133",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178133",
+      "title": "Palestinian man killed by Israeli gunfire in Khan Younis, Gaza",
+      "publisher": "Palestinian News and Information Agency (WAFA)",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": "2026-12-26T16:27:00+02:00",
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "location": "Al-Iqlimi area, south of al-Mawasi, Khan Younis, southern Gaza",
+      "affected_population_system": "One young Palestinian man reportedly killed; individual civilian status unverified.",
+      "exact_supporting_passage": "Medical sources reported that the young man was shot dead by Israeli forces in the al-Iqlimi area, south of al-Mawasi.",
+      "source_type": "Official Palestinian news agency citing medical sources; directly retrieved",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 26 2026 WAFA Safa latest Gaza casualties after 14:00; followed related WAFA article link",
+        "source_lines": "48–54",
+        "publication_timestamp_pacific": "2026-12-26T06:27:00-08:00",
+        "corroborating_urls": [
+          "https://safa.ps/post/427621/9-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%88%D8%B3%D8%B7-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9"
+        ],
+        "summary": "Distinct location and event not present in six earlier December 26 heartbeats. Safa separately reports the same location and names the victim; identity not independently confirmed. Do not add to overlapping aggregate totals.",
+        "window_note": "Displayed publication falls within window; publisher timezone inferred. Exact incident time unknown; source says evening despite afternoon publication."
+      }
+    },
+    {
+      "finding_id": "gaza-20261226-safa-al-saftawi-fatality-count-discrepancy-427621",
+      "canonical_source_url": "https://safa.ps/post/427621/9-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%88%D8%B3%D8%B7-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+      "title": "9 شهداء ومصابون بقصف إسرائيلي وسط تواصل إطلاق النار في قطاع غزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": "2026-12-26T07:44:00+02:00",
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "location": "Al-Saftawi Roundabout, northern Gaza City",
+      "affected_population_system": "Safa now reports three deaths at the same incident previously reported by WAFA as two; injuries also reported. No additional fatality counted as confirmed.",
+      "exact_supporting_passage": "وأفاد، باستشهاد ثلاثة مواطنين، وإصابة آخرين، إثر غارة جوية إسرائيلية استهدفتهم في محيط دوار الصفطاوي شمالي مدينة غزة.",
+      "source_type": "Local news agency correspondent reporting; directly retrieved revised article",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "site:safa.ps غزة 26 ديسمبر 2026 شهيد إصابة",
+        "source_lines": "38–43",
+        "related_finding_id": "gaza-20261226-wafa-al-saftawi-fatalities-followup-178129",
+        "corroborating_urls": [
+          "https://english.wafa.ps/Pages/Details/178129"
+        ],
+        "summary": "Material discrepancy: Safa reports three deaths at al-Saftawi, WAFA still reports two. This is not a new incident or confirmed extra death.",
+        "window_note": "Original Safa timestamp predates window; revised text newly recovered this run, exact revision time unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "First search and direct homepage retrieval; latest listed update December 24; no new hourly update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/news/",
+        "result": "Direct retrieval failed; WHO-specific search performed before additional targeted searches."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no new official December 26 update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA Safa latest casualties",
+      "Reuters AP strikes ceasefire",
+      "aid crossings fuel water food UN WFP UNICEF",
+      "hospital ambulance evacuation health ministry PRCS",
+      "displacement rain shelter infrastructure",
+      "hostage detention ceasefire negotiations",
+      "WAFA Jabalia Saftawi",
+      "Safa Arabic casualty search",
+      "UN News humanitarian aid",
+      "ReliefWeb humanitarian updates",
+      "Al Jazeera Anadolu latest",
+      "UNRWA ICRC MSF health water aid"
+    ],
+    "deduplication": "All six existing December 26 heartbeat JSONs fetched and screened; December 25 events screened against prior conversation summaries, not independently rescanned. Authoritative production records not independently reviewed.",
+    "excluded": [
+      "Previously logged Beit Lahia, Deir al-Balah, Jabalia, Nuseirat, Sheikh Radwan and al-Shati reports; already recorded maternal health statistics; older humanitarian reports; aggregate casualty totals with overlap and inconsistency; AP 06:36 update primarily corroborates earlier events and repeats military dispute; unverified aggregator claims about house collapse and Nuseirat casualties."
+    ],
+    "limitations": "WHO EMRO inaccessible and UN News blocked by robots.txt. Search coverage is sparse for humanitarian domains. Safa revised article timestamp unknown; casualty counts and individual civilian status not independently verified. No authoritative production rescan.",
+    "production_changes": "None."
+  }
+}

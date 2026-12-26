@@ -1,0 +1,91 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T144451-0800",
+  "scheduled_for": "2026-12-26T14:44:51-08:00",
+  "started_at": "2026-12-26T14:47:57-08:00",
+  "completed_at": "2026-12-26T22:49:36.534Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T13:45:29.545-08:00",
+    "end": "2026-12-26T22:49:36.534Z",
+    "basis": "Previous persisted search close to current record close; older and unchanged reports excluded."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible, latest listed item December 24; no new update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access failed, as did alternate Gaza emergency page."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no new official update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA evening casualties",
+      "maternal health Ministry/Anadolu",
+      "aid access water food UNRWA WFP UNICEF",
+      "hospital ambulance fuel medical evacuation",
+      "displacement shelter flooding infrastructure",
+      "crossings detention hostages negotiations ceasefire",
+      "AP Reuters Al Jazeera evening",
+      "Arabic casualties and health",
+      "English WAFA",
+      "UN/MSF/ICRC/UNRWA",
+      "Al Jazeera/Anadolu",
+      "Ministry and Civil Defense"
+    ],
+    "deduplication": "Retrieved and parsed all 14 prior December 26 heartbeat files. Earlier dates and production records not independently scanned.",
+    "excluded": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+        "reason": "Previously reviewed article; casualty details already recorded. General reported gunfire around civilian shelters appears in both retrieved versions; no verified new revision, specific new incident, injury or damage established."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178119",
+        "reason": "Same older woman injury logged in immediately preceding heartbeat; separate WAFA item, not independent corroboration."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178120",
+        "reason": "Beit Lahia casualties, eastern Gaza City demolitions and older woman injury all previously logged."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/over-6-500-miscarriages-recorded-in-gaza-in-9-months-amid-fallout-from-israeli-genocide/4171642",
+        "reason": "Maternal health and neonatal capacity already logged at 02 slot; syndications repeat same statement."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+        "reason": "Previously logged; no materially changed detail verified."
+      },
+      {
+        "url": "https://t.me/s/mohmediagaza",
+        "reason": "Official daily aggregate and retroactive additions; overlapping and not distinct new incident."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "December 24, previously screened."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza",
+        "reason": "December 25 report outside window, not an identified new revision."
+      }
+    ],
+    "limitations": "WHO EMRO unavailable; AP direct retrieval failed (search summary and previous syndication available); uncertain article revision times, conflicting aggregate totals not treated as new incidents. Search results do not establish absence of developments. Completion timestamp denotes record close before commit verification.",
+    "production_changes": "None."
+  }
+}

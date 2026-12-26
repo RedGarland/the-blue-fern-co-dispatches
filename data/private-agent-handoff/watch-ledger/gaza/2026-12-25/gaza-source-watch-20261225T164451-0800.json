@@ -1,0 +1,55 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T164451-0800",
+  "scheduled_for": "2026-12-25T16:44:51-08:00",
+  "started_at": "2026-12-25T16:48:43-08:00",
+  "completed_at": "2026-12-26T00:50:28.333Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-25T15:42:13-08:00",
+    "end": "2026-12-26T00:50:28.333Z",
+    "basis": "Prior persisted observation close through current close; earlier dated results screened for substantive supplementary evidence."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "result": "Checked first; latest listed item dated December 24 is October response monitoring, previously recorded."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Checked second; direct retrieval failed. WHO-related search returned earlier UN Geneva briefing and paywalled FT reporting; no fresh primary update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "casualties and displacement",
+      "hospital medical fuel and ambulances",
+      "aid food water and crossings",
+      "ceasefire detention hostages",
+      "UN and humanitarian agencies",
+      "WAFA evening incidents",
+      "evening WAFA and Anadolu casualty reports",
+      "hospital generators and medicine",
+      "aid water and flooding",
+      "detainee releases and ceasefire",
+      "WHO medical evacuation backlog",
+      "civil defense displacement and infrastructure"
+    ],
+    "deduplication": "40 preceding files (24 December 24 and 16 December 25) successfully retrieved and screened in separate bounded batches. Initial combined batch exceeded tool call limit; subsequent batches completed. Historical production and earlier dates not independently rescanned.",
+    "excluded": [
+      "Previously logged church-area displacement and destruction, hostage investigation, mobile clinics, Guardian aid analysis, crossing updates and casualty reports. Meningitis headline recycled earlier December 4 WHO briefing. Financial Times report on evacuation backlog was indexed but direct retrieval returned subscription barrier; exact source passages and freshness of figures not confirmed, so withheld rather than creating a potentially duplicate or insufficiently traceable finding. Pope's Christmas remarks excluded as commentary."
+    ],
+    "limitations": "WHO EMRO inaccessible; FT paywall prevents checking original reporting and the precise provenance of potential backlog figures. No qualifying new hourly development verified. Search indexing is not exhaustive.",
+    "production_changes": "None."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T074451-0800",
+  "scheduled_for": "2026-12-26T07:44:51-08:00",
+  "started_at": "2026-12-26T07:47:54-08:00",
+  "completed_at": "2026-12-26T15:49:26.078Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T06:48:23.683-08:00",
+    "end": "2026-12-26T15:49:26.078Z",
+    "basis": "Prior persisted completion through current search close; material revisions only for older reports."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Search and direct homepage retrieval first; latest listed publication December 24, no newer update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Direct retrieval and December 2026 text check; no new official update verified. WHO-focused search before additional searches."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA Safa casualties",
+      "Reuters AP strikes ceasefire",
+      "aid crossings fuel water food WFP UNRWA",
+      "hospital ambulance medical evacuation PRCS",
+      "displacement rain shelter infrastructure",
+      "detention hostages negotiations",
+      "WAFA date-filtered casualties",
+      "Safa Arabic casualties",
+      "Al Jazeera Anadolu humanitarian",
+      "UN UNICEF ICRC MSF humanitarian",
+      "ReliefWeb humanitarian",
+      "Arabic health ministry water shelter"
+    ],
+    "deduplication": "All seven earlier scheduled December 26 ledger entries (00–06) retrieved and screened. Earlier dates and production records not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+        "reason": "Directly retrieved Civil Defense aggregate corroborates prior WAFA tally; no new distinct incident or confirmed additional casualty. Syndicated copy published 06:25 PT before window. Older political statements and continuing aid restrictions do not establish new changes."
+      },
+      {
+        "url": "https://apnews.com/article/d7a6af6987eec5bfa5d93818ef3c0b5a",
+        "reason": "Direct retrieval failed; indexed summary repeats previous incidents. SFGATE syndicated AP update indexed at 07:41 PT but direct retrieval failed; caption suggests differing age for a previously reported deceased person, insufficient to establish correction."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178133",
+        "reason": "Direct retrieval failed; indexed text repeats prior Khan Younis finding."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/over-6-500-miscarriages-recorded-in-gaza-in-9-months-amid-fallout-from-israeli-genocide/4171642",
+        "reason": "Maternal health and capacity figures already logged."
+      }
+    ],
+    "limitations": "WHO EMRO, AP, SFGATE syndicated AP, and direct WAFA article 178133 retrieval failed. Indexed WAFA content available; Reuters accessible. No claim of exhaustive coverage. Humanitarian search results sparse; historical production not independently reviewed.",
+    "production_changes": "None."
+  }
+}

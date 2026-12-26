@@ -1,0 +1,58 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T174451-0800",
+  "scheduled_for": "2026-12-25T17:44:51-08:00",
+  "started_at": "2026-12-25T17:47:30-08:00",
+  "completed_at": "2026-12-26T01:49:12.378Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-26T00:50:28.333Z",
+    "end": "2026-12-26T01:49:12.378Z",
+    "basis": "Previous persisted observation close to current observation close; earlier dated results screened for substantive supplementary evidence."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first via search and direct homepage. Latest listed update December 24 is October response monitoring; December 17 situation report already outside window."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Checked second; direct retrieval inaccessible. Search returned earlier secondary coverage and UN reports; no fresh primary update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "Late December 25/26 casualties and WAFA/Anadolu",
+      "Hospital ambulance fuel and evacuation",
+      "Aid crossings water food displacement flood",
+      "Ceasefire detention hostage releases",
+      "UN UNICEF WFP ICRC updates",
+      "Arabic evening strikes/injuries",
+      "WAFA overnight casualties",
+      "Health ministry daily toll",
+      "Crossing throughput",
+      "Civil defence collapse and displacement",
+      "Reuters/AP detention and negotiations",
+      "WHO UNRWA PRCS medical evacuations"
+    ],
+    "search_execution": "First six-query batch returned useful but sparse older results. Second six-query batch returned no tool response; counted against budget and not retried to avoid exceeding cap.",
+    "deduplication": "17 December 25 prior heartbeats independently retrieved and screened in two batches. Combined two-day batch exceeded tool-call limit; prior 16:44 heartbeat documents screening 40 preceding files on December 24–25. December 24 ledger not independently rescreened in this execution; historical production records not rescanned.",
+    "excluded": [
+      "Arab News medical corridor article matches 08:44 heartbeat.",
+      "Guardian December 24 aid analysis and December 17 OCHA situation report previously screened; no newly verified evidence.",
+      "FT December 24 medical-evacuation backlog indexed summary and meningitis social headline previously withheld by preceding run; no new primary verification."
+    ],
+    "limitations": "WHO EMRO direct access failure and failed second targeted-search batch materially reduce coverage. No qualifying new development verified; this is not evidence that none occurred.",
+    "production_changes": "None."
+  }
+}

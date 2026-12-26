@@ -1,0 +1,130 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T124451-0800",
+  "scheduled_for": "2026-12-26T12:44:51-08:00",
+  "started_at": "2026-12-26T12:46:39-08:00",
+  "completed_at": "2026-12-26T12:48:21.821-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T11:48:04-08:00",
+    "end": "2026-12-26T12:48:21.821-08:00",
+    "basis": "Previous persisted search close to current search close; revision timing unknown, newly recovered detail not necessarily newly occurring."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+      "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": null,
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "source_type": "Established news outlet, directly retrieved revised article attributing details to Gaza Civil Defense",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "finding_id": "gaza-20261226-aljazeera-jabalia-child-age-followup",
+      "location": "Jabalia, northern Gaza",
+      "affected_population_system": "Previously reported child fatality; Civil Defense attribution adds reported age of 12. Not the previously reported injured 12-year-old girl in Beit Lahia. No additional fatality counted.",
+      "exact_supporting_passage": "A 12-year-old was killed by Israeli gunfire in Jabalia",
+      "bounded_discovery_context": {
+        "query": "Gaza December 26 2026 latest Al Jazeera live Gaza civilian injuries",
+        "source_lines": "61–71",
+        "related_finding_id": "gaza-20261226-wafa-jabalia-child-killed-178130",
+        "corroborating_urls": [
+          "https://english.wafa.ps/Pages/Details/178130"
+        ],
+        "summary": "Indexed earlier version did not specify this fatality; directly retrieved updated article attributes the age to Civil Defense. Identity and revision time unverified.",
+        "window_note": "New to the twelve same-day ledger files; exact publication/revision time not available."
+      }
+    },
+    {
+      "canonical_source_url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+      "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": null,
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "source_type": "Established news outlet, directly retrieved revised article attributing details to Gaza Civil Defense",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "finding_id": "gaza-20261226-aljazeera-central-gaza-city-fatality-count-followup",
+      "location": "Central Gaza City; exact location unspecified in Al Jazeera",
+      "affected_population_system": "Reported casualties in central Gaza City. Civil Defense via Al Jazeera reports two fatalities in a central Gaza drone attack versus one in WAFA's previously recorded Al-Tayaran report. Whether these are the same incident or overlapping with AP reporting remains unverified; no additional death counted. The article also reports three fatalities north of Gaza City, consistent with prior Safa report but without precise location matching.",
+      "exact_supporting_passage": "two in a drone attack in central Gaza.",
+      "bounded_discovery_context": {
+        "query": "Gaza December 26 2026 latest Al Jazeera live Gaza civilian injuries",
+        "source_lines": "69–72",
+        "related_finding_id": "gaza-20261226-wafa-al-tayaran-fatality-178137",
+        "corroborating_urls": [
+          "https://english.wafa.ps/Pages/Details/178137"
+        ],
+        "summary": "New location-specific count compared to prior ledger; not a verified distinct fatality or incident. Conflicting aggregate totals excluded.",
+        "window_note": "Revised article retrieved this run; exact revision and event times unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Homepage accessible; latest listed item December 24; no within-window update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Regional homepage and situation report index inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Global page accessible; WHO search completed; no new official update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA casualty evening",
+      "PRCS ambulance hospital evacuation fuel",
+      "UNRWA UNICEF WFP aid food water displacement flooding",
+      "crossings aid trucks COGAT",
+      "ceasefire negotiations hostages detainees",
+      "Reuters AP strike updates",
+      "WAFA site-specific evening",
+      "Anadolu site-specific",
+      "Al Jazeera latest",
+      "MSF ICRC health aid",
+      "Civil Defense infrastructure displacement",
+      "Safa Quds evening"
+    ],
+    "deduplication": "All 12 earlier December 26 heartbeats independently retrieved and parsed; findings compared. Prior dates and production records not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178137",
+        "reason": "Al-Iqlimi and Al-Tayaran previously recorded."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+        "reason": "Named attribution previously recorded; no new verified distinct incident."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Earlier evacuation report, previously screened."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+        "reason": "Maternal conference and previously reported casualty incidents already covered; additional maternal metrics not treated as newly disclosed without verification of earlier full source. Aggregate conflicting death counts not adopted."
+      }
+    ],
+    "limitations": "WHO EMRO, AP direct and syndication, and earlier Anadolu maternal article inaccessible. Al Jazeera revision time and identity/incident linkage unknown. Humanitarian search results sparse. Completion timestamp is record close before persistence verification.",
+    "production_changes": "None."
+  }
+}

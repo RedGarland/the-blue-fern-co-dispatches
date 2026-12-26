@@ -1,0 +1,82 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T184451-0800",
+  "scheduled_for": "2026-12-25T18:44:51-08:00",
+  "started_at": "2026-12-25T18:49:10-08:00",
+  "completed_at": "2026-12-25T18:50:32-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-26T01:49:12.378Z",
+    "end": "2026-12-26T02:50:32Z",
+    "basis": "Previous persisted observation close through current search close; bounded same-day recall separately identified."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261225-safa-jabalia-girls-school-gunfire-injury-427571",
+      "canonical_source_url": "https://safa.ps/post/427571/%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%85%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D9%88%D8%B3%D8%B7-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D9%88%D9%82%D8%B5%D9%81-%D8%A8%D8%BA%D8%B2%D8%A9",
+      "title": "تصعيد إسرائيلي متواصل.. مصابون وسط إطلاق نار وقصف بغزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-25",
+      "publication_date": "2026-12-25",
+      "event_date": "2026-12-25",
+      "location": "Jabalia preparatory girls' school, Jabalia refugee camp, northern Gaza",
+      "affected_population_system": "One reported injured person at a school; civilian status and school operational or shelter status not independently established",
+      "exact_supporting_passage": "كما أصيب مواطن برصاص الجيش الإسرائيلي داخل مدرسة جباليا الإعدادية \"للبنات \" في مخيم جباليا شمالي قطاع غزة.",
+      "source_type": "Local news agency, directly retrieved correspondent report",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "summary": "Safa reports a person was injured by Israeli military gunfire inside Jabalia preparatory girls' school. Distinct location from the previously recorded western Gaza City injury and earlier Jabalia housing destruction. This is newly recovered earlier same-day reporting, not a verified development within the latest hour.",
+        "publication_timestamp": "2026-12-25T09:46:00+02:00",
+        "event_timestamp": null,
+        "query": "Gaza 25 December 2026 latest أخبار غزة 25 ديسمبر 2026 إصابات مستشفيات معابر",
+        "limitations": "Single attributed local outlet; no independent hospital confirmation, injury severity, identity, age, or exact incident time. Do not infer victim was a student or school was operating. Other reported western Gaza City injury excluded as likely duplicate."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Checked first; direct homepage retrieved. Latest listed publication December 24 October response monitoring already logged December 24 03:44. Latest situation report December 17."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Checked second; direct EMRO page inaccessible. WHO-related indexed reports mostly earlier; no new primary statement verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "casualties and strikes",
+      "displacement and shelters",
+      "aid food water and crossings",
+      "hospital fuel ambulance evacuation",
+      "ceasefire hostages detention",
+      "WAFA casualties",
+      "Anadolu medical humanitarian crossings",
+      "Al Jazeera latest",
+      "Arabic casualties hospitals and crossings",
+      "PRCS and MSF",
+      "recent casualties",
+      "recent aid and water"
+    ],
+    "search_execution": "All three four-query batches returned results; many stale or poorly matched. Direct follow-up opens for Safa, Pmedia and NewsCord; Pmedia returned access challenge.",
+    "deduplication": "Independently retrieved and screened 18 December 25 and 24 December 24 prior heartbeats (42 total). Initial 24-file batch exceeded tool limit; two 12-file batches succeeded. Historical production records not rescanned.",
+    "excluded": [
+      "AP hostage investigation and Jabalia housing displacement previously logged; same-day crossing status and December 24 throughput previously logged.",
+      "NewsCord aggregate overlaps logged December 24 fatalities, injuries, hospital generator and winter risks; Pmedia totals duplicate December 24 ministry bulletin.",
+      "FT evacuation backlog and meningitis social headline previously withheld; no new primary verification. MENA Today ceasefire proposal report appears recycled and not corroborated.",
+      "No confirmed within-hour event or publication; new finding is same-day supplementary recall."
+    ],
+    "limitations": "WHO EMRO remains inaccessible; Pmedia direct retrieval challenged; single-source school injury lacks independent corroboration. Search cannot establish completeness.",
+    "production_changes": "None."
+  }
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "source_record_id": "gaza-2026-12-26-aljazeera-middle-east-5b55d0ea3c22",
+    "source_id": "gaza-2026-12-26-aljazeera-middle-east-5b55d0ea3c22",
+    "title": "Al Jazeera reports deadly attacks in Gaza",
+    "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+    "canonical_url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+    "canonical_url_attempted": false,
+    "canonicalization_status": "direct_url",
+    "publisher": "Al Jazeera",
+    "published_at": "2026-12-26T13:13:59+00:00",
+    "event_date": null,
+    "event_date_precision": "unknown",
+    "event_date_basis": null,
+    "location": null,
+    "modified_at": null,
+    "retrieved_at": "2026-12-26T14:00:43.731215+00:00",
+    "retrieved_local_date": "2026-12-26",
+    "post_edition_date_source": false,
+    "summary_or_snippet": "Al Jazeera reported that Israeli attacks in Gaza killed Palestinians and injured a girl.",
+    "source_type": "rss",
+    "region_scope": "Gaza",
+    "category_hint": "conflict",
+    "reliability_tier": "reported-public-source",
+    "attribution_mode": "reported_public_source",
+    "claim_status": "reported_public_source",
+    "traceability_note": "Traceable to Al Jazeera via a direct publisher URL dated 2026-12-26T13:13:59+00:00; title, publisher, URL, and published_at are preserved in the record.",
+    "dispatch_slug": "gaza",
+    "edition_date": "2026-12-26",
+    "used_in_story_ids": [
+      "gaza-story-2026-12-26-001"
+    ],
+    "claim_ids": [],
+    "story_selection_excluded_reason": null
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "story_id": "gaza-story-2026-12-26-001",
+    "title": "Al Jazeera reports deadly attacks in Gaza",
+    "summary": "Al Jazeera reported that Israeli attacks in Gaza killed Palestinians and injured a girl.",
+    "category": "conflict",
+    "story_scope": "core_gaza",
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-26-aljazeera-middle-east-5b55d0ea3c22"
+    ],
+    "source_ids": [
+      "gaza-2026-12-26-aljazeera-middle-east-5b55d0ea3c22"
+    ],
+    "source_urls": [
+      "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
+    ],
+    "publisher_names": [
+      "Al Jazeera"
+    ],
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-26-aljazeera-middle-east-5b55d0ea3c22",
+        "title": "Al Jazeera reports deadly attacks in Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+        "publisher": "Al Jazeera",
+        "summary_or_snippet": "Al Jazeera reported that Israeli attacks in Gaza killed Palestinians and injured a girl.",
+        "published_at": "2026-12-26T13:13:59+00:00",
+        "modified_at": null,
+        "event_date_precision": "unknown",
+        "event_date_basis": null,
+        "event_date": "",
+        "location": "Gaza",
+        "development_type": "primary_report",
+        "affected_system": "conflict",
+        "attribution": "Al Jazeera",
+        "uncertainty": "reported source",
+        "casualty_counts": {}
+      }
+    ],
+    "generated_at": "2026-12-26T14:00:57.062636+00:00",
+    "substantive_ground": true,
+    "flotilla_only": false,
+    "attribution_mode": "reported_public_source",
+    "claim_status": "reported_public_source",
+    "context_only": false,
+    "core_ground_development": true,
+    "development_type": "primary_report",
+    "affected_system": "conflict",
+    "location": "Gaza",
+    "event_date": "",
+    "attribution": "Al Jazeera",
+    "uncertainty": "reported source",
+    "casualty_counts": {},
+    "include_decision": "include",
+    "public_rendered": true
+  }
+]

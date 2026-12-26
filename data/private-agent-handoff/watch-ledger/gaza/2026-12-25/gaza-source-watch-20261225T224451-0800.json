@@ -1,0 +1,84 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T224451-0800",
+  "scheduled_for": "2026-12-25T22:44:51-08:00",
+  "started_at": "2026-12-25T22:43:09-08:00",
+  "completed_at": "2026-12-26T06:44:25.947Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-25T21:48:12-08:00",
+    "end": "2026-12-26T06:44:25.947Z",
+    "basis": "Previous persisted completion through current search close; newly recovered immediately preceding reporting included when materially distinct."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261226-safa-deir-al-balah-elderly-woman-gunfire-427621",
+      "canonical_source_url": "https://safa.ps/post/427621/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%85%D8%B3%D9%86%D8%A9-%D8%A8%D8%B1%D8%B5%D8%A7%D8%B5-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D9%86%D8%B3%D9%81-%D9%88%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+      "title": "إصابة مسنة برصاص الاحتلال وعمليات نسف وإطلاق نار في قطاع غزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "event_date": "2026-12-26",
+      "publication_timestamp": "2026-12-26T07:44:00+02:00",
+      "event_timestamp": null,
+      "location": "East of Deir al-Balah, central Gaza Strip",
+      "affected_population_system": "One reportedly injured elderly woman; identity, injury severity and independently verified civilian status unknown.",
+      "exact_supporting_passage": "أفاد مراسل وكالة \"صفا\"، اليوم السبت، بإصابة مسنة برصاص قوات الاحتلال الإسرائيلي شرقي مدينة دير البلح وسط قطاع غزة.",
+      "source_type": "Local news agency correspondent report, directly retrieved",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "site:safa.ps غزة 26 ديسمبر 2026 إصابة",
+        "summary": "Safa reports an elderly woman injured by Israeli military gunfire east of Deir al-Balah on Saturday. Different location and victim description from the previously logged Jabalia school injury and Al-Nasr strike. Single-source report; no medical or independent corroboration. Other military activity in the same article lacks specified civilian impact and is not separately logged.",
+        "publication_timestamp_pacific": "2026-12-25T21:44:00-08:00",
+        "window_note": "Published approximately four minutes before the prior run completed; newly recovered, not confirmed as occurring inside the current search window.",
+        "source_lines": "24–37",
+        "related_finding_id": null
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first and opened homepage; most recent listed update December 24 October flash appeal monitoring, no new item."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Searched second; direct EMRO retrieval inaccessible; WHO search results older or secondary, no new primary report verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "Dec 26 casualties WAFA Safa",
+      "hospital fuel ambulance evacuation",
+      "aid crossings food water UNRWA WFP UNICEF",
+      "displacement flooding infrastructure shelter",
+      "ceasefire negotiations hostages detention Reuters AP",
+      "civilian strike injuries",
+      "WAFA Dec 26",
+      "Safa Arabic Dec 26 injuries",
+      "Palestinian health ministry",
+      "UN News humanitarian",
+      "Anadolu Gaza",
+      "PRCS MSF ICRC humanitarian"
+    ],
+    "search_execution": "Two batches of six queries attempted. UN News blocked by robots.txt; other returned results sparse. Opened Safa result for verification.",
+    "deduplication": "All 22 December 25 hourly heartbeat files (00:44 through 21:44) independently retrieved and findings screened. December 24 coverage relied on prior ledger review notes; production records not independently rescanned.",
+    "excluded": [
+      "December 24 Rantisi generator failure and Christmas Eve strikes already covered or considered in prior ledger.",
+      "FT evacuation reporting, older OCHA reports, WHO resolution dated May, and December 25 Drop Site report previously considered or outside window.",
+      "Other military activity in Safa article has no explicit documented civilian impact."
+    ],
+    "limitations": "WHO EMRO inaccessible; UN News blocked; sparse results; single-source new finding; December 24 ledger not independently rescanned. Search began before nominal scheduled time per execution clock.",
+    "production_changes": "None."
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T194451-0800",
+  "scheduled_for": "2026-12-25T19:44:51-08:00",
+  "started_at": "2026-12-25T19:42:28-08:00",
+  "completed_at": "2026-12-26T03:43:44.584Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-26T02:50:32Z",
+    "end": "2026-12-26T03:43:44.584Z",
+    "basis": "Previous persisted completion through current search close; earlier reporting admitted only for material newly recovered evidence."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261225-wafa-jabalia-school-woman-injury-corroboration-178115",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178115",
+      "title": "Palestinian woman injured by Israeli gunfire inside school in northern Gaza",
+      "publisher": "Palestinian News and Information Agency (WAFA)",
+      "source_date": "2026-12-25",
+      "publication_date": "2026-12-25",
+      "event_date": "2026-12-25",
+      "location": "School in Jabalia, northern Gaza Strip",
+      "affected_population_system": "One injured Palestinian woman, reportedly inside a school; injury severity, identity and school operational status unknown.",
+      "exact_supporting_passage": "A Palestinian woman was injured on Friday by Israeli occupation forces' gunfire inside a school in Jabalia, in the northern Gaza Strip.",
+      "source_type": "Official Palestinian news agency, directly retrieved article",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "summary": "WAFA identifies the injured person as a woman and provides a second outlet reporting the school injury previously logged from Safa. Same probable incident, not an additional casualty. The sources' independence is not established.",
+        "related_finding_id": "gaza-20261225-safa-jabalia-girls-school-gunfire-injury-427571",
+        "publication_timestamp": "2026-12-25T17:54:00+02:00",
+        "event_timestamp": null,
+        "query": "site:wafa.ps Gaza December 25 2026 injured",
+        "limitations": "Earlier same-day publication, not a confirmed event within the latest hour. WAFA does not name the school or give injury severity; no independent medical confirmation."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/?page=0",
+        "result": "Checked first; indexed official homepage and situation reports accessible. Latest returned situation report December 17; December 22 plan launch and older reporting not fresh."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Checked second; direct EMRO retrieval failed. Indexed WHO-related reporting included older UN Geneva briefing and December 24 evacuation reporting; no new primary update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "December 25 casualties and strikes",
+      "December 26 casualties and displacement",
+      "hospital ambulance fuel evacuation",
+      "aid crossings water food WFP UNICEF UNRWA",
+      "ceasefire hostages detainees",
+      "floods tents infrastructure",
+      "Arabic December 26 injury hospital",
+      "Arabic December 25 crossings and hospitals",
+      "WAFA injuries",
+      "Anadolu injuries",
+      "Palestine Chronicle healthcare and crossings",
+      "Reuters AP Al Jazeera humanitarian aid"
+    ],
+    "search_execution": "Two six-query batches returned results, sparse in several categories. WAFA article directly retrieved.",
+    "deduplication": "19 December 25 heartbeat files retrieved and screened. December 24 ledger reviewed in batches; final eight explicitly retrieved on retry after tool-call ceiling interrupted first pass. Historical production records not independently rescanned.",
+    "excluded": [
+      "AP Nimrodi and Jabalia displacement, Drop Site housing damage, UN WFP food figures, December 24 ministry totals and hospital restart already logged.",
+      "WHO meningitis headline recycles earlier briefing; FT evacuation backlog not a verified new development in window.",
+      "WAFA Jorat al-Lout gunfire reported no injuries and no documented civilian impact; excluded.",
+      "No verified within-hour publication or incident recovered."
+    ],
+    "limitations": "WHO EMRO inaccessible; sparse search returns; WAFA second report does not establish independent sourcing. No claim of completeness.",
+    "production_changes": "None."
+  }
+}

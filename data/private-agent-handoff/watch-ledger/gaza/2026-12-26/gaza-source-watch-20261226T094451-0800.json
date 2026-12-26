@@ -1,0 +1,133 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T094451-0800",
+  "scheduled_for": "2026-12-26T09:44:51-08:00",
+  "started_at": "2026-12-26T09:43:07-08:00",
+  "completed_at": "2026-12-26T17:44:37.096Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T08:46:31.841-08:00",
+    "end": "2026-12-26T17:44:37.096Z",
+    "basis": "Previous persisted completion to current search close; updated date-only reporting may be newly recovered rather than within-window."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "finding_id": "gaza-20261226-wafa-al-tayaran-fatality-178137",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178137",
+      "title": "Two Palestinians killed in Israeli attacks on Gaza, death toll since dawn rises to 10",
+      "publisher": "Palestinian News and Information Agency (WAFA)",
+      "publication_timestamp": "2026-12-26T19:12:00+02:00",
+      "location": "Central Gaza City, Al-Tayaran junction",
+      "affected_population_system": "One Palestinian reportedly killed in a drone strike; identity and individual civilian status unknown.",
+      "exact_supporting_passage": "another was killed when an Israeli drone struck a group of Palestinians near the Al-Tayaran junction in central Gaza City.",
+      "source_type": "Official Palestinian news agency, citing its correspondents; directly retrieved",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "WAFA English homepage latest Gaza articles; linked article 178137",
+        "source_lines": "48–57",
+        "publication_timestamp_pacific": "2026-12-26T09:12:00-08:00",
+        "summary": "Distinct location from prior same-day ledger findings. Article also repeats a fatality in al-Iqlimi, Khan Younis, potentially the previously recorded case; not counted again. Reported aggregate of ten not adopted due to overlap and conflicting counts. No independent corroboration or exact incident time.",
+        "related_finding_id": null,
+        "window_note": "Displayed publication within current window; local timezone inferred."
+      }
+    },
+    {
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "finding_id": "gaza-20261226-anadolu-nuseirat-critical-injury-followup-4171587",
+      "canonical_source_url": "https://www.aa.com.tr/en/world/child-among-7-palestinians-killed-in-israeli-attacks-across-gaza/4171587",
+      "title": "Child among 7 Palestinians killed in Israeli attacks across Gaza",
+      "publisher": "Anadolu Agency",
+      "publication_timestamp": null,
+      "location": "Nuseirat refugee camp, central Gaza",
+      "affected_population_system": "Two previously reported injuries, one now described as critical by a hospital medical source; no extra injury counted.",
+      "exact_supporting_passage": "injured two Palestinians, one critically, according to a medical source at Al-Aqsa Martyrs Hospital.",
+      "source_type": "Established news agency citing hospital medical source; directly retrieved",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 26 2026 Anadolu latest strikes Palestinian injuries",
+        "source_lines": "59–60",
+        "related_finding_id": "gaza-20261226-wafa-safa-nuseirat-casualties",
+        "summary": "New injury severity detail not in nine prior same-day heartbeat findings. Possible overlap with earlier two injuries; fatality discrepancy remains unresolved. Exact update time not available.",
+        "window_note": "Newly recovered detail; within-hour publication and event timing not established."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Direct homepage and targeted search; latest listed publication December 24; no new update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Direct page and WHO targeted search accessible; no new official update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "aid crossings displacement water food",
+      "hospital ambulance fuel evacuation",
+      "ceasefire negotiations hostages detention Reuters AP",
+      "Anadolu casualties",
+      "infrastructure shelter civil defense",
+      "WAFA late casualties",
+      "Safa Arabic casualties",
+      "PRCS ambulance MSF evacuation",
+      "UN News ReliefWeb ICRC",
+      "Arabic crossing fuel water hospital displacement",
+      "Al Jazeera latest humanitarian"
+    ],
+    "deduplication": "All nine prior December 26 heartbeat files 00–08 fetched and parsed. Prior-date and production records not independently rescanned. Earlier records indicate Deir al-Balah injury already covered.",
+    "excluded": [
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+        "reason": "Previously screened aggregate and older policy statements; no distinct new incident."
+      },
+      {
+        "url": "https://apnews.com/article/d7a6af6987eec5bfa5d93818ef3c0b5a",
+        "reason": "Direct retrieval failed; index repeats known incidents."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178137",
+        "reason": "Al-Iqlimi fatality possibly overlaps prior Khan Younis finding; aggregate not adopted. Al-Tayaran finding retained separately."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/world/child-among-7-palestinians-killed-in-israeli-attacks-across-gaza/4171587",
+        "reason": "Other casualties largely repeat prior findings; Al-Jalaa Tower injury may overlap prior Sheikh Radwan critical injury and is not counted separately. Nuseirat severity retained."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+        "reason": "Repeats known casualty incidents and maternal health conference; no distinct new event established."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Two-day-old evacuation reporting, no new revision."
+      }
+    ],
+    "limitations": "WHO EMRO and direct AP retrieval failed. Humanitarian searches sparse and often stale. Civilian status, exact incident times and Anadolu update time unverified. No production rescan; coverage not exhaustive.",
+    "production_changes": "None."
+  }
+}

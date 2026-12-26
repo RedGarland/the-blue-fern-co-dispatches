@@ -1,0 +1,60 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261225T214451-0800",
+  "scheduled_for": "2026-12-25T21:44:51-08:00",
+  "started_at": "2026-12-25T21:46:58-08:00",
+  "completed_at": "2026-12-25T21:48:12-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-25",
+    "start": "2026-12-26T04:45:14Z",
+    "end": "2026-12-25T21:48:12-08:00",
+    "basis": "Previous persisted completion through current search close; earlier reporting considered for material new evidence only."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first; homepage accessible; newest listed update December 24 October flash appeal monitoring; situation report December 17 published December 18. No new update."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Searched second; direct EMRO retrieval failed; secondary targeted WHO search returned older material, no verified fresh primary update."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "Dec 26 casualties WAFA Safa",
+      "hospital ambulance fuel evacuation",
+      "aid crossings food water WFP UNRWA UNICEF",
+      "displacement flooding shelter infrastructure",
+      "hostage detention ceasefire negotiations Reuters AP",
+      "Dec 26 civilian impact strikes",
+      "WAFA Dec 26",
+      "English WAFA Dec 25 injuries",
+      "WHO official health medical evacuation",
+      "Arabic Dec 26 casualties",
+      "Board of Peace negotiation denial and Nimrodi",
+      "ICRC MSF PRCS UN News humanitarian aid"
+    ],
+    "search_execution": "All 12 additional queries attempted in two six-query batches; results returned, sparse and largely earlier coverage.",
+    "deduplication": "Independently retrieved and screened all 21 hourly files for December 25 through 20:44, including prior run's exclusion and deduplication notes. Attempt to retrieve 45 files in one call exceeded tool limit; December 24 not independently rescanned this run. Prior heartbeat reported screening 44 files across December 24–25. Production records not independently rescanned.",
+    "excluded": [
+      "AP hostage investigation and Jabalia displacement already logged at 01:44; WAFA Jabalia school injury already logged 19:44.",
+      "Sawa December 24 crossing throughput already logged 06:44; Drop Site church-area housing loss already logged 15:44.",
+      "Guardian aid-truck analysis, December 24 UN WFP food figures and OCHA flash appeal update previously logged per prior heartbeat.",
+      "FT medical evacuation reporting already considered and withheld; no fresh primary verification. Rantisi hospital warnings and earlier fuel problems previously recorded; no new shutdown verified.",
+      "Board of Peace denial of reported Kushner–Hamas meeting (Times of Israel and NewsCord) does not establish an actual negotiation change; no positive development verified. Pope remarks are commentary. No confirmed within-window publication or event meeting inclusion criteria."
+    ],
+    "limitations": "WHO EMRO direct access failed; results sparse; December 24 prior ledger not independently reread; no claim of completeness.",
+    "production_changes": "None."
+  }
+}

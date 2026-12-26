@@ -1,0 +1,89 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T014451-0800",
+  "scheduled_for": "2026-12-26T01:44:51-08:00",
+  "started_at": "2026-12-26T01:47:37-08:00",
+  "completed_at": "2026-12-26T09:49:30.968Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T00:42:21.333-08:00",
+    "end": "2026-12-26T09:49:30.968Z",
+    "basis": "Prior persisted completion to current search close; date-only sources may represent newly recovered rather than within-window events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261226-anadolu-beit-lahia-girl-gunfire-4171587",
+      "canonical_source_url": "https://aa.com.tr/en/middle-east/2-palestinians-killed-in-israeli-shelling-in-northern-gaza/4171587",
+      "title": "2 Palestinians killed in Israeli shelling in northern Gaza",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "event_date": "2026-12-26",
+      "publication_timestamp": null,
+      "event_timestamp": null,
+      "location": "Tal al-Dhahab, Beit Lahia, northern Gaza Strip",
+      "affected_population_system": "One Palestinian girl reportedly injured by gunfire, per a medical source at Al-Shifa Hospital; may overlap with previously recorded unspecified injuries. No additional casualty count asserted.",
+      "exact_supporting_passage": "The source said a Palestinian girl was also injured by Israeli gunfire in the same area.",
+      "source_type": "Established news agency citing hospital medical source; article directly retrieved",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "summary": "Anadolu adds a girl injured by gunfire in the same area as the already logged shelling fatalities. Her age, identity, severity, and overlap with WAFA's unspecified injuries are unknown. Treat as new specific detail, not an independently established additional casualty. Same article repeats deaths and central Gaza woman injury, not counted again.",
+        "related_finding_id": "gaza-20261226-wafa-beit-lahia-injuries-al-shifa-178120",
+        "query": "WHO Gaza health December 26 2026; Gaza December 26 2026 killed wounded Beit Lahia girl WAFA Safa",
+        "source_lines": "53–61",
+        "window_note": "Date verified in source; precise publication and incident times not supplied, so within-hour timing not established."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first; homepage directly accessible; latest listed update December 24, monitoring October, no new listed update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Checked second; direct retrieval inaccessible; WHO-specific search performed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Directly accessible fallback; no matching December 2026 text on the overview."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "Beit Lahia casualties",
+      "Aid crossings displacement food water",
+      "Hospital ambulance fuel evacuation",
+      "Ceasefire hostages detention",
+      "UNICEF UNRWA WFP ICRC",
+      "WAFA Safa latest",
+      "WHO domain follow-up",
+      "Safa Arabic",
+      "WAFA English",
+      "Al Jazeera",
+      "US senators medical evacuation",
+      "Nimrodi investigation"
+    ],
+    "search_execution": "Two mandatory source searches followed by 12 additional targeted queries and direct retrieval of selected sources. Many results were stale. All search batches returned.",
+    "deduplication": "24 of 24 December 25 and 1 of 1 December 26 prior heartbeat JSONs independently retrieved and findings screened. Oversized initial batch exceeded tool ceiling; recovered in smaller batches. December 24 relies on prior ledger review; production records not independently rescanned.",
+    "excluded": [
+      "Beit Lahia two fatalities and unspecified injured, Deir al-Balah elderly woman injury, Nimrodi investigation, medical evacuation senators' appeal previously recorded.",
+      "MENA Today negotiation reports appear recycled from 2025 and not corroborated; excluded.",
+      "Unattributed aggregator health statistics and military activity lacking specific new documented harm excluded.",
+      "Anadolu report of gunfire targeting tents and residences lacks specific additional casualty or damage detail; not separately logged."
+    ],
+    "limitations": "WHO EMRO unavailable; precise event/publication time and overlap with previous unspecified injuries unknown. Other search classes yielded sparse or older results. Historical production records not independently rescanned.",
+    "production_changes": "None."
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T054451-0800",
+  "scheduled_for": "2026-12-26T05:44:51-08:00",
+  "started_at": "2026-12-26T05:46:56-08:00",
+  "completed_at": "2026-12-26T13:48:34.114Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T04:42:32.201-08:00",
+    "end": "2026-12-26T13:48:34.114Z",
+    "basis": "Prior persisted completion to current search close; updated older articles included only for materially new information."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261226-wafa-jabalia-child-killed-178130",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178130",
+      "title": "Palestinian child killed by Israeli gunfire in northern Gaza",
+      "publisher": "Palestinian News and Information Agency (WAFA)",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": "2026-12-26T15:32:00+02:00",
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "location": "Al-Fakhoura area of Jabalia, northern Gaza",
+      "affected_population_system": "One Palestinian child reportedly killed; identity and age not specified.",
+      "exact_supporting_passage": "Medical sources confirmed that the child was shot dead by Israeli forces in the al-Fakhoura area of Jabalia.",
+      "source_type": "Official Palestinian news agency citing medical sources; directly retrieved article",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 26 2026 WAFA Palestinian child killed Israeli gunfire; site:english.wafa.ps Gaza 26/December/2026 child killed gunfire",
+        "source_lines": "48–58",
+        "publication_timestamp_pacific": "2026-12-26T05:32:00-08:00",
+        "summary": "New reported fatality distinct from the previously reported Beit Lahia girl injury and other prior findings. Exact incident time and identity not verified; no independent corroboration. Article describes Saturday evening despite its displayed afternoon publication time; exact event time left null. Do not rely on aggregate death toll due to inconsistencies.",
+        "window_note": "Displayed publication within window; local timezone inferred from publisher location."
+      }
+    },
+    {
+      "finding_id": "gaza-20261226-wafa-al-saftawi-fatalities-followup-178129",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178129",
+      "title": "Two Palestinians killed in Israeli drone strike north of Gaza City",
+      "publisher": "Palestinian News and Information Agency (WAFA)",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": "2026-12-26T14:20:00+02:00",
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "location": "Near al-Saftawi Roundabout, north of Gaza City",
+      "affected_population_system": "At least two reported fatalities and several injuries, some critical; earlier heartbeat recorded injuries only. WAFA describes a civilian gathering; individual status not independently established.",
+      "exact_supporting_passage": "Medical sources confirmed that at least two fatalities and several injured people were brought to hospitals following the attack.",
+      "source_type": "Official Palestinian news agency citing medical sources; directly retrieved revised article",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 26 2026 two Palestinians killed drone strikes WAFA 14:20; followed related article link from WAFA 178130",
+        "source_lines": "48–57",
+        "publication_timestamp_pacific": "2026-12-26T04:20:00-08:00",
+        "related_finding_id": "gaza-20261226-wafa-al-saftawi-critical-injuries-178129",
+        "summary": "Same canonical URL and incident as prior heartbeat, now revised to report fatalities. No repeat counting of earlier injuries; exact update time and individual civilian status unverified.",
+        "window_note": "Original publication before window; materially new revision observed this run. Update timestamp unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first; homepage directly accessible; latest listed update Dec 24 (October response monitoring). No new hourly update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "result": "Direct retrieval inaccessible; WHO-specific search performed before additional targeted searches."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Overview accessible; WHO-specific search surfaced older evacuation reporting, no newly verified official development."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA child killed",
+      "WAFA drone strikes 14:20",
+      "Safa casualties hospitals",
+      "aid crossings food water UN WFP UNICEF",
+      "hospital ambulance fuel evacuation health ministry",
+      "displacement flooding shelter infrastructure",
+      "WAFA child killed site search",
+      "WAFA drone strikes site search",
+      "ceasefire negotiations hostages detainees Reuters AP Al Jazeera",
+      "humanitarian aid UNRWA ICRC MSF ReliefWeb",
+      "Gaza child killed latest",
+      "crossing evacuation aid military civilian Arabic"
+    ],
+    "deduplication": "All five existing Dec 26 heartbeat JSONs directly fetched and screened. Prior conversation and prior ledger summaries cover older events; December 25 ledger and authoritative production records not independently rescanned.",
+    "excluded": [
+      "Previously logged maternal health statistics, Beit Lahia and Deir al-Balah casualties, al-Shati, Sheikh Radwan, Nuseirat; older OCHA and evacuation reporting; inconsistent aggregate casualty totals; repeated AP reporting."
+    ],
+    "limitations": "WHO EMRO and direct AP article inaccessible; search results sparse or stale. Both findings are single-source WAFA medical-source reports. Exact event times, update time for revised al-Saftawi article and individual civilian status not independently confirmed. Jabalia source time wording inconsistent. Publication timezone inferred. No independent historical production review.",
+    "production_changes": "None."
+  }
+}

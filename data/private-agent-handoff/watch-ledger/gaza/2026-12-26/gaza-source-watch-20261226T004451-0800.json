@@ -1,0 +1,84 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T004451-0800",
+  "scheduled_for": "2026-12-26T00:44:51-08:00",
+  "started_at": "2026-12-26T00:40:35-08:00",
+  "completed_at": "2026-12-26T08:42:21.333Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-25T23:50:20-08:00",
+    "end": "2026-12-26T08:42:21.333Z",
+    "basis": "Prior persisted completion through current search close; actual run started ahead of nominal scheduled slot."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261226-wafa-beit-lahia-injuries-al-shifa-178120",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178120",
+      "title": "Two Palestinians killed, others injured in Israeli artillery shelling of Beit Lahia",
+      "publisher": "Palestinian News and Information Agency (WAFA)",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "event_date": "2026-12-26",
+      "publication_timestamp": "2026-12-26T10:10:00+02:00",
+      "event_timestamp": null,
+      "location": "Beit Lahia, northern Gaza Strip; Al-Shifa Medical Complex",
+      "affected_population_system": "Several injured people and the bodies of two Palestinians reportedly brought to Al-Shifa. The two fatalities were already recorded from Safa; injury count, severity, identities and civilian status unverified.",
+      "exact_supporting_passage": "the bodies of two Palestinians and several injured people were brought to the hospital following the artillery shelling.",
+      "source_type": "Official Palestinian news agency, citing medical sources; English article directly retrieved",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "site:wafa.ps غزة 26/12/2026 شهيد إصابة; Gaza December 26 2026 WAFA Beit Lahia two killed others injured Al Shifa; WAFA English homepage and linked article",
+        "summary": "WAFA adds previously unrecorded injuries and hospital reception details to the Beit Lahia shelling reported by Safa in the preceding run. Do not count the deaths again. Arabic WAFA version indexed at 09:27 local (23:27 PT previous day) with matching details; English version published 00:10 PT within the current window. Arabic direct retrieval failed; English article retrieved. Source independence from Safa unknown.",
+        "publication_timestamp_pacific": "2026-12-26T00:10:00-08:00",
+        "related_finding_id": "gaza-20261226-safa-beit-lahia-tal-al-dhahab-two-killed-427621",
+        "source_lines": "41–49"
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first, homepage accessible; latest listed update Dec 24 flash appeal monitoring for October, no new hourly update."
+      },
+      {
+        "source": "WHO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Searched second; EMRO situation reports inaccessible. WHO global emergency overview accessible as fallback, no new dated update within window."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "Casualties WAFA Safa",
+      "Aid crossings displacement food water",
+      "Health ministry hospital fuel ambulance evacuation",
+      "Ceasefire negotiations detainees hostages",
+      "Safa Arabic",
+      "WAFA Arabic",
+      "Beit Lahia Anadolu",
+      "WAFA Beit Lahia injuries hospital",
+      "UNICEF WFP UNRWA ICRC MSF PRCS",
+      "Arabic health fuel aid crossings",
+      "Reuters AP Al Jazeera Anadolu latest",
+      "Arabic Gaza breaking casualties"
+    ],
+    "search_execution": "12 targeted queries in three batches; direct source pages and links also checked. All search calls returned, but results frequently stale or recycled.",
+    "deduplication": "24 of 24 Dec 25 hourly heartbeat JSONs independently retrieved and findings screened, including latest at 23:44. Earlier oversized fetch attempt exceeded tool ceiling, recovered via smaller batches. Dec 24 relied on prior verified review and Dec 25 00:44 note confirming first Qatari fuel delivery already logged. Production records not independently rescanned.",
+    "excluded": [
+      "Previously reported Qatari first fuel delivery; prior Rantisi generator, Dec 24 attacks, medical evacuation and OCHA reports outside window or previously considered.",
+      "MENA Today purported ceasefire changes appear recycled from 2025, including former political leadership and hostage terms; not corroborated.",
+      "Deir al-Balah elderly woman injury repeated, already recorded and corroborated.",
+      "Demolitions mentioned without new specific civilian impact not logged separately."
+    ],
+    "limitations": "WHO EMRO inaccessible; Arabic WAFA direct retrieval failed but matching English report accessible. Injuries unspecified; independent source confirmation and exact event time unknown. Historical production records not independently rescanned. Actual start before nominal schedule.",
+    "production_changes": "None."
+  }
+}

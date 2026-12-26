@@ -1,0 +1,178 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T154451-0800",
+  "scheduled_for": "2026-12-26T15:44:51-08:00",
+  "started_at": "2026-12-26T15:48:10-08:00",
+  "completed_at": "2026-12-26T23:50:29.935Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T14:49:36.534-08:00",
+    "end": "2026-12-26T23:50:29.935Z",
+    "basis": "Previous persisted record close; same-day missed material details additionally retained with explicit earlier-publication caveats, not represented as new events in window."
+  },
+  "findings": [
+    {
+      "publisher": "Al Jazeera Arabic",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261226-aj-east-gaza-emergency-bulletin",
+      "canonical_source_url": "https://www.aljazeera.net/news/breaking",
+      "title": "أخبار عاجلة | الجزيرة نت",
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_timestamp": "2026-12-27T01:32:00+03:00",
+      "event_date": null,
+      "location": "Eastern Gaza City",
+      "affected_population_system": "Emergency and ambulance source reports one fatality and injuries from an Israeli drone strike; civilian status and whether separate from earlier incidents unverified.",
+      "exact_supporting_passage": "مصدر في الإسعاف والطوارئ: شهيد ومصابون في غارة من مسيرة إسرائيلية شرقي مدينة غزة",
+      "source_type": "Established broadcaster, rolling breaking-news bulletin citing emergency services",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "query": "غزة 26 ديسمبر 2026 مساء مستشفى الدفاع المدني غزة",
+        "discovery_route": "Arabic roundup header led to breaking-news page; independently retrieved the time-stamped bulletin.",
+        "source_lines": "76–78",
+        "corroborating_urls": [],
+        "window_note": "Published 14:32 PT December 26, about 18 minutes before prior record close, newly recovered this run. Rolling URL may change; exact passage and timestamp retained. No matching eastern Gaza casualty bulletin in 15 prior daily heartbeats; no additional fatality counted pending reconciliation."
+      }
+    },
+    {
+      "publisher": "Al Jazeera Arabic",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261226-aj-deir-al-balah-woman-severity",
+      "canonical_source_url": "https://www.aljazeera.net/news/2026/12/26/4-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%88%D8%A8%D9%8A%D8%AA-%D9%84%D8%A7%D9%87%D9%8A%D8%A7-%D9%88%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D9%84%D8%A7%D9%81%D8%AA",
+      "title": "10 شهداء بنيران الاحتلال في غزة وارتفاع لافت في تشوهات المواليد بالقطاع",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": null,
+      "event_date": "2026-12-26",
+      "location": "East of Deir al-Balah",
+      "affected_population_system": "Previously recorded older woman injured by gunfire; Al-Aqsa Martyrs Hospital reported injury and medical source described wounds as moderate.",
+      "exact_supporting_passage": "ووصف مصدر طبي جروحها بأنها متوسطة.",
+      "source_type": "Established broadcaster citing hospital and medical source",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "query": "غزة 26 ديسمبر 2026 مساء مستشفى الدفاع المدني غزة",
+        "source_lines": "63–66",
+        "source_updated_at": "2026-12-26T21:45:00+03:00",
+        "corroborating_urls": [
+          "https://english.wafa.ps/Pages/Details/178119"
+        ],
+        "window_note": "Earlier same-day article; newly recovered severity and hospital attribution, not a new injury or in-window event."
+      }
+    },
+    {
+      "publisher": "Al Jazeera Arabic",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261226-aj-al-tayaran-victim-identity-link",
+      "canonical_source_url": "https://www.aljazeera.net/news/2026/12/26/%D8%B9%D8%A7%D8%AC%D9%84-%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A7%D9%84%D9%87%D8%AF%D9%81-%D9%85%D9%86",
+      "title": "قيادي من الخليل.. إسرائيل تغتال الأسير المحرر شكيب العويوي في غزة",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": null,
+      "event_date": "2026-12-26",
+      "location": "Al-Tayaran junction, Al-Rimal, central Gaza City",
+      "affected_population_system": "Al Jazeera correspondent identifies previously reported Al-Tayaran fatality as Shakib al-Awiwi, whom Hamas identified as a leadership bureau member. Relevant casualty reconciliation; no civilian designation or additional death.",
+      "exact_supporting_passage": "مبينا أن العويوي استُشهد على الفور إثر استهدافه.",
+      "source_type": "Established broadcaster citing correspondent and Hamas statement",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "query": "Gaza December 26 2026 Al Jazeera Gaza latest evening developments",
+        "discovery_route": "Linked report from Arabic roundup.",
+        "source_lines": "56–75",
+        "source_updated_at": "2026-12-26T22:59:00+03:00",
+        "corroborating_urls": [
+          "https://english.wafa.ps/Pages/Details/178137",
+          "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/"
+        ],
+        "window_note": "Earlier same-day update newly recovered; links two prior records but identity not independently verified."
+      }
+    },
+    {
+      "publisher": "Al Jazeera Arabic",
+      "event_timestamp": null,
+      "confidence": "low",
+      "finding_id": "gaza-20261226-aj-reported-april-disarmament-deadline",
+      "canonical_source_url": "https://www.aljazeera.net/news/2026/12/26/%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D9%84%D9%8A%D8%A8%D8%B1%D9%85%D8%A7%D9%86",
+      "title": "آيزنكوت وليبرمان يحددان مهلة لتفكيك حماس وتقديرات بتجدد القتال في غزة",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip; Israeli and Board of Peace negotiations",
+      "affected_population_system": "Channel 13 citing an unnamed security source reports a specific April 15, 2027 deadline for dismantling Hamas; reportedly conveyed to Board of Peace officials this week. Potential implications for ceasefire and reconstruction; not an officially confirmed change.",
+      "exact_supporting_passage": "حددا 15 أبريل/نيسان المقبل موعدا نهائيا لتفكيك حركة المقاومة الإسلامية",
+      "source_type": "Established broadcaster relaying Israeli Channel 13 report attributed to unnamed security source",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "query": "Gaza December 26 2026 ceasefire negotiations crossings detainees hostages",
+        "discovery_route": "Linked report from Arabic roundup.",
+        "source_lines": "54–57, 75–86",
+        "corroborating_urls": [],
+        "window_note": "Specific date newly recovered from earlier same-day coverage; exact announcement time not verified, not an official deadline or fresh in-window policy change."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; latest listed December 24 monitoring report, no new update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access failed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no new official update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA December 26/27 casualties",
+      "UNRWA WFP UNICEF aid food water",
+      "hospital ambulance fuel evacuation",
+      "displacement floods shelters infrastructure",
+      "ceasefire crossings detention hostages",
+      "Reuters AP evening strikes",
+      "Arabic December 27 casualties",
+      "Arabic emergency and hospital",
+      "WAFA Safa Anadolu",
+      "MSF ICRC UN",
+      "health ministry civil defense",
+      "Al Jazeera evening"
+    ],
+    "deduplication": "Listed and parsed all 15 prior same-date heartbeats; previous dates and production records not independently scanned.",
+    "excluded": [
+      {
+        "url": "https://www.youm7.com/story/2026/12/27/%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D9%81%D9%89-%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%89-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D9%85%D8%AA%D9%81%D8%B1%D9%82%D8%A9/7669884",
+        "reason": "December 27 local date but recycled previous day events."
+      },
+      {
+        "url": "https://www.aljazeera.net/news/2026/12/26/4-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%88%D8%A8%D9%8A%D8%AA-%D9%84%D8%A7%D9%87%D9%8A%D8%A7-%D9%88%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D9%84%D8%A7%D9%81%D8%AA",
+        "reason": "Al-Jalaa injuries potentially overlap Sheikh Radwan and lack exact event time; not counted separately. Maternal health figures already recorded."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "December 24 article previously screened."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+        "reason": "Prior heartbeat captured death announcement; no additional fatality counted."
+      }
+    ],
+    "limitations": "WHO EMRO and direct AP article unavailable. No verified publication after prior record close identified; findings are newly discovered same-day material, not confirmed in-window events. Conflicting aggregate casualty figures excluded. Rolling bulletin may be overwritten; exact excerpt retained. Completion time denotes record close before commit verification.",
+    "production_changes": "None."
+  }
+}

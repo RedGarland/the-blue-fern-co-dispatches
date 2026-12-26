@@ -1,0 +1,85 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T024451-0800",
+  "scheduled_for": "2026-12-26T02:44:51-08:00",
+  "started_at": "2026-12-26T02:44:04-08:00",
+  "completed_at": "2026-12-26T10:46:02.021Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T01:49:30.968-08:00",
+    "end": "2026-12-26T10:46:02.021Z",
+    "basis": "Prior persisted completion through current search close; date-only publications are newly recovered, not verified within-hour events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261226-anadolu-moh-maternal-health-neonatal-capacity-4171642",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/over-6-500-miscarriages-recorded-in-gaza-in-9-months-amid-fallout-from-israeli-genocide/4171642",
+      "title": "Over 6,500 miscarriages recorded in Gaza in 9 months amid fallout from Israeli genocide",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "event_date": "2026-12-26",
+      "publication_timestamp": null,
+      "event_timestamp": null,
+      "location": "Gaza Strip; Al-Shifa Medical Complex, Gaza City (conference)",
+      "affected_population_system": "Pregnant and breastfeeding women, newborns, prenatal and neonatal services. Ministry reports over 6,500 miscarriages in January–September 2026, 34.1% receiving regular prenatal care, neonatal unit occupancy 151%, special care unit occupancy 199%.",
+      "exact_supporting_passage": "More than 6,500 miscarriages were recorded between January and September 2026, including 3,950 in the first half of the year alone",
+      "source_type": "Established news agency directly retrieved, quoting Gaza deputy health minister and ministry statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "summary": "Newly disclosed historical maternal health figures and reported neonatal capacity strain, not 6,500 miscarriages occurring today. Deputy Health Minister Maher Shamiya reportedly disclosed figures at the eighth annual obstetrics and gynecology conference on Saturday. Primary ministry statement and denominators, definitions, precise dates of occupancy measurements, and causal attribution not independently verified. No equivalent finding in 26 independently screened prior heartbeats.",
+        "query": "WHO Gaza health emergency December 26 2026; follow-up health and maternal searches",
+        "source_lines": "47–81",
+        "window_note": "Publication and disclosure date verified as December 26 local; precise times unknown, so within-hour timing is not established. Historical measurement period January–September 2026; capacity statistics reference date not specified.",
+        "related_finding_id": null
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Searched first; homepage retrieved. Latest listed update December 24, October monitoring; no new update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval inaccessible; WHO-specific search performed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible fallback; no newly dated Gaza update surfaced."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "Casualties WAFA Safa",
+      "Aid crossings water food displacement",
+      "Hospital ambulance fuel evacuation miscarriages",
+      "Ceasefire negotiations hostages detention",
+      "UNICEF WFP UNRWA ICRC",
+      "Arabic maternal health casualties",
+      "Maternal health ministry corroboration",
+      "WAFA",
+      "Safa Arabic",
+      "Reuters AP Al Jazeera",
+      "Infrastructure crossing humanitarian UN",
+      "Arabic casualties hospitals crossings"
+    ],
+    "deduplication": "Independently read 24 December 25 and 2 December 26 prior heartbeat JSONs, in three batches after an oversized request exceeded the tool ceiling. December 24 relies on previous ledger review; production history not independently rescanned.",
+    "excluded": [
+      "Previously logged Beit Lahia deaths and injuries and Deir al-Balah elderly woman injury; older OCHA reports, December 24 UN briefing and FT evacuation reporting; opinion and non-specific military activity; older December 25 shelter figures not demonstrated new to the latest hour."
+    ],
+    "limitations": "WHO EMRO inaccessible; no independently retrieved primary ministry statement for maternal health statistics; exact publication time, definitions and measurement dates for capacity unknown. Other searches sparse or stale. Historical production records not independently rescanned.",
+    "production_changes": "None."
+  }
+}

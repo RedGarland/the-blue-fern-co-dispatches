@@ -1,0 +1,93 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T054451-0800",
+  "scheduled_for": "2026-12-27T05:44:51-08:00",
+  "started_at": "2026-12-27T05:48:05-08:00",
+  "completed_at": "2026-12-27T13:50:06.857Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T05:16:23.559-08:00",
+    "end": "2026-12-27T13:50:06.857Z",
+    "basis": "Prior persisted completion to current search close; separately labeled earlier same-day material newly recovered by this run."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261227-prcs-rafah-medical-evacuation-35-patients",
+      "canonical_source_url": "https://www.dooz.ps/p/292375",
+      "title": "الهلال الأحمر يشارك بإجلاء 35 مريضا من القطاع",
+      "publisher": "Dooz (attributed to Palestine Red Crescent Society)",
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_timestamp": null,
+      "event_date": "2026-12-27",
+      "event_timestamp": null,
+      "location": "Rafah crossing, southern Gaza; Al-Mawasi field hospital",
+      "affected_population_system": "35 patients and 41 companions reportedly evacuated for treatment outside Gaza with PRCS ambulance teams and WHO coordination; patient preparation at PRCS Al-Mawasi field hospital. Earlier local-source report reverses the patient count to 53; prefer PRCS-attributed 35, pending primary confirmation.",
+      "exact_supporting_passage": "في عملية إجلاء 35 مريضًا و41 مرافقًا للعلاج خارج قطاع غزة عبر معبر رفح، وذلك بالتنسيق مع منظمة الصحة العالمية.",
+      "source_type": "Local news relaying named humanitarian organization statement; indexed article body only",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "الهلال الأحمر 35 مريضا 41 مرافق غزة 27 ديسمبر 2026",
+        "discovery": "Dooz search result attributes text to PRCS; corroborating indexed reports from Sanad, Masdar and Al-Kofiya attribute 35 patients and 41 companions to PRCS; not independent underlying sources. Direct retrieval blocked.",
+        "corroborating_urls": [
+          "https://snd.ps/post/173641/%D8%A5%D8%AC%D9%84%D8%A7%D8%A1-35-%D9%85%D8%B1%D9%8A%D8%B6%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%B1%D9%81%D8%AD-%D9%84%D9%84%D8%B9%D9%84%D8%A7%D8%AC-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%BA%D8%B2%D8%A9",
+          "https://www.alkofiya.ps/ar/post/365696/%D8%A5%D8%AC%D9%84%D8%A7%D8%A1-35-%D9%85%D8%B1%D9%8A%D8%B6%D8%A7-%D9%8841-%D9%85%D8%B1%D8%A7%D9%81%D9%82%D8%A7-%D9%85%D9%86-%D8%BA%D8%B2%D8%A9-%D8%B9%D8%A8%D8%B1-%D9%85%D8%B9%D8%A8%D8%B1-%D8%B1%D9%81%D8%AD"
+        ],
+        "conflicting_url": "https://rafahnow.com/post/64634/rafah-medical-evacuation-53-patients-27dec2026/",
+        "window_note": "Dooz displays 13:00 December 27 with no explicit offset (03:00 Pacific if Palestine local time). Newly recovered earlier report, not confirmed in-window event; no match in 29 prior dated heartbeat files."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible, most recent homepage update December 24; no in-window update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible, no in-window Gaza update located."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "Rafah 53 patients 41 companions",
+      "Shadi Loulahifi Mawasi",
+      "WAFA hospital ambulance fuel medical evacuation",
+      "aid water crossings displacement UNRWA UNICEF WFP",
+      "Reuters AP ceasefire hostages negotiations",
+      "Al Jazeera latest casualties",
+      "Arabic Rafah 53 patients 41 companions",
+      "Arabic Shadi al-Loulahifi",
+      "Arabic hospital fuel water displaced crossings",
+      "Arabic PRCS 35 patients 41 companions",
+      "Arabic Shadi spelling variants",
+      "Arabic WAFA Safa casualties"
+    ],
+    "deduplication": "Read all 29 prior dated heartbeat files (24 December 26, five December 27); directory listing did not contain this slot. No match for Rafah evacuation. Historical production not independently rescanned.",
+    "excluded": [
+      "Anadolu Zeitoun fatality, two Khan Younis deaths and east Jabalia demolitions; previously recorded.",
+      "Abu Safia appeal and Al-Aqsa generator failure; already recorded.",
+      "WAFA 11 fatalities/18 injured already recorded; Safa/Shehab cumulative deaths differ from WAFA (74,933 vs 74,993); no reconciled change asserted.",
+      "Shadi al-Loulahifi report found only in aggregator, no traceable original retrieved; possible overlap with prior Mawasi fatality; excluded.",
+      "Rafah 53 patient report not separately counted; conflicts with multiple PRCS-attributed reports of 35.",
+      "Older and recycled negotiation coverage, unsupported claims and opinion excluded."
+    ],
+    "limitations": "WHO EMRO and direct retrieval of PRCS-attributed reports blocked; underlying PRCS/WHO statement not independently retrieved. Exact publication offsets and event time unknown. No new in-window event confirmed. Production remains authoritative.",
+    "notification_decision": "Notify: newly recovered medical evacuation and materially degraded source access."
+  }
+}

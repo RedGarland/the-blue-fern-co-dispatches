@@ -1,0 +1,136 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T124451-0800",
+  "scheduled_for": "2026-12-27T12:44:51-08:00",
+  "started_at": "2026-12-27T12:40:10-08:00",
+  "completed_at": "2026-12-27T20:41:49Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T19:47:41Z",
+    "end": "2026-12-27T20:41:49Z",
+    "basis": "Prior persisted completion to current search close; scheduler invoked before nominal scheduled time."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_timestamp": null,
+      "revision_timestamp": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261227-akhbar-rantisi-half-capacity",
+      "canonical_source_url": "https://akhbarpalestine.com/en/rantisi-hospital-half-capacity-en-08168/",
+      "title": "Gaza Rantisi Hospital Running at Half Capacity Over Generator Oil Shortage, Director Says",
+      "publisher": "Akhbar Palestine",
+      "event_date": "2026-12-27",
+      "location": "Al-Rantisi Specialized Children's Hospital, Gaza City",
+      "affected_population_system": "Hospital departments reportedly operating at no more than 50% capacity to sustain generator operation; director says UNICEF-provided generator oil is insufficient. This resolves the previous heartbeat's withheld unnamed-hospital lead. Does not establish a further decline relative to the 20–30% capacity reported December 25 because metrics and department scopes may differ.",
+      "exact_supporting_passage": "He said hospital departments are working at no more than 50 percent of their capacity in order to keep the electricity generator running.",
+      "source_type": "Local news outlet relaying hospital director interview with Al Jazeera; indexed article text",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "query": "Gaza hospital operating half capacity fuel December 27 2026 Al Jazeera",
+        "corroborating_urls": [
+          "https://gazanews.live/en/news/9208"
+        ],
+        "earlier_context_url": "https://www.aa.com.tr/en/middle-east/12-children-at-risk-of-dying-within-hours-as-gaza-hospital-generators-lack-fuel/4170536",
+        "window_note": "Newly resolved prior watch lead; exact source publication and event time unknown; not a verified current-hour event. Original Al Jazeera interview not retrieved."
+      }
+    },
+    {
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_timestamp": null,
+      "revision_timestamp": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261227-sawa-health-information-center-primary-care-capacity",
+      "canonical_source_url": "https://palsawa.com/en/palestinian-news/2026/12/27/gaza-health-ministry-half-of-hospitals-shut-20-000-face-death",
+      "title": "Gaza Health Ministry: Half of hospitals shut, 20,000 face death",
+      "publisher": "Sawa News Agency",
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Health Information Center director Zaher al-Waheidi reportedly stated that 96 primary care centers are operational compared with 157 before the war, including 24 ministry centers versus 52 and 10 UNRWA facilities versus 27. He reports 19 operational hospitals including 10 field hospitals; comparison to 38 prewar hospitals is not like-for-like. Current snapshot, not proof of a newly closed facility or date of capacity loss.",
+      "exact_supporting_passage": "the number of operational centers has dropped to 96 out of 157 functioning before the war.",
+      "source_type": "Local news agency citing named health official's radio statements; indexed article text",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "query": "Gaza hospital operating half capacity fuel December 27 2026 Al Jazeera",
+        "window_note": "Newly recovered system-capacity snapshot in same-day report; displayed publication time 10:22 AM without offset, likely before observation window; no independent primary statement or actual transition dates."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest homepage update December 24; no new in-window update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct retrieval inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "No qualifying current-hour update identified."
+      }
+    ],
+    "additional_targeted_searches": 13,
+    "search_budget": 12,
+    "search_queries": [
+      "Gaza December 27 2026 latest casualties AFP Reuters WAFA",
+      "Gaza December 27 2026 hospital half capacity fuel ambulance",
+      "Gaza December 27 2026 aid crossing water food WFP UNRWA",
+      "Gaza December 27 2026 displacement flooding shelter infrastructure",
+      "Gaza December 27 2026 medical evacuation Palestinian Red Crescent",
+      "Gaza December 27 2026 ceasefire negotiations hostages detention",
+      "غزة 27 ديسمبر 2026 مستشفى نصف طاقته الوقود",
+      "غزة 27 ديسمبر 2026 شهيد إصابة مساء",
+      "غزة 27 ديسمبر 2026 مياه بلدية نزوح مساعدات",
+      "Gaza December 27 2026 MSF ICRC UNICEF humanitarian update",
+      "Gaza December 27 2026 latest ceasefire talks crossings evening",
+      "Gaza Zeitoun Subhi al Zaza December 27 2026 WAFA",
+      "Gaza hospital operating half capacity fuel December 27 2026 Al Jazeera"
+    ],
+    "prior_heartbeats_screened": 36,
+    "prior_heartbeat_dates": [
+      "2026-12-26",
+      "2026-12-27"
+    ],
+    "exclusions": [
+      {
+        "url": "https://www.aa.com.tr/en/world/israeli-fire-kills-5-palestinians-in-gaza-amid-renewed-ceasefire-violations/4172283",
+        "reason": "Casualty incidents, age discrepancy and Jabalia demolitions previously recorded."
+      },
+      {
+        "url": "https://www.arabnews.com/middle-east/israeli-forces-kill-4-in-gaza-including-girl-civil-defense-3017962",
+        "reason": "AFP recap of previously logged incidents, no separately verified new civilian impact."
+      },
+      {
+        "url": "https://qna.org.qa/en/news/news-details?date=27%2F12%2F2026&id=gazas-health-ministry-failure-of-power-generators-threatens-collapse-of-health-services",
+        "reason": "Previously recorded generator failures."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/27/35-gaza-patients-evacuated-via-rafah-crossing-for-medical-treatment-abroad",
+        "reason": "Previously logged medical evacuation."
+      }
+    ],
+    "limitations": [
+      "WHO regional source inaccessible.",
+      "Search count exceeded authorized limit by one due to an extra lead-resolution query; no further searches conducted.",
+      "Original hospital interview and radio statement not retrieved. Historical production records not independently rescanned; production remains authoritative."
+    ],
+    "production_changes": false
+  }
+}

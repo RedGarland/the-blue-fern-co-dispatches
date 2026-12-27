@@ -1,0 +1,85 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T114451-0800",
+  "scheduled_for": "2026-12-27T11:44:51-08:00",
+  "started_at": "2026-12-27T11:45:50-08:00",
+  "completed_at": "2026-12-27T19:47:41Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T10:45:34-08:00",
+    "end": "2026-12-27T19:47:41Z",
+    "basis": "Prior persisted completion to current search close."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest listed update December 24; no new in-window update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct retrieval inaccessible."
+      },
+      {
+        "source": "WHO global / Health Cluster",
+        "url": "https://www.who.int/",
+        "status": "accessible",
+        "note": "Search yielded earlier material, no current-hour Gaza update."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_queries": [
+      "Gaza December 27 2026 latest live casualties displaced",
+      "Gaza December 27 2026 hospital ambulance fuel evacuation",
+      "Gaza December 27 2026 aid water food crossing UN PRCS",
+      "Gaza December 27 2026 ceasefire hostage detention negotiations",
+      "غزة 27 ديسمبر 2026 شهيد إصابات مستشفى",
+      "غزة 27 ديسمبر 2026 نزوح أمطار مياه معبر مساعدات",
+      "site:wafa.ps Gaza December 27 2026 killed injured today",
+      "site:aa.com.tr Gaza December 27 2026 killed Gaza hospital",
+      "site:aljazeera.com Gaza December 27 2026 live updates",
+      "Gaza December 27 2026 humanitarian storm tents civil defence",
+      "Gaza December 27 2026 PRCS ICRC UNRWA WFP aid",
+      "غزة 27 ديسمبر 2026 الآن إصابات قصف وفا سما سوا"
+    ],
+    "prior_heartbeats_screened": 35,
+    "prior_heartbeat_dates": [
+      "2026-12-26",
+      "2026-12-27"
+    ],
+    "prior_heartbeat_screening_note": "24 previous-day and 11 same-day records retrieved. Initial combined retrieval exceeded per-call tool limit; smaller batches succeeded.",
+    "exclusions": [
+      {
+        "url": "https://www.presstv.co.uk/Detail/2026/12/27/784222/israeli-attacks-kill-five-palestinians-including-two-children-as-gaza-death-toll-nears-75-000",
+        "reason": "18:58 GMT report predates window; incidents and age discrepancy already recorded."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261227-2-power-generators-fail-at-gaza-hospitals-amid-severe-shortages-of-maintenance-supplies/",
+        "reason": "Al-Aqsa and Nasser failures already recorded; Al-Rantisi oxygen-production halt explicitly refers to prior Thursday, not a new development."
+      },
+      {
+        "url": "https://www.malaymail.com/news/world/2026/12/27/israel-kills-senior-hamas-figure-as-gaza-death-toll-rises-despite-ceasefire/248592",
+        "reason": "AFP summary of already reported December 26 incidents."
+      },
+      {
+        "url": "https://www.aljazeera.com/",
+        "reason": "Search index displayed headline about unnamed Gaza hospital operating at half capacity, attributed to director. Direct homepage and linked liveblog did not expose the item or supporting text; facility, timestamp and canonical item URL could not be established. Withheld pending verification."
+      }
+    ],
+    "limitations": [
+      "WHO regional source inaccessible; current-hour indexed hospital capacity lead not independently retrievable.",
+      "Historical production records not independently rescanned; production remains authoritative."
+    ],
+    "production_changes": false
+  }
+}

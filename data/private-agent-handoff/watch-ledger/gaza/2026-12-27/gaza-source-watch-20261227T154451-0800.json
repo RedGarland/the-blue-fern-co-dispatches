@@ -1,0 +1,132 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T154451-0800",
+  "scheduled_for": "2026-12-27T15:44:51-08:00",
+  "started_at": "2026-12-27T15:41:39-08:00",
+  "completed_at": "2026-12-27T15:43:20-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T14:45:57.768-08:00",
+    "end": "2026-12-27T15:43:20-08:00",
+    "basis": "Prior persisted completion to final observed clock; bounded recall of dated older material only where materially new evidence is found."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261227-mohe-jabalia-child-weekly-fatalities-followup",
+      "canonical_source_url": "https://www.mohe.ps/home/2026/12/27/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D9%82%D8%AA%D9%84-%D8%A7%D9%84%D8%B7%D9%81%D9%84-%D8%A3%D8%AD%D9%85/",
+      "title": "وزارة التعليم: الاحتلال يقتل الطفل أحمد أبو عميرة في شمال غزة",
+      "publisher": "Palestinian Ministry of Education and Higher Education",
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_timestamp": null,
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "location": "Al-Fakhoura, Jabalia, northern Gaza",
+      "affected_population_system": "Children in Gaza; the ministry reports the previously recorded 12-year-old boy was the sixth child killed within one week.",
+      "exact_supporting_passage": "وأكدت الوزارة، في تصريح صحفي، أن أحمد هو الطفل السادس الذي يُقتل خلال أسبوع واحد فقط",
+      "source_type": "Official ministry statement retrieved in indexed source text",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 27 2026 Ahmad Hussein Abu Amira Jabalia child",
+        "related_finding_ids": [
+          "gaza-20261226-wafa-jabalia-child-killed-178130",
+          "gaza-20261226-aljazeera-jabalia-child-age-followup"
+        ],
+        "summary": "Ministry statement adds a weekly child fatality count and identifies the boy as Ahmad Fadi Abu Amira. The earlier fatality and age are already recorded; do not count an additional death. Other indexed secondary sources report a different middle name; identity spelling not independently reconciled. Event date based on prior WAFA ledger and Dec 26 Anadolu reporting, not explicitly dated in ministry statement. Weekly count is attributed, not independently verified.",
+        "window_note": "Publication date December 27; time unknown. Newly recovered official evidence, not a confirmed current-hour event."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Checked first; latest returned situation report December 17, latest homepage social item December 22. No in-window report located."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct retrieval inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Global page and WHO-focused search checked; no new primary update identified."
+      }
+    ],
+    "additional_targeted_searches": 7,
+    "search_budget": 12,
+    "additional_search_queries_submitted": 13,
+    "failed_batch_queries": 6,
+    "search_queries": [
+      "Gaza December 27 2026 evening latest civilian killed injured WAFA AFP",
+      "Gaza December 27 2026 aid crossings displacement water food shelter flooding",
+      "Gaza December 27 2026 hospital ambulance fuel medical evacuation latest",
+      "Gaza December 27 2026 ceasefire negotiations hostages detainees latest",
+      "Gaza December 27 2026 UNICEF UNRWA WFP ICRC humanitarian aid",
+      "غزة 27 ديسمبر 2026 مساء استشهاد إصابات قصف",
+      "Gaza December 27 2026 Ahmad Hussein Abu Amira Jabalia child"
+    ],
+    "failed_search_queries": [
+      "غزة 27 ديسمبر 2026 مساء مستشفى وقود إسعاف معبر",
+      "غزة 28 ديسمبر 2026 فجر قصف شهداء نزوح",
+      "Gaza December 27 2026 evening news live Al Jazeera Palestine",
+      "Gaza December 27 2026 Palestinian Red Crescent aid medical evacuation",
+      "Gaza December 27 2026 Ahmad Hussein Abu Amira Jabalia child",
+      "Gaza December 27 2026 humanitarian shelter infrastructure damage latest evening"
+    ],
+    "prior_heartbeats_screened": 39,
+    "prior_heartbeat_dates": [
+      "2026-12-26",
+      "2026-12-27"
+    ],
+    "dedup_scope": "24 prior-day and 15 current-day unique heartbeats fetched. One initial connector batch exceeded tool-call cap; smaller subsequent batches completed coverage.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178150",
+        "reason": "Already logged hospital casualty count and discrepancy."
+      },
+      {
+        "url": "https://www.arabnews.com/middle-east/israeli-forces-kill-4-in-gaza-including-girl-civil-defense-3017962",
+        "reason": "AFP recap of previously logged fatalities."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261227-2-power-generators-fail-at-gaza-hospitals-amid-severe-shortages-of-maintenance-supplies/",
+        "reason": "Already logged generator failures."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know",
+        "reason": "Appeal hearing already recorded; no new ruling."
+      },
+      {
+        "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+        "reason": "December 24 article modified December 27; no material in-window change established."
+      },
+      {
+        "url": "https://english.ahram.org.eg/NewsContentP/58/586784/War-on-Gaza/Egypt-sends-%2C-tonnes-of-aid%2C-over-%2C-tents-to-Gaza-.aspx",
+        "reason": "Already logged aid convoy."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Older evacuation report."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible.",
+      "Six-query second batch returned no tool response; one targeted recovery query succeeded. Seven searches returned results; thirteen query submissions including failed batch exceed budget by one on conservative attempt counting. No further searches undertaken.",
+      "No independent verification of ministry weekly fatality count or publication hour.",
+      "Historical production records not rescanned."
+    ],
+    "production_changes": false
+  }
+}

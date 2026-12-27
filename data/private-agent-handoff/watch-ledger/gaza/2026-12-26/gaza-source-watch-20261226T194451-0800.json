@@ -1,0 +1,114 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T194451-0800",
+  "scheduled_for": "2026-12-26T19:44:51-08:00",
+  "started_at": "2026-12-26T19:40:28-08:00",
+  "completed_at": "2026-12-26T19:41:37-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T18:50:10-08:00",
+    "end": "2026-12-26T19:41:37-08:00",
+    "basis": "Prior persisted record close through this search close. Older same-day material screened for materially new incident details, without treating discovery as event time."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261226-anadolu-al-jalaa-serious-injury-location-followup-4171587",
+      "canonical_source_url": "https://aa.com.tr/en/middle-east/4-palestinians-killed-in-israeli-attacks-across-gaza/4171587",
+      "title": "4 Palestinians killed in Israeli attacks across Gaza",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": null,
+      "event_date": "2026-12-26",
+      "event_timestamp": null,
+      "location": "Near Al-Jalaa Tower, western Gaza City, per indexed Anadolu report",
+      "affected_population_system": "A young Palestinian man reportedly seriously injured; source attributes this to an Al-Shifa Hospital medical source. This location and strike description differ from the prior Sheikh Radwan house-strike report; whether the injury is distinct remains unverified. No additional injury counted; civilian status unknown.",
+      "exact_supporting_passage": "a young Palestinian man sustained serious injuries after being targeted by an Israeli drone in front of the Al-Jalaa Tower",
+      "source_type": "Established news agency reporting attributed to a hospital medical source; indexed article excerpt",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "site:aa.com.tr Gaza December 26 2026 hospital miscarriages",
+        "discovery_route": "Search index displayed earlier article version and medical-source attribution; direct retrieval exposed only a different updated headline and navigation, not the supporting body.",
+        "source_lines": null,
+        "related_finding_id": "gaza-20261226-safa-sheikh-radwan-critical-injury-427621",
+        "corroborating_urls": [],
+        "window_note": "December 26 source date verified; exact publication, revision and incident times unknown. Newly recovered location detail, not a verified new event in the current observation window. Earlier ledger entries for article ID 4171587 cover Beit Lahia and Nuseirat; this specific Al-Jalaa injury location was not logged."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/publications",
+        "result": "Accessible; latest listed publication December 22 appeal; no new in-window item."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access failed; WHO-specific query completed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no newly dated December 26 update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "Gaza December 27 WAFA Safa casualties",
+      "Gaza December 27 aid hospitals crossings evacuation",
+      "Palestine Red Crescent and health ministry",
+      "Reuters AP ceasefire hostages",
+      "UNRWA UNICEF WFP water displacement",
+      "Al Jazeera Anadolu latest",
+      "WAFA English December 26",
+      "Safa Arabic December 27",
+      "Anadolu maternal health and hospitals",
+      "UNRWA December 26",
+      "NPR Beit Lahia Shati",
+      "Arabic December 27 dawn casualties"
+    ],
+    "deduplication": "Fetched and parsed 19 preceding daily heartbeat files (00–18); compared URLs, article IDs, finding locations and prior incident summaries, and inspected relevant earlier detailed findings. Production records and previous dates were not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/over-6-500-miscarriages-recorded-in-gaza-in-9-months-amid-fallout-from-israeli-genocide/4171642",
+        "reason": "Maternal health findings already captured at 02:44."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+        "reason": "Previously recorded; overlapping aggregate totals."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "December 24 report outside window, previously screened."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178137",
+        "reason": "Previously logged incidents; other returned WAFA items likewise already represented."
+      },
+      {
+        "url": "https://www.spa.gov.sa/N2765606",
+        "reason": "Indexed corroboration of previously logged Al-Shamaa incident; direct retrieval failed, no distinct new detail verified."
+      },
+      {
+        "url": "https://www.alghad.tv/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%BA%D8%AF/news/%D8%B4%D9%87%D9%8A%D8%AF-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%BA%D8%A7%D8%B1%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B4%D8%B1%D9%82%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%BA%D8%B2%D8%A9-%D8%B9%D8%A7%D8%AC%D9%84",
+        "reason": "Previously logged hospital-proximity report; older casualty identification details not treated as new developments."
+      },
+      {
+        "url": "https://www.youm7.com/story/2026/12/27/7669884",
+        "reason": "Recycled December 26 incidents despite December 27 dateline."
+      }
+    ],
+    "limitations": "WHO EMRO and direct Alghad/SPA retrieval failed. Anadolu direct body unavailable; indexed version provides attributed passage but exact revision time and overlap with Sheikh Radwan injury remain unresolved. Search results included many stale items; no confirmed distinct new incident in window. Completion timestamp denotes search close before commit verification.",
+    "production_changes": "None.",
+    "notification_decision": "Notify for newly recovered potentially material injury-location discrepancy and degraded direct source coverage."
+  }
+}

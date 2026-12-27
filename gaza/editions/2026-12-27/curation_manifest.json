@@ -1,0 +1,116 @@
+[
+  {
+    "story_id": "gaza-story-2026-12-27-002",
+    "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
+    "summary": "Dec. 27 marked two years since Israeli forces detained Dr. Hussam Abu Safia, director of Gaza’s Kamal Adwan Hospital. Al Jazeera reports that he remains in custody without charge.",
+    "category": "conflict",
+    "story_scope": "core_gaza",
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-27-aljazeera-middle-east-8c98e4dab598"
+    ],
+    "source_ids": [
+      "gaza-2026-12-27-aljazeera-middle-east-8c98e4dab598"
+    ],
+    "source_urls": [
+      "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss"
+    ],
+    "publisher_names": [
+      "Al Jazeera"
+    ],
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-27-aljazeera-middle-east-8c98e4dab598",
+        "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
+        "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
+        "publisher": "Al Jazeera",
+        "summary_or_snippet": "Dec. 27 marked two years since Israeli forces detained Dr. Hussam Abu Safia, director of Gaza’s Kamal Adwan Hospital. Al Jazeera reports that he remains in custody without charge.",
+        "published_at": "2026-12-27T11:09:07+00:00",
+        "modified_at": null,
+        "event_date_precision": "unknown",
+        "event_date_basis": null,
+        "event_date": "",
+        "location": "Gaza",
+        "development_type": "primary_report",
+        "affected_system": "conflict",
+        "attribution": "Al Jazeera",
+        "uncertainty": "reported source",
+        "casualty_counts": {}
+      }
+    ],
+    "generated_at": "2026-12-27T14:01:01.350354+00:00",
+    "substantive_ground": true,
+    "flotilla_only": false,
+    "attribution_mode": "reported_public_source",
+    "claim_status": "reported_public_source",
+    "context_only": false,
+    "core_ground_development": true,
+    "development_type": "primary_report",
+    "affected_system": "conflict",
+    "location": "Gaza",
+    "event_date": "",
+    "attribution": "Al Jazeera",
+    "uncertainty": "reported source",
+    "casualty_counts": {},
+    "include_decision": "include",
+    "public_rendered": true
+  },
+  {
+    "story_id": "gaza-story-2026-12-27-001",
+    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "summary": "A Palestinian official told the BBC that Turkey put Hamas leader Khalil al-Hayya under protection over fears of an Israeli assassination plot. The account is attributed to the official.",
+    "category": "conflict",
+    "story_scope": "core_gaza",
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-27-bbc-middle-east-c771c2828586"
+    ],
+    "source_ids": [
+      "gaza-2026-12-27-bbc-middle-east-c771c2828586"
+    ],
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
+    ],
+    "publisher_names": [
+      "BBC News"
+    ],
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-27-bbc-middle-east-c771c2828586",
+        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+        "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC News",
+        "summary_or_snippet": "A Palestinian official told the BBC that Turkey put Hamas leader Khalil al-Hayya under protection over fears of an Israeli assassination plot. The account is attributed to the official.",
+        "published_at": "2026-12-26T19:03:59+00:00",
+        "modified_at": null,
+        "event_date_precision": "unknown",
+        "event_date_basis": null,
+        "event_date": "",
+        "location": "Gaza",
+        "development_type": "primary_report",
+        "affected_system": "conflict",
+        "attribution": "BBC News",
+        "uncertainty": "reported source",
+        "casualty_counts": {}
+      }
+    ],
+    "generated_at": "2026-12-27T14:01:01.350354+00:00",
+    "substantive_ground": false,
+    "flotilla_only": false,
+    "attribution_mode": "reported_public_source",
+    "claim_status": "reported_public_source",
+    "context_only": false,
+    "core_ground_development": false,
+    "development_type": "primary_report",
+    "affected_system": "conflict",
+    "location": "Gaza",
+    "event_date": "",
+    "attribution": "BBC News",
+    "uncertainty": "reported source",
+    "casualty_counts": {},
+    "include_decision": "include",
+    "public_rendered": true
+  }
+]

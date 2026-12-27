@@ -1,0 +1,114 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T094451-0800",
+  "scheduled_for": "2026-12-27T09:44:51-08:00",
+  "started_at": "2026-12-27T09:41:30-08:00",
+  "completed_at": "2026-12-27T17:43:27.381Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T16:49:35.263Z",
+    "end": "2026-12-27T17:43:27.381Z",
+    "basis": "Previous persisted completion to current search close; nominal scheduled slot follows actual start. Earlier newly recovered information identified separately."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261227-sama-deir-al-balah-girl-identity-followup-628861",
+      "canonical_source_url": "https://samanews.ps/ar/post/628861/%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%AF%D9%85%D9%88%D9%8A-%D9%83%D8%A8%D9%8A%D8%B1-%D8%B3%D8%AA%D8%A9-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9-%D9%85%D9%86%D8%B0-%D8%A7%D9%84%D9%81%D8%AC%D8%B1",
+      "title": "تصعيد دموي كبير ..ستة شهداء وجرحى في قطاع غزة منذ الفجر",
+      "publisher": "Sama News",
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_timestamp": "2026-12-27T17:03:00+02:00",
+      "revision_timestamp": null,
+      "event_date": "2026-12-27",
+      "event_timestamp": null,
+      "location": "East of Deir al-Balah, central Gaza",
+      "affected_population_system": "Sama identifies the previously reported girl as Lana Fouad Jamil al-Najjar, 11, and reports she was shot while returning from school. This is a reported identity and civilian education-related context, not a new fatality. School-return account has not been independently verified.",
+      "exact_supporting_passage": "كما استشهدت الطفلة لانا فؤاد جميل النجار (١١ عامًا) بعد إصابتها برصاص قناصة الاحتلال أثناء عودتها من المدرسة شرقي دير البلح وسط قطاع غزة.",
+      "source_type": "Local Palestinian news agency; indexed article text",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "غزة 27 ديسمبر 2026 مساء إصابات شهداء اليوم غزة",
+        "prior_finding_id": "gaza-20261227-wafa-deir-al-balah-girl-178152",
+        "corroboration": [
+          "https://english.wafa.ps/Pages/Details/178152"
+        ],
+        "window_note": "Published 07:03 Pacific, before previous completion; newly recovered context only. WAFA corroborates underlying fatality, not identity or school-return detail."
+      }
+    },
+    {
+      "finding_id": "gaza-20261227-sawa-moh-hospital-receipts-breakdown-tally-discrepancy",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/27/%D8%B5%D8%AD%D8%A9-%D8%BA%D8%B2%D8%A9-11-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-24-%D8%B3%D8%A7%D8%B9%D8%A9",
+      "title": "صحة غزة: 11 شهيداً خلال 24 ساعة والحصيلة التراكمية ترتفع إلى 74,933",
+      "publisher": "Sawa News",
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_timestamp": null,
+      "revision_timestamp": null,
+      "event_date": "2026-12-27",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Multiple outlets quoting the daily Gaza Ministry of Health bulletin report that the 11 hospital-received fatalities comprised 10 newly killed and one death from prior wounds; 18 injured. They report a cumulative total of 74,933, whereas prior WAFA report says 74,993, a discrepancy of 60. Do not treat either cumulative total as reconciled or count additional deaths. Original bulletin not independently obtained.",
+      "exact_supporting_passage": "من بينهم 10 شهداء جدد وشهيد متأثراً بإصابته السابقة.",
+      "source_type": "Local news reporting quoting ministry statistical bulletin; corroborating secondary sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "غزة 27 ديسمبر 2026 مساء إصابات شهداء اليوم غزة",
+        "prior_finding_id": "gaza-20261227-wafa-hospital-casualty-24h-178150",
+        "corroboration": [
+          "https://www.shorouknews.com/news/view.aspx?cdate=27122026&id=3fd35db3-e4c7-4065-888b-baec8637f45e",
+          "https://english.wafa.ps/Pages/Details/178150"
+        ],
+        "window_note": "Earlier same-day bulletin newly recovered breakdown and conflicting cumulative figure. Sawa displays 12:36 PM without explicit timezone; no in-window publication confirmed."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible through current index; no in-window update identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no in-window update identified in targeted search."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "hospital generators ambulance fuel",
+      "aid crossings water food",
+      "storm displacement",
+      "ceasefire negotiations",
+      "detention hostages",
+      "Arabic latest casualties",
+      "Arabic water sanitation aid crossings",
+      "Arabic hospital ambulance medical evacuation",
+      "UNRWA UNICEF MSF ICRC",
+      "Al Jazeera latest ceasefire",
+      "WAFA December 27"
+    ],
+    "deduplication": "Read 33 prior heartbeats for December 26 (24) and December 27 (9), in batches; compared finding IDs, titles, locations and available passages. Prior specific casualty aggregate and prior girl report checked directly. Production records not independently rescanned.",
+    "excluded": [
+      "Previously recorded generators, Abu Safia appeal, aid convoy, Jabalia strike, medical evacuation, central Khan Younis fatality and wound deaths. Earlier December 26 incidents recycled in December 27 reporting excluded. Routine KSrelief water delivery on Thursday does not demonstrate a new capacity or access change. UAE cumulative relief total not a discrete new development."
+    ],
+    "limitations": "WHO regional endpoint inaccessible. No confirmed distinct in-window incident. New details are earlier same-day source recovery only. Girl identity and original ministry bulletin not independently verified. Cumulative toll discrepancy unresolved. Production not rescanned.",
+    "notification_decision": "Notify due to material new casualty-reporting follow-ups and degraded mandatory WHO regional coverage."
+  }
+}

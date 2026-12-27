@@ -1,0 +1,118 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T034451-0800",
+  "scheduled_for": "2026-12-27T03:44:51-08:00",
+  "started_at": "2026-12-27T03:42:08-08:00",
+  "completed_at": "2026-12-27T11:43:23.675Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T10:51:19.104Z",
+    "end": "2026-12-27T11:43:23.675Z",
+    "basis": "Prior persisted completion to current search close; newly recovered older developments marked explicitly, not treated as newly occurring."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261227-wafa-hospital-casualty-24h-178150",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178150",
+      "title": "Death toll in Gaza rises to 74,993, with 176,804 injured since start of Israeli aggression",
+      "publisher": "WAFA",
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_timestamp": null,
+      "revision_timestamp": null,
+      "event_date": "2026-12-27",
+      "event_timestamp": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Medical sources report 11 fatalities and 18 injured people received by hospitals in the preceding 24 hours; aggregate hospital receipts are not equivalent to distinct new incidents. The same report describes ongoing inability of rescue and ambulance crews to reach some victims; no new specific access interruption established.",
+      "exact_supporting_passage": "Medical sources in the Gaza Strip reported on Sunday that hospitals had received 11 fatalities and 18 injured people over the past 24 hours.",
+      "source_type": "Official Palestinian news agency citing medical sources; direct article retrieved",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 27 2026 latest killed injured WAFA",
+        "source_lines": [
+          35,
+          43,
+          46
+        ],
+        "window_note": "Published time displayed 12:38 PM on December 27, likely 02:38 Pacific if Ramallah local time; offset not explicitly confirmed. Newly recovered aggregate not present in 27 prior watch records; likely predates prior close. Not added to reconciled incident totals. Independent ministry bulletin not retrieved."
+      }
+    },
+    {
+      "finding_id": "gaza-20261227-aj-abu-safia-supreme-court-appeal-heard",
+      "canonical_source_url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know",
+      "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_timestamp": null,
+      "revision_timestamp": null,
+      "event_date": "2026-12-23",
+      "event_timestamp": null,
+      "location": "Israel; detained Gaza hospital director",
+      "affected_population_system": "Dr Hussam Abu Safia, former director of Kamal Adwan Hospital. Supreme Court reportedly heard appeal against detention extension privately on Wednesday; outcome not publicly announced as of article. No release, new extension or ruling established.",
+      "exact_supporting_passage": "An appeal against the decision was privately heard by the Supreme Court on Wednesday, although the outcome is yet to be made public.",
+      "source_type": "Established reporting; full article retrieved; court record not independently verified",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "WHO Gaza health December 27 2026; Gaza Abu Safia December 27 2026 detention new lawyer update",
+        "source_lines": [
+          91,
+          92,
+          134
+        ],
+        "window_note": "Recovered from December 27 explainer; Wednesday resolves to December 23. Publication time unknown; event is outside observation window. Distinct legal procedural detail not found in preceding 27 watch records; production coverage unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; newest listed entry December 24, no in-window update located."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no new dated direct Gaza update found in targeted search and page check."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "Al Jazeera live Khan Younis",
+      "Arabic Gaza casualty reports",
+      "aid crossing water food UNRWA WFP UNICEF",
+      "hospital ambulance evacuation fuel PRCS MSF",
+      "ceasefire hostages detention Reuters AP",
+      "WAFA Arabic daily bulletin",
+      "Safa Arabic",
+      "Anadolu casualties",
+      "displacement rain tents flooding",
+      "UAE aid crossing",
+      "Abu Safia detention update"
+    ],
+    "deduplication": "All 27 preceding heartbeat files dated Dec 26–27 read; compared finding IDs and summaries. Historical production records not independently rescanned.",
+    "excluded": [
+      "WAFA earlier child and Khan Younis wounds reports overlap prior records.",
+      "Reuters December 26 attacks and Hamas identity already recorded; no new incident attributed.",
+      "UAE cumulative relief statistics since November 2023 do not establish current change; Safa cooking gas distribution published before window and routine list; Gaza Center for Human Rights trend report concerns the same prior-period analysis already flagged for aid access.",
+      "Abu Safia opinion and retrospective medical abuse details excluded; only recovered court appeal procedural detail retained."
+    ],
+    "limitations": "WHO EMRO direct retrieval unavailable. No confirmed new in-window event. WAFA publication offset inferred, Al Jazeera publication time unverified, court record and ministry bulletin not independently retrieved. No historical production rescan. Run started before nominal schedule according to provided run context.",
+    "notification_decision": "Notify for material regional WHO retrieval degradation and two newly recovered qualifying data points (aggregate follow-up and detention appeal)."
+  }
+}

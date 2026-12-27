@@ -1,0 +1,79 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T104451-0800",
+  "scheduled_for": "2026-12-27T10:44:51-08:00",
+  "started_at": "2026-12-27T10:44:01-08:00",
+  "completed_at": "2026-12-27T10:45:34-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T09:43:27.381-08:00",
+    "end": "2026-12-27T10:45:34-08:00",
+    "basis": "Previous persisted heartbeat completion to current search close; earlier recycled reports excluded."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Current index accessible; latest situation report identified dated December 17, published December 18; no in-window update identified."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct regional landing page and situation report endpoint inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no current-hour update located."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA and civil defense casualties",
+      "hospitals ambulance fuel medical evacuation PRCS",
+      "aid crossings water food WFP UNRWA",
+      "displacement flooding infrastructure",
+      "ceasefire negotiations detention hostages",
+      "Arabic evening casualties",
+      "Arabic hospital ambulance fuel generators",
+      "Arabic water aid Rafah municipalities",
+      "WAFA latest",
+      "AP Reuters Al Jazeera civilian casualties",
+      "MSF ICRC UN humanitarian update",
+      "Arabic evening strikes displacement ceasefire"
+    ],
+    "deduplication": "Read 34 preceding heartbeat files (24 December 26 and 10 December 27) from ops/watch-ledger; compared candidate locations, incident types, titles and relevant prior finding descriptions. Production records not rescanned.",
+    "excluded": [
+      {
+        "url": "https://www.arabnews.com/middle-east/israeli-forces-kill-4-in-gaza-including-girl-civil-defense-3017962",
+        "reason": "AFP account corroborates four already logged incidents in Deir al-Balah, Jabalia, Gaza City and Khan Younis. Military says it is checking information, not a confirmed new investigation or incident. No additional casualties counted."
+      },
+      {
+        "url": "https://www.islapublic.org/2026-12-27/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+        "reason": "AP report dated Dec 27 Guam time but corresponds to Dec 26 Pacific; Beit Lahia and al-Shati incidents and injured girl's age already logged."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261227-2-power-generators-fail-at-gaza-hospitals-amid-severe-shortages-of-maintenance-supplies/",
+        "reason": "Nasser and Al-Aqsa generator failures previously logged; Al-Rantisi oxygen shutdown described as Thursday Dec 24, not a new development in this report."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178150",
+        "reason": "Previously logged casualty bulletin and discrepancy."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know",
+        "reason": "Previously logged appeal; anniversary article not a new legal development."
+      }
+    ],
+    "limitations": "WHO EMRO unavailable; Anadolu casualty article direct body unavailable in this run. Search coverage is bounded and cannot rule out unindexed developments. No independently verified new incident or material follow-up found. Production not independently rescanned.",
+    "notification_decision": "Notify only operational degradation: mandatory regional WHO sources remain inaccessible; no new qualifying development."
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T004451-0800",
+  "scheduled_for": "2026-12-27T00:44:51-08:00",
+  "started_at": "2026-12-27T00:42:07-08:00",
+  "completed_at": "2026-12-27T08:44:31.592Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-26T23:43:34.228-08:00",
+    "end": "2026-12-27T08:44:31.592Z",
+    "basis": "Previous persisted heartbeat close to current search/record close; earlier newly recovered information flagged separately."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "revision_timestamp": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261227-safa-khan-younis-bayouk-died-of-wounds",
+      "canonical_source_url": "https://safa.ps/post/427703/%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%86-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%BA%D8%B2%D8%A9",
+      "title": "شهيدان ومصابون باستهداف إسرائيلي لمواطنين في مدينة غزة",
+      "publisher": "Safa",
+      "publication_timestamp": "2026-12-27T00:19:00+02:00",
+      "event_date": "2026-12-27",
+      "location": "Khan Younis, southern Gaza",
+      "affected_population_system": "Correspondent reports death of Mundhir Muhammad Ahmad al-Bayouk from wounds sustained in an earlier Israeli strike; original injury date and civilian status unknown. No addition to reconciled aggregate.",
+      "exact_supporting_passage": "إن المواطن منذر محمد أحمد البيوك، استشهد، متأثرًا بإصابته في قصف إسرائيلي على المدينة.",
+      "source_type": "Local news agency correspondent, directly retrieved",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "query": "غزة منذر محمد أحمد البيوك 27 ديسمبر 2026",
+        "source_lines": [
+          28,
+          36,
+          39
+        ],
+        "corroborating_urls": [
+          "https://samanews.ps/ar/post/628843/%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%86-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D9%81%D9%8A-%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%B9%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-%D9%88%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%B3%D9%81-%D8%B4%D8%B1%D9%82%D9%8A-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9",
+          "https://palsawa.com/local/2026/12/27/3-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84-%D9%88%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%84%D8%AE%D9%8A%D8%A7%D9%85"
+        ],
+        "window_note": "Newly recovered relative to 24 prior heartbeats; source page already existed in earlier watch with different headline/body. Original timestamp predates window; revision timestamp unknown. Not a confirmed in-window event."
+      }
+    },
+    {
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "revision_timestamp": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261227-sawa-nasser-khan-younis-khalaf-died-of-wounds",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/27/3-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84-%D9%88%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%84%D8%AE%D9%8A%D8%A7%D9%85",
+      "title": "3 شهداء وإصابات في قصف وإطلاق نار إسرائيلي استهدف غزة وخان يونس",
+      "publisher": "Sawa",
+      "publication_timestamp": null,
+      "event_date": "2026-12-27",
+      "location": "Khan Younis, southern Gaza",
+      "affected_population_system": "Nasser Medical Complex reportedly announced death of Muhammad Jalaa Khalaf from wounds sustained in a previous Israeli strike. Original injury date and civilian status unknown; no additional reconciled casualty count.",
+      "exact_supporting_passage": "أعلن مجمع ناصر الطبي عن استشهاد المواطن الآخر محمد جلاء خلف متأثرًا بإصابته في قصف إسرائيلي سابق",
+      "source_type": "Local news outlet citing named hospital; directly retrieved updated body",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "query": "غزة 27 ديسمبر 2026 إصابات قصف نازحين",
+        "source_lines": [
+          67,
+          72,
+          93,
+          95
+        ],
+        "window_note": "Indexed version reported Bayouk and child; direct updated body adds Khalaf and removes child from body. No exact revision time supplied. Original display 08:28 local, timezone not explicit. Newly recovered; not confirmed in-window."
+      }
+    },
+    {
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "revision_timestamp": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261227-sama-al-shamaa-identity-followup",
+      "canonical_source_url": "https://samanews.ps/ar/post/628843/%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%86-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D9%81%D9%8A-%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%B9%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-%D9%88%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%B3%D9%81-%D8%B4%D8%B1%D9%82%D9%8A-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9",
+      "title": "شهيدان وإصابات في قصف إسرائيلي على غزة واستمرار عمليات النسف شرقي المدينة",
+      "publisher": "Sama News",
+      "publication_timestamp": "2026-12-27T07:39:00+02:00",
+      "event_date": "2026-12-27",
+      "location": "Al-Shamaa Mosque vicinity, Old City, Gaza City",
+      "affected_population_system": "Reported identity and age of previously recorded fatality: Subhi al-Zaza, 19 (Arabic spelling preserved). Individual civilian status unknown. Not an additional fatality.",
+      "exact_supporting_passage": "واستُشهد الشاب صبحي الظاظا (19 عامًا)",
+      "source_type": "Local news outlet; directly retrieved",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "query": "غزة صبحي الظاظا 27 ديسمبر 2026 وفا",
+        "source_lines": [
+          25,
+          36
+        ],
+        "corroborating_urls": [
+          "https://safa.ps/post/427703/%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%86-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%BA%D8%B2%D8%A9",
+          "https://palsawa.com/local/2026/12/27/3-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84-%D9%88%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%84%D8%AE%D9%8A%D8%A7%D9%85"
+        ],
+        "related_finding_id": "gaza-20261226-safa-old-city-al-shamaa-location-followup-427703",
+        "window_note": "Published December 26 21:39 PT, prior to window; newly recovered identity from earlier report and revised Safa body."
+      }
+    },
+    {
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "revision_timestamp": null,
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261227-sama-cairo-phase-two-consultations",
+      "canonical_source_url": "https://samanews.ps/ar/post/628844/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D8%A7%D8%AA-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%A8%D8%B4%D8%A3%D9%86-%D8%BA%D8%B2%D8%A9-%D9%88%D8%A7%D9%84%D9%81%D8%B5%D8%A7%D8%A6%D9%84-%D8%AA%D8%B4%D8%AA%D8%B1%D8%B7-%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%85%D8%AA%D8%B2%D8%A7%D9%85%D9%86%D8%A9-%D9%84%D8%A8%D8%AD%D8%AB-%D8%AD%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD",
+      "title": "القاهرة تستضيف مشاورات فلسطينية بشأن غزة.. والفصائل تشترط خطوات إسرائيلية متزامنة لبحث حصر السلاح",
+      "publisher": "Sama News",
+      "publication_timestamp": "2026-12-27T07:48:00+02:00",
+      "event_date": "2026-12-26",
+      "location": "Cairo, Egypt; Gaza ceasefire process",
+      "affected_population_system": "Hamas statement as relayed by Sama describes Saturday consultations with Palestinian factions on phase two implementation. Factions called for reciprocal steps including aid and withdrawal; second week of January indirect negotiations is an expectation attributed to an unnamed Hamas source speaking to Asharq, not confirmed scheduling or agreement.",
+      "exact_supporting_passage": "ناقش مع قادة الفصائل آخر التطورات المتعلقة بالأوضاع في قطاع غزة",
+      "source_type": "Regional news agency citing party statement and Asharq reporting; directly retrieved",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "query": null,
+        "discovery_route": "Related news link on Sama casualty article",
+        "source_lines": [
+          25,
+          32,
+          33,
+          40,
+          49,
+          54,
+          56
+        ],
+        "window_note": "Published December 26 21:48 PT, before prior close. Newly recovered consultation report; no independent confirmation of planned talks."
+      }
+    },
+    {
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "revision_timestamp": null,
+      "event_timestamp": null,
+      "confidence": "low",
+      "finding_id": "gaza-20261227-sama-gaza-human-rights-aid-truck-decline",
+      "canonical_source_url": "https://samanews.ps/ar/post/628849/%D8%AA%D9%82%D9%84%D9%8A%D8%B5-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%B2%D8%A7%D8%AF-%D8%A8%D9%88%D8%AA%D9%8A%D8%B1%D8%A9-%D9%83%D8%A8%D9%8A%D8%B1%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D8%B1%D9%81%D8%B9-%D9%85%D8%AA%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D9%82%D8%AA%D9%84-%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D8%A8%D9%86%D8%B3%D8%A8%D8%A9-61",
+      "title": "تقليص المساعدات زاد بوتيرة كبيرة ..حكومة آيزنكوت ترفع متوسط القتل اليومي في غزة بنسبة 61%",
+      "publisher": "Sama News",
+      "publication_timestamp": "2026-12-27T10:08:00+02:00",
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Gaza Center for Human Rights reportedly says daily average aid truck entries declined from 94 to 27 during the recent government transition. Period denominators, definitions and original statement not independently verified; do not interpret as official crossing data or confirmed hospital closure.",
+      "exact_supporting_passage": "تراجع متوسط عدد شاحنات المساعدات من 94 إلى 27 شاحنة يوميًا",
+      "source_type": "Local news agency relaying named human rights organization statement",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "query": null,
+        "discovery_route": "Related news link on Sama casualty article",
+        "source_lines": [
+          25,
+          32,
+          40
+        ],
+        "window_note": "Published December 27 00:08 PT within window. Underlying measurement dates and methodology unknown; provisional for primary-source reconciliation."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; homepage latest update December 24, no in-window official update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Regional homepage and report index inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; WHO-targeted search completed; no new direct dated Gaza update identified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA Sunday casualties",
+      "Al Jazeera Gaza live",
+      "Safa Gaza",
+      "aid crossings water food UNRWA WFP UNICEF",
+      "hospital ambulance medical evacuation fuel WHO MSF",
+      "displacement rain infrastructure demolition",
+      "ceasefire negotiations hostages detention Reuters AP",
+      "Arabic casualties and displaced tents",
+      "Arabic Bayouk",
+      "Arabic Zaza WAFA",
+      "Khan Younis Bayouk wounds",
+      "maternal health and WHO child injuries"
+    ],
+    "deduplication": "Listed 24 preceding local-date files and confirmed current date directory absent. Initial 24-call batch exceeded tool limit; successfully read and parsed all 24 in smaller batches. Compared all prior findings and last exclusions. No independent production or earlier-date rescan.",
+    "excluded": [
+      "Al Jazeera Saturday casualty and maternal health report; already recorded.",
+      "Reuters Saturday casualty aggregate; duplicate.",
+      "Older FT evacuation report; already screened.",
+      "Al Jazeera opinion on detained doctor; excluded opinion.",
+      "Gaza News Live aggregator claims without retrieved original WHO source; not promoted.",
+      "Sawa previously logged child casualty; no new count. Continued demolitions and generic shooting towards tents not promoted as distinct incidents absent additional documented impact."
+    ],
+    "limitations": "WHO EMRO remains inaccessible. Exact revised timestamps for Safa and Sawa unknown. Local casualty reporting may share sources; civilian status and aggregate overlap unresolved. Cairo expected negotiations not official schedule. Aid statistic unverified original methodology. No production change.",
+    "notification_decision": "Notify for newly recovered casualties, consultation report, and in-window aid claim; no added aggregate casualty count."
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T174451-0800",
+  "scheduled_for": "2026-12-26T17:44:51-08:00",
+  "started_at": "2026-12-26T17:43:31-08:00",
+  "completed_at": "2026-12-27T01:44:51.340Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T16:41:24.934-08:00",
+    "end": "2026-12-27T01:44:51.340Z",
+    "basis": "Previous persisted record close; invocation started before nominal scheduled time. Older same-day reports screened for materially new information."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; newest listed item December 24 monitoring report. No new update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct regional situation-report and news indexes inaccessible; WHO-specific search completed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no new dated official Gaza update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "December 26/27 WAFA and Safa overnight casualties",
+      "aid crossings food water displacement UNRWA WFP UNICEF",
+      "hospital ambulance fuel evacuation PRCS",
+      "ceasefire negotiations hostages detainees Reuters AP",
+      "evening casualties Anadolu Al Jazeera WAFA",
+      "Arabic December 27 dawn casualties",
+      "WAFA English December 27",
+      "Safa Arabic December 27",
+      "Al Jazeera Arabic December 27",
+      "UN aid hospital crossings December 27",
+      "AP Anadolu Gaza casualties December 27",
+      "Arabic December 27 displacement crossings hospitals aid"
+    ],
+    "deduplication": "Fetched and parsed all 17 preceding same-date heartbeat files (00–16). Compared source URLs, incident locations, and substantive details. Primary production and previous dates not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178137",
+        "reason": "Previously recorded al-Iqlimi and Al-Tayaran fatalities."
+      },
+      {
+        "url": "https://safa.ps/post/427703/",
+        "reason": "Previously recorded Al-Shamaa incident and general demolition reporting; no independently distinguishable new damage event."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+        "reason": "Previously reviewed same-day casualty and maternal health coverage; no verified materially new revision. General gunfire near displaced-person shelters lacks a distinct newly timed incident or documented new casualty/damage."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+        "reason": "Previously recorded official identity attribution and overlapping totals."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/over-6-500-miscarriages-recorded-in-gaza-in-9-months-amid-fallout-from-israeli-genocide/4171642",
+        "reason": "Maternal health disclosure already recorded at 02:44; syndication not new."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "December 24 medical evacuation reporting outside window and previously screened."
+      },
+      {
+        "url": "https://safa.ps/image/gallery/9797/",
+        "reason": "Gallery caption lacks verified event/publication date; previously screened. Related article links retrieved were from November or earlier December."
+      }
+    ],
+    "limitations": "WHO EMRO access failure persists from prior runs; no additional material deterioration established. Search results for December 27 local time remain sparse. No new qualifying development verified within the window; no positive inference from absence of reporting. Completion timestamp denotes record close prior to commit verification.",
+    "production_changes": "None.",
+    "notification_decision": "No notification: no qualifying new development and no newly material degradation relative to prior run, contingent on successful heartbeat persistence."
+  }
+}

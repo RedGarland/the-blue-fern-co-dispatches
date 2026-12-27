@@ -1,0 +1,106 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T134451-0800",
+  "scheduled_for": "2026-12-27T13:44:51-08:00",
+  "started_at": "2026-12-27T13:48:42-08:00",
+  "completed_at": "2026-12-27T21:50:57.200Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T20:41:49Z",
+    "end": "2026-12-27T21:50:57.200Z",
+    "basis": "Previous persisted completion through this check; prior-day material screened as recall context only."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Indexed homepage and situation reports checked first; no in-window update found."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct retrieval inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Global emergency page retrieved and WHO-focused search reviewed; no in-window update identified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_queries": [
+      "Gaza December 27 2026 casualties civil defence AFP WAFA",
+      "Gaza December 27 2026 hospital fuel ambulance evacuation PRCS",
+      "Gaza December 27 2026 humanitarian aid crossing food water WFP UNRWA",
+      "Gaza December 27 2026 displaced flooding infrastructure civil defense",
+      "Gaza December 27 2026 detention hostages ceasefire negotiations Reuters",
+      "Gaza December 27 2026 MSF ICRC UNICEF humanitarian",
+      "غزة 27 ديسمبر 2026 مساء إصابة شهيد مستشفى",
+      "غزة 27 ديسمبر 2026 مساء مياه مساعدات معبر",
+      "Gaza December 27 2026 latest update live Al Jazeera",
+      "Gaza December 27 2026 Palestinian news hospital fuel Sawa",
+      "Gaza December 27 2026 Gaza civil defence evening casualties",
+      "Gaza December 27 2026 Al Rantisi main generator stopped ministry Sawa"
+    ],
+    "prior_heartbeats_screened": 13,
+    "prior_heartbeat_dates": [
+      "2026-12-27"
+    ],
+    "exclusions": [
+      {
+        "url": "https://www.arabnews.com/middle-east/israeli-forces-kill-4-in-gaza-including-girl-civil-defense-3017962",
+        "reason": "AFP recap of previously recorded Deir al-Balah, Gaza City, western Jabalia and Khan Younis incidents; no independently distinct civilian harm verified."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/27/gaza-hospital-generator-shutdowns-signal-imminent-health-collapse",
+        "reason": "Previously recorded generator failures and associated risk."
+      },
+      {
+        "url": "https://qna.org.qa/en/news/news-details?date=27%2F12%2F2026&id=gazas-health-ministry-failure-of-power-generators-threatens-collapse-of-health-services",
+        "reason": "Further secondary corroboration of same generator failures; no new clinical service closure."
+      },
+      {
+        "url": "https://t.me/s/mohmediagaza?before=7867",
+        "reason": "Indexed text attributed to Gaza Health Ministry corroborates previously recorded generator failures; direct retrieval failed and exact post permalink not verified. No distinct new development."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178078",
+        "reason": "December 23 report of Al-Rantisi generator/oxygen disruption predates observation window; not represented as new."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178150",
+        "reason": "Previously recorded hospital receipt bulletin."
+      },
+      {
+        "url": "https://gazanews.live/en/day/2026-12-27",
+        "reason": "Previously recorded conflicting evacuation count and casualty summaries; no distinct development independently verified."
+      },
+      {
+        "url": "https://menatoday.info/news/israel-and-hamas-diverge-over-ceasefire-with-first-phase-set-to-expire",
+        "reason": "Recycled historical ceasefire context, despite current date label."
+      },
+      {
+        "url": "https://menatoday.info/news/hamas-seeks-changes-in-u.s.-gaza-proposal-witkoff-calls-response-unacceptable",
+        "reason": "Historical-looking hostage/ceasefire report without independently verified current development."
+      }
+    ],
+    "limitations": [
+      "WHO regional coverage inaccessible.",
+      "Ministry channel indexed text available but direct retrieval failed; exact post URL unverified.",
+      "December 27 prior ledger files retrieved; December 26 directory listed but full previous-day reread exceeded tool-call limit and is not claimed. Prior-day duplicate screening limited to current-day ledger cross-references and prior summaries.",
+      "Historical production records not rescanned; production remains authoritative."
+    ],
+    "production_changes": false
+  }
+}

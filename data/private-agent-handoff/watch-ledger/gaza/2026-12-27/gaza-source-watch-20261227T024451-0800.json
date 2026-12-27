@@ -1,0 +1,96 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T024451-0800",
+  "scheduled_for": "2026-12-27T02:44:51-08:00",
+  "started_at": "2026-12-27T02:49:10-08:00",
+  "completed_at": "2026-12-27T10:51:19.104Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T09:50:40.203Z",
+    "end": "2026-12-27T10:51:19.104Z",
+    "basis": "Prior persisted completion to current record close; article revision time distinguished from incident or initial publication time."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261227-aj-central-khan-younis-drone-fatality",
+      "canonical_source_url": "https://www.aljazeera.net/news/2026/12/26/%D8%B9%D8%A7%D8%AC%D9%84-%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A7%D9%84%D9%87%D8%AF%D9%81-%D9%85%D9%86",
+      "title": "15 شهيدا في غزة بينهم الأسير المحرر شكيب العويوي",
+      "publisher": "Al Jazeera Arabic",
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-26",
+      "publication_timestamp": null,
+      "revision_timestamp": "2026-12-27T12:59:00+03:00",
+      "event_date": "2026-12-27",
+      "event_timestamp": null,
+      "location": "Central Khan Younis, southern Gaza",
+      "affected_population_system": "Nasser Medical Complex reportedly confirmed a Palestinian killed in a drone strike, separately from the two previously logged deaths from earlier wounds. Sawa indexed reporting identifies the deceased as Majid Ahmad Sadeq; independent identity confirmation and civilian status unknown. No addition to reconciled totals.",
+      "exact_supporting_passage": "استُشهد فلسطيني، اليوم الأحد، في قصف بمسيّرة إسرائيلية وسط مدينة خان يونس جنوبي قطاع غزة",
+      "source_type": "Established reporting citing hospital; full article retrieved; Sawa secondary indexed corroboration",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "site:aljazeera.net غزة 27 ديسمبر 2026 مستشفى; Gaza Khan Younis December 27 2026 central drone Nasser killed",
+        "source_lines": [
+          34,
+          36,
+          55,
+          57
+        ],
+        "corroborating_urls": [
+          "https://palsawa.com/en/palestinian-news/2026/12/27/three-killed-including-a-child-as-strikes-target-displaced-tents-in-gaza-and-khan-younis"
+        ],
+        "corroborating_passage": "Majid Ahmad Sadeq was killed in an Israeli drone strike near Jalal Street in downtown Khan Younis.",
+        "window_note": "Indexed Al Jazeera snapshot revised 12:45 Mecca (01:45 Pacific), direct page revised 12:59 Mecca (01:59 Pacific), within observation window. Exact time the fatality detail first appeared and incident time unknown; recovered now. Sawa direct retrieval failed."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; latest homepage entry December 24; no new in-window update located."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; WHO-targeted search and page check found no new direct dated Gaza update."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA Safa casualties",
+      "hospital ambulance evacuation fuel health ministry",
+      "aid crossings water food displacement UNRWA WFP UNICEF",
+      "ceasefire talks hostages detention Reuters AP",
+      "flooding shelter demolition",
+      "Anadolu casualties maternal health",
+      "WAFA Arabic",
+      "Safa Arabic",
+      "Al Jazeera Arabic health",
+      "Al Jazeera English live",
+      "aid health MSF ICRC UN News",
+      "central Khan Younis hospital fatality"
+    ],
+    "deduplication": "Read all 26 prior heartbeat files dated December 26–27 (first batch 14, remaining 11 and prior heartbeat separately). Compared findings; no independent historical production rescan.",
+    "excluded": [
+      "Previously recorded Zeitoun fatality, Al-Shamaa casualty and two Khan Younis deaths from earlier wounds.",
+      "Maternal health statistics, aid truck decline, older FT evacuation report and older ceasefire diplomacy already covered or outside window.",
+      "AI-assisted Gaza News Live reports of arrests, crossing operations and military movements excluded without reliable primary corroboration; Sawa reports gunfire toward tents but no specific new damage, displacement or casualty from that gunfire established.",
+      "Al Jazeera detained doctor opinion excluded; no new verified detention change."
+    ],
+    "limitations": "WHO EMRO and direct Sawa retrieval failed. Sawa name available via indexed passage only. Al Jazeera revision is verified in-window, initial appearance of detail and exact incident time unknown. Civilian status unverified. Historical production not independently rescanned. Started_at uses supplied run context.",
+    "notification_decision": "Notify for distinct newly recovered hospital-attributed casualty report and material WHO regional retrieval degradation."
+  }
+}

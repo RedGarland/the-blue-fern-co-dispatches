@@ -1,0 +1,103 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T144451-0800",
+  "scheduled_for": "2026-12-27T14:44:51-08:00",
+  "started_at": "2026-12-27T14:43:35-08:00",
+  "completed_at": "2026-12-27T22:45:57.768Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T21:50:57.200Z",
+    "end": "2026-12-27T22:45:57.768Z",
+    "basis": "Prior persisted completion through this check; older reports considered only for bounded recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Search checked first; no new in-window report; latest returned situation report dated December 17, posted December 18."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/priority-areas/emergency-situation-in-gaza.html",
+        "status": "failed",
+        "note": "Direct retrieval returned inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Global emergency page retrieved and WHO-focused search reviewed; no in-window WHO update identified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_queries": [
+      "Gaza December 27 2026 latest killed injured civilian WAFA AFP",
+      "Gaza December 27 2026 displacement flooding tents water food aid",
+      "Gaza December 27 2026 hospitals ambulance fuel evacuation health ministry",
+      "Gaza December 27 2026 crossings aid convoy Kerem Shalom Rafah",
+      "Gaza December 27 2026 ceasefire talks hostages detention latest",
+      "Gaza December 27 2026 UNRWA UNICEF WFP ICRC humanitarian",
+      "غزة 27 ديسمبر 2026 مساء استشهاد إصابات قصف",
+      "غزة 27 ديسمبر 2026 مساء مستشفى إسعاف وقود",
+      "غزة 27 ديسمبر 2026 مساء نزوح أمطار مياه معبر مساعدات",
+      "Gaza December 27 2026 latest live evening Al Jazeera ceasefire",
+      "Gaza December 27 2026 miscarriages ministry Anadolu 6500",
+      "Gaza December 27 2026 Palestine Red Crescent medical evacuation humanitarian latest"
+    ],
+    "prior_heartbeats_screened": 38,
+    "prior_heartbeat_dates": [
+      "2026-12-26",
+      "2026-12-27"
+    ],
+    "dedup_scope": "14 current-day heartbeats screened for findings; 24 previous-day heartbeats screened specifically for maternal-health candidate. Initial single batch exceeded call limit; two smaller batches completed.",
+    "exclusions": [
+      {
+        "url": "https://www.arabnews.com/middle-east/israeli-forces-kill-4-in-gaza-including-girl-civil-defense-3017962",
+        "reason": "AFP recap of already recorded fatality incidents; not a distinct verified civilian impact."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178143",
+        "reason": "Earlier same-day Gaza City and Khan Younis casualties overlap prior records; no distinct newly verified incident."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know",
+        "reason": "Appeal hearing previously logged at 03:44 watch; no new ruling established."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261227-2-power-generators-fail-at-gaza-hospitals-amid-severe-shortages-of-maintenance-supplies/",
+        "reason": "Previously recorded generator failures."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/27/35-gaza-patients-evacuated-via-rafah-crossing-for-medical-treatment-abroad",
+        "reason": "Previously logged 35 patients and 41 companions; no new evacuation verified."
+      },
+      {
+        "url": "https://millattimes.com/more-than-6500-miscarriages-recorded-in-gaza-in-first-nine-months-of-2026/",
+        "reason": "Recycled December 26 maternal health conference figures already logged as gaza-20261226-anadolu-moh-maternal-health-neonatal-capacity-4171642."
+      },
+      {
+        "url": "https://shehabnews.net/en/post?id=174235&slug=gaza-health-ministry-11-killed-and-18-injured-in-24-hours",
+        "reason": "Previously logged hospital receipt breakdown and unresolved cumulative tally discrepancy."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "December 24 medical evacuation report predates window; no in-window development established."
+      }
+    ],
+    "limitations": [
+      "WHO regional page inaccessible; global WHO coverage available.",
+      "Search indexing may lag; absence of findings is not proof of absence of events.",
+      "Historical production records not rescanned; production remains authoritative."
+    ],
+    "production_changes": false
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T064451-0800",
+  "scheduled_for": "2026-12-27T06:44:51-08:00",
+  "started_at": "2026-12-27T06:49:42-08:00",
+  "completed_at": "2026-12-27T14:51:44.631Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T05:50:06.857-08:00",
+    "end": "2026-12-27T14:51:44.631Z",
+    "basis": "Prior persisted completion to current search close; earlier newly recovered events separately distinguished from in-window source revisions."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261227-anadolu-nasser-generator-failure-4172461",
+      "canonical_source_url": "https://aa.com.tr/en/middle-east/2-power-generators-fail-at-gaza-hospitals-amid-severe-shortages-of-maintenance-supplies/4172461",
+      "title": "2 power generators fail at Gaza hospitals amid severe shortages of maintenance supplies",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_timestamp": null,
+      "revision_timestamp": null,
+      "event_date": "2026-12-27",
+      "event_timestamp": null,
+      "location": "Nasser Medical Complex, Khan Younis, southern Gaza",
+      "affected_population_system": "One of three main generators failed before the already-recorded Al-Aqsa failure. Nasser now relies on two generators; ministry warns both are vulnerable to failure. Specialized services for residents and displaced people are at risk. No confirmed shutdown of specific Nasser clinical services; generator count is not a measure of actual electrical capacity.",
+      "exact_supporting_passage": "technical teams are now relying on just two generators.",
+      "source_type": "Established news agency reporting attributed to Gaza Health Ministry statement; full article retrieved",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza Nasser Medical Complex generator failure December 27 2026 Al Rantisi oxygen",
+        "source_lines": [
+          56,
+          58,
+          59,
+          65,
+          67,
+          75
+        ],
+        "corroborating_urls": [
+          "https://safa.ps/post/427757/",
+          "https://www.aljazeera.net/news/2026/12/27/%D8%BA%D8%B2%D8%A9-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D8%B3%D8%AA%D8%BA%D8%A7%D8%AB%D8%A9-%D8%B9%D8%A7%D8%AC%D9%84-%D8%A8%D8%B9%D8%AF-%D8%AA%D9%88%D9%82%D9%81-%D9%85%D9%88%D9%84%D8%AF%D9%8A%D9%86"
+        ],
+        "related_finding_id": "gaza-20261227-sawa-al-aqsa-main-generator-failure",
+        "window_note": "Safa published 12:38 Jerusalem time (02:38 PT), prior to window; Al Jazeera updated 17:14 Mecca (06:14 PT), within window. Nasser failure newly recovered relative to all 30 dated prior heartbeats; exact event time unknown and not asserted in-window. Original ministry statement not independently retrieved."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; newest homepage update dated December 24, no in-window update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed; Palestine news index also failed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no in-window update located."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "Nasser generator medical ministry",
+      "WAFA Safa casualties",
+      "PRCS evacuation crossings",
+      "UN UNICEF WFP water food displacement",
+      "Reuters AP ceasefire detention",
+      "hospital ambulance fuel infrastructure",
+      "Arabic Nasser generator",
+      "Arabic WAFA casualties",
+      "Al Jazeera latest",
+      "PRCS MSF ICRC UNRWA",
+      "Nasser Al Rantisi oxygen",
+      "Arabic Nasser Al Rantisi oxygen"
+    ],
+    "deduplication": "Enumerated and read all 30 prior heartbeat files (24 December 26 and six December 27), with first batch reaching tool-call cap after 18 files and remainder retrieved separately. No prior Nasser generator finding. Production records not independently rescanned.",
+    "excluded": [
+      "Al-Aqsa generator failure already recorded; not separately repeated.",
+      "Al-Rantisi oxygen production stoppage dates to December 23–24; older report resurfaced, no newly timed change established. December 27 secondary summary also cites nine of 29 incubators working but original timing not verified; not promoted as a new event.",
+      "AP Beit Lahia and Al-Shati, Daily Sabah Zeitoun, Khan Younis prior wounds and Jabalia demolitions: repeated prior incident reports.",
+      "Al Jazeera breaking banner reports Jabalia camp injuries but lacks stable incident article, event time or distinctness verification; excluded.",
+      "Abu Safia appeal previously logged; opinion excluded.",
+      "No separately verified new development in other queried miss classes."
+    ],
+    "limitations": "WHO EMRO inaccessible. Nasser generator failure is an earlier newly recovered development with in-window reporting update, not a confirmed in-window event. Underlying ministry statement and current clinical service status not independently verified. Historical production not rescanned.",
+    "notification_decision": "Notify: high-value newly recovered Nasser generator failure and degraded mandatory WHO regional coverage."
+  }
+}

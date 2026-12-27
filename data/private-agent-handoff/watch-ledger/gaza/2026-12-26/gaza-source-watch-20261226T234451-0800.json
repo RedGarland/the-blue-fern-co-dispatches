@@ -1,0 +1,84 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T234451-0800",
+  "scheduled_for": "2026-12-26T23:44:51-08:00",
+  "started_at": "2026-12-26T23:41:53-08:00",
+  "completed_at": "2026-12-27T07:43:34.228Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T22:43:38.485-08:00",
+    "end": "2026-12-27T07:43:34.228Z",
+    "basis": "Prior persisted heartbeat close through current search/record close; source datelines retained."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Homepage and publications accessible; latest homepage update December 24, no in-window update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Regional report index inaccessible again; WHO-specific searches completed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no new dated official Gaza development identified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "December 27 casualties shelling",
+      "hospital ambulance medical evacuation fuel",
+      "aid crossings food water displacement",
+      "ceasefire negotiations detention hostages",
+      "WAFA December 27",
+      "Al Jazeera December 27",
+      "Arabic Sunday morning casualties",
+      "Arabic hospitals ambulance fuel crossings aid",
+      "Arabic Safa WAFA shelling displacement",
+      "PRCS UNRWA WFP UNICEF MSF ICRC",
+      "Reuters AP Anadolu attacks",
+      "Arabic Civil Defense health ministry water"
+    ],
+    "deduplication": "Listed and parsed all 23 preceding same-date heartbeat files (00–22) in batches after an initial oversized read exceeded the tool limit; compared locations, incident details and prior exclusions. Production records and earlier dates not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+        "reason": "Directly reviewed; previously recorded Saturday incidents and maternal health data."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+        "reason": "Previously recorded overlapping casualty aggregate and Hamas leadership identification; syndicated copy repeats Saturday dateline."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178130",
+        "reason": "Previously recorded Jabalia child fatality."
+      },
+      {
+        "url": "https://www.youm7.com/story/2026/12/27/7669884",
+        "reason": "Previously excluded recycled Saturday incidents despite Sunday publication date."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Older medical evacuation report already screened."
+      },
+      {
+        "url": "https://www.un.org/sg/es/node/401528",
+        "reason": "December 24 briefing outside current window."
+      }
+    ],
+    "limitations": "Persistent WHO EMRO retrieval failure; no newly material deterioration versus preceding run. Sparse fresh reporting; no qualifying finding is not proof of no events. Run began before nominal scheduled time as supplied; completion timestamp denotes search/record close before commit verification.",
+    "production_changes": "None.",
+    "notification_decision": "No notification if persistence verified; no qualifying development and no newly material degradation."
+  }
+}

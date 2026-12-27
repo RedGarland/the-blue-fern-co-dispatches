@@ -1,0 +1,125 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T014451-0800",
+  "scheduled_for": "2026-12-27T01:44:51-08:00",
+  "started_at": "2026-12-27T01:49:00-08:00",
+  "completed_at": "2026-12-27T09:50:40.203Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T08:44:31.592Z",
+    "end": "2026-12-27T09:50:40.203Z",
+    "basis": "Previous persisted heartbeat completion to current record close; newly recovered material without verified publication time is identified separately."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://aa.com.tr/en/middle-east/-israeli-fire-kills-3-more-palestinian-in-gaza-amid-renewed-ceasefire-violations/4172283",
+      "title": "Israeli fire kills 3 more Palestinian in Gaza amid renewed ceasefire violations",
+      "publisher": "Anadolu",
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_timestamp": null,
+      "revision_timestamp": null,
+      "event_date": "2026-12-27",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261227-anadolu-al-zaza-age-discrepancy-4172283",
+      "location": "Al-Shamaa Mosque vicinity, Zeitoun, Gaza City",
+      "affected_population_system": "Anadolu attributes the age of previously reported deceased Subhi Khader al-Zaza to a hospital medical source as 16, whereas Safa and Sama reported 19. Possible link to previously reported Zeitoun child fatality; not confirmed. Do not count another fatality or resolve age without verification.",
+      "exact_supporting_passage": "the body of 16-year-old Subhi Khader al-Zaza",
+      "source_type": "News agency citing hospital medical source; article body directly retrieved",
+      "classification": "follow-up",
+      "bounded_discovery_context": {
+        "query": "site:aa.com.tr Gaza December 27 2026 strikes Palestinians",
+        "source_lines": [
+          53,
+          54,
+          56
+        ],
+        "related_finding_ids": [
+          "gaza-20261227-sama-al-shamaa-identity-followup",
+          "gaza-20261226-aljazeera-zeitoun-child-fatality-al-ahli"
+        ],
+        "corroborating_urls": [
+          "https://safa.ps/post/427703/"
+        ],
+        "window_note": "Newly recovered conflicting age and fuller name; exact publication time and identity linkage unverified."
+      }
+    },
+    {
+      "canonical_source_url": "https://aa.com.tr/en/middle-east/-israeli-fire-kills-3-more-palestinian-in-gaza-amid-renewed-ceasefire-violations/4172283",
+      "title": "Israeli fire kills 3 more Palestinian in Gaza amid renewed ceasefire violations",
+      "publisher": "Anadolu",
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_timestamp": null,
+      "revision_timestamp": null,
+      "event_date": "2026-12-27",
+      "event_timestamp": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261227-anadolu-east-jabalia-overnight-demolitions-4172283",
+      "location": "East of Jabalia, northern Gaza",
+      "affected_population_system": "Witnesses report substantial destruction of Palestinian buildings overnight east of Jabalia. New geographic specificity relative to earlier reports of demolitions in eastern Gaza City. Building use, number, ownership, residents displaced and casualties unknown; overlap with earlier demolition reports not excluded.",
+      "exact_supporting_passage": "Israeli army carried out overnight demolitions of Palestinian buildings",
+      "source_type": "News agency citing witnesses; article body directly retrieved",
+      "classification": "new",
+      "bounded_discovery_context": {
+        "query": "site:aa.com.tr Gaza December 27 2026 strikes Palestinians",
+        "source_lines": [
+          59,
+          61
+        ],
+        "window_note": "Reported overnight December 26–27 local time; exact event and publication times unavailable; newly recovered, not confirmed in-window."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; latest homepage update December 24; no in-window update located."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; WHO-targeted search completed; no new direct dated Gaza update located."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA Safa casualties",
+      "Al Jazeera live",
+      "aid crossings water fuel hospital evacuation",
+      "displacement flooding infrastructure",
+      "negotiations detention hostages",
+      "Arabic casualties",
+      "WAFA Arabic",
+      "Safa Arabic",
+      "Anadolu",
+      "UNRWA UNICEF ICRC MSF WFP",
+      "health ministry ambulance fuel",
+      "Reuters AP crossings ceasefire"
+    ],
+    "deduplication": "Read all 25 prior heartbeats dated Dec 26–27 in batches, including previous run. Compared findings; no independent production record rescan.",
+    "excluded": [
+      "Reuters and AP Saturday aggregates and Al Jazeera maternal health report already recorded.",
+      "Anadolu Nasser Hospital deaths corroborate prior two named deaths; no distinct count.",
+      "Safa aid truck statistic repeats previous human rights center claim; other retrospective aggregate figures not promoted.",
+      "Alghad hospital-proximity incident and earlier casualty identifiers previously screened.",
+      "FT medical evacuation report previously screened; Al Jazeera detained doctor opinion excluded."
+    ],
+    "limitations": "WHO EMRO inaccessible. Exact Anadolu publication and event times not available; age discrepancy unresolved, demolition extent and linkage unverified. No distinct new casualty count. Historical production records not independently rescanned. Started_at uses supplied run context time.",
+    "notification_decision": "Notify for material source degradation and newly recovered geographically specific infrastructure report and conflicting casualty age."
+  }
+}

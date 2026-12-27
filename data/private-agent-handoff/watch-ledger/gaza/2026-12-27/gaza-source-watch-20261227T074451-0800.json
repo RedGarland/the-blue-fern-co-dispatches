@@ -1,0 +1,91 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T074451-0800",
+  "scheduled_for": "2026-12-27T07:44:51-08:00",
+  "started_at": "2026-12-27T07:41:04-08:00",
+  "completed_at": "2026-12-27T15:43:16.740Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T14:51:44.631Z",
+    "end": "2026-12-27T15:43:16.740Z",
+    "basis": "Previous persisted completion to current search close. Nominal scheduled slot begins after actual start. Earlier newly recovered context distinguished from verified in-window changes."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261227-anadolu-central-khan-younis-displacement-context-4172171",
+      "canonical_source_url": "https://www.aa.com.tr/ar/الدول-العربية/غزة-مقتل-فلسطينيَّين-إثر-قصف-إسرائيلي-ووفاة-اثنين-متأثرين-بجراحهما-/4172171",
+      "title": "غزة.. مقتل فلسطينيَّين إثر قصف إسرائيلي ووفاة اثنين متأثرين بجراحهما",
+      "publisher": "Anadolu Agency (Arabic)",
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_timestamp": null,
+      "revision_timestamp": null,
+      "event_date": "2026-12-27",
+      "event_timestamp": null,
+      "location": "Central Khan Younis, southern Gaza",
+      "affected_population_system": "Displaced Palestinian reportedly killed outside his tent, according to Anadolu's headline summary and medical-source account. Likely the central Khan Younis fatality already logged; identity linkage and civilian status remain unverified. No additional fatality counted.",
+      "exact_supporting_passage": "وقال مصدر طبي لمراسل الأناضول إن فلسطينياً قُتل، إثر قصف من طائرة مسيّرة إسرائيلية أمام خيمته وسط مدينة خان يونس جنوبي قطاع غزة.",
+      "source_type": "Established news agency; full article retrieved; medical-source attribution",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "غزة 27 ديسمبر 2026 إصابات قصف مستشفيات",
+        "source_lines": [
+          40,
+          44,
+          55
+        ],
+        "related_finding_id": "gaza-20261227-aj-central-khan-younis-drone-fatality",
+        "window_note": "Newly recovered victim-specific displacement context relative to prior watch record, not a distinct new incident or confirmed in-window publication. The earlier Sawa corroborating URL mentioned displaced tents generally; this medical-source account explicitly locates the victim outside his tent. Exact publication/revision time unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; latest homepage update December 24, no in-window update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Regional homepage and situation reports inaccessible on direct retrieval."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no current-window update located."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "Gaza latest casualties",
+      "hospital/ambulance/fuel/evacuation",
+      "aid/crossings/food/water/displacement",
+      "ceasefire/detention/hostages",
+      "WAFA casualties",
+      "Arabic casualties and hospitals",
+      "Al Jazeera latest",
+      "WAFA crossings",
+      "Anadolu aid/hospitals",
+      "UNRWA UNICEF WFP PRCS ICRC",
+      "Arabic aid and displacement",
+      "Arabic breaking casualties"
+    ],
+    "deduplication": "Enumerated 31 prior files; read all 24 December 26 and seven December 27 files in batches. Initial oversized batch exceeded call cap; recovered through smaller batches. Production records not independently rescanned.",
+    "excluded": [
+      "Previously recorded Al-Aqsa and Nasser generator failures; no distinct new clinical closure. Al-Rantisi oxygen stoppage is older and explicitly screened out in previous heartbeat.",
+      "WAFA 24-hour hospital totals, Abu Safia appeal, Zeitoun casualty, Jabalia demolitions, two deaths from earlier wounds, and December 26 strike reports already recorded; no new casualties counted.",
+      "No separate current-window verified development found in remaining queried categories. Opinion excluded."
+    ],
+    "limitations": "Mandatory WHO regional coverage remains inaccessible; source-specific current-hour timestamps for the displacement follow-up unavailable. No verified new incident within the window; historical production not rescanned.",
+    "notification_decision": "Notify only due to material mandatory-source coverage degradation and newly recovered victim-specific humanitarian context; no distinct new incident."
+  }
+}

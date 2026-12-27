@@ -1,0 +1,156 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T084451-0800",
+  "scheduled_for": "2026-12-27T08:44:51-08:00",
+  "started_at": "2026-12-27T08:46:50-08:00",
+  "completed_at": "2026-12-27T16:49:35.263Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T15:43:16.740Z",
+    "end": "2026-12-27T16:49:35.263Z",
+    "basis": "Previous persisted completion to current search close; earlier newly recovered reports separately identified. WAFA displayed local timestamps interpreted as Palestine UTC+02:00, not explicitly printed."
+  },
+  "findings": [
+    {
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "revision_timestamp": null,
+      "event_timestamp": null,
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20261227-wafa-deir-al-balah-girl-178152",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178152",
+      "title": "Girl killed by occupation forces’ gunfire east of Gaza's Deir al-Balah",
+      "publisher": "WAFA",
+      "publication_timestamp": "2026-12-27T15:32:00+02:00",
+      "event_date": "2026-12-27",
+      "location": "East of Deir al-Balah, central Gaza; Al-Qastal Towers area per Al-Araby Al-Jadeed",
+      "affected_population_system": "A girl reportedly killed by Israeli gunfire. Al-Araby Al-Jadeed describes gunfire at displaced people and says the girl was taken to Al-Aqsa Martyrs Hospital, citing a medical source. Distinct from December 26 older woman injury and prior Gaza City/Jabalia child deaths. Name and age unknown; no production casualty reconciliation performed.",
+      "exact_supporting_passage": "A young girl was killed this Sunday evening by gunfire from the occupation forces east of Deir al-Balah, in the central Gaza Strip.",
+      "source_type": "Palestinian official news agency; corroborating medical-source reporting",
+      "bounded_discovery_context": {
+        "query": "site:english.wafa.ps Gaza December 27 2026 injured killed",
+        "corroboration": [
+          "https://palsawa.com/local/2026/12/27/3-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84-%D9%88%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%84%D8%AE%D9%8A%D8%A7%D9%85",
+          "https://www.alaraby.co.uk/politics/6-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%81%D9%8A-%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%B9%D9%84%D9%89-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9"
+        ],
+        "window_note": "Earlier same-day newly recovered report; WAFA 15:32 presumed Palestine local time = 05:32 PT, not a verified current-hour incident. Exact timezone not printed; event time unknown."
+      }
+    },
+    {
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "revision_timestamp": null,
+      "event_timestamp": null,
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20261227-wafa-al-faluja-casualties-178156",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178156",
+      "title": "One killed, others wounded in Israeli bombardment west of Jabalia camp",
+      "publisher": "WAFA",
+      "publication_timestamp": "2026-12-27T17:42:00+02:00",
+      "event_date": "2026-12-27",
+      "location": "Al-Faluja, west of Jabalia refugee camp, northern Gaza",
+      "affected_population_system": "Medical sources report one fatality and several wounded. Sawa earlier reports several injuries including one critical; Al-Araby Al-Jadeed identifies deceased as a reported Islamic Jihad military-wing leader. Do not classify deceased or wounded as confirmed civilians; injury severity and civilian status require verification. Distinct from December 26 Al-Fakhoura casualty and December 27 east Jabalia demolitions.",
+      "exact_supporting_passage": "Medical sources reported that one person was killed and several others were wounded following a strike by an Israeli occupation drone in the Al-Faluja area",
+      "source_type": "Palestinian official news agency citing medical sources; corroborating established local reporting",
+      "bounded_discovery_context": {
+        "query": "WAFA related news from Deir al-Balah article",
+        "corroboration": [
+          "https://www.alaraby.co.uk/politics/6-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%81%D9%8A-%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%B9%D9%84%D9%89-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9"
+        ],
+        "window_note": "WAFA publication 17:42 presumed Palestine local time = 07:42 PT, just before prior completed_at 07:43:16 PT. Newly recovered casualty report; not a verified current-hour publication. Include as provisional injury-impact candidate, not confirmed civilian harm."
+      }
+    },
+    {
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "revision_timestamp": null,
+      "event_timestamp": null,
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20261227-erc-convoy-342",
+      "canonical_source_url": "https://english.ahram.org.eg/NewsContent/58/1262/586784/War-on-Gaza/War-on-Gaza/Egypt-sends-,-tonnes-of-aid,-over-,-tents-to-Gaza-.aspx",
+      "title": "Egypt sends 2,366 tonnes of aid, over 3,100 tents to Gaza ahead of new storm",
+      "publisher": "Ahram Online",
+      "publication_timestamp": null,
+      "event_date": "2026-12-27",
+      "location": "Egypt to Gaza Strip; crossing not specified",
+      "affected_population_system": "Egyptian Red Crescent reportedly dispatched convoy 342 containing over 2,366 tonnes of aid including 1,457 tonnes of food parcels and flour, 318 tonnes of relief supplies and medicines, 550 tonnes of fuel, and 3,104 tents. Dispatch is not evidence of crossing clearance, receipt, or distribution. Listed weight categories do not sum to headline total; not reconciled.",
+      "exact_supporting_passage": "The Egyptian Red Crescent (ERC) dispatched its 342nd humanitarian aid convoy to Gaza on Sunday, carrying more than 2,366 tonnes of supplies",
+      "source_type": "Established reporting attributing figures to Egyptian Red Crescent statement",
+      "bounded_discovery_context": {
+        "query": "Egypt Red Crescent 2366 tonnes Gaza December 27 2026 convoy tents",
+        "window_note": "Newly recovered same-day dispatch; publication and dispatch hour not verified. Original ERC statement not independently obtained."
+      }
+    },
+    {
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "revision_timestamp": null,
+      "event_timestamp": null,
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20261227-egyptian-committee-mobile-clinic-expansion",
+      "canonical_source_url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586762",
+      "title": "Egyptian Committee expands mobile clinic, replaces worn-out school tents in Gaza",
+      "publisher": "Ahram Online",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip, displacement camps and areas near the Yellow Line",
+      "affected_population_system": "Egyptian Committee for Gaza Relief spokesperson said Saturday that mobile clinic jointly operated with HEAL Palestine treats more than 100 patients daily and now reaches areas near the Yellow Line and distant from hospitals. Exact expansion date unknown; spokesperson statement December 26; article dated December 27. No independent provider verification.",
+      "exact_supporting_passage": "mobile clinic is treating more than 100 patients a day and now reaches areas near the Yellow Line",
+      "source_type": "Established reporting quoting relief committee spokesperson via Nile TV",
+      "bounded_discovery_context": {
+        "query": "Related story from Ahram convoy article",
+        "window_note": "Newly recovered healthcare access/capacity change, not a verified current-hour event. Clinic originally opened November; scope expansion is the new detail."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; latest homepage update December 24, no in-window update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Homepage and situation reports inaccessible on direct retrieval."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no current-window update located."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "Latest casualties",
+      "Aid/crossings/food/water/displacement/storm",
+      "Hospital/ambulance/fuel/evacuation",
+      "Ceasefire/detainees/hostages",
+      "WAFA casualties",
+      "Al Jazeera latest",
+      "Arabic Deir al-Balah casualty",
+      "Egyptian Red Crescent convoy",
+      "UNRWA/WFP/ICRC/PRCS aid",
+      "Al Jazeera live flooding/hospital",
+      "Amnesty detention",
+      "WAFA aid/detention/casualties"
+    ],
+    "deduplication": "Read all 32 previous heartbeat files for December 26 and 27, eight per batch after oversized initial attempt failed. Compared finding titles, locations and descriptions. Production records not independently rescanned.",
+    "excluded": [
+      "Previously recorded generators, hospital casualty totals, Abu Safia appeal and unchanged detention anniversary, Zeitoun casualty, central Khan Younis casualty, earlier wound deaths, east Jabalia demolitions, storm emergency preparation. Opinion and stale reports excluded."
+    ],
+    "limitations": "WHO EMRO inaccessible. No exact incident times or confirmed in-window publications among findings. Original ERC and clinic provider statements not directly verified. Jabalia civilian impact provisional; report retained for editorial reconciliation, not counted as confirmed civilian casualties. Production not rescanned.",
+    "notification_decision": "Notify due to newly recovered child fatality, humanitarian aid/capacity findings and mandatory WHO regional degradation."
+  }
+}

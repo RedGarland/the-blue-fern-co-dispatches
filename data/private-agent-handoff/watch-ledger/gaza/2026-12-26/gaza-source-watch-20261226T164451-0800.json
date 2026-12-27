@@ -1,0 +1,107 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T164451-0800",
+  "scheduled_for": "2026-12-26T16:44:51-08:00",
+  "started_at": "2026-12-26T16:39:57-08:00",
+  "completed_at": "2026-12-27T00:41:24.934Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T15:50:29.935-08:00",
+    "end": "2026-12-27T00:41:24.934Z",
+    "basis": "Previous persisted record close; this invocation started before its nominal scheduled time. Earlier same-day missed material retained with explicit timing and overlap caveats."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261226-safa-old-city-al-shamaa-location-followup-427703",
+      "canonical_source_url": "https://safa.ps/post/427703/%D8%B4%D9%87%D9%8A%D8%AF-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%BA%D8%B2%D8%A9",
+      "title": "شهيد ومصابون باستهداف إسرائيلي لمواطنين في مدينة غزة",
+      "publisher": "Safa (Palestinian Press Agency)",
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_timestamp": "2026-12-27T00:19:00+02:00",
+      "event_date": "2026-12-27",
+      "event_timestamp": null,
+      "location": "Near Al-Shamaa Mosque, Old City, Gaza City",
+      "affected_population_system": "Reported fatality and injuries among a group of Palestinians; individual civilian status unverified. Potential overlap with prior eastern Gaza City emergency bulletin.",
+      "exact_supporting_passage": "باستشهاد مواطن وإصابة آخرين جراء استهداف طائرة مسيّرة إسرائيلية مجموعة من المواطنين قرب مسجد الشمعة في البلدة القديمة بمدينة غزة.",
+      "source_type": "Local news agency, correspondent report",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": null,
+        "discovery_route": "Direct Safa homepage check following 12 targeted searches; linked article opened and timestamp and passage verified.",
+        "source_lines": "24–36",
+        "corroborating_urls": [
+          "https://www.aljazeera.net/news/breaking"
+        ],
+        "window_note": "Published 14:19 PT on December 26, before prior record close; newly recovered location detail. Likely overlaps prior finding gaza-20261226-aj-east-gaza-emergency-bulletin (14:32 PT); exact linkage unverified; no additional fatality counted. Article labels event early Sunday; exact time unknown.",
+        "related_finding_id": "gaza-20261226-aj-east-gaza-emergency-bulletin"
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; latest listed December 24 monitoring report; no newer update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct access failed; WHO-specific search completed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no new official Gaza update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA December 26/27 casualty reports",
+      "UNRWA/WFP aid water food displacement",
+      "hospital ambulance fuel medevac PRCS/MSF",
+      "ceasefire negotiations hostages detainees Reuters/AP",
+      "Al Jazeera Anadolu civil defense evening",
+      "Arabic December 27 injuries",
+      "Arabic December 27 dawn casualties/hospitals",
+      "Arabic displacement crossings aid",
+      "December 27 hospital aid ceasefire",
+      "WAFA English December 27",
+      "Anadolu December 26/27",
+      "Red Crescent ICRC UNICEF UN News"
+    ],
+    "deduplication": "Fetched and parsed all 16 prior same-date heartbeat files (00–15). Production and previous dates not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178137",
+        "reason": "Previously captured Khan Younis and Al-Tayaran incidents."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+        "reason": "Previously recorded casualty details and maternal health report."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "December 24 report previously screened."
+      },
+      {
+        "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+        "reason": "December 24 report outside observation window; no new update established."
+      },
+      {
+        "url": "https://safa.ps/image/gallery/9797/",
+        "reason": "Gallery caption about Al-Jalaa lacks verified event/publication date and possible overlap; not counted."
+      }
+    ],
+    "limitations": "WHO EMRO remains inaccessible. No verified publication or event within the current observation window. Safa location follow-up predates prior close; potential overlap preserved. Search results for December 27 sparse; conflicting aggregate casualty counts excluded. Completion time denotes record close before commit verification.",
+    "production_changes": "None."
+  }
+}

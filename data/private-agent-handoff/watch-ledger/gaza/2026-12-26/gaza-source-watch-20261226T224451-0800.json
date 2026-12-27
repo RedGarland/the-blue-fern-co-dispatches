@@ -1,0 +1,88 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261226T224451-0800",
+  "scheduled_for": "2026-12-26T22:44:51-08:00",
+  "started_at": "2026-12-26T22:42:39-08:00",
+  "completed_at": "2026-12-26T22:43:38.485-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-26",
+    "start": "2026-12-26T21:50:44-08:00",
+    "end": "2026-12-26T22:43:38.485-08:00",
+    "basis": "Prior persisted record close through current search close; source datelines preserved."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; latest homepage update December 24; no new in-window report."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Regional index and landing page retrieval failed again; WHO-specific search completed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; no new dated official Gaza update verified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "December 27 WAFA Safa casualties",
+      "Arabic Sunday morning casualties",
+      "hospital ambulance evacuation fuel PRCS",
+      "aid crossings water food displacement UNRWA WFP UNICEF",
+      "ceasefire talks hostages detainees Reuters AP",
+      "Arabic crossings aid hospitals fuel evacuation",
+      "WAFA Arabic December 27",
+      "Safa Arabic December 27",
+      "Al Jazeera Arabic Zeitoun",
+      "Al Jazeera Anadolu latest",
+      "MSF ICRC UN humanitarian access",
+      "Arabic Civil Defense health ministry displacement"
+    ],
+    "deduplication": "Listed and fetched all 22 preceding same-date heartbeat records (00–21); compared incident details, locations and prior exclusions. Initial oversized read attempt exceeded tool-call limit; smaller batches recovered all records. Primary production records and preceding dates not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://safa.ps/post/427703/",
+        "reason": "Previously recorded Al-Shamaa incident and eastern Gaza demolitions."
+      },
+      {
+        "url": "https://www.aljazeera.net/news/2026/12/26/%D8%B9%D8%A7%D8%AC%D9%84-%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A7%D9%84%D9%87%D8%AF%D9%81-%D9%85%D9%86",
+        "reason": "Same 07:10 Mecca revision and Zeitoun child report already recorded at 20:44."
+      },
+      {
+        "url": "https://www.youm7.com/story/2026/12/27/7669884",
+        "reason": "Recycled Saturday incidents despite Sunday dateline."
+      },
+      {
+        "url": "https://safa.ps/post/427644/",
+        "reason": "Earlier ministry aggregate outside window."
+      },
+      {
+        "url": "https://safa.ps/post/427681/",
+        "reason": "Older cooking-gas beneficiary list announcement; routine allocation notice, not evidence of actual delivery or a new change in access; timestamp and weekday wording inconsistent."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+        "reason": "Previously logged overlapping aggregate."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Earlier evacuation report previously screened."
+      }
+    ],
+    "limitations": "WHO EMRO failure persists; no newly material degradation compared to previous check. Searches returned sparse new reporting; absence of qualifying findings does not establish absence of events. Completion timestamp is record close before persistence verification.",
+    "production_changes": "None.",
+    "notification_decision": "No notification if heartbeat verified: no qualifying new development and no newly material deterioration."
+  }
+}

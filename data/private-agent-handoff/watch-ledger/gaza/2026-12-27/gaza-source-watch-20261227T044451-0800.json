@@ -1,0 +1,108 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T044451-0800",
+  "scheduled_for": "2026-12-27T04:44:51-08:00",
+  "started_at": "2026-12-27T05:14:09-08:00",
+  "completed_at": "2026-12-27T13:16:23.559Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T11:43:23.675Z",
+    "end": "2026-12-27T13:16:23.559Z",
+    "basis": "Previous persisted completion through current search close; newly recovered earlier reports explicitly distinguished from in-window events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261227-sawa-al-aqsa-main-generator-failure",
+      "canonical_source_url": "https://palsawa.com/local/2026/12/27/%D8%BA%D8%B2%D8%A9-%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%85%D9%88%D9%84%D8%AF-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A-%D8%A8%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89",
+      "title": "غزة: توقف المولد الرئيسي بمستشفى شهداء الأقصى عن الخدمة",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_timestamp": null,
+      "event_date": "2026-12-27",
+      "event_timestamp": null,
+      "location": "Al-Aqsa Martyrs Hospital, Deir al-Balah, central Gaza",
+      "affected_population_system": "Hospital administration reportedly announced complete failure of the 650 kW main generator after exhaustion of maintenance oil and filters. Staff switched to a 400 kW backup (38.46% lower nominal generating capacity) and implemented mandatory load reduction. Intensive care, neonatal incubators and operating rooms are at risk; no actual cessation of these clinical services established.",
+      "exact_supporting_passage": "خروج المولد الكهربائي الرئيسي بقدرة (650 كيلوواط) عن الخدمة بشكل كامل، نتيجة نفاد الزيوت والفلاتر الضرورية لإجراء أعمال الصيانة الدورية",
+      "source_type": "Local news reporting attributed to hospital administration; full article retrieved",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "غزة 27 ديسمبر 2026 اليوم شهيد إصابات قصف",
+        "discovery": "Followed related article link from Sawa casualty article; original Arabic body lines 77–90, not AI summary.",
+        "window_note": "Publication displayed 12:45 PM December 27 without explicit offset; if Gaza local time, approximately 02:45 Pacific and before preceding heartbeat completion. Newly recovered, not confirmed in-window event. No match in 28 prior Dec 26–27 heartbeats; independent hospital statement not retrieved."
+      }
+    },
+    {
+      "finding_id": "gaza-20261227-palinfo-municipal-storm-emergency-directive",
+      "canonical_source_url": "https://palinfo.com/news/2026/12/27/1127389/",
+      "title": "الحكم المحلي بغزة يدعو لتفعيل الطوارئ تحسبًا للمنخفض الجوي",
+      "publisher": "Palestinian Information Center",
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_timestamp": null,
+      "event_date": "2026-12-27",
+      "event_timestamp": null,
+      "location": "Gaza Strip municipalities",
+      "affected_population_system": "Local Government Ministry reportedly issued a circular directing municipalities to activate round-the-clock emergency rooms, assign field teams, clear drains and lower collection basin levels ahead of expected December 28–30 storm. Ministry reports severe shortages of pumps, equipment and fuel. Directive and preparedness gap only; no new flood damage or actual implementation verified.",
+      "exact_supporting_passage": "داعية إلى تفعيل غرف الطوارئ على مدار الساعة، وتخصيص فرق ميدانية للتعامل مع تداعياته.",
+      "source_type": "Local news outlet reporting attributed ministry circular; primary circular not retrieved",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "غزة 27 ديسمبر 2026 اليوم شهيد إصابات قصف",
+        "discovery": "Related link from Palestinian Information Center casualty report; original article lines 70–81.",
+        "window_note": "Publication date December 27, precise publication and directive times unknown. Newly recovered directive, not confirmed in-window. No match in 28 prior heartbeats."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "result": "Accessible; newest listed update December 24; none in observation window."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "result": "Direct retrieval failed."
+      },
+      {
+        "source": "WHO global and Health Cluster",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "result": "Accessible; search surfaced December 3 fuel warning, no in-window update."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "search_topics": [
+      "WAFA casualties",
+      "Al Jazeera live",
+      "Arabic casualties",
+      "aid crossings food water UNRWA WFP UNICEF",
+      "hospitals ambulance fuel evacuation PRCS MSF",
+      "Reuters AP ceasefire hostages detention",
+      "UNRWA humanitarian",
+      "Arabic displacement flooding",
+      "Arabic hospitals fuel ambulances crossings",
+      "Cairo negotiations",
+      "Anadolu AFP attacks",
+      "Arabic Safa WAFA urgent casualties"
+    ],
+    "deduplication": "Read 28 prior dated heartbeat files (24 December 26 and four December 27); checked current slot and confirmed it did not exist. Compared finding IDs and descriptions. Historical production not independently rescanned.",
+    "excluded": [
+      "WAFA aggregate, Abu Safia appeal, Zeitoun fatality, Khan Younis fatalities, east Jabalia demolitions already recorded; no extra casualty count.",
+      "Alaraby Al-Tayaran casualty may overlap with existing record; no new date or identity established.",
+      "Rafah detention aggregate republished December 27 from same center statement reported December 26; excluded as recycled.",
+      "Older OCHA/WHO humanitarian reports and general commentary excluded."
+    ],
+    "limitations": "WHO EMRO unavailable. Search results sparse on aid, crossings, detention and ceasefire changes. Original hospital and ministry statements not directly retrieved; precise publication offsets and event times unknown. No confirmed new in-window event. Run began after nominal slot. Production remains authoritative.",
+    "notification_decision": "Notify for newly recovered high-value hospital capacity change, municipal emergency directive, and material WHO regional access degradation."
+  }
+}

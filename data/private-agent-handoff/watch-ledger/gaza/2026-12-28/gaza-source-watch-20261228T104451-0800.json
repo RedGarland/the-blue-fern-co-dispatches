@@ -1,0 +1,122 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261228T104451-0800",
+  "scheduled_for": "2026-12-28T10:44:51-08:00",
+  "started_at": "2026-12-28T10:46:54-08:00",
+  "completed_at": "2026-12-28T18:48:27.619Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-28",
+    "start": "2026-12-28T09:48:31.056-08:00",
+    "end": "2026-12-28T18:48:27.619Z",
+    "basis": "Previous persisted observation end to current observation end; older newly substantiated leads considered for material novelty."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Checked first; latest homepage update dated December 24; no new update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "failed",
+        "note": "Direct open inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Global page and WHO-specific search checked before supplementary queries; no new dated official release established."
+      }
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 28 2026 latest killed injured WAFA afternoon",
+      "Gaza December 28 2026 flooding displaced shelter civil defence",
+      "Gaza December 28 2026 aid water food fuel hospital latest",
+      "Gaza December 28 2026 crossings UNRWA WFP UNICEF PRCS",
+      "Gaza December 28 2026 ceasefire negotiations detention hostages latest",
+      "site:wafa.ps Gaza December 28 2026 evening",
+      "Gaza December 28 2026 Palestinian wounded evening Gaza",
+      "Gaza 28 December 2026 storm flooded tents aid Gaza today",
+      "Gaza 28 December 2026 hospital generators ambulance fuel health ministry",
+      "Gaza 28 December 2026 latest Reuters AP ceasefire humanitarian",
+      "Gaza 28 December 2026 site:aa.com.tr Gaza humanitarian",
+      "غزة 28 ديسمبر 2026 مساء اليوم قصف أمطار خيام معبر مستشفيات"
+    ],
+    "prior_heartbeats_screened": 10,
+    "prior_heartbeat_dates": [
+      "2026-12-28"
+    ],
+    "dedup_scope": "All ten earlier same-day heartbeat findings directly read; selected earlier exclusions and cross-day screening summaries reviewed. Older dates and production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+        "reason": "Previously screened casualty incidents, generator failures, and storm preparations; no distinct new capacity change established."
+      },
+      {
+        "url": "https://apnews.com/article/caae1c4f5e21e59d72c222e2c4868425",
+        "reason": "Previously logged nurse fatality and cumulative tally, with hospital affiliation already enriched. Direct AP retrieval failed this run."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178225",
+        "reason": "Previously logged ministry medical referral statement."
+      },
+      {
+        "url": "https://rafahnow.com/en/gaza-patients-kerem-abu-salem-28dec2026/",
+        "reason": "Indexed report cites same Safa account of 18 patients and 18 companions previously logged; direct retrieval failed. No new movement established."
+      },
+      {
+        "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+        "reason": "December 24 report updated early December 28; no verified new material change in current window."
+      },
+      {
+        "url": "https://palsawa.com/local/2026/12/28/%D8%B7%D9%82%D8%B3-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D9%8A%D8%AA%D9%88%D8%A7%D8%B5%D9%84",
+        "reason": "Meteorological warning repeats known flood risk; no documented new shelter damage established."
+      },
+      {
+        "url": "https://gazanews.live/en/day/2026-12-28",
+        "reason": "AI-assisted aggregation without traceable upstream sources; no claims promoted to findings."
+      }
+    ],
+    "unverified_leads": [
+      {
+        "url": "https://gazanews.live/en/news/9345",
+        "topic": "Cooking gas deliveries",
+        "reason": "No original petroleum authority statement linked."
+      },
+      {
+        "url": "https://gazanews.live/en/news/9342",
+        "topic": "Civil defence vehicle capacity",
+        "reason": "No identified original report."
+      },
+      {
+        "url": "https://gazanews.live/en/news/9335",
+        "topic": "WFP cash assistance",
+        "reason": "No original WFP statement linked."
+      },
+      {
+        "url": "https://gazanews.live/en/news/9333",
+        "topic": "Journalist detention",
+        "reason": "No original union statement linked; prior lead still unverified."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO unavailable; AP and Rafah Now direct article retrieval failed, but useful coverage remains.",
+      "Supplementary searches yielded sparse, repetitive or older results; per-query completeness not established.",
+      "No historical production rescan.",
+      "Completion timestamp denotes end of observation before persistence."
+    ],
+    "production_changes": false
+  }
+}

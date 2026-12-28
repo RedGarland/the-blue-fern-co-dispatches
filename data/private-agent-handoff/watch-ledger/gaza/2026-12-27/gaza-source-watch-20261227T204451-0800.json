@@ -1,0 +1,100 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T204451-0800",
+  "scheduled_for": "2026-12-27T20:44:51-08:00",
+  "started_at": "2026-12-27T20:40:52-08:00",
+  "completed_at": "2026-12-27T20:42:23-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T19:49:50.448-08:00",
+    "end": "2026-12-27T20:42:23-08:00",
+    "basis": "Previous persisted completion to current observation, with bounded recall of material new evidence. Invocation preceded nominal schedule time."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Searched first and homepage directly checked. Latest listed item December 24; latest situation report December 17 published December 18; no new update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Regional situation reports URL inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "WHO targeted search and global page checked; no new primary update surfaced."
+      }
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 28 2026 latest casualties strikes",
+      "Gaza December 28 2026 storm flooding evacuation",
+      "Gaza December 28 2026 hospital fuel ambulance medical evacuation",
+      "Gaza December 28 2026 aid crossings water food",
+      "Gaza December 28 2026 ceasefire negotiations detainees hostages",
+      "Gaza latest December 27 2026 Balousha family strike funeral",
+      "Gaza December 27 2026 Palestine WAFA latest casualties December 28",
+      "Gaza December 27 2026 UNICEF UNRWA WFP ICRC aid",
+      "Gaza December 27 2026 flooding civil defence evacuation storm shelters",
+      "Gaza December 27 2026 crossings aid medical supplies water fuel latest",
+      "Gaza December 27 2026 latest ceasefire negotiations Reuters AP",
+      "غزة 28 ديسمبر 2026 قصف أمطار مستشفيات آخر الأخبار"
+    ],
+    "search_response_note": "All three supplementary search batches returned results, but English queries yielded sparse coverage and per-query successful completion cannot be established. Followed two returned articles directly.",
+    "prior_heartbeats_screened": 20,
+    "prior_heartbeat_dates": [
+      "2026-12-27"
+    ],
+    "dedup_scope": "Read all 20 expected same-day hourly files 00 through 19, including detailed checks on storm and hospital entries. Earlier-day and production records not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://qudsn.co/post?id=219693&slug=%D8%BA%D8%B2%D8%A9-%D8%AA%D8%AD%D8%AA-%D9%88%D8%B7%D8%A3%D8%A9-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D9%85%D8%A6%D8%A7%D8%AA-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%85%D9%87%D8%AF%D8%AF%D9%88%D9%86-%D8%A8%D8%A7%D9%84%D8%BA%D8%B1%D9%82",
+        "reason": "December 27 roundup duplicates previously logged casualty incidents, generator failures, half-capacity Rantisi operation, evacuation of 35 patients and storm preparedness. Additional storm exposure/equipment baseline figures do not establish new damage or capacity change; original statement and novelty not verified."
+      },
+      {
+        "url": "https://www.wvnews.com/newsfeed/world/israel-palestinians-gaza/image_364c3b07-49ef-5877-a09b-de6b906612ea.html",
+        "reason": "AP photo caption previously screened in 19:44 run. Strike date and independence from prior incidents remain unverified."
+      },
+      {
+        "url": "https://www.presstv.co.uk/Detail/2026/12/27/784219/gaza-border-bottlenecks-and-hidden-costs-deepen-humanitarian-crisis",
+        "reason": "December 27 18:15 GMT video summary describes ongoing crossing restrictions and price pressures without new verified operational change; outside current window."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know",
+        "reason": "Previously recorded detention appeal."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261227-2-power-generators-fail-at-gaza-hospitals-amid-severe-shortages-of-maintenance-supplies/",
+        "reason": "Previously recorded generator failures."
+      },
+      {
+        "url": "https://shehabnews.net/en/post?id=174235&slug=gaza-health-ministry-11-killed-and-18-injured-in-24-hours",
+        "reason": "Previously logged December 27 ministry bulletin."
+      },
+      {
+        "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+        "reason": "December 24 reporting outside current window; no newly verified update."
+      }
+    ],
+    "limitations": [
+      "WHO regional source inaccessible.",
+      "Sparse supplementary search output; no findings is not proof of absence.",
+      "Earlier-day ledger and historical production records not independently rescanned."
+    ],
+    "production_changes": false
+  }
+}

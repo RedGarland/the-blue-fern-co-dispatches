@@ -1,0 +1,79 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261228T024451-0800",
+  "scheduled_for": "2026-12-28T02:44:51-08:00",
+  "started_at": "2026-12-28T02:45:43-08:00",
+  "completed_at": "2026-12-28T02:47:24-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-28",
+    "start": "2026-12-28T01:45:17.961-08:00",
+    "end": "2026-12-28T02:47:24-08:00",
+    "basis": "Prior heartbeat completion to current observation; bounded recall of previously missed reports, not an assertion that every incident occurred during this hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261228-wafa-ar-74999-casualty-bulletin",
+      "canonical_source_url": "https://www.wafa.ps/news/2026/12/28/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9-%D8%A5%D9%84%D9%89-74999",
+      "title": "ارتفاع حصيلة الشهداء في قطاع غزة إلى 74,999 والإصابات إلى 176,810",
+      "publisher": "WAFA (Arabic)",
+      "source_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "publication_timestamp": null,
+      "event_date": "2026-12-28",
+      "event_time": null,
+      "location": "Gaza Strip",
+      "affected_population": "Medical sources report six fatalities received by hospitals over the preceding 24 hours (three new deaths, two deaths from injuries, one recovered body) and six injured people. Civilian status not individually established. Cumulative totals 74,999 dead and 176,810 injured.",
+      "affected_system": "Hospital casualty reporting and ambulance/rescue access",
+      "exact_supporting_passage": "وأفادت مصادر طبية، بأن مستشفيات القطاع استقبلت خلال الساعات الأربع والعشرين الماضية 6 شهداء، بينهم 3 شهداء جدد، وشهيدان متأثران بجروحهما، وشهيد جرى انتشاله",
+      "source_type": "official Palestinian news agency reporting citing medical sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza December 28 2026 WAFA casualties today",
+        "source_displayed_time": "28/12/2026 12:07 PM",
+        "source_timezone_verified": false,
+        "recall_reason": "New daily bulletin relative to December 27 WAFA figures and immediately preceding watch. Assuming Palestine local time, publication at 02:07 PT falls inside window. Reporting interval extends outside window. Do not sum with incident reports or infer all were civilians.",
+        "previous_bulletin_url": "https://english.wafa.ps/Pages/Details/178150",
+        "independent_corroboration": null
+      }
+    },
+    {
+      "finding_id": "gaza-20261228-anadolu-4173231-monday-casualties",
+      "canonical_source_url": "https://m.aa.com.tr/en/middle-east/israeli-attacks-kill-1-palestinian-injure-2-in-gaza-despite-ceasefire/4173231",
+      "title": "Israeli attacks kill 1 Palestinian, injure 2 in Gaza despite ceasefire",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "publication_timestamp": null,
+      "event_date": "2026-12-28",
+      "event_time": null,
+      "location": "Sudaniya northwest of Gaza City; north of Nuseirat refugee camp; Al-Mawasi northwest of Rafah; Khan Younis",
+      "affected_population": "Anadolu reports Anwar Nahed Abu Rayala, 42, killed, two Palestinians injured in separate incidents, and witnesses reporting fire toward displaced people's tents without reported injuries. Civilian status of individual casualties not verified.",
+      "affected_system": "Civilian shelter safety",
+      "exact_supporting_passage": "A Palestinian was killed, and two others were injured Monday in Israeli attacks across the Gaza Strip",
+      "source_type": "established wire service citing hospital sources and witnesses",
+      "classification": "new",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza December 28 2026 WAFA casualties today (combined six-query batch)",
+        "source_displayed_time": null,
+        "source_timezone_verified": false,
+        "recall_reason": "Newly discovered Monday incidents not present in five most recent directly screened heartbeats. Exact event/publication times unavailable; the Sudaniya death was also reported by Arabic WAFA at 10:49 local displayed time, potentially prior to previous hourly check. Distinct from prior Jabalia death from injuries. Do not add to daily casualty bulletin.",
+        "independent_corroboration": "WAFA Arabic separately reports a death in Sudaniya citing Al-Shifa, which may be the same underlying medical source: https://www.wafa.ps/news/2026/12/28/%D8%B4%D9%87%D9%8A%D8%AF-%D8%A8%D8%B1%D8%B5%D8%A7%D8%B5-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%B4%D9%85%D8%A7%D9%84-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%BA%D8%B2%D8%A9"
+      }
+    }
+  ],
+  "coverage_notes": [
+    "OCHA OPT checked first: https://www.ochaopt.org/ latest listed update December 24; no in-window item.",
+    "WHO regional emergency situation reports URL inaccessible via web tool; global WHO crisis page accessible without in-window update. WHO-targeted search yielded older reporting and a recycled aggregator.",
+    "12 supplementary targeted queries submitted after primary OCHA/WHO checks, covering casualties, health and transport, aid/food/water, crossings, detention/ceasefire, displacement and damage, targeted corroboration, UN/ICRC, established regional reporting, storm impacts and latest WAFA bulletin. Five-query batch yielded no separately identifiable search hits in combined response. Direct source opens and links used for verification.",
+    "Two daily ledger directories listed (26 existing entries). Attempted full read exceeded tool-call budget; five latest entries directly screened (both Dec 28 and last three Dec 27); only preceding Jabalia finding present. Older entries and production archive not rescanned. Thus novelty is bounded, not definitive.",
+    "Excluded AFP Dec 28 republication of Dec 27 casualties, already reported Jabalia death from wounds, old Guardian aid analysis modified Dec 28 before window, recycled evacuation aggregation, and WAFA cooking-gas video documenting ongoing shortages without a verified new change. Unverified crossing status aggregator excluded.",
+    "No production publishing, approvals or schedule changes. Completion timestamp denotes end of observation before persistence."
+  ]
+}

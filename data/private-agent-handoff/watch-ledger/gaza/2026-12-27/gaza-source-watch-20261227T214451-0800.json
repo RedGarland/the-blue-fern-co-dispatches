@@ -1,0 +1,93 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T214451-0800",
+  "scheduled_for": "2026-12-27T21:44:51-08:00",
+  "started_at": "2026-12-27T21:42:00-08:00",
+  "completed_at": "2026-12-27T21:43:49.086-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T20:42:23-08:00",
+    "end": "2026-12-27T21:43:49.086-08:00",
+    "basis": "Prior persisted completion through current observation; nominal scheduled time follows actual invocation."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Searched first and directly opened homepage; newest listed update December 24; no new update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct retrieval inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Targeted WHO search and global emergency page checked; no new dated update."
+      }
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 28 2026 casualties strike today WAFA",
+      "Gaza December 28 2026 storm flooding displaced shelters civil defence",
+      "Gaza December 27 28 2026 hospital ambulance fuel medical evacuation",
+      "Gaza December 27 28 2026 aid water food crossing UNRWA UNICEF",
+      "Gaza December 27 28 2026 ceasefire negotiations hostages detention Reuters AP",
+      "Gaza December 27 28 2026 Palestinian Red Crescent hospital",
+      "Gaza latest December 28 2026 Al Jazeera Gaza attacks storm",
+      "Gaza December 28 2026 Palestinian news today hospital displaced",
+      "Gaza December 27 2026 Balousha family strike funeral AP",
+      "Gaza December 28 2026 aid humanitarian reliefweb MSF ICRC",
+      "Gaza December 28 2026 crossing detainees ceasefire latest",
+      "Gaza December 28 2026 infrastructure sewage flooding municipality"
+    ],
+    "search_response_note": "Both batches returned results; sparse, largely stale or duplicate output; per-query completeness not established.",
+    "prior_heartbeats_screened": 21,
+    "prior_heartbeat_dates": [
+      "2026-12-27"
+    ],
+    "dedup_scope": "All 21 same-day hourly records through 20:44 fetched; findings and relevant exclusions compared. Earlier-day and production ledger not rescanned.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178143",
+        "reason": "December 27 morning casualty recap overlaps previously recorded events; explicitly excluded in 14:44 heartbeat."
+      },
+      {
+        "url": "https://www.wvnews.com/newsfeed/world/israel-palestinians-gaza/image_364c3b07-49ef-5877-a09b-de6b906612ea.html",
+        "reason": "Previously screened AP funeral caption; no new evidence establishing strike date or non-overlap."
+      },
+      {
+        "url": "https://en.abna24.com/news/1906580/Gaza-s-healthcare-system-faced-collapse-as-hospital-generators",
+        "reason": "Indexed December 28 headline/snippet repeats known generator failures; full article retrieval failed; no distinct verified capacity change."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+        "reason": "December 26 recap predates window; no newly verified development."
+      },
+      {
+        "url": "https://shehabnews.net/en/post?id=174102&slug=gaza-crossings-in-2026-how-the-journey-for-treatment-became-an-arrest-trap",
+        "reason": "December 26 retrospective, no verified new operational change in current window."
+      }
+    ],
+    "limitations": [
+      "WHO regional situation reports inaccessible.",
+      "Full text of one secondary generator recap inaccessible.",
+      "Sparse supplementary search output; no findings is not evidence of absence.",
+      "Prior-day and historical production records not independently rescanned."
+    ],
+    "production_changes": false
+  }
+}

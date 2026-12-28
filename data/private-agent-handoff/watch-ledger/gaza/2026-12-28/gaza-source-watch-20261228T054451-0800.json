@@ -1,0 +1,98 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261228T054451-0800",
+  "scheduled_for": "2026-12-28T05:44:51-08:00",
+  "started_at": "2026-12-28T05:41:29-08:00",
+  "completed_at": "2026-12-28T05:42:21-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-28",
+    "start": "2026-12-28T04:45:39.255-08:00",
+    "end": "2026-12-28T05:42:21-08:00",
+    "basis": "Previous heartbeat completion through actual observation end; bounded recall, not event time. Invocation occurred before nominal scheduled time."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Searched first and homepage checked; latest listed update December 24."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct URL inaccessible again."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Global emergency page and WHO-focused search checked before supplementary searches; no new dated WHO release established."
+      }
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "search_queries": [
+      "Gaza December 28 2026 aid crossing water food UNRWA WFP",
+      "Gaza December 28 2026 hospital fuel ambulance medical evacuation",
+      "Gaza December 28 2026 displacement storm flooding shelters",
+      "Gaza December 28 2026 casualties shelling WAFA civil defense",
+      "Gaza December 28 2026 ceasefire negotiations hostages detainees",
+      "Gaza December 28 2026 UNICEF ICRC humanitarian update",
+      "Gaza today December 28 2026 WAFA latest news Gaza flooding",
+      "Gaza December 28 2026 Reuters AP latest Israel ceasefire",
+      "Gaza December 28 2026 medical supplies hospitals Palestinian ministry Arabic",
+      "Gaza December 28 2026 reliefweb humanitarian MSF UN news",
+      "غزة 28 ديسمبر 2026 اليوم أمطار نازحين مستشفيات معابر",
+      "site:english.wafa.ps/Pages/Details Gaza \"28/December/2026\" latest"
+    ],
+    "prior_heartbeats_screened": 3,
+    "prior_heartbeat_dates": [
+      "2026-12-28"
+    ],
+    "dedup_scope": "Directly retrieved 02:44, 03:44 and 04:44 heartbeats, including earlier exclusion notes; conversation summaries of earlier watches also considered. Historical production and older ledger not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://aa.com.tr/en/middle-east/gaza-death-toll-hits-75-000-as-6-more-palestinians-killed-by-israeli-fire/4173389",
+        "reason": "Body confirms 74,999 and the six fatalities already logged at 02:44; rounded headline is not a separate increment."
+      },
+      {
+        "url": "https://apnews.com/article/caae1c4f5e21e59d72c222e2c4868425",
+        "reason": "Already logged at 04:44; no new independently verified increment."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178225",
+        "reason": "Same ministry medical referral statement already logged at 03:44, different WAFA URL."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+        "reason": "Recap of previously logged incidents, generator failures, and storm readiness; no distinct new capacity change confirmed."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178219",
+        "reason": "Sudaniya fatality already logged."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+        "reason": "December 26 event recap."
+      },
+      {
+        "url": "https://www.unocha.org/publications/report/occupied-palestinian-territory/gaza-humanitarian-response-situation-report-no-56",
+        "reason": "Prior-year reporting, not current December 2026."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; supplemental combined results sparse and several queries did not return separately attributable hits.",
+      "Only three prior heartbeat files directly screened, plus earlier summary context; no exhaustive novelty or completeness claim.",
+      "Completion timestamp denotes end of observation before persistence."
+    ],
+    "production_changes": false
+  }
+}

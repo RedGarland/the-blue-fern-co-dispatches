@@ -1,0 +1,103 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261228T084451-0800",
+  "scheduled_for": "2026-12-28T08:44:51-08:00",
+  "started_at": "2026-12-28T08:43:48-08:00",
+  "completed_at": "2026-12-28T08:45:01-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-28",
+    "start": "2026-12-28T07:42:54-08:00",
+    "end": "2026-12-28T08:45:01-08:00",
+    "basis": "Prior persisted observation completion to this observation end; older newly substantiated leads considered separately."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "First query checked OCHA OPT and UN OCHA; no new dated update established."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct open returned internal error."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Global page and WHO-focused query checked; no new official release established."
+      }
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 28 2026 latest casualties WAFA Khan Younis",
+      "Gaza December 28 2026 Red Crescent 35 patients evacuation",
+      "Gaza December 28 2026 aid water food UNRWA WFP UNICEF",
+      "Gaza December 28 2026 storm flooding displacement civil defence",
+      "Gaza December 28 2026 hospital fuel ambulance medical supplies",
+      "Gaza December 28 2026 crossings aid COGAT",
+      "Gaza December 28 2026 PRCS evacuation 35 patients الهلال الأحمر غزة",
+      "Gaza December 28 2026 ceasefire negotiations hostages detention latest",
+      "Gaza December 28 2026 humanitarian aid infrastructure water latest Reuters AP",
+      "غزة 28 ديسمبر 2026 خيام أمطار مياه مستشفيات إجلاء",
+      "Gaza December 28 2026 latest news reliefweb ICRC MSF",
+      "site:palestinercs.org Gaza 35 patients December 28 2026"
+    ],
+    "prior_heartbeats_screened": 14,
+    "prior_heartbeat_dates": [
+      "2026-12-27",
+      "2026-12-28"
+    ],
+    "dedup_scope": "All eight same-day prior files and six prior-day files (18:44 through 23:44) directly read. Older files and production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.saba.ye/en/news3870332.htm?cid=15",
+        "reason": "December 28 article reports December 27 evacuation of 35 patients and 41 companions via Rafah, attributed to a PRCS Facebook post; 35-patient evacuation explicitly identified as previously recorded in December 27 20:44 heartbeat. No independent primary verification of companion count, and no new departure established. Not the Monday Kerem Shalom movement.",
+        "publication_timestamp": "2026-12-28T14:33:13+03:00",
+        "event_date": "2026-12-27"
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178231",
+        "reason": "Previously recorded woman killed in Al-Bayouk."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178222",
+        "reason": "Previously recorded casualty bulletin."
+      },
+      {
+        "url": "https://apnews.com/article/caae1c4f5e21e59d72c222e2c4868425",
+        "reason": "Previously recorded nurse casualty and cumulative tally."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+        "reason": "Previously recorded casualty incidents, generator failures and storm readiness; no distinct new event established."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178225",
+        "reason": "Duplicate medical evacuation appeal and hospital readiness statement."
+      },
+      {
+        "url": "https://t.co/l6qrg5Q7db",
+        "reason": "Social-link indexed headline only; underlying source and event novelty not established."
+      }
+    ],
+    "limitations": [
+      "WHO regional page inaccessible; useful supplementary coverage remains.",
+      "Several queries yielded sparse or stale results, including aid, detention and negotiation classes.",
+      "PRCS primary site did not show the specific evacuation release; derivative report excluded as recycled.",
+      "End timestamp marks observation completion before persistence."
+    ],
+    "production_changes": false
+  }
+}

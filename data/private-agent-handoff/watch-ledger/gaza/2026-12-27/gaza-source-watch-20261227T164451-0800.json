@@ -1,0 +1,108 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T164451-0800",
+  "scheduled_for": "2026-12-27T16:44:51-08:00",
+  "started_at": "2026-12-27T16:46:59-08:00",
+  "completed_at": "2026-12-28T00:49:13.989Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T15:43:20-08:00",
+    "end": "2026-12-28T00:49:13.989Z",
+    "basis": "Previous persisted completion through current observation; bounded recall for materially new evidence on older events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261227-sawa-storm-preemptive-evacuations",
+      "canonical_source_url": "https://palsawa.com/en/palestinian-news/2026/12/27/gaza-raises-readiness-activates-emergency-operations-ahead-of-severe-storm",
+      "title": "Gaza raises readiness, activates emergency operations ahead of severe storm",
+      "publisher": "Sawa News Agency",
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_timestamp": null,
+      "event_date": "2026-12-27",
+      "event_timestamp": null,
+      "location": "Gaza Strip, vulnerable residential and displacement locations",
+      "affected_population_system": "Winter Emergency Committee reportedly says Interior Ministry crews are conducting precautionary evacuations in the most vulnerable areas, preparing alternative shelters and deploying rescue teams ahead of expected December 28–30 storm. No evacuated population count or completed relocation independently established. Material implementation follow-up to earlier municipal preparedness directive.",
+      "exact_supporting_passage": "Ministry of Interior crews are conducting preemptive evacuations of residents in the most vulnerable zones and stationing rescue teams across governorates.",
+      "source_type": "Local news reporting attributed to Winter Emergency Committee; original committee statement not retrieved",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": {
+        "query": "Gaza December 27 2026 winter emergency committee evacuation shelters",
+        "window_note": "Article displays December 27 01:39 PM without timezone; earlier than current window if local time. Newly recovered implementation detail rather than confirmed current-hour event.",
+        "corroboration": "Palestine Media Agency report https://pmedia.ps/2026/12/27/gaza-elevates-highest-alert-level-ahead-of-new-weather-front/ describes precautionary evacuation plan but does not independently establish implementation.",
+        "prior_finding_id": "gaza-20261227-palinfo-municipal-storm-emergency-directive"
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Checked first. Latest homepage update December 24 (October monitoring); latest situation report dated December 17, posted December 18. No in-window update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct retrieval inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Global emergency page and WHO-focused search checked before additional searches; no new primary report identified."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 28 2026 casualties shelling displacement",
+      "Gaza December 27 2026 aid crossing water food UNRWA UNICEF WFP",
+      "Gaza December 27 2026 hospital ambulance fuel evacuation PRCS MSF",
+      "Gaza December 27 2026 ceasefire negotiations hostages detention Reuters AP",
+      "Gaza December 27 2026 civil defence flooding infrastructure WAFA",
+      "غزة 28 ديسمبر 2026 فجر استشهاد إصابات قصف",
+      "غزة 28 ديسمبر 2026 معابر مساعدات مستشفيات",
+      "Gaza December 28 2026 WAFA Palestinian news latest",
+      "Gaza December 27 2026 evening latest Gaza civilian attacks Al Jazeera",
+      "Gaza December 27 2026 winter emergency committee evacuation shelters",
+      "Gaza December 27 2026 winter emergency committee preemptive evacuations غزة لجنة الطوارئ الشتاء إخلاء",
+      "Gaza December 28 2026 Palestine latest news Gaza December 27 night injuries"
+    ],
+    "prior_heartbeats_screened": 40,
+    "prior_heartbeat_dates": [
+      "2026-12-26",
+      "2026-12-27"
+    ],
+    "dedup_scope": "All 16 current-day heartbeats reviewed for finding titles and passages; all 24 prior-day files retrieved and filtered for storm-related findings. Initial prior-day batch exceeded connector call limit; recovered via two 12-file batches. Prior-day content screened only for storm-related candidate, not comprehensive incident re-audit.",
+    "exclusions": [
+      {
+        "reason": "Casualty recaps, hospital generator failures, prior detention appeal, aid convoy and storm preparedness directive already recorded or previously reported."
+      },
+      {
+        "reason": "December 28 syndicated Xinhua report describes Saturday December 26 incidents; not a new incident."
+      },
+      {
+        "reason": "MENA Today ceasefire articles appear recycled from 2025 based on internal chronology; excluded."
+      },
+      {
+        "reason": "WHO disability and maternal-health figures returned via aggregator without new primary dated evidence; not included."
+      }
+    ],
+    "limitations": [
+      "WHO regional page inaccessible; original emergency committee statement not retrieved.",
+      "Evacuation implementation is attributed reporting, not independently confirmed; publication time offset unknown.",
+      "Historical production records not rescanned."
+    ],
+    "production_changes": false
+  }
+}

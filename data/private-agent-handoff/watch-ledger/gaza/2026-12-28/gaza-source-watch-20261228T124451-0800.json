@@ -1,0 +1,98 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261228T124451-0800",
+  "scheduled_for": "2026-12-28T12:44:51-08:00",
+  "started_at": "2026-12-28T12:46:21-08:00",
+  "completed_at": "2026-12-28T20:47:37.448Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-28",
+    "start": "2026-12-28T11:48:45.046-08:00",
+    "end": "2026-12-28T20:47:37.448Z",
+    "basis": "Prior persisted observation end through current observation; bounded recall of previously unverified material developments."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Searched first; direct homepage confirmed latest listed update December 24, no new hourly release."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct regional emergency reports endpoint inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Direct page and dated news sections inspected; no new dated December release. WHO Gaza health evacuation query also run before supplementary queries."
+      }
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 28 2026 casualties WAFA latest",
+      "Gaza December 28 2026 aid crossings fuel cooking gas",
+      "Gaza December 28 2026 WFP UNICEF UNRWA water food",
+      "Gaza December 28 2026 hospital ambulance civil defence evacuation",
+      "Gaza December 28 2026 flooding displaced shelter",
+      "Gaza December 28 2026 ceasefire negotiations hostages detention",
+      "Gaza latest 28 December 2026 site:english.wafa.ps",
+      "Gaza December 28 2026 latest site:aa.com.tr",
+      "Gaza December 28 2026 civil defense cooking gas journalist detention",
+      "Gaza December 28 2026 site:un.org humanitarian aid",
+      "Gaza 28 December 2026 hospital aid site:reliefweb.int",
+      "Gaza December 28 2026 latest Reuters AP Al Jazeera Gaza"
+    ],
+    "prior_heartbeats_screened": 12,
+    "prior_heartbeat_dates": [
+      "2026-12-28"
+    ],
+    "dedup_scope": "All 12 earlier same-day heartbeat findings read, latest exclusions reviewed; prior conversation summaries consulted for duplicate evacuation and storm reporting. Older dates and authoritative production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178222",
+        "reason": "English version of already logged December 28 Arabic casualty bulletin; not a separate development."
+      },
+      {
+        "url": "https://apnews.com/article/caae1c4f5e21e59d72c222e2c4868425",
+        "reason": "Previously logged nurse death and cumulative death tally; no new incident established."
+      },
+      {
+        "url": "https://www.saba.ye/en/news3870332.htm?cid=15",
+        "reason": "Previously identified 35-patient evacuation reported again; no distinct new evacuation established."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/28/palestine-weather-storm-persists-bringing-flood-risk-to-displaced-tents",
+        "reason": "Continuing weather risk and previously reported storm preparations; no new documented damage, displacement or operational change established."
+      },
+      {
+        "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+        "reason": "December 24 article updated December 28 00:07 EST, outside immediate observation window; historical aid figures, no newly substantiated hourly development."
+      }
+    ],
+    "unverified_leads": [
+      {
+        "topic": "Cooking gas, civil defence vehicle capacity, WFP cash assistance, journalist detention",
+        "reason": "No attributable new report established within search budget."
+      }
+    ],
+    "limitations": [
+      "WHO regional emergency reporting unavailable; global page accessible.",
+      "Supplementary query batches returned sparse and recycled results; no exhaustive coverage claim.",
+      "Older date ledgers and authoritative production not independently rescanned.",
+      "Completion timestamp represents observation end before persistence."
+    ],
+    "production_changes": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "dispatch_slug": "gaza",
+  "edition_date": "2026-12-28",
+  "generated_at": "2026-12-28T21:20:12.220646Z",
+  "audio_status": "audio_file_ready",
+  "audio_file": "2026-12-28.mp3",
+  "audio_url": "/gaza/audio/2026-12-28.mp3",
+  "audio_mime_type": "audio/mpeg",
+  "tts_provider": "openai",
+  "tts_model": "gpt-4o-mini-tts",
+  "tts_voice": "alloy",
+  "audio_duration_seconds": 47.016,
+  "audio_file_size_bytes": 752256,
+  "transcript_url": "https://dispatches.thebluefernco.com/gaza/audio/2026-12-28-transcript.html",
+  "edition_url": "https://dispatches.thebluefernco.com/gaza/editions/2026-12-28/",
+  "script_text": "This is the Gaza Dispatch audio briefing for December 28, 2026.\n\nHere are the key source-backed developments from today's edition.\n\n1. Generator failures strain two Gaza hospitals. Al Jazeera reports generator failures at Al-Aqsa Martyrs Hospital and Nasser Medical Complex. This was reported by Al Jazeera.\n\n2. A Gaza journalist describes winter in a tent. In The Guardian, Gaza journalist Seham Tantesh described recurring flooding at the tent she shares with her family and difficulty finding reliable power and internet for work. This was reported by The Guardian.\n\nFor the full source-backed dispatch, read the December 28, 2026 Gaza edition at dispatches.thebluefernco.com."
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261228T014451-0800",
+  "scheduled_for": "2026-12-28T01:44:51-08:00",
+  "started_at": "2026-12-28T01:42:55-08:00",
+  "completed_at": "2026-12-28T09:45:17.961Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-28",
+    "start": "2026-12-28T00:44:51.304-08:00",
+    "end": "2026-12-28T09:45:17.961Z",
+    "basis": "Previous heartbeat completion through present observation; bounded recall of newly discovered material developments, including a source published shortly before the previous check."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261228-wafa-178209-jabalia-death-from-wounds",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178209",
+      "title": "Man dies from injuries sustained in shelling on Gaza's Jabalia refugee camp",
+      "publisher": "WAFA (Palestine News and Information Agency)",
+      "source_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "publication_timestamp": null,
+      "event_date": "2026-12-28",
+      "event_time": null,
+      "location": "Jabalia refugee camp, northern Gaza Strip",
+      "affected_population": "One Palestinian man who sustained shelling injuries; name and civilian status not specified.",
+      "affected_system": null,
+      "exact_supporting_passage": "A Palestinian man died on Monday from injuries sustained in shelling by Israeli occupation forces on the Jabalia camp",
+      "source_type": "official Palestinian news agency reporting",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza latest December 28 2026 site:english.wafa.ps",
+        "discovered_at": "2026-12-28T09:45:17.961Z",
+        "source_displayed_time": "28/December/2026 09:59 AM",
+        "source_timezone_verified": false,
+        "recall_reason": "WAFA reports a distinct December 28 death after prior injury; if displayed time is Palestine local, publication preceded prior observation by approximately 46 minutes. Prior daily ledger includes December 27 Jabalia strike with one killed and others wounded, but no December 28 death. Possible relationship to that incident remains unresolved. Do not count as a new strike or as independently confirmed civilian fatality; reconcile with next casualty bulletin.",
+        "independent_corroboration": null
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "First search and homepage checked. Latest listed item dated December 24 (October monitoring); no new in-window update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct retrieval returned inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Global emergency page and WHO-focused search checked before supplementary queries; no new official in-window report identified."
+      }
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 28 2026 killed wounded strikes civilian WAFA Reuters AP",
+      "Gaza December 28 2026 displacement flood tents infrastructure storm",
+      "Gaza December 28 2026 aid crossings food water UNICEF WFP UNRWA",
+      "Gaza December 28 2026 hospital ambulance fuel evacuation PRCS MSF",
+      "Gaza December 28 2026 ceasefire negotiations hostages detention",
+      "Gaza December 28 2026 humanitarian update UN News reliefweb",
+      "Gaza latest December 28 2026 site:english.wafa.ps",
+      "Gaza December 28 2026 latest site:aljazeera.com OR site:aa.com.tr",
+      "Gaza December 28 2026 latest site:apnews.com OR site:reuters.com OR site:theguardian.com",
+      "Gaza December 28 2026 hospital generator evacuation site:msf.org OR site:palestinercs.org OR site:who.int",
+      "Gaza December 28 2026 aid water shelter site:unrwa.org OR site:unicef.org OR site:wfp.org",
+      "Gaza December 28 2026 latest ceasefire storm casualties Gaza City Khan Younis"
+    ],
+    "prior_heartbeats_screened": 25,
+    "prior_heartbeat_dates": [
+      "2026-12-27",
+      "2026-12-28"
+    ],
+    "dedup_scope": "All 24 December 27 hourly findings arrays and the December 28 00:44 heartbeat directly checked; initial batch reached per-call limit, remaining nine fetched separately. Historical production records not checked.",
+    "exclusions": [
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/2-power-generators-fail-at-gaza-hospitals-amid-severe-shortages-of-maintenance-supplies/4172461",
+        "reason": "Previously logged December 27 generator failures."
+      },
+      {
+        "url": "https://mobil.aa.com.tr/en/middle-east/-israeli-fire-kills-3-more-palestinian-in-gaza-amid-renewed-ceasefire-violations/4172283",
+        "reason": "Previously logged December 27 casualties and demolitions."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+        "reason": "December 26 strike recap, outside window."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178192",
+        "reason": "Specific body-return decision concerns five West Bank children, not Gaza; Gaza background does not establish new Gaza event."
+      },
+      {
+        "url": "https://menatoday.info/news/israel-and-hamas-diverge-over-ceasefire-with-first-phase-set-to-expire",
+        "reason": "Recycled 2025 first-phase ceasefire reporting with December 2026 page date; related MENA Today negotiation recaps excluded."
+      }
+    ],
+    "limitations": [
+      "WHO regional reports inaccessible.",
+      "Sparse current results and individual-query completeness uncertain; older and unrelated returns excluded.",
+      "WAFA report single-source and casualty identity, civilian status, original injury date and precise time unverified.",
+      "Production history not independently checked."
+    ],
+    "production_changes": false
+  }
+}

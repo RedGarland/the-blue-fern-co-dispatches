@@ -1,0 +1,119 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261228T074451-0800",
+  "scheduled_for": "2026-12-28T07:44:51-08:00",
+  "started_at": "2026-12-28T07:40:52-08:00",
+  "completed_at": "2026-12-28T07:42:54-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-28",
+    "start": "2026-12-28T06:48:10.414-08:00",
+    "end": "2026-12-28T07:42:54-08:00",
+    "basis": "Previous persisted observation completion to this observation end; includes newly verified older leads, not necessarily newly occurring events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261228-safa-427817-kerem-shalom-medical-departures",
+      "canonical_source_url": "https://safa.ps/post/427817/مغادرة-36-مريض-ا-ومرافقيهم-عبر-معبر-كرم-أبو-سالم",
+      "title": "مغادرة 36 مريضًا ومرافقيهم عبر معبر كرم أبو سالم",
+      "publisher": "Safa (Palestinian Press Agency)",
+      "source_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "publication_timestamp": "2026-12-28T09:05:00+02:00",
+      "event_date": "2026-12-28",
+      "event_time": null,
+      "location": "Kerem Shalom / Kerem Abu Salem crossing, Gaza Strip",
+      "affected_population": "18 patients and 18 companions reportedly departed Gaza, according to the crossings authority.",
+      "affected_system": "Medical evacuation and patient movement through a goods crossing.",
+      "exact_supporting_passage": "غادر 36 مسافرًا ومريضًا، الاثنين، قطاع غزة عبر معبر كرم أبو سالم، بينهم 18 مريضا و18 مرافقا.",
+      "source_type": "Local news agency reporting a named crossings authority statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "غزة 28 ديسمبر 2026 مغادرة 18 مريضا معبر كرم أبو سالم صفا",
+        "recall_reason": "Prior 06:44 heartbeat held an unverified medical evacuation lead; this run retrieved a dated Safa article explicitly attributing the departure to the crossings authority. Publication was 23:05 PT on Dec 27, outside the immediate hour; this is newly verified recall, not an assertion of new departures this hour. No matching finding in seven prior same-day heartbeats.",
+        "independent_corroboration": null,
+        "related_report": "https://rafahnow.com/en/gaza-patients-kerem-abu-salem-28dec2026/ (indexed summary cites same Safa account, not independent; direct retrieval failed).",
+        "limitations": "Original authority statement not directly obtained; receiving hospitals, onward transport and WHO coordination of this specific movement unverified."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Searched first; homepage latest dated item Dec 24, no new update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Regional homepage and emergency report page inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Global page and WHO-focused search checked; no new official release established."
+      }
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 7,
+    "additional_search_queries_submitted": 13,
+    "rejected_batch_query_count": 6,
+    "search_queries": [
+      "Gaza December 28 2026 latest WAFA casualties",
+      "Gaza December 28 2026 flooding tents displaced civil defense",
+      "Gaza December 28 2026 water fuel hospital evacuation crossing",
+      "Gaza December 28 2026 aid food UNRWA WFP UNICEF",
+      "Gaza December 28 2026 ceasefire negotiations hostages detainees Reuters",
+      "Gaza December 28 2026 military operations infrastructure shelling Al Jazeera",
+      "غزة 28 ديسمبر 2026 مغادرة 18 مريضا معبر كرم أبو سالم صفا"
+    ],
+    "search_response_note": "Initial six-query supplementary batch returned no tool response and was retried in smaller batches. Seven subsequent queries returned results; thirteen query strings were submitted including the rejected batch (one over budget if rejected requests counted). No further search queries issued. Direct source opens used for verification.",
+    "prior_heartbeats_screened": 7,
+    "prior_heartbeat_dates": [
+      "2026-12-28"
+    ],
+    "dedup_scope": "Seven previous same-day heartbeat files directly read; older ledger and production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178222",
+        "reason": "Previously recorded casualty bulletin."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-hits-75-000-as-israeli-forces-kill-palestinian-nurse/4173389",
+        "reason": "Previously recorded nurse casualty and 75,000 tally; no separate casualty established."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178231",
+        "reason": "Prior heartbeat finding."
+      },
+      {
+        "url": "https://alshorouk.ps/en/post?id=16112&slug=gazas-displaced-brace-for-a-new-weather-depression",
+        "reason": "Previously reported storm readiness; no distinct damage verified."
+      },
+      {
+        "url": "https://gazanews.live/en/news/9314",
+        "reason": "Unverified aggregation; not promoted."
+      },
+      {
+        "url": "https://menatoday.info/news/israel-and-hamas-diverge-over-ceasefire-with-first-phase-set-to-expire",
+        "reason": "Recycled 2025 reporting."
+      }
+    ],
+    "limitations": [
+      "WHO regional source inaccessible; initial batch rejected; sparse current results in several classes.",
+      "No independent corroboration of crossing departures; primary authority statement not retrieved.",
+      "Completion marks end of observation before persistence.",
+      "No production changes."
+    ],
+    "production_changes": false
+  }
+}

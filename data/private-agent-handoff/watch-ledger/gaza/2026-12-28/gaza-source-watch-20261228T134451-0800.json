@@ -1,0 +1,171 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261228T134451-0800",
+  "scheduled_for": "2026-12-28T13:44:51-08:00",
+  "started_at": "2026-12-28T13:41:57-08:00",
+  "completed_at": "2026-12-28T21:44:10.227Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-28",
+    "start": "2026-12-28T20:47:37.448Z",
+    "end": "2026-12-28T21:44:10.227Z",
+    "basis": "Prior heartbeat observation end through current observation, plus bounded recall of newly substantiated material developments; date-only source timing cannot establish publication within the hour."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+      "title": "Today's top news: Sudan, Ukraine, Yemen, Occupied Palestinian Territory",
+      "publisher": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+      "source_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "publication_timestamp": null,
+      "event_time": null,
+      "source_type": "Official UN humanitarian update, citing operational partners",
+      "classification": "follow-up",
+      "confidence": "high",
+      "finding_id": "gaza-20261228-ocha-dec24-un-premises-damage",
+      "event_date": "2026-12-24",
+      "location": "Deir al Balah and Gaza City, Gaza Strip",
+      "affected_population": "UN humanitarian staff and a Palestinian staff member; OCHA reports no UN staff injuries.",
+      "affected_system": "Humanitarian operations and premises: OCHA reports damage or impacts at a UN guesthouse, a building adjacent to another guesthouse, a warehouse perimeter wall, and a staff member's home; premises not believed targeted.",
+      "exact_supporting_passage": "damaged the home of a Palestinian staff member",
+      "discovery_context": {
+        "query": "OCHA OPT Gaza December 28",
+        "discovered_at": "2026-12-28T21:44:10.227Z",
+        "source_displayed_time": null,
+        "source_timezone_verified": null,
+        "independent_corroboration": null,
+        "recall_reason": "December 28 OCHA update provides specific dated humanitarian infrastructure impacts not in 13 earlier same-day positive finding arrays. Events occurred December 24; newly located disclosure, not new strikes this hour. Earlier production coverage not checked. No claim of intentional targeting."
+      }
+    },
+    {
+      "canonical_source_url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+      "title": "Today's top news: Sudan, Ukraine, Yemen, Occupied Palestinian Territory",
+      "publisher": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+      "source_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "publication_timestamp": null,
+      "event_time": null,
+      "source_type": "Official UN humanitarian update, citing operational partners",
+      "classification": "follow-up",
+      "confidence": "high",
+      "finding_id": "gaza-20261228-ocha-unrwa-infant-warmers",
+      "event_date": null,
+      "location": "Gaza Strip; specific facilities not named",
+      "affected_population": "Newborns and infants, especially premature and low-birth-weight babies",
+      "affected_system": "UNRWA reports 18 health centres and medical points equipped with infant warmers, improving cold protection capability; installation dates and device count unspecified.",
+      "exact_supporting_passage": "equipped with infant warmers",
+      "discovery_context": {
+        "query": "OCHA OPT Gaza December 28",
+        "discovered_at": "2026-12-28T21:44:10.227Z",
+        "source_displayed_time": null,
+        "source_timezone_verified": null,
+        "independent_corroboration": null,
+        "recall_reason": "OCHA December 28 reports UNRWA's weekend announcement (December 26–27, exact day unknown), a concrete health-capacity measure absent from the 13 same-day positive finding arrays. Not evidence all installations happened this hour; original UNRWA announcement not independently retrieved."
+      }
+    },
+    {
+      "canonical_source_url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+      "title": "Today's top news: Sudan, Ukraine, Yemen, Occupied Palestinian Territory",
+      "publisher": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+      "source_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "publication_timestamp": null,
+      "event_time": null,
+      "source_type": "Official UN humanitarian update, citing operational partners",
+      "classification": "follow-up",
+      "confidence": "high",
+      "finding_id": "gaza-20261228-ocha-undp-flood-mitigation",
+      "event_date": null,
+      "location": "Gaza Strip; individual sites not named",
+      "affected_population": "Displaced families, patients and humanitarian operations relying on coastal access routes",
+      "affected_system": "UNDP reports delivery of over 700 truckloads of crushed concrete to more than 500 sites; used to elevate shelter and hospital ground and rebuild coastal routes to mitigate flooding.",
+      "exact_supporting_passage": "more than 700 truckloads of crushed concrete to over 500 sites",
+      "discovery_context": {
+        "query": "OCHA OPT Gaza December 28",
+        "discovered_at": "2026-12-28T21:44:10.227Z",
+        "source_displayed_time": null,
+        "source_timezone_verified": null,
+        "independent_corroboration": null,
+        "recall_reason": "Quantified operational flood mitigation reported in December 28 OCHA update, not in 13 same-day positive finding arrays. Delivery period unknown; cumulative achievement, not 700 new deliveries this hour. Original UNDP statement not separately retrieved."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Checked first, homepage newest listing December 24; global OCHA December 28 update retrieved separately."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct endpoint inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Global emergency page retrieved; no match for December 2026; WHO-targeted search reviewed."
+      }
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 28 2026 OCHA UNRWA infant warmers UNDP WFP ration cuts",
+      "Gaza December 28 2026 latest casualties WAFA",
+      "Gaza December 28 2026 humanitarian aid crossings cooking gas fuel",
+      "Gaza December 28 2026 hospital ambulance medical evacuation civil defense",
+      "Gaza December 28 2026 flooding displacement shelter damage",
+      "Gaza December 28 2026 ceasefire negotiations detainees hostages Reuters AP",
+      "Gaza December 28 2026 WFP UNICEF UNRWA aid access food water",
+      "Gaza December 28 2026 latest military operations civilian casualties Al Jazeera Anadolu",
+      "site:unocha.org Gaza 28 December 2026 ration cuts",
+      "Gaza WFP ration cuts December 28 2026 funding",
+      "Gaza UNRWA infant warmers December 2026 18",
+      "Gaza December 28 2026 latest site:english.wafa.ps"
+    ],
+    "prior_heartbeats_screened": 13,
+    "prior_heartbeat_dates": [
+      "2026-12-28"
+    ],
+    "dedup_scope": "Read all 13 earlier same-day finding arrays and latest complete coverage notes; no matching OCHA operational findings. Older dates and production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "reason": "WFP ration cuts warning has no new magnitude or effective date; October ration cuts already public. Annual waste tonnage not a newly dated change. General casualty and shelter risk statements not distinct incidents."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+        "reason": "Previously logged casualties and hospital generator failure reporting; no discrete incremental change verified."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178231",
+        "reason": "Duplicate of earlier al-Bayouk finding."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178225",
+        "reason": "Duplicate ministry medical referral statement."
+      },
+      {
+        "url": "https://rafahnow.com/en/gaza-patients-kerem-abu-salem-28dec2026/",
+        "reason": "Previously recorded 18-patient departure."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; global coverage available.",
+      "OCHA publication hour unknown, all three findings newly retrieved recall rather than verified occurrence within hourly interval.",
+      "Supplementary searches returned mostly older or duplicate items; historical production not independently rescanned.",
+      "Completed_at records observation end before persistence; scheduled_for retains nominal slot even though execution began early."
+    ],
+    "production_changes": false
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261228T094451-0800",
+  "scheduled_for": "2026-12-28T09:44:51-08:00",
+  "started_at": "2026-12-28T09:46:46-08:00",
+  "completed_at": "2026-12-28T17:48:31.056+00:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-28",
+    "start": "2026-12-28T08:45:01-08:00",
+    "end": "2026-12-28T17:48:31.056+00:00",
+    "basis": "Prior persisted observation completion to current observation completion; older newly substantiated leads evaluated for material novelty."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Searched first; homepage latest listed news December 24, no in-window update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "failed",
+        "note": "Direct open returned inaccessible error."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Opened global page and ran WHO-specific search before supplementary queries; no new WHO release established."
+      }
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 28 2026 latest casualties WAFA",
+      "Gaza December 28 2026 hospital fuel ambulance evacuation PRCS",
+      "Gaza December 28 2026 aid water food crossings UNRWA WFP UNICEF",
+      "Gaza December 28 2026 displacement flooding shelters infrastructure",
+      "Gaza December 28 2026 detention hostages ceasefire negotiations Reuters",
+      "Gaza December 28 2026 humanitarian ICRC MSF UN news",
+      "Gaza today December 28 2026 latest updates Al Jazeera Anadolu",
+      "غزة 28 ديسمبر 2026 اليوم خيام أمطار مياه مستشفيات",
+      "Gaza December 28 2026 aid access humanitarian update site:reliefweb.int",
+      "Gaza December 28 2026 crossings evacuation site:english.wafa.ps",
+      "Gaza December 28 2026 latest site:aa.com.tr",
+      "Gaza December 28 2026 latest site:news.un.org"
+    ],
+    "prior_heartbeats_screened": 9,
+    "prior_heartbeat_dates": [
+      "2026-12-28"
+    ],
+    "dedup_scope": "Directly read all nine preceding same-day heartbeat files (00:44 to 08:44), including previous run's cross-day exclusions. Earlier files and historical production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178222",
+        "reason": "Previously recorded daily casualty bulletin."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178231",
+        "reason": "Previously recorded Al-Bayouk fatality."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178225",
+        "reason": "Previously recorded medical referral readiness statement."
+      },
+      {
+        "url": "https://www.saba.ye/en/news3870332.htm?cid=15",
+        "reason": "Prior 08:44 heartbeat established report concerns December 27 evacuation already logged; not new movement."
+      },
+      {
+        "url": "https://apnews.com/article/caae1c4f5e21e59d72c222e2c4868425",
+        "reason": "Previously recorded nurse casualty and cumulative tally; full syndicated text retrieved this run, see enrichment."
+      },
+      {
+        "url": "https://www.youm7.com/story/2026/12/28/%D8%BA%D8%B2%D8%A9-%D8%AA%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D9%85%D9%86%D8%AE%D9%81%D8%B6%D8%A7-%D8%AC%D9%88%D9%8A%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A7-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%88%D8%B1%D9%8A%D8%A7%D8%AD-%D9%88%D8%A8%D8%B1%D8%AF-%D9%8A%D8%B7%D8%B1%D9%82-%D8%A3%D8%A8%D9%88%D8%A7%D8%A8/7670742",
+        "reason": "Early December 28 report recaps storm preparedness and cumulative shelter/health statistics; no verified new in-window change, underlying primary statements not retrieved."
+      }
+    ],
+    "source_enrichment": [
+      {
+        "related_finding_id": "gaza-20261228-ap-caae1c4f5e21e59d72c222e2c4868425-nurse-identification",
+        "canonical_source_url": "https://apnews.com/article/caae1c4f5e21e59d72c222e2c4868425",
+        "evidence_url": "https://toronto.citynews.ca/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/",
+        "publisher": "Associated Press via CityNews Toronto",
+        "source_date": "2026-12-28",
+        "publication_date": "2026-12-28",
+        "event_date": "2026-12-28",
+        "publication_timestamp": null,
+        "location": "Northern Gaza City; Rantisi Hospital affiliation",
+        "exact_supporting_passage": "a 43-year-old nurse at Rantisi Hospital named Anwar Abu Riala",
+        "confidence": "medium",
+        "note": "Newly retrieved full syndicated text identifies hospital affiliation; cites Gaza Health Ministry. Mirror displays 7:11 am posted, 11:00 am updated, timezone not explicit. Same previously recorded death, no new staffing-capacity change demonstrated; recorded as enrichment only, not a separate qualifying finding. Age discrepancy remains."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; UN News blocked by robots.txt; useful remaining coverage.",
+      "Several supplementary queries returned stale or sparse results; no comprehensive coverage claim.",
+      "No independent historical production rescan.",
+      "Completion timestamp marks end of observation before persistence."
+    ],
+    "production_changes": false
+  }
+}

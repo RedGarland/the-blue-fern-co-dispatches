@@ -1,0 +1,84 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T174451-0800",
+  "scheduled_for": "2026-12-27T17:44:51-08:00",
+  "started_at": "2026-12-27T17:40:36-08:00",
+  "completed_at": "2026-12-28T01:41:53Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-27T16:49:13.989-08:00",
+    "end": "2026-12-27T17:41:53-08:00",
+    "basis": "Previous persisted completion through current observation; bounded recall for materially new evidence on earlier events."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Checked first via search, then homepage directly. Latest homepage update Dec 24, latest situation report Dec 17 posted Dec 18. No new in-window update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Both regional landing page and situation report index direct requests inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Global emergency page and WHO search retrieved before supplementary searches; no new primary dated update surfaced."
+      }
+    ],
+    "additional_targeted_searches": 12,
+    "search_budget": 12,
+    "additional_search_queries_submitted": 12,
+    "successful_query_submissions": 6,
+    "failed_query_submissions": 6,
+    "search_queries": [
+      "Gaza December 28 2026 casualties displacement latest",
+      "Gaza December 27 2026 aid crossings water food UNRWA WFP",
+      "Gaza December 28 2026 hospital fuel ambulance medical evacuation",
+      "Gaza December 27 2026 ceasefire negotiations hostages detention Reuters AP",
+      "Gaza December 28 2026 flooding storm shelters civil defence",
+      "غزة 28 ديسمبر 2026 شهداء إصابات قصف",
+      "غزة 28 ديسمبر 2026 مستشفيات معابر مساعدات",
+      "Gaza December 28 2026 WAFA latest news",
+      "Gaza December 27 2026 PRCS MSF UNICEF emergency aid",
+      "غزة 28 ديسمبر 2026 الدفاع المدني إخلاء منخفض جوي",
+      "Gaza December 27 2026 evening attack news Al Jazeera",
+      "Gaza December 28 2026 ceasefire aid latest Palestinian news"
+    ],
+    "prior_heartbeats_screened": 17,
+    "prior_heartbeat_dates": [
+      "2026-12-27"
+    ],
+    "dedup_scope": "All 17 current-day heartbeats retrieved and screened; four earlier files re-read in detail to resolve casualty recaps. Previous-day findings referenced by current-day ledger, but previous-day files not independently rescanned.",
+    "exclusions": [
+      {
+        "reason": "Masdar News December 28 00:00 local indexed recap describes Sunday December 27 events already logged, including central Khan Younis fatality and identity, Zeitoun child fatality, and deaths from earlier wounds. Direct article open failed. No distinct incident established."
+      },
+      {
+        "reason": "WHO-focused search surfaced prior generator failures, miscarriage figures, and detained doctor appeal already reported; commentary excluded."
+      },
+      {
+        "reason": "OCHA older reports are outside observation window."
+      }
+    ],
+    "limitations": [
+      "WHO regional pages inaccessible.",
+      "Second six-query search batch returned no tool response; counted against budget, not retried.",
+      "First supplementary batch returned sparse results; absence of qualifying findings does not establish absence of new events.",
+      "Historical production records and prior-day files not independently rescanned.",
+      "Execution began before nominal scheduled slot, as observed in run context."
+    ],
+    "production_changes": false
+  }
+}

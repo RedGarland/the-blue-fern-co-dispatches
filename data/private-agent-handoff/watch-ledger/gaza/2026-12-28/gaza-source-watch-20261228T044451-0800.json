@@ -1,0 +1,126 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261228T044451-0800",
+  "scheduled_for": "2026-12-28T04:44:51-08:00",
+  "started_at": "2026-12-28T04:43:39-08:00",
+  "completed_at": "2026-12-28T04:45:39.255-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-28",
+    "start": "2026-12-28T03:47:14.628-08:00",
+    "end": "2026-12-28T04:45:39.255-08:00",
+    "basis": "Prior heartbeat completion to observation end; bounded discovery includes newly located reporting on previously recorded events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261228-ap-caae1c4f5e21e59d72c222e2c4868425-nurse-identification",
+      "canonical_source_url": "https://apnews.com/article/caae1c4f5e21e59d72c222e2c4868425",
+      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
+      "publisher": "Associated Press",
+      "source_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "publication_timestamp": null,
+      "event_date": "2026-12-28",
+      "event_time": null,
+      "location": "Gaza City; likely Sudaniya area northwest of Gaza City, per earlier Anadolu report",
+      "affected_population": "AP indexed report identifies Anwar Abu Riala as a nurse killed by gunfire, citing Gaza Health Ministry; apparently the same person previously identified by Anadolu as Anwar Nahed Abu Rayala. AP reports age 43, Anadolu 42; age not resolved.",
+      "affected_system": "Healthcare workforce; no specific facility staffing reduction established.",
+      "exact_supporting_passage": null,
+      "source_type": "Established wire service, indexed article summary citing Gaza Health Ministry; direct article and syndicated mirror retrieval failed.",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza December 28 2026 nurse Anwar Abu Riala shooting",
+        "source_displayed_time": null,
+        "source_timezone_verified": false,
+        "recall_reason": "Newly discovered occupational identification as healthcare worker, absent from seven latest directly screened heartbeat findings. Not a newly discovered separate death; do not add to prior Sudaniya casualty or infer targeted attack on healthcare. AP indexed summary reports cumulative 75,000 versus earlier 74,999, but no additive casualty increment established given overlap and inaccessible full text.",
+        "independent_corroboration": "https://m.aa.com.tr/en/middle-east/israeli-attacks-kill-1-palestinian-injure-2-in-gaza-despite-ceasefire/4173231 (name and fatality, not nursing profession); AP syndicated mirror https://whdh.com/news/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/ confirms headline in indexed excerpt only."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Searched first and homepage opened; latest update Dec 24; no in-window item."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct retrieval inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Global page and WHO-focused query checked before supplemental searches; no new WHO release established."
+      }
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "search_queries": [
+      "Gaza December 28 2026 nurse Anwar Abu Riala shooting",
+      "Gaza December 28 2026 aid water food crossings UNRWA WFP",
+      "Gaza December 28 2026 hospital ambulance evacuation fuel hearing implants",
+      "Gaza December 28 2026 displacement flood shelter civil defense",
+      "Gaza December 28 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza December 28 2026 site:english.wafa.ps",
+      "Gaza \"hearing implants\" December 28 2026",
+      "Gaza latest December 28 2026 infrastructure sewage electricity",
+      "Gaza December 28 2026 site:icrc.org OR site:msf.org OR site:un.org",
+      "غزة 28 ديسمبر 2026 مستشفيات معابر أمطار مساعدات",
+      "Gaza December 28 2026 latest attacks aid site:aljazeera.com OR site:aa.com.tr",
+      "Gaza December 28 2026 nurse health ministry Anwar"
+    ],
+    "prior_heartbeats_screened": 7,
+    "prior_heartbeat_dates": [
+      "2026-12-27",
+      "2026-12-28"
+    ],
+    "dedup_scope": "Seven consecutive preceding ledger files read directly (21:44 Dec 27 to 03:44 Dec 28), findings compared; earlier ledger and production not rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.middleeastmonitor.com/20261228-israel-prevents-the-entry-of-hearing-implants-for-children-in-gaza/",
+        "reason": "Dated photo report documents children's appeals over lost cochlear implants, but restriction assertion lacks named underlying source, onset date, or demonstrated new change. Retain as lead only, not a qualifying new finding."
+      },
+      {
+        "url": "https://aa.com.tr/en/middle-east/gaza-death-toll-hits-75-000-as-6-more-palestinians-killed-by-israeli-fire/4173389",
+        "reason": "Rounded headline; body confirms prior 74,999 bulletin."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178222",
+        "reason": "Previously logged bulletin."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178209",
+        "reason": "Previously logged Jabalia death."
+      },
+      {
+        "url": "https://palinfo.com/news/2026/12/28/1127453/",
+        "reason": "Previously recorded generator failures and storm preparations; recap."
+      },
+      {
+        "url": "https://menatoday.info/news/israel-and-hamas-diverge-over-ceasefire-with-first-phase-set-to-expire",
+        "reason": "Recycled historical ceasefire material inconsistent with current chronology."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178227",
+        "reason": "Political statement with retrospective aggregate and general concerns; no verified new operational change."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; AP full article and mirror inaccessible, so occupational detail relies on indexed AP summary, exact supporting passage unavailable.",
+      "Combined search responses sparse and several queries returned no separately identifiable results; no comprehensive coverage claim.",
+      "Publication clock time of AP article not established; discovery this run, not verified publication in hour.",
+      "Older ledger and production not independently rescanned. Completion timestamp is observation end before persistence."
+    ],
+    "production_changes": false
+  }
+}

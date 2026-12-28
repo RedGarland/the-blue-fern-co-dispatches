@@ -1,0 +1,121 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261228T064451-0800",
+  "scheduled_for": "2026-12-28T06:44:51-08:00",
+  "started_at": "2026-12-28T06:46:40-08:00",
+  "completed_at": "2026-12-28T14:48:10.414Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-28",
+    "start": "2026-12-28T05:42:21-08:00",
+    "end": "2026-12-28T14:48:10.414Z",
+    "basis": "Previous persisted observation completion through current observation end; discovery window, not necessarily event time."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261228-wafa-178231-al-bayouk-woman-killed",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178231",
+      "title": "Palestinian woman killed by Israeli gunfire in southern Gaza Strip",
+      "publisher": "WAFA (Palestine News and Information Agency)",
+      "source_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "publication_timestamp": null,
+      "event_date": "2026-12-28",
+      "event_time": null,
+      "location": "Al-Bayouk neighborhood, south of Khan Yunis, southern Gaza Strip",
+      "affected_population": "One Palestinian woman reported killed; identity and civilian status not independently verified.",
+      "affected_system": null,
+      "exact_supporting_passage": "A Palestinian woman was killed on Monday by Israeli army gunfire in the al-Bayouk neighborhood, south of Khan Yunis",
+      "source_type": "Official Palestinian news agency reporting",
+      "classification": "new",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza after:2026-12-27 before:2026-12-29 site:english.wafa.ps Gaza",
+        "source_displayed_time": "28/December/2026 03:54 PM",
+        "source_timezone_verified": false,
+        "recall_reason": "If displayed time is Palestine local time, publication was 05:54 PT, within observation window. Distinct location and victim from today's previously recorded Sudaniya and Jabalia fatalities; absent from six earlier same-day heartbeats. Exact incident time, identity and civilian status unverified. Do not add to cumulative totals without reconciliation.",
+        "independent_corroboration": null
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Searched first; homepage latest update December 24 (October flash appeal monitoring). No new dated update established."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct regional reports URL inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "partially_accessible",
+        "note": "Global emergency page opened, subsequent date search failed; no new WHO release established."
+      }
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "search_queries": [
+      "Gaza December 28 2026 latest casualties shelter flooding WAFA",
+      "Gaza December 28 2026 hospital ambulance fuel medical evacuation",
+      "Gaza December 28 2026 aid crossing water food UNRWA WFP",
+      "Gaza December 28 2026 ceasefire negotiations hostages detention Reuters",
+      "Gaza December 28 2026 infrastructure displacement UNICEF ICRC",
+      "Gaza December 28 2026 latest Al Jazeera live Gaza",
+      "Gaza after:2026-12-27 before:2026-12-29 site:english.wafa.ps Gaza",
+      "Gaza after:2026-12-27 before:2026-12-29 site:aa.com.tr/en Gaza hospital aid",
+      "غزة 28 ديسمبر 2026 مياه مستشفيات نزوح معابر",
+      "Gaza after:2026-12-27 before:2026-12-29 UN humanitarian aid Gaza shelter MSF PRCS",
+      "Gaza after:2026-12-27 before:2026-12-29 ceasefire talks detention Gaza latest",
+      "Gaza after:2026-12-27 before:2026-12-29 storm flooding displaced tents Gaza today"
+    ],
+    "prior_heartbeats_screened": 6,
+    "prior_heartbeat_dates": [
+      "2026-12-28"
+    ],
+    "dedup_scope": "All six listed same-day prior heartbeats read directly; older ledger and historical production records not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178222",
+        "reason": "English version of previously logged casualty bulletin."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178225",
+        "reason": "Previously logged ministry referral statement."
+      },
+      {
+        "url": "https://apnews.com/article/caae1c4f5e21e59d72c222e2c4868425",
+        "reason": "Previously logged nurse fatality and cumulative tally."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+        "reason": "Previously logged casualties, hospital generator failures and storm readiness; oxygen risk is warning, not confirmed new cessation."
+      },
+      {
+        "url": "https://menatoday.info/news/israel-proposes-hostage-deal-as-fighting-continues-in-gaza",
+        "reason": "Current date label but internal chronology refers to March 2025; recycled item."
+      },
+      {
+        "url": "https://gazanews.live/en/day/2026-12-28",
+        "reason": "AI-assisted aggregation without traceable upstream links. Water supply, bakery operations, evacuations, flooding and journalist abduction leads excluded pending primary or established source verification. No unsupported claims promoted."
+      }
+    ],
+    "limitations": [
+      "WHO regional inaccessible and global page date follow-up failed.",
+      "WAFA woman's fatality not independently corroborated; publication timezone not explicit.",
+      "Search results include stale/recycled reporting; several categories yielded no current traceable evidence.",
+      "Completion denotes end of observation before persistence."
+    ],
+    "production_changes": false
+  }
+}

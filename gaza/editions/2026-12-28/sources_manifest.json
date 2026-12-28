@@ -1,0 +1,38 @@
+[
+  {
+    "source_record_id": "gaza-2026-12-28-guardian-world-e3dc2071288e",
+    "source_id": "gaza-2026-12-28-guardian-world-e3dc2071288e",
+    "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+    "canonical_url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+    "publisher": "The Guardian",
+    "published_at": "2026-12-28T06:40:12+00:00",
+    "retrieved_at": "2026-12-28T14:00:43.622460+00:00",
+    "source_type": "rss",
+    "region_scope": "Gaza",
+    "dispatch_slug": "gaza",
+    "edition_date": "2026-12-28",
+    "used_in_story_ids": [
+      "gaza-story-2026-12-28-002"
+    ],
+    "title": "A Gaza journalist describes winter in a tent",
+    "summary_or_snippet": "In The Guardian, Gaza journalist Seham Tantesh described recurring flooding at the tent she shares with her family and difficulty finding reliable power and internet for work. Her account describes one household’s experience."
+  },
+  {
+    "source_record_id": "gaza-2026-12-28-aljazeera-middle-east-a3c2997286c8",
+    "source_id": "gaza-2026-12-28-aljazeera-middle-east-a3c2997286c8",
+    "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+    "canonical_url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+    "publisher": "Al Jazeera",
+    "published_at": "2026-12-28T11:53:44+00:00",
+    "retrieved_at": "2026-12-28T14:00:43.622460+00:00",
+    "source_type": "rss",
+    "region_scope": "Gaza",
+    "dispatch_slug": "gaza",
+    "edition_date": "2026-12-28",
+    "used_in_story_ids": [
+      "gaza-story-2026-12-28-003"
+    ],
+    "title": "Generator failures strain two Gaza hospitals",
+    "summary_or_snippet": "Al Jazeera reports generator failures at Al-Aqsa Martyrs Hospital and Nasser Medical Complex. Its reporter Ghazi al-Aloul said Nasser’s main generator ran out of oil and warned its oxygen supply could be interrupted. The report does not establish that oxygen service stopped."
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T184451-0800",
+  "scheduled_for": "2026-12-27T18:44:51-08:00",
+  "started_at": "2026-12-27T18:43:32-08:00",
+  "completed_at": "2026-12-28T02:44:51.147Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-28T01:41:53Z",
+    "end": "2026-12-28T02:44:51.147Z",
+    "basis": "Previous persisted completion through current observation, with bounded recall for materially new evidence on earlier events."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Searched first; homepage directly checked. Latest listed update Dec 24; latest situation report dated Dec 17 and posted Dec 18. No in-window update found."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "failed",
+        "note": "Regional landing page returned inaccessible error."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Global emergency page and WHO search checked before supplementary searches. No new primary dated Gaza update surfaced."
+      }
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 28 2026 casualties overnight WAFA",
+      "Gaza December 27 28 2026 aid crossings fuel water humanitarian UNRWA UNICEF",
+      "Gaza December 28 2026 hospital ambulance evacuation health ministry",
+      "Gaza December 28 2026 displaced flooding civil defense shelters",
+      "Gaza December 27 28 2026 ceasefire talks hostages detainees Reuters AP",
+      "غزة 28 ديسمبر 2026 شهداء قصف مستشفيات نازحين",
+      "Gaza December 28 2026 Palestine latest news site:english.wafa.ps",
+      "Gaza December 28 2026 latest site:aljazeera.com",
+      "Gaza December 27 2026 aid hospital water site:aa.com.tr",
+      "Gaza December 27 28 2026 humanitarian site:reliefweb.int",
+      "غزة 28 ديسمبر 2026 الاحتلال النازحين المساعدات",
+      "Gaza December 27 2026 civil defense four killed AFP hospital displaced"
+    ],
+    "search_response_note": "Both six-query batches returned responses; results were sparse, and per-query completion cannot be independently determined from combined responses. No additional query submitted.",
+    "prior_heartbeats_screened": 18,
+    "prior_heartbeat_dates": [
+      "2026-12-27"
+    ],
+    "dedup_scope": "All 18 prior current-day heartbeat files read and findings screened. Previous-day files and historical production records not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.arabnews.com/middle-east/israeli-forces-kill-4-in-gaza-including-girl-civil-defense-3017962",
+        "reason": "AFP Dec 27 report corroborates already logged four locations/incidents (Deir al-Balah, west Jabalia, Gaza City, Khan Younis); no distinct incident or substantive new humanitarian impact established. Israeli military said it was checking information."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178150",
+        "reason": "Previously logged casualty bulletin."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/2-power-generators-fail-at-gaza-hospitals-amid-severe-shortages-of-maintenance-supplies/4172461",
+        "reason": "Previously logged generator failures."
+      },
+      {
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/humanitarian-situation-update-351-gaza-strip",
+        "reason": "Prior-year report; excluded as stale."
+      },
+      {
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/unrwa-situation-report-241-humanitarian-crisis-occupied-palestinian-territory-gaza-strip-and-west-bank-including-east-jerusalem-enar",
+        "reason": "Previous-week report with Dec 15 data; no new update in observation window."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Published Dec 24, no verified new in-window development; previous watch reported medical evacuation context."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO regional source inaccessible; global source available.",
+      "Sparse supplementary results do not demonstrate absence of developments.",
+      "Prior-day and historical production records not rescanned.",
+      "Execution started before nominal scheduled slot as observed in run context."
+    ],
+    "production_changes": false
+  }
+}

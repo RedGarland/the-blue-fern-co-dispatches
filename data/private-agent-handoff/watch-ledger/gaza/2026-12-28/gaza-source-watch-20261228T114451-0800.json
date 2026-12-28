@@ -1,0 +1,127 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261228T114451-0800",
+  "scheduled_for": "2026-12-28T11:44:51-08:00",
+  "started_at": "2026-12-28T11:46:55-08:00",
+  "completed_at": "2026-12-28T19:48:45.046Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-28",
+    "start": "2026-12-28T10:48:27.619-08:00",
+    "end": "2026-12-28T19:48:45.046Z",
+    "basis": "Prior persisted observation end through current observation; bounded recall of previously unverified material developments, not necessarily event occurrence in this hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261228-memo-gaza-city-water-30-percent-mayor",
+      "canonical_source_url": "https://www.middleeastmonitor.com/20261228-gaza-mayor-available-water-meets-only-30-of-citys-needs/",
+      "title": "Gaza mayor: Available water meets only 30% of city’s needs",
+      "publisher": "Middle East Monitor",
+      "source_date": "2026-12-27",
+      "publication_date": "2026-12-28",
+      "publication_timestamp": null,
+      "event_date": "2026-12-27",
+      "event_time": null,
+      "location": "Gaza City, Gaza Strip",
+      "affected_population": "Gaza City residents; number affected not quantified in report.",
+      "affected_system": "Municipal water supply and well pumping; mayor reports shortages of fuel, generators and vehicle spare parts.",
+      "exact_supporting_passage": "the amount of water available to residents meets only 30 per cent of the city’s needs.",
+      "source_type": "Secondary news report attributing the statement to Gaza City Mayor Yahya al-Sarraj in an Al Araby TV interview",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza December 28 2026 displaced flooding water shelter civil defense",
+        "discovered_at": "2026-12-28T19:48:45.046Z",
+        "source_displayed_time": null,
+        "source_timezone_verified": false,
+        "recall_reason": "Earlier 06:44 heartbeat excluded an unverified water availability lead. This run retrieved an attributable dated news article with a quantified city-specific supply shortfall and municipal operating constraints. The mayor spoke Sunday, before the current hourly interval; newly substantiated recall, not a claim of a new deterioration this hour. No matching positive finding in 11 prior same-day heartbeats.",
+        "independent_corroboration": null,
+        "limitations": "Original Al Araby TV interview and municipal data not independently retrieved; no baseline establishing change in the percentage."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Initial OCHA query and direct homepage checked before supplementary searches; latest homepage update December 24."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "failed",
+        "note": "Both Palestine news and OPT regional endpoints inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Direct page accessible; no new dated December 2026 release established."
+      }
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 28 2026 latest casualties Khan Younis Gaza City",
+      "Gaza December 28 2026 aid crossings trucks cooking gas",
+      "Gaza December 28 2026 hospital ambulance fuel medical evacuation",
+      "Gaza December 28 2026 displaced flooding water shelter civil defense",
+      "Gaza December 28 2026 WFP UNICEF UNRWA aid food water",
+      "Gaza December 28 2026 ceasefire negotiations hostages detention",
+      "Gaza mayor 30 percent water December 28 2026 municipality WAFA",
+      "Gaza December 28 2026 AFP girl killed children civil defence",
+      "Gaza 28 December 2026 WAFA latest casualties water",
+      "Gaza 28 December 2026 civil defense vehicles cooking gas WFP cash assistance",
+      "Gaza December 28 2026 medical evacuation PRCS MSF hospital",
+      "Gaza December 28 2026 Reuters AP ceasefire aid detention"
+    ],
+    "prior_heartbeats_screened": 11,
+    "prior_heartbeat_dates": [
+      "2026-12-28"
+    ],
+    "dedup_scope": "All 11 earlier same-day heartbeat findings read; selected exclusions reviewed. Older dates and production not independently rescanned.",
+    "existing_finding_enrichment": [
+      {
+        "finding_id": "gaza-20261228-wafa-178231-al-bayouk-woman-killed",
+        "url": "https://www.straitstimes.com/world/middle-east/palestinian-death-toll-from-gaza-war-reaches-75000",
+        "publisher": "AFP via The Straits Times",
+        "note": "AFP cites Al-Nasser Hospital identifying the woman as Iman Mohammed Ahmed al-Ghandour; military said it was checking the report. Likely the already logged southern Khan Yunis fatality; not counted as a separate event. Publication displayed Dec 29 01:07 Singapore time (Dec 28 09:07 PT), update 02:48 Singapore time (Dec 28 10:48 PT). Same article gives military response to previously recorded nurse death: military alleged suspicious activity and said incident under review; no independent confirmation."
+      }
+    ],
+    "exclusions": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+        "reason": "Known casualties, generator failures and storm warning; no new operational change established."
+      },
+      {
+        "url": "https://www.hindustantimes.com/world-news/israeli-forces-kill-four-in-gaza-including-11-year-old-girl-civil-defence-101798427993590.html",
+        "reason": "AFP account of December 27 incidents, recycled in Dec 28 coverage; no new incident established."
+      },
+      {
+        "url": "https://www.straitstimes.com/world/middle-east/palestinian-death-toll-from-gaza-war-reaches-75000",
+        "reason": "Cumulative tally and nurse fatality previously recorded; additional attribution retained as enrichment only."
+      }
+    ],
+    "unverified_leads": [
+      {
+        "topic": "Cooking gas deliveries; civil defence vehicle capacity; WFP cash assistance; journalist detention",
+        "reason": "No traceable new original report established in this search budget."
+      }
+    ],
+    "limitations": [
+      "WHO regional endpoints inaccessible; global page available.",
+      "Several searches returned sparse, older or repetitive results; no claim of exhaustive coverage.",
+      "Water statement attributed to named mayor via secondary report; original interview not retrieved.",
+      "Historical production and older date ledgers not independently rescanned.",
+      "Completion timestamp is observation end before persistence."
+    ],
+    "production_changes": false
+  }
+}

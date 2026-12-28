@@ -1,0 +1,96 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261227T194451-0800",
+  "scheduled_for": "2026-12-27T19:44:51-08:00",
+  "started_at": "2026-12-27T19:48:02-08:00",
+  "completed_at": "2026-12-28T03:49:50.448Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-27",
+    "start": "2026-12-28T02:44:51.147Z",
+    "end": "2026-12-28T03:49:50.448Z",
+    "basis": "Previous persisted completion through current observation; bounded recall of material new evidence."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Searched first; homepage also directly verified, latest listed update Dec 24, latest situation report Dec 17 posted Dec 18."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/",
+        "status": "failed",
+        "note": "Regional page inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "WHO search and global page checked before supplementary queries; no new primary Gaza update surfaced."
+      }
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 28 2026 casualties overnight WAFA",
+      "Gaza December 27 28 2026 storm evacuation shelters flooding",
+      "Gaza December 27 2026 aid crossings food water UNRWA WFP",
+      "Gaza December 27 28 2026 hospital ambulance fuel evacuation health ministry",
+      "Gaza December 27 28 2026 ceasefire negotiations Netanyahu Trump hostages",
+      "Gaza December 27 28 2026 infrastructure destruction civilian AFP Reuters AP",
+      "Gaza latest December 28 2026 Palestine news",
+      "Gaza December 27 2026 latest Anadolu Al Jazeera",
+      "Gaza December 27 2026 PRCS MSF ICRC humanitarian",
+      "Gaza December 27 2026 Netanyahu Trump Gaza phase two",
+      "غزة 28 ديسمبر 2026 قصف نزوح مستشفيات",
+      "Gaza December 27 2026 Balousha strike funeral"
+    ],
+    "search_response_note": "Both six-query batches returned results; sparse and sometimes unrelated or stale; individual query completion not independently established.",
+    "prior_heartbeats_screened": 19,
+    "prior_heartbeat_dates": [
+      "2026-12-27"
+    ],
+    "dedup_scope": "All 19 current-day heartbeat files read; previous-day targeted batch attempted but hit tool-call limit; production not rescanned.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178150",
+        "reason": "Previously recorded hospital casualty bulletin."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/27/gaza-raises-readiness-activates-emergency-operations-ahead-of-severe-storm",
+        "reason": "Previously recorded precautionary evacuations."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know",
+        "reason": "Previously recorded detention appeal detail."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261227-2-power-generators-fail-at-gaza-hospitals-amid-severe-shortages-of-maintenance-supplies/",
+        "reason": "Previously recorded generator failures."
+      },
+      {
+        "url": "https://www.wvnews.com/newsfeed/world/israel-palestinians-gaza/image_364c3b07-49ef-5877-a09b-de6b906612ea.html",
+        "reason": "AP photo caption documents Dec 27 funeral of three Balousha family members after strike. Strike date, exact publication time, civilian status and independence from previously logged casualties not established; prior-day dedup unavailable. Withheld as unresolved lead, not a new incident."
+      },
+      {
+        "url": "https://aa.com.tr/en/middle-east/muslims-christians-rally-for-gaza-beside-christmas-tree-in-occupied-west-bank/4172831",
+        "reason": "West Bank solidarity rally; no new qualifying Gaza humanitarian operational change."
+      }
+    ],
+    "limitations": [
+      "WHO regional source inaccessible.",
+      "Sparse results; no findings does not establish absence of developments.",
+      "Previous-day dedup attempted but exceeded connector tool-call budget; historical production records not rescanned."
+    ],
+    "production_changes": false
+  }
+}

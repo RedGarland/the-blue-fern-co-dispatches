@@ -1,0 +1,118 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261228T034451-0800",
+  "scheduled_for": "2026-12-28T03:44:51-08:00",
+  "started_at": "2026-12-28T03:45:53-08:00",
+  "completed_at": "2026-12-28T03:47:14.628-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-28",
+    "start": "2026-12-28T02:47:24-08:00",
+    "end": "2026-12-28T03:47:14.628-08:00",
+    "basis": "Prior heartbeat completion to observation end; bounded discovery, not necessarily event occurrence interval."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261228-wafa-178223-medical-referral-readiness",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178223",
+      "title": "Ministry of Health welcomes US Senators’ call for medical evacuations from Gaza, reaffirms Palestinian hospitals’ readiness to receive patients and injured",
+      "publisher": "WAFA",
+      "source_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "publication_timestamp": null,
+      "event_date": "2026-12-28",
+      "event_time": null,
+      "location": "Gaza Strip; West Bank and East Jerusalem hospitals",
+      "affected_population": "Approximately 20,000 patients requiring medical evacuation, including more than 5,000 children, per ministry statement citing WHO estimates.",
+      "affected_system": "Medical referrals, specialized treatment and pediatric inpatient capacity; ministry reports about 90 operational pediatric inpatient beds versus roughly 350 before October 2023.",
+      "exact_supporting_passage": "The Ministry reaffirmed the readiness of Palestinian hospitals in the West Bank and East Jerusalem to receive them",
+      "source_type": "Official Palestinian news agency reporting on Palestinian Ministry of Health statement",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza latest December 28 2026 site:english.wafa.ps",
+        "source_displayed_time": "28/December/2026 01:01 PM",
+        "source_timezone_verified": false,
+        "recall_reason": "Newly reported ministry response to US senators' appeal, with explicit receiving-hospital readiness and pediatric capacity figures. If displayed time is Palestine local time, publication was 03:01 PT, within window. No actual evacuation, referral reopening, Israeli authorization, or increase in capacity established. Historical figures not asserted to have changed this hour.",
+        "independent_corroboration": null
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Searched first and homepage opened; latest listed update December 24, no in-window update."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct retrieval inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Global crisis page and WHO-focused search checked before supplementary searches; no new dated WHO update located."
+      }
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "search_queries": [
+      "Gaza December 28 2026 casualties attacks WAFA Anadolu latest",
+      "Gaza December 28 2026 hospital ambulance fuel evacuation",
+      "Gaza December 28 2026 rain flooding displaced shelter",
+      "Gaza December 28 2026 aid crossing food water UNRWA WFP UNICEF",
+      "Gaza December 28 2026 ceasefire negotiations hostages detention",
+      "Gaza December 28 2026 infrastructure damage electricity sewage",
+      "Gaza latest December 28 2026 site:english.wafa.ps",
+      "Gaza December 28 2026 site:aa.com.tr OR site:aljazeera.com",
+      "Gaza December 28 2026 site:reuters.com OR site:apnews.com",
+      "Gaza December 28 2026 site:un.org OR site:icrc.org OR site:msf.org",
+      "Gaza December 28 2026 flooding displaced Palestinians rain storm latest",
+      "غزة 28 ديسمبر 2026 المستشفيات الأمطار المعابر مساعدات"
+    ],
+    "prior_heartbeats_screened": 7,
+    "prior_heartbeat_dates": [
+      "2026-12-27",
+      "2026-12-28"
+    ],
+    "dedup_scope": "Directly read seven preceding consecutive heartbeats, 20:44 December 27 through 02:44 December 28; also consulted their coverage notes and exclusions. Earlier ledger and production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178222",
+        "reason": "English version of previously logged 74,999 casualty bulletin."
+      },
+      {
+        "url": "https://aa.com.tr/en/middle-east/gaza-death-toll-hits-75-000-as-6-more-palestinians-killed-by-israeli-fire/4173389",
+        "reason": "Same bulletin; rounded headline, body reports 74,999, no new casualty increment."
+      },
+      {
+        "url": "https://egyptian-gazette.com/world/two-palestinians-killed-by-israeli-fire-on-gaza-strip/",
+        "reason": "Previously logged Sudaniya and Jabalia fatalities."
+      },
+      {
+        "url": "https://palinfo.com/news/2026/12/28/1127453/",
+        "reason": "Recaps Sunday generator breakdowns and winter emergency preparations, including previously logged preventive evacuations."
+      },
+      {
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+        "reason": "December 26 incident recap."
+      }
+    ],
+    "limitations": [
+      "WHO regional source inaccessible; WHO estimates in finding are attributed by ministry and not independently verified against a new WHO report.",
+      "Sparse combined search results; per-query completeness not established.",
+      "Only seven latest heartbeat files directly screened; older ledger and production not rescanned.",
+      "Receiving-hospital readiness is a reported statement, not verified resumption of referrals."
+    ],
+    "production_changes": false
+  }
+}

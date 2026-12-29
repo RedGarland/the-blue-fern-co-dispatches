@@ -1,0 +1,110 @@
+[
+  {
+    "story_id": "gaza-story-2026-12-29-001",
+    "category": "humanitarian",
+    "story_scope": "core_gaza",
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-29-aj-floods",
+      "gaza-2026-12-29-ocha-winter"
+    ],
+    "source_ids": [
+      "gaza-2026-12-29-aj-floods",
+      "gaza-2026-12-29-ocha-winter"
+    ],
+    "source_urls": [
+      "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
+      "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory"
+    ],
+    "publisher_names": [
+      "Al Jazeera",
+      "UN OCHA"
+    ],
+    "generated_at": "2026-12-29T17:33:40.725923+00:00",
+    "public_rendered": true,
+    "title": "Winter rains flood displacement camps in Gaza",
+    "summary": "Heavy rain flooded displacement camps in Gaza, Al Jazeera reported Tuesday, citing the local Winter Emergency Committee. The UN humanitarian office said Monday that the UN Development Programme had used crushed concrete to raise ground at shelters and hospitals as flooding worsened. The UN said more fuel, equipment and spare parts were needed.",
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-29-aj-floods",
+        "source_id": "gaza-2026-12-29-aj-floods",
+        "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
+        "canonical_url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
+        "publisher": "Al Jazeera",
+        "published_at": "2026-12-29",
+        "retrieved_at": "2026-12-29T17:33:40.725923+00:00",
+        "source_type": "article",
+        "region_scope": "Gaza",
+        "dispatch_slug": "gaza",
+        "edition_date": "2026-12-29",
+        "used_in_story_ids": [
+          "gaza-story-2026-12-29-001"
+        ],
+        "title": "Winter rains flood Gaza displacement camps",
+        "summary_or_snippet": "Al Jazeera reported that heavy rain flooded displacement camps. An emergency committee spokesperson said flooding affected sites across several parts of Gaza."
+      },
+      {
+        "source_record_id": "gaza-2026-12-29-ocha-winter",
+        "source_id": "gaza-2026-12-29-ocha-winter",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "canonical_url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "publisher": "UN OCHA",
+        "published_at": "2026-12-28",
+        "retrieved_at": "2026-12-29T17:33:40.725923+00:00",
+        "source_type": "article",
+        "region_scope": "Gaza",
+        "dispatch_slug": "gaza",
+        "edition_date": "2026-12-29",
+        "used_in_story_ids": [
+          "gaza-story-2026-12-29-001"
+        ],
+        "title": "UN reports flood mitigation work in Gaza",
+        "summary_or_snippet": "The UN humanitarian office said the UN Development Programme had used crushed concrete to raise ground at shelters and hospitals. The UN said more equipment, fuel and spare parts were needed."
+      }
+    ]
+  },
+  {
+    "story_id": "gaza-story-2026-12-29-002",
+    "category": "conflict",
+    "story_scope": "core_gaza",
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-29-guardian-beit-lahia"
+    ],
+    "source_ids": [
+      "gaza-2026-12-29-guardian-beit-lahia"
+    ],
+    "source_urls": [
+      "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+    ],
+    "publisher_names": [
+      "The Guardian"
+    ],
+    "generated_at": "2026-12-29T17:33:40.725923+00:00",
+    "public_rendered": true,
+    "title": "Hospital staff report a child died after being shot in Beit Lahia",
+    "summary": "Staff at al-Shifa hospital told The Guardian that a 10-year-old Palestinian girl died of her wounds after Israeli troops shot her in Beit Lahia. The Guardian reported that the Israeli military said it was not aware of her death.",
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-29-guardian-beit-lahia",
+        "source_id": "gaza-2026-12-29-guardian-beit-lahia",
+        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+        "canonical_url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+        "publisher": "The Guardian",
+        "published_at": "2026-12-29T16:58:00Z",
+        "retrieved_at": "2026-12-29T17:33:40.725923+00:00",
+        "source_type": "article",
+        "region_scope": "Gaza",
+        "dispatch_slug": "gaza",
+        "edition_date": "2026-12-29",
+        "used_in_story_ids": [
+          "gaza-story-2026-12-29-002"
+        ],
+        "title": "Gaza hospital staff report a child died of her wounds",
+        "summary_or_snippet": "The Guardian reported that staff at al-Shifa hospital said a child died after being shot in Beit Lahia. The newspaper said the Israeli military was not aware of her death."
+      }
+    ]
+  }
+]

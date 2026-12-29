@@ -1,0 +1,183 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T014451-0800",
+  "scheduled_for": "2026-12-29T01:44:51-08:00",
+  "started_at": "2026-12-29T01:40:41-08:00",
+  "completed_at": "2026-12-29T09:43:18.302Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T08:47:46.035Z",
+    "end": "2026-12-29T09:43:18.302Z",
+    "basis": "Previous persisted observation close to current observation close; adjacent local publication dates searched for newly discovered missed developments, not necessarily new events within the hour."
+  },
+  "findings": [
+    {
+      "publisher": "WAFA (Palestinian official news agency)",
+      "source_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "publication_timestamp": null,
+      "event_time": null,
+      "source_type": "Official Palestinian news agency",
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20261229-wafa-178239-rawan-al-marnakh-death",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178239",
+      "title": "Palestinian child succumbs to wounds sustained in Israeli gunfire in northern Gaza",
+      "event_date": "2026-12-28",
+      "location": "Al-Salatin area, Beit Lahia, northern Gaza",
+      "affected_population": "One Palestinian child, Rawan al-Marnakh",
+      "affected_system": "Civilian protection",
+      "exact_supporting_passage": "Palestinian child Rawan al-Marnakh died last night from wounds sustained after being shot by Israeli occupation forces yesterday afternoon",
+      "discovery_context": {
+        "query": "Gaza December 29 2026 casualties displacement latest; Gaza Rawan al-Marnakh December 29 2026 Beit Lahia; WAFA article opened",
+        "discovered_at": "2026-12-29T09:43:18.302Z",
+        "source_displayed_time": "29/December/2026 09:01 AM",
+        "source_timezone_verified": false,
+        "recall_reason": "Newly identified named child death, not present in 25 prior heartbeat finding arrays. WAFA assigns death to Monday; precise death time unknown. Publication may predate hourly observation window. No addition to cumulative toll because overlap and reported totals cannot be reconciled.",
+        "limitations": "Single-source report, not independently corroborated; event date based on article's Monday attribution."
+      }
+    },
+    {
+      "publisher": "WAFA (Palestinian official news agency)",
+      "source_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "publication_timestamp": null,
+      "event_time": null,
+      "source_type": "Official Palestinian news agency",
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20261229-wafa-178243-central-gaza-drone-strikes",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178243",
+      "title": "One Palestinian killed, others injured in Israeli drone strikes on central Gaza",
+      "event_date": null,
+      "location": "Central Gaza",
+      "affected_population": "One reported fatality and unspecified injured people; civilian status unknown",
+      "affected_system": "Civilian protection / reported casualties",
+      "exact_supporting_passage": null,
+      "discovery_context": {
+        "query": "WAFA related/latest news listing on article 178239; direct link attempted twice",
+        "discovered_at": "2026-12-29T09:43:18.302Z",
+        "source_displayed_time": "29/December/2026 10:15 AM",
+        "source_timezone_verified": false,
+        "evidence_url": "https://english.wafa.ps/Pages/Details/178239",
+        "evidence_type": "Publisher's dated headline and direct article link; article body inaccessible",
+        "recall_reason": "Distinct newly listed central Gaza incident; no matching prior finding identified. Publication may precede prior observation close.",
+        "limitations": "Headline-level report only; exact event date, casualty identities, civilian status and independent corroboration unknown. Do not add to casualty totals or treat as production-ready without further verification."
+      }
+    },
+    {
+      "publisher": "WAFA (Palestinian official news agency)",
+      "source_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "publication_timestamp": null,
+      "event_time": null,
+      "source_type": "Official Palestinian news agency",
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20261229-wafa-178244-northwest-gaza-tent-flooding",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178244",
+      "title": "Rainwater floods displaced Palestinians’ tents in northwest Gaza",
+      "event_date": null,
+      "location": "Northwest Gaza",
+      "affected_population": "Displaced Palestinians living in tents; number unknown",
+      "affected_system": "Emergency shelter / displacement site flooding",
+      "exact_supporting_passage": null,
+      "discovery_context": {
+        "query": "WAFA related/latest news listing on article 178239; direct link attempted twice",
+        "discovered_at": "2026-12-29T09:43:18.302Z",
+        "source_displayed_time": "29/December/2026 11:08 AM",
+        "source_timezone_verified": false,
+        "evidence_url": "https://english.wafa.ps/Pages/Details/178239",
+        "evidence_type": "Publisher's dated headline and direct article link; article body inaccessible",
+        "recall_reason": "New report of actual flooding, distinct from previously screened storm forecasts and flood mitigation reports; possible overlap with earlier flooding not resolvable.",
+        "limitations": "Headline-level report only; exact event date, number of tents, families and severity unknown. Requires further verification before production use."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest listed update December 24; latest situation report December 17, posted December 18."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Both regional landing page and situation report page inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "No fresh development established from priority search and global landing page."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "status": "accessible",
+        "note": "Previously recorded December 28 report; no incremental change established."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza December 29 2026 medical evacuation hospital"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 29 2026 casualties displacement latest",
+      "Gaza December 29 2026 aid crossings fuel water food",
+      "Gaza December 29 2026 hospitals ambulance evacuation",
+      "Gaza December 29 2026 ceasefire negotiations hostages detainees",
+      "site:english.wafa.ps Gaza December 29 2026",
+      "Gaza December 29 2026 UN OCHA UNICEF WFP ICRC",
+      "Gaza Rawan al-Marnakh December 29 2026 Beit Lahia",
+      "Gaza December 29 2026 rain flooding shelter infrastructure",
+      "Gaza December 29 2026 Rafah Kerem Shalom COGAT",
+      "Gaza December 29 2026 latest Reuters AP Anadolu Al Jazeera",
+      "Gaza December 29 2026 PRCS MSF hospital aid",
+      "site:unocha.org Gaza December 28 29 2026 humanitarian"
+    ],
+    "prior_heartbeats_screened": 25,
+    "prior_heartbeat_dates": [
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "dedup_scope": "All 24 December 28 and one December 29 heartbeat finding arrays screened; earlier historical production not rescanned. Initial batch exceeded connector call limit, recovered with three smaller batches.",
+    "exclusions": [
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-29-december-2026/",
+        "reason": "Previously screened weekly retrospective and crossing bulletin; no new distinct event."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+        "reason": "Previously screened hospital failures and casualties."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178223",
+        "reason": "Prior ledger contains medical-referral readiness finding."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178238",
+        "reason": "West Bank incident, outside Gaza scope."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO direct retrieval remains inaccessible.",
+      "Two new WAFA linked articles could not be opened; findings explicitly limited to dated publisher headlines, not independently verified article bodies.",
+      "Historical production and heartbeats before December 28 not independently rescanned.",
+      "Publication timezone unverified and first two WAFA reports may precede the hourly window; bounded recall not incident-time claims.",
+      "Completed_at marks observation close before persistence."
+    ],
+    "production_changes": false
+  }
+}

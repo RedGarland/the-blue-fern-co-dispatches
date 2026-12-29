@@ -1,0 +1,104 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261228T174451-0800",
+  "scheduled_for": "2026-12-28T17:44:51-08:00",
+  "started_at": "2026-12-28T17:48:56-08:00",
+  "completed_at": "2026-12-29T01:50:04.553Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-28",
+    "start": "2026-12-29T00:43:48.017Z",
+    "end": "2026-12-29T01:50:04.553Z",
+    "basis": "Previous persisted observation end through current observation; material newly substantiated recall eligible."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Checked first; latest listed update December 24."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct regional situation reports inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "No December 2026 text match; priority targeted search returned previously logged reporting."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "status": "accessible",
+        "note": "December 28 Gaza section unchanged; earlier findings already logged."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza health December 28 2026"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 28 2026 latest aid casualties displacement",
+      "Gaza December 29 2026 hospital evacuation fuel ambulance",
+      "Gaza December 28 2026 WFP rations cash assistance",
+      "Gaza December 28 2026 crossings water infrastructure",
+      "Gaza December 28 2026 ceasefire negotiations hostages detention",
+      "Gaza December 28 2026 UNRWA UNICEF ICRC humanitarian",
+      "site:english.wafa.ps Gaza December 29 2026 casualties",
+      "غزة 29 ديسمبر 2026 فجر قصف إصابات",
+      "غزة 28 ديسمبر 2026 مساء الدفاع المدني مساعدات",
+      "site:wfp.org Gaza December 2026 ration cuts",
+      "Gaza December 29 2026 latest humanitarian ceasefire",
+      "Gaza December 28 2026 Palestine Red Crescent MSF hospital"
+    ],
+    "prior_heartbeats_screened": 17,
+    "prior_heartbeat_dates": [
+      "2026-12-28"
+    ],
+    "dedup_scope": "All 17 earlier same-day finding arrays and latest full heartbeat; prior dates and production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.wfp.org/news/funding-cuts-force-wfp-drastically-reduce-lifesaving-assistance-gaza",
+        "reason": "Primary WFP release dated October 19, 2026 confirms one-third cut, 500,000 losing assistance, fewer meals and cash cuts. Current WFP emergency page repeats these figures; November 17 story also reports same cuts. No additional December 28 reduction substantiated. OCHA linked WFP social statement inaccessible.",
+        "related_urls": [
+          "https://www.wfp.org/emergencies/palestine-emergency",
+          "https://www.wfp.org/stories/hunger-crisis-looms-winter-hits-gaza",
+          "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory"
+        ]
+      },
+      {
+        "url": "https://apnews.com/article/caae1c4f5e21e59d72c222e2c4868425",
+        "reason": "Duplicate nurse fatality and cumulative milestone."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-29-december-2026/",
+        "reason": "Previously screened weekly crossings report and hospital generator failures; no distinct new hourly development."
+      },
+      {
+        "url": "https://english.ahram.org.eg/NewsContent/58/1262/586853/War-on-Gaza/War-on-Gaza/Gaza-death-toll-reaches-%2C-as-Israeli-attacks-conti.aspx",
+        "reason": "AFP report repeats previously recorded nurse death and cumulative milestone; other statements do not establish new hourly event."
+      }
+    ],
+    "limitations": [
+      "WHO regional source inaccessible.",
+      "OCHA-linked WFP social post inaccessible; dated official October release resolves historical cut baseline, not the exact content of December social post.",
+      "Search batches produced sparse, older, duplicate or limited visible results; no claim of exhaustive coverage.",
+      "Historical production records and prior-date heartbeats not independently rescanned.",
+      "completed_at marks observation close before persistence."
+    ],
+    "production_changes": false
+  }
+}

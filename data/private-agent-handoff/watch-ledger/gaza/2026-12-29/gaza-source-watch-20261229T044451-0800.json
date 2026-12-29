@@ -1,0 +1,157 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T044451-0800",
+  "scheduled_for": "2026-12-29T04:44:51-08:00",
+  "started_at": "2026-12-29T04:44:38-08:00",
+  "completed_at": "2026-12-29T12:47:03.041Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T11:47:46.250Z",
+    "end": "2026-12-29T12:47:03.041Z",
+    "basis": "Prior persisted observation close to current observation close, with adjacent publication dates for supplementary recall. Discovery time does not establish event or first publication time."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261229-aj-winter-emergency-multisite-flooding",
+      "canonical_source_url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
+      "title": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "publication_timestamp": null,
+      "event_date": "2026-12-29",
+      "event_time": null,
+      "location": "Western Gaza City, al-Mawasi in Khan Younis, Deir el-Balah and northern Gaza",
+      "affected_population": "Displaced households; committee estimates 230,000 families at risk, not confirmed flooded",
+      "affected_system": "Emergency shelter, sanitation, drainage and emergency response",
+      "exact_supporting_passage": "He said 230,000 families were at risk of flooding.",
+      "source_type": "Established reporting with named Winter Emergency Committee spokesman and field correspondent",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza December 29 2026 displaced tents flood infrastructure; Gaza December 29 2026 winter emergency committee 230000 families flood",
+        "discovered_at": "2026-12-29T12:47:03.041Z",
+        "prior_finding_id": "gaza-20261229-wafa-178244-northwest-gaza-tent-flooding",
+        "recall_reason": "New geographically broader assessment: committee reported flooding at dozens of camps, activation of emergency rooms, hundreds of tents blown away and sewage contamination of floodwater; 230,000 families at risk. Article showed update 12 minutes before retrieval. Distinct additional impact and response evidence, not a separate count of the same northwest Gaza flood.",
+        "limitations": "Committee figures attributed to spokesman; underlying assessment unavailable. Exact first publication time unknown; risk estimate is not a count of affected households."
+      }
+    },
+    {
+      "finding_id": "gaza-20261229-moh-7870-daily-casualty-report",
+      "canonical_source_url": "https://t.me/MOHMediaGaza/7870",
+      "title": "Palestinian Ministry of Health – Gaza Strip: daily casualty statistical report, 29 December 2026",
+      "publisher": "Palestinian Ministry of Health – Gaza Strip",
+      "source_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip",
+      "affected_population": "Hospital-reported casualties over prior 24 hours; civilian status unspecified",
+      "affected_system": "Casualty surveillance and hospital reporting",
+      "exact_supporting_passage": "3 شهداء (2 شهداء جدد، 1 شهيد انتشال).\n7 إصابات.",
+      "source_type": "Official ministry statement via its public Telegram channel, retrieved from channel archive",
+      "classification": "follow-up",
+      "confidence": "high",
+      "discovery_context": {
+        "query": "Gaza December 29 2026 Palestinian health ministry death toll update; channel archive https://telegram.me/s/MOHMediaGaza; timestamp permalink opened",
+        "discovered_at": "2026-12-29T12:47:03.041Z",
+        "recall_reason": "Newly retrieved official daily report specifies three hospital-recorded deaths (two new deaths, one recovered body), seven injuries, cumulative 75,002 deaths and 176,817 injuries; since ceasefire 1,851 deaths and 6,666 injuries. Complements prior 75,000 milestone and AP reporting; do not sum with named incident reports.",
+        "limitations": "Displayed 08:28 channel time has unverified timezone. Likely predates hourly window; newly discovered recall rather than event within the hour. High confidence in ministry attribution, not independent verification of underlying counts. Exact period boundaries and civilian status unavailable."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest listed publication December 24; no new listing."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Both regional news index and emergency situation reports URLs inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "No new matching development identified by priority search."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "status": "accessible",
+        "note": "December 28 update already recorded."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza update",
+      "WHO Gaza December 29 2026 health evacuation hospital"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 29 2026 latest casualties WAFA",
+      "Gaza December 29 2026 hospital fuel ambulance evacuation",
+      "Gaza December 29 2026 aid crossing water food UN",
+      "Gaza December 29 2026 displaced tents flood infrastructure",
+      "Gaza December 29 2026 ceasefire negotiations detainees hostages Reuters AP",
+      "Gaza December 29 2026 UNRWA UNICEF WFP ICRC MSF",
+      "Gaza December 29 2026 winter emergency committee 230000 families flood",
+      "site:english.wafa.ps Gaza December 29 2026 latest Gaza health",
+      "site:unocha.org Gaza December 29 2026 humanitarian update",
+      "Gaza December 29 2026 Palestinian health ministry death toll update",
+      "Gaza December 29 2026 aid access Rafah crossing COGAT",
+      "Gaza December 29 2026 latest AP Reuters Al Jazeera"
+    ],
+    "prior_heartbeats_screened": 28,
+    "prior_heartbeat_dates": [
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "dedup_scope": "24 December 28 and 4 December 29 heartbeat finding arrays examined; historical production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178243",
+        "reason": "Prior run recovered full article; no additional incident counted."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178244",
+        "reason": "Prior flooding finding; only material expansion retained."
+      },
+      {
+        "url": "https://aa.com.tr/en/middle-east/israeli-army-kills-10-year-old-palestinian-girl-blows-up-buildings-in-gaza/4174210",
+        "reason": "Already recorded."
+      },
+      {
+        "url": "https://apnews.com/article/14fe687d9650df92c03f78dee0b45b84",
+        "reason": "Prior AP follow-up; official ministry breakdown now retained without additive count."
+      },
+      {
+        "url": "https://menatoday.info/news/gaza-s-rafah-crossing-with-egypt-to-reopen-on-sunday-israel-says",
+        "reason": "Apparent recycled earlier reopening story; no verified new change."
+      },
+      {
+        "url": "https://gazanews.live/en/news/9379",
+        "reason": "Unsourced status report, no verified change."
+      }
+    ],
+    "limitations": [
+      "WHO regional retrieval failed; alternate coverage remains useful.",
+      "Exact publication times unavailable for retained records; ministry report may predate search window.",
+      "Historical production records not independently rescanned.",
+      "Completed_at marks observation close immediately before persistence."
+    ],
+    "production_changes": false
+  }
+}

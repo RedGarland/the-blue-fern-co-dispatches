@@ -1,0 +1,150 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T124451-0800",
+  "scheduled_for": "2026-12-29T12:44:51-08:00",
+  "started_at": "2026-12-29T12:43:27-08:00",
+  "completed_at": "2026-12-29T20:45:39.417Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T19:45:06.436Z",
+    "end": "2026-12-29T20:45:39.417Z",
+    "basis": "Previous persisted observation close to current close; same-day publications screened for newly discovered omitted material, not proof of within-hour event or publication."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261229-ifrc-mdrps016-flood-health-response",
+      "canonical_source_url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-flood-2026-dref-operation-appeal-mdrps016",
+      "title": "Palestine Flood 2026: DREF Operation - Appeal MDRPS016",
+      "publisher": "International Federation of Red Cross and Red Crescent Societies (IFRC)",
+      "source_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "publication_timestamp": null,
+      "event_date": "2026-12-17",
+      "event_time": null,
+      "location": "Gaza Strip; Indonesian Field Hospital near Khan Younis and Al-Mawasi Field Hospital",
+      "affected_population": "Displaced households and patients requiring care; count of patients affected unknown",
+      "affected_system": "Emergency shelter, drainage, health facility functioning, ambulance facilities and relief stocks",
+      "exact_supporting_passage": "the Indonesian Field Hospital near Khan Younis reported six departments out of service, and Al-Mawasi Field Hospital temporarily interrupted services",
+      "source_type": "Primary humanitarian organization report hosted by ReliefWeb",
+      "classification": "follow-up",
+      "confidence": "high",
+      "discovery_context": {
+        "query": "Gaza December 29 2026 flooding infrastructure shelter latest; IFRC Palestine flood MDRPS016 December 29 2026 allocation response Gaza; ReliefWeb report opened",
+        "discovered_at": "2026-12-29T20:45:39.417Z",
+        "prior_finding_id": "gaza-20261229-aj-winter-emergency-multisite-flooding",
+        "recall_reason": "Newly retrieved dated IFRC operational assessment of December 16–17 storm: 206 displacement sites flooded on December 17, municipal capacity roughly 20%, PRCS reports storm damage to 12 facilities over winter (six hospitals, four clinics, two ambulance facilities), relief stocks depleted and DREF support sought. Specific health-service disruptions and response resource needs not in today's earlier findings. Earlier event, new documentary evidence, not new damage today.",
+        "limitations": "Attachment inaccessible; accessible IFRC report summary supports claims. No confirmation of current department status, funding approval, or non-overlapping counts. Earlier dates not fully screened."
+      }
+    },
+    {
+      "finding_id": "gaza-20261229-sawa-kerem-shalom-238-trucks-20261228",
+      "canonical_source_url": "https://palsawa.com/en/palestinian-news/2026/12/29/gaza-238-trucks-enter-via-kerem-shalom-as-other-crossings-remain-shut",
+      "title": "Gaza: 238 trucks enter via Kerem Shalom as other crossings remain shut",
+      "publisher": "Sawa news agency",
+      "source_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "publication_timestamp": null,
+      "event_date": "2026-12-28",
+      "event_time": null,
+      "location": "Kerem Shalom, Gaza Strip; Zikim and Kissufim crossings",
+      "affected_population": "Gaza residents relying on commercial supplies, humanitarian assistance and fuel; count unknown",
+      "affected_system": "Goods crossings, aid access, food supplies and fuel",
+      "exact_supporting_passage": "the incoming shipments included 177 commercial trucks, 48 trucks carrying humanitarian aid, and 13 fuel trucks.",
+      "source_type": "Local news agency quoting Gaza Crossings and Borders Authority daily statement; indexed article body",
+      "classification": "new",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza December 29 2026 crossings authority 178 aid trucks ambulances",
+        "discovered_at": "2026-12-29T20:45:39.417Z",
+        "source_displayed_time": "Dec 29, 2026, 07:45 AM",
+        "source_timezone_verified": false,
+        "secondary_source_url": "https://rafahnow.com/en/gaza-238-trucks-kerem-shalom-29dec2026/",
+        "recall_reason": "Specific daily crossing throughput for December 28 absent from today's twelve prior findings arrays; all reported entry through Kerem Shalom, continued closure of Zikim and Kissufim. Earlier event newly discovered, not within-hour movement.",
+        "limitations": "Sawa direct open failed but indexed body available; secondary report repeats Sawa, not independent corroboration. Original authority bulletin not retrieved. Earlier dates not fully screened; no assumption of sustained change."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest news listing December 24; situation report December 17 posted December 18."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Both regional news and situation report pages inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "No newly dated direct WHO report surfaced."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "status": "accessible",
+        "note": "December 28 briefing previously screened."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza December 29 2026 health evacuation"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 29 2026 latest civilian casualties displacement WAFA",
+      "Gaza December 29 2026 humanitarian aid water food UNRWA UNICEF WFP",
+      "Gaza December 29 2026 hospital fuel ambulance generators medical evacuation",
+      "Gaza December 29 2026 crossings aid trucks Kerem Shalom Rafah",
+      "Gaza December 29 2026 ceasefire negotiations detainees hostages Reuters AP",
+      "Gaza December 29 2026 flooding infrastructure shelter latest",
+      "IFRC Palestine flood MDRPS016 December 29 2026 allocation response Gaza",
+      "Gaza December 29 2026 aid relief latest UN humanitarian briefing",
+      "site:palestinercs.org Gaza December 29 2026 evacuation flood",
+      "Gaza December 29 2026 latest hospital water fuel ICRC MSF",
+      "site:english.wafa.ps Gaza December 29 2026 latest",
+      "Gaza December 29 2026 crossings authority 178 aid trucks ambulances"
+    ],
+    "prior_heartbeats_screened": 12,
+    "prior_heartbeat_dates": [
+      "2026-12-29"
+    ],
+    "dedup_scope": "All twelve preceding December 29 findings arrays parsed. December 28 directory listed but reread exceeded tool-call limit; prior run screening summaries used instead. Production records not rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-29-december-2026/",
+        "reason": "December 28-dated weekly retrospective, underlying bulletin not available directly, earlier-date duplicate status unresolved; not promoted."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178249",
+        "reason": "Cabinet reiterates calls for aid and coordination, no demonstrated change in access or negotiation status."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/29/red-crescent-evacuates-21-gaza-patients-abroad-via-rafah-crossing",
+        "reason": "Previous hourly finding."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
+        "reason": "Previously recorded same-day flooding assessment."
+      }
+    ],
+    "limitations": [
+      "WHO regional access failure; IFRC attachment and Sawa direct article inaccessible but report summary/indexed text available.",
+      "Earlier December 28 heartbeat reread exceeded tool-call limit; historical production not rescanned.",
+      "Completed_at marks observation close before persistence."
+    ],
+    "production_changes": false
+  }
+}

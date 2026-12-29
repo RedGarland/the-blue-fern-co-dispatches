@@ -1,0 +1,136 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T084451-0800",
+  "scheduled_for": "2026-12-29T08:44:51-08:00",
+  "started_at": "2026-12-29T08:49:27-08:00",
+  "completed_at": "2026-12-29T16:51:39.862Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T15:49:11.442Z",
+    "end": "2026-12-29T16:51:39.862Z",
+    "basis": "Prior verified observation close to current close; same-day reporting and newly discovered primary evidence. Discovery time does not imply event time."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261229-us-senate-medevac-corridor-letter-20261223",
+      "canonical_source_url": "https://www.welch.senate.gov/wp-content/uploads/2026/12/Eisenkot-Letter-Medical-Evac-Corridor-from-Gaza-FINAL.pdf",
+      "title": "Twenty US senators request reactivation of Gaza medical evacuation corridor to East Jerusalem and West Bank hospitals",
+      "publisher": "United States Senate / Office of Senator Peter Welch",
+      "source_date": "2026-12-23",
+      "publication_date": null,
+      "publication_timestamp": null,
+      "event_date": "2026-12-23",
+      "event_time": null,
+      "location": "Gaza Strip; East Jerusalem and West Bank hospitals",
+      "affected_population": "Gazan patients requiring urgent medical evacuation; letter cites over 5,000 children and over 15,000 adults at risk without emergency evacuation",
+      "affected_system": "Medical evacuation authorization and referral corridors",
+      "exact_supporting_passage": "an urgent reactivation of the medical evacuation corridor to Palestinian hospitals in East Jerusalem and associated West Bank medical facilities",
+      "source_type": "Primary official signed congressional correspondence",
+      "classification": "new",
+      "confidence": "high",
+      "discovery_context": {
+        "query": "WHO Gaza December 29 2026 hospital evacuation; targeted Senate letter search; followed Times of Israel link to primary signed letter and inspected both pages",
+        "discovered_at": "2026-12-29T16:51:39.862Z",
+        "secondary_source_url": "https://www.timesofisrael.com/liveblog_entry/democratic-us-senators-urge-eisenkot-to-scale-up-gaza-medevacs-as-nod-to-trumps-plan/",
+        "secondary_publication_date": "2026-12-29",
+        "source_displayed_time": "5:58 pm",
+        "source_timezone_verified": false,
+        "recall_reason": "Newly surfaced December 29 reporting of a distinct signed December 23 diplomatic request; no match in eight earlier December 29 records or four latest December 28 records. Primary letter date predates observation window.",
+        "limitations": "Not a new evacuation operation, permission, capacity change, or Israeli commitment. Patient estimates are the senators' claims, not independently verified in this run. Primary publication date and exact report timezone unverified."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/updates",
+        "status": "accessible",
+        "note": "Latest listing December 24; last situation report December 17 posted December 18."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Regional situation reports returned inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Landing page retrieved; targeted WHO search returned no new direct WHO update."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "status": "accessible",
+        "note": "December 28 indexed update already recorded in prior ledger exclusions."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza December 29",
+      "WHO Gaza December 29 2026 hospital evacuation"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 29 2026 casualties aid WAFA",
+      "Gaza December 29 2026 hospitals fuel ambulance medical evacuation",
+      "Gaza December 29 2026 UNRWA UNICEF WFP aid water",
+      "Gaza December 29 2026 crossing COGAT aid access",
+      "Gaza December 29 2026 displacement flooding tents",
+      "Gaza December 29 2026 ceasefire negotiations hostages detention",
+      "site:senate.gov Gaza medical evacuations Eisenkot December 2026 letter",
+      "site:english.wafa.ps Gaza \"29/December/2026\"",
+      "Gaza December 29 2026 Reuters AP latest civilian humanitarian",
+      "Gaza December 29 2026 PRCS MSF ICRC hospital aid",
+      "Gaza December 29 2026 UN humanitarian update OCHA UN News",
+      "Gaza December 29 2026 military civilian damage detainees latest"
+    ],
+    "prior_heartbeats_screened": 12,
+    "prior_heartbeat_dates": [
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "dedup_scope": "Eight December 29 heartbeats and four final December 28 heartbeats independently inspected; earlier December 28 records not independently reread; prior screening summaries used. Directory listing returned empty content, so deterministic scheduled filenames were fetched directly. Historical production not rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
+        "reason": "Previously recorded flooding and casualty developments."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178244",
+        "reason": "Previously recorded tent flooding."
+      },
+      {
+        "url": "https://aa.com.tr/en/middle-east/israeli-army-kills-10-year-old-palestinian-girl-blows-up-buildings-in-gaza/4174210",
+        "reason": "Previously recorded fatality and demolitions."
+      },
+      {
+        "url": "https://apnews.com/article/caae1c4f5e21e59d72c222e2c4868425",
+        "reason": "Previously recorded cumulative milestone and nurse fatality."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-57",
+        "reason": "December 2025, not 2026."
+      },
+      {
+        "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
+        "reason": "Five-day-old medical evacuation reporting, no new operational development."
+      }
+    ],
+    "limitations": [
+      "WHO regional retrieval remains inaccessible.",
+      "No verified change in actual evacuation authorization or capacity, aid access, crossing operations, or civilian casualty incidents identified.",
+      "Earlier December 28 records and historical production were not independently rescanned.",
+      "Completed_at denotes observation close immediately before persistence."
+    ],
+    "production_changes": false
+  }
+}

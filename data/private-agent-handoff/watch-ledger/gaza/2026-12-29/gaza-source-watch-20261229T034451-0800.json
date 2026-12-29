@@ -1,0 +1,178 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T034451-0800",
+  "scheduled_for": "2026-12-29T03:44:51-08:00",
+  "started_at": "2026-12-29T03:45:29-08:00",
+  "completed_at": "2026-12-29T11:47:46.250Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T10:51:55.049Z",
+    "end": "2026-12-29T11:47:46.250Z",
+    "basis": "Previous persisted observation close through current observation close; adjacent local publication dates for bounded recall, not a claim that each event occurred during the hour."
+  },
+  "findings": [
+    {
+      "publisher": "WAFA (Palestinian official news agency)",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178243",
+      "title": "One Palestinian killed, others injured in Israeli drone strikes on central Gaza",
+      "source_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "publication_timestamp": null,
+      "event_date": "2026-12-29",
+      "event_time": null,
+      "source_type": "Official Palestinian news agency; retrieved article body",
+      "confidence": "medium",
+      "finding_id": "gaza-20261229-wafa-178243-central-gaza-body-recovered",
+      "classification": "follow-up",
+      "location": "Al-Nuseirat refugee camp and east of al-Maghazi refugee camp, central Gaza",
+      "affected_population": "One reported death from earlier wounds; unspecified injured persons; civilian status unknown",
+      "affected_system": "Civilian protection / casualties",
+      "exact_supporting_passage": "a Palestinian succumbed to wounds sustained in an Israeli shelling of al-Nuseirat refugee camp",
+      "discovery_context": {
+        "query": "Gaza December 29 2026 central Gaza drone strikes 178243; direct article retrieved",
+        "discovered_at": "2026-12-29T11:47:46.250Z",
+        "prior_finding_id": "gaza-20261229-wafa-178243-central-gaza-drone-strikes",
+        "source_displayed_time": "29/December/2026 10:15 AM",
+        "source_timezone_verified": false,
+        "recall_reason": "Prior headline-only record now has medical-source attribution and details: death from shelling wounds in Nuseirat and separate gunfire injuries east of Maghazi. Article body does not establish drone mechanism despite headline.",
+        "limitations": "Original injury date, identities, civilian status, numbers injured and independent corroboration unknown. No additive casualty count."
+      }
+    },
+    {
+      "publisher": "WAFA (Palestinian official news agency)",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178243",
+      "title": "One Palestinian killed, others injured in Israeli drone strikes on central Gaza",
+      "source_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "publication_timestamp": null,
+      "event_date": "2026-12-29",
+      "event_time": null,
+      "source_type": "Official Palestinian news agency; retrieved article body",
+      "confidence": "medium",
+      "finding_id": "gaza-20261229-wafa-178243-khan-yunis-displacement-tents-gunfire",
+      "classification": "new",
+      "location": "East of Baten al-Samin, south of Khan Yunis, Gaza Strip",
+      "affected_population": "Displaced Palestinians sheltering in tents; number unknown",
+      "affected_system": "Civilian protection / displacement shelter safety",
+      "exact_supporting_passage": "opened heavy fire toward tents sheltering displaced people",
+      "discovery_context": {
+        "query": "Gaza December 29 2026 central Gaza drone strikes 178243; retrieved article body",
+        "discovered_at": "2026-12-29T11:47:46.250Z",
+        "source_displayed_time": "29/December/2026 10:15 AM",
+        "source_timezone_verified": false,
+        "recall_reason": "Distinct reported exposure of civilian displacement shelters to gunfire, not present in prior 27 heartbeat finding arrays.",
+        "limitations": "No casualties, physical damage or further displacement established; precise incident time and independent confirmation unavailable. Event date inferred from Tuesday report context."
+      }
+    },
+    {
+      "finding_id": "gaza-20261229-ap-14fe687d9650df92c03f78dee0b45b84-marnakh-military-response",
+      "canonical_source_url": "https://apnews.com/article/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84",
+      "title": "Middle East news roundup: Israeli fire kills 10-year-old in Gaza",
+      "publisher": "Associated Press",
+      "source_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "publication_timestamp": null,
+      "event_date": "2026-12-28",
+      "event_time": null,
+      "location": "Beit Lahiya, northern Gaza; Shifa Hospital",
+      "affected_population": "Rawan al-Marnakh, age 10",
+      "affected_system": "Civilian protection / accountability",
+      "exact_supporting_passage": "The Israeli military said it was not aware of the death.",
+      "source_type": "Established news agency; hospital staff and military response",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "WHO Gaza December 29 2026 health evacuation; AP article opened",
+        "discovered_at": "2026-12-29T11:47:46.250Z",
+        "prior_finding_id": "gaza-20261229-wafa-178239-rawan-al-marnakh-death",
+        "recall_reason": "AP reports Shifa Hospital received the body and provides military response not recorded in prior findings. This is the same death.",
+        "limitations": "Military response is not a denial or independent verification of circumstances; original hospital record not obtained; article headline changed on AP page. No additional fatality counted."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest listed publication December 24; no new update established."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct retrieval inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "No matching December 2026 text; priority search yielded previously known and older coverage."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "status": "accessible",
+        "note": "December 28 report unchanged, previously screened."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza update",
+      "WHO Gaza December 29 2026 health evacuation"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 29 2026 latest casualties WAFA drone strike",
+      "Gaza December 29 2026 aid crossing water food fuel hospital evacuation",
+      "Gaza December 29 2026 displaced flooding shelters UNICEF UNRWA",
+      "Gaza December 29 2026 ceasefire negotiations hostages detention Reuters AP",
+      "site:wafa.ps Gaza December 29 2026 killed injured",
+      "Gaza December 29 2026 hospital ambulance medical aid MSF PRCS",
+      "Gaza December 29 2026 central Gaza drone strikes 178243",
+      "Gaza December 29 2026 latest site:aljazeera.com",
+      "Gaza December 29 2026 latest site:aa.com.tr",
+      "Gaza December 29 2026 Rafah Kerem Shalom COGAT",
+      "Gaza December 29 2026 humanitarian site:unocha.org",
+      "Gaza December 29 2026 UNICEF WFP ICRC aid"
+    ],
+    "prior_heartbeats_screened": 27,
+    "prior_heartbeat_dates": [
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "dedup_scope": "24 December 28 and 3 December 29 preceding heartbeat finding arrays examined; historical production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178244",
+        "reason": "Flooding article already captured including recovered body."
+      },
+      {
+        "url": "https://aa.com.tr/en/middle-east/israeli-army-kills-10-year-old-palestinian-girl-blows-up-buildings-in-gaza/4174210",
+        "reason": "Child death and Jabalia demolition already captured; WAFA demolition wording potentially same events, not counted separately."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-29-december-2026/",
+        "reason": "Previously screened retrospective crossing data."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt",
+        "reason": "Previously screened weekly recap."
+      }
+    ],
+    "limitations": [
+      "WHO regional source inaccessible; alternate coverage remains useful.",
+      "Publication times not independently verified; recovered WAFA reporting may predate the observation window.",
+      "Historical production not independently rescanned.",
+      "Completed_at marks observation close immediately before persistence."
+    ],
+    "production_changes": false
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T154451-0800",
+  "scheduled_for": "2026-12-29T15:44:51-08:00",
+  "started_at": "2026-12-29T15:40:26-08:00",
+  "completed_at": "2026-12-29T23:41:44.988Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T14:46:12.244-08:00",
+    "end": "2026-12-29T23:41:44.988Z",
+    "basis": "Previous persisted observation close through current observation close; adjacent dates considered for supplementary recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest listing December 24 monitoring; latest situation report December 17, posted December 18."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Regional reports page inaccessible through web retrieval."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "No new December 2026 dated update found on overview."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ethiopia-occupied-palestinian-territory-yemen",
+        "status": "accessible",
+        "note": "December 29 flood briefing directly retrieved; already recorded in 14:44 heartbeat."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza December 29",
+      "WHO Gaza December 29 2026 health evacuation"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 29 2026 child killed AP civilian casualties latest",
+      "Gaza December 29 2026 latest aid crossings water food fuel UN",
+      "Gaza December 29 2026 latest hospitals ambulance medical evacuation PRCS",
+      "Gaza December 29 2026 displacement infrastructure flooding OCHA UN",
+      "Gaza December 29 2026 ceasefire negotiations detainees hostages latest",
+      "Gaza December 29 2026 WAFA civilian killed wounded today",
+      "site:unocha.org Gaza December 29 2026 flooding humanitarian briefing",
+      "site:english.wafa.ps Gaza \"December 29, 2026\" killed wounded",
+      "site:apnews.com Gaza December 29 2026 girl killed Beit Lahia",
+      "Gaza December 29 2026 latest WFP UNICEF UNRWA water food access",
+      "Gaza December 29 2026 latest Reuters Anadolu ceasefire aid detention",
+      "Gaza December 29 2026 Palestinian Red Crescent hospital fuel latest"
+    ],
+    "prior_heartbeats_screened": 19,
+    "prior_heartbeat_dates": [
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "dedup_scope": "All 15 preceding same-day files and four latest previous-day files fetched and parsed; earlier dates and production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+        "reason": "Named child death and cumulative toll previously recorded."
+      },
+      {
+        "url": "https://sana.sy/en/middle-east/2372376/",
+        "reason": "Repeats WAFA previously recorded casualties."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/29/red-crescent-evacuates-21-gaza-patients-abroad-via-rafah-crossing",
+        "reason": "Previously recorded operation."
+      },
+      {
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-flood-2026-dref-operation-appeal-mdrps016",
+        "reason": "Previously recorded IFRC report."
+      },
+      {
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ethiopia-occupied-palestinian-territory-yemen",
+        "reason": "Previously recorded quantified flood assessment."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178225",
+        "reason": "Previously recorded referral readiness and pediatric capacity."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178249",
+        "reason": "Cabinet reiterates demand for unrestricted aid; no new operational change."
+      },
+      {
+        "url": "https://www.timesofisrael.com/idf-says-5-hamas-operatives-killed-in-gaza-terror-org-said-to-demand-end-to-strikes/",
+        "reason": "Previously screened; reported negotiation conditions attributed to anonymous sources, no confirmed agreement change; military claims do not establish new civilian impact."
+      }
+    ],
+    "limitations": [
+      "WHO regional page inaccessible; alternate coverage remains useful.",
+      "Earlier-date deduplication bounded; historical production not independently rescanned.",
+      "No confirmed new event or qualifying newly discovered development; this is not evidence that no events occurred.",
+      "Execution began shortly before nominal scheduled timestamp; completed_at denotes observation close before persistence."
+    ],
+    "production_changes": false
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T024451-0800",
+  "scheduled_for": "2026-12-29T02:44:51-08:00",
+  "started_at": "2026-12-29T02:49:26-08:00",
+  "completed_at": "2026-12-29T10:51:55.049Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T09:43:18.302Z",
+    "end": "2026-12-29T10:51:55.049Z",
+    "basis": "Previous persisted observation close to current observation close; December 29 local publication dates searched for bounded recall, not a claim that events occurred within the hourly window."
+  },
+  "findings": [
+    {
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "publication_timestamp": null,
+      "event_time": null,
+      "source_type": "Established news agency; attributed medical source and witnesses",
+      "confidence": "medium",
+      "canonical_source_url": "https://aa.com.tr/en/middle-east/israeli-army-kills-10-year-old-palestinian-girl-blows-up-buildings-in-gaza/4174210",
+      "title": "Israeli army kills 10-year-old Palestinian girl, blows up buildings in Gaza",
+      "finding_id": "gaza-20261229-aa-4174210-rawan-al-marnakh-corroboration",
+      "classification": "follow-up",
+      "event_date": "2026-12-28",
+      "location": "Al-Salatin, Beit Lahia; Al-Shifa Hospital source, Gaza City",
+      "affected_population": "Rawan Yousef al-Marnakh, age 10",
+      "affected_system": "Civilian protection",
+      "exact_supporting_passage": "a medical source at Al-Shifa Hospital in Gaza City told Anadolu.",
+      "discovery_context": {
+        "query": "WHO Gaza December 29 2026 medical evacuation health; Anadolu article opened",
+        "discovered_at": "2026-12-29T10:51:55.049Z",
+        "prior_finding_id": "gaza-20261229-wafa-178239-rawan-al-marnakh-death",
+        "recall_reason": "Independent publisher attributes report to a hospital medical source and adds age and full name; same death as prior WAFA finding, not an additional casualty.",
+        "limitations": "Original hospital record not retrieved; source independence at witness level cannot be established; exact publication time unavailable."
+      }
+    },
+    {
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "publication_timestamp": null,
+      "event_time": null,
+      "source_type": "Established news agency; attributed medical source and witnesses",
+      "confidence": "medium",
+      "canonical_source_url": "https://aa.com.tr/en/middle-east/israeli-army-kills-10-year-old-palestinian-girl-blows-up-buildings-in-gaza/4174210",
+      "title": "Israeli army kills 10-year-old Palestinian girl, blows up buildings in Gaza",
+      "finding_id": "gaza-20261229-aa-4174210-east-jabalia-home-demolitions",
+      "classification": "new",
+      "event_date": null,
+      "location": "East of Jabalia, northern Gaza Strip",
+      "affected_population": null,
+      "affected_system": "Residential buildings and other structures; civilian housing stock",
+      "exact_supporting_passage": "two demolition operations in areas under their control east of Jabalia.",
+      "discovery_context": {
+        "query": "WHO Gaza December 29 2026 medical evacuation health; Anadolu article opened; targeted demolition query",
+        "discovered_at": "2026-12-29T10:51:55.049Z",
+        "recall_reason": "Distinct reported residential infrastructure destruction in December 29 coverage, not present in 26 preceding heartbeat finding arrays.",
+        "limitations": "Witness-attributed reporting; exact event date, building count, occupancy, new displacement and injuries not established. No additional casualties inferred."
+      }
+    },
+    {
+      "finding_id": "gaza-20261229-wafa-178244-tent-flooding-body-recovered",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178244",
+      "title": "Rainwater floods displaced Palestinians’ tents in northwest Gaza",
+      "publisher": "WAFA (Palestinian official news agency)",
+      "source_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "publication_timestamp": null,
+      "event_date": "2026-12-29",
+      "event_time": null,
+      "location": "Near al-Fayrouz Towers, northwest Gaza City",
+      "affected_population": "Displaced Palestinians sheltering in tents; count unknown",
+      "affected_system": "Emergency shelter and displacement site flooding",
+      "exact_supporting_passage": "Rainwater flooded tents sheltering displaced Palestinians near the al-Fayrouz Towers, northwest of Gaza City, on Tuesday morning",
+      "source_type": "Official Palestinian news agency; indexed article body",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza December 29 2026 flooding displaced shelter water; indexed WAFA full article excerpt",
+        "discovered_at": "2026-12-29T10:51:55.049Z",
+        "source_displayed_time": "29/December/2026 11:08 AM",
+        "source_timezone_verified": false,
+        "prior_finding_id": "gaza-20261229-wafa-178244-northwest-gaza-tent-flooding",
+        "recall_reason": "Previous headline-only finding now has article text specifying event date and location. Same event, not additional flooding count.",
+        "limitations": "Search index provided article body; direct open still failed. No independent confirmation or count of affected tents. Earlier 20,000-tent figure in article is retrospective, not attributable to this event."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest listed update December 24; latest situation report December 17 posted December 18."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct retrieval inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "No newly established WHO update from landing page and priority search."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "status": "accessible",
+        "note": "December 28 update; previously recorded."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza December 29 2026 medical evacuation health"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 29 2026 latest casualties strikes WAFA",
+      "Gaza December 29 2026 hospital fuel ambulance evacuation",
+      "Gaza December 29 2026 flooding displaced shelter water",
+      "Gaza December 29 2026 UNICEF WFP aid food water",
+      "Gaza December 29 2026 crossings Rafah Kerem Shalom COGAT",
+      "Gaza December 29 2026 ceasefire hostages detainees negotiations Reuters AP",
+      "site:english.wafa.ps Gaza December 29 2026 killed wounded tents",
+      "Gaza December 29 2026 Anadolu Al Jazeera latest attacks",
+      "Gaza December 29 2026 PRCS MSF ICRC ambulance hospital",
+      "Gaza December 29 2026 UN OCHA humanitarian update",
+      "Gaza December 29 2026 demolition homes Jabalia civilians",
+      "Gaza December 29 2026 infrastructure aid access latest"
+    ],
+    "prior_heartbeats_screened": 26,
+    "prior_heartbeat_dates": [
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "dedup_scope": "All 24 December 28 and two December 29 prior heartbeat finding arrays inspected, in smaller batches after initial batch exceeded connector limit. Historical production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178243",
+        "reason": "Previously recorded central Gaza drone strike; direct article retrieval still unavailable; no incremental facts established."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-29-december-2026/",
+        "reason": "Previously screened retrospective and December 18–24 crossing bulletin."
+      },
+      {
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "reason": "Previously recorded December 28 humanitarian updates; unchanged."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; alternate useful coverage remains.",
+      "WAFA direct article opening remains unavailable for flooding and central Gaza strike; indexed text was available for flooding only.",
+      "Exact publication times and demolition event date not established.",
+      "Historical production and earlier heartbeats not independently rescanned.",
+      "Completed_at marks observation close immediately before persistence."
+    ],
+    "production_changes": false
+  }
+}

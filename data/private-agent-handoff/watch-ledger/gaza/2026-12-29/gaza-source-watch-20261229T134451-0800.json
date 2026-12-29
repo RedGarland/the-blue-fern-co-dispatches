@@ -1,0 +1,108 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T134451-0800",
+  "scheduled_for": "2026-12-29T13:44:51-08:00",
+  "started_at": "2026-12-29T13:39:54-08:00",
+  "completed_at": "2026-12-29T13:41:09-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T20:45:39.417Z",
+    "end": "2026-12-29T13:41:09-08:00",
+    "basis": "Previous persisted observation close to current observation close; same-day discovery lookback for missed developments. Execution began before nominal scheduled slot."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest listing December 24, latest situation report December 17 posted December 18; no new listing."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct regional situation reports page returned inaccessible error."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "No new December 29 direct WHO update surfaced."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza December 29 2026 medical evacuation health"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 29 2026 civilian casualties strikes killed wounded WAFA Reuters AP",
+      "Gaza December 29 2026 displacement flooding shelters water sanitation UNICEF",
+      "Gaza December 29 2026 aid access food water crossings fuel UN WFP",
+      "Gaza December 29 2026 hospital ambulance medical evacuation PRCS health ministry",
+      "Gaza December 29 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza December 29 2026 humanitarian update reliefweb ICRC MSF",
+      "site:english.wafa.ps Gaza December 29 2026 latest",
+      "site:palsawa.com/en Gaza December 29 2026 hospital crossing latest",
+      "Gaza December 29 2026 latest strikes civilian impact Al Jazeera Anadolu",
+      "Gaza December 29 2026 United Nations humanitarian briefing Gaza",
+      "Gaza December 29 2026 ceasefire talks Hamas Israeli strikes Times of Israel",
+      "Gaza December 29 2026 medical evacuation 129 patients week hospital fuel"
+    ],
+    "prior_heartbeats_screened": 13,
+    "prior_heartbeat_dates": [
+      "2026-12-29"
+    ],
+    "dedup_scope": "All 13 preceding same-day GitHub heartbeat files fetched and findings arrays parsed. Earlier dates and production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.timesofisrael.com/idf-says-5-hamas-operatives-killed-in-gaza-terror-org-said-to-demand-end-to-strikes/",
+        "reason": "Military claims concerning earlier strikes lack new documented civilian impact; Rawan al-Marnakh death and Senate letter are duplicates; reported negotiation conditions rely on anonymous secondary sourcing and do not establish an agreed or material new change beyond earlier reported conditions."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-29-december-2026/",
+        "reason": "Retrospective weekly bulletin dated December 28, previously screened and excluded; underlying bulletin not independently retrieved."
+      },
+      {
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-flood-2026-dref-operation-appeal-mdrps016",
+        "reason": "Prior hourly finding."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/29/gaza-238-trucks-enter-via-kerem-shalom-as-other-crossings-remain-shut",
+        "reason": "Prior hourly finding."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/29/red-crescent-evacuates-21-gaza-patients-abroad-via-rafah-crossing",
+        "reason": "Prior hourly finding."
+      },
+      {
+        "url": "https://gazanews.live/en/news/9490",
+        "reason": "Unattributed claim about 129 evacuations; no traceable underlying primary evidence surfaced."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178243",
+        "reason": "Previously recorded casualty and military impact."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178244",
+        "reason": "Previously recorded flooding."
+      }
+    ],
+    "limitations": [
+      "WHO regional page inaccessible; other sources useful.",
+      "Earlier-date heartbeat and production records not independently rescanned.",
+      "Search results include older/recycled material; no qualifying newly discovered item established in this bounded check.",
+      "Completed_at denotes observation close before persistence."
+    ],
+    "production_changes": false
+  }
+}

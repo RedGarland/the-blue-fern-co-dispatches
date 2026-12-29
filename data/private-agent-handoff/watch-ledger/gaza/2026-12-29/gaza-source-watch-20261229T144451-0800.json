@@ -1,0 +1,168 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T144451-0800",
+  "scheduled_for": "2026-12-29T14:44:51-08:00",
+  "started_at": "2026-12-29T14:44:17-08:00",
+  "completed_at": "2026-12-29T22:46:12.244Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T13:41:09-08:00",
+    "end": "2026-12-29T22:46:12.244Z",
+    "basis": "Previous persisted observation close through current close; adjacent local publication dates screened for newly discovered omissions, not necessarily within-hour events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261229-ocha-586-households-flood-assessment",
+      "canonical_source_url": "https://www.unocha.org/news/todays-top-news-sudan-ethiopia-occupied-palestinian-territory-yemen",
+      "title": "Today's top news: Sudan, Ethiopia, Occupied Palestinian Territory, Yemen — Flooding affects thousands displaced in Gaza",
+      "publisher": "United Nations Office for the Coordination of Humanitarian Affairs (OCHA)",
+      "source_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "16 displacement sites across Gaza Strip; Rafah monitoring visits",
+      "affected_population": "586 displaced households (more than 3,100 people); 17 households may need to move within their sites",
+      "affected_system": "Emergency shelter, displacement site management, drainage, sanitation and flood response",
+      "exact_supporting_passage": "flooding at 16 displacement sites affected 586 households, which is more than 3,100 people.",
+      "source_type": "Primary official UN humanitarian coordination briefing citing humanitarian partners",
+      "classification": "follow-up",
+      "confidence": "high",
+      "discovery_context": {
+        "query": "OCHA OPT Gaza updates; followed OCHA global OPT news listing to December 29 briefing",
+        "discovered_at": "2026-12-29T22:46:12.244Z",
+        "prior_finding_id": "gaza-20261229-aj-winter-emergency-multisite-flooding",
+        "recall_reason": "New quantified partner assessment distinct from earlier risk estimate and IFRC December 16–17 assessment: 169 rooms and 67 tents affected, 17 households may need relocation within sites, 12 Rafah monitoring visits, over 10,000 sandbags used during current rains; response limited by shortages of pumps, heavy machinery, fuel and spare parts.",
+        "limitations": "Exact flood occurrence dates and briefing publication time unknown. Partner-reported counts may overlap earlier assessments; do not sum."
+      }
+    },
+    {
+      "finding_id": "gaza-20261229-wafa-178225-pediatric-beds-referral-readiness",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178225",
+      "title": "Ministry of Health welcomes US Senators’ call for medical evacuations from Gaza, reaffirms Palestinian hospitals’ readiness to receive patients and injured",
+      "publisher": "WAFA (Palestinian official news agency), reporting Palestinian Ministry of Health statement",
+      "source_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip; West Bank and East Jerusalem hospitals",
+      "affected_population": "Pediatric inpatients and patients requiring specialized referrals",
+      "affected_system": "Pediatric inpatient capacity and medical referral corridors",
+      "exact_supporting_passage": "the number of operational pediatric inpatient beds in the Strip has dropped from around 350 beds prior to the aggression to only about 90 beds.",
+      "source_type": "Official Palestinian news agency reporting ministry statement; directly retrieved article",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "WHO Gaza December 29 2026 medical evacuation health; retrieved WAFA December 28 article",
+        "discovered_at": "2026-12-29T22:46:12.244Z",
+        "prior_finding_id": "gaza-20261229-us-senate-medevac-corridor-letter-20261223",
+        "source_displayed_time": "28/December/2026 01:01 PM",
+        "source_timezone_verified": false,
+        "recall_reason": "Newly retrieved ministry response and specific pediatric bed capacity figures absent from 14 preceding same-day and four latest previous-day heartbeat findings. Ministry reaffirms West Bank/East Jerusalem hospital readiness; no reopened corridor established.",
+        "limitations": "December 28 publication predates observation window. Date of capacity measurement not given; underlying ministry statement or hospital capacity dataset not separately retrieved. No claim of a new decline during this hour or since the last check. Earlier December 28 records not fully reviewed."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "No newer situation report than December 17 surfaced in search."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Regional situation reports page inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "General overview accessible; no new dated direct WHO report surfaced."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/occupied-palestinian-territory",
+        "status": "accessible",
+        "note": "December 29 global humanitarian briefing retrieved with new quantified Gaza flood assessment."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza December 29 2026 medical evacuation health"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 29 2026 latest civilian casualties displacement aid water hospitals",
+      "Gaza December 29 2026 humanitarian relief UNRWA UNICEF WFP ICRC PRCS",
+      "Gaza December 29 2026 crossings fuel aid trucks medical evacuation",
+      "Gaza December 29 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza December 29 2026 WAFA strikes civilians flooding infrastructure",
+      "Gaza December 29 2026 after 20:00 casualties hospital aid",
+      "Gaza December 29 2026 OCHA flooding 586 households",
+      "Gaza December 29 2026 site:reliefweb.int health shelter",
+      "Gaza December 29 2026 site:english.wafa.ps killed injured",
+      "Gaza December 29 2026 site:palsawa.com crossings hospitals fuel",
+      "Gaza December 29 2026 site:un.org Gaza briefing humanitarian",
+      "Gaza December 29 2026 latest ceasefire negotiations aid detainees"
+    ],
+    "prior_heartbeats_screened": 18,
+    "prior_heartbeat_dates": [
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "dedup_scope": "All 14 preceding same-day heartbeat files and four latest previous-day files fetched and parsed. Earlier December 28 and production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/29/red-crescent-evacuates-21-gaza-patients-abroad-via-rafah-crossing",
+        "reason": "Prior finding."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/29/gaza-238-trucks-enter-via-kerem-shalom-as-other-crossings-remain-shut",
+        "reason": "Prior finding."
+      },
+      {
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-flood-2026-dref-operation-appeal-mdrps016",
+        "reason": "Prior finding."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178243",
+        "reason": "Prior casualty and military impact findings."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178239",
+        "reason": "Prior finding."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178244",
+        "reason": "Prior finding."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
+        "reason": "Prior finding."
+      },
+      {
+        "url": "https://www.timesofisrael.com/idf-says-5-hamas-operatives-killed-in-gaza-terror-org-said-to-demand-end-to-strikes/",
+        "reason": "Previously screened; no new established civilian impact or material agreed negotiation change."
+      }
+    ],
+    "limitations": [
+      "WHO regional coverage inaccessible; useful alternate coverage remains.",
+      "Exact timing of newly discovered source material relative to hourly window not established.",
+      "Earlier-date deduplication bounded; production not independently rescanned.",
+      "Completed_at denotes observation close before persistence."
+    ],
+    "production_changes": false
+  }
+}

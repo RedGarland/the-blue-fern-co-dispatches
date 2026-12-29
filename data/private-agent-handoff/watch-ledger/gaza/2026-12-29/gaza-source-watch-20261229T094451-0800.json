@@ -1,0 +1,111 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T094451-0800",
+  "scheduled_for": "2026-12-29T09:44:51-08:00",
+  "started_at": "2026-12-29T09:46:28-08:00",
+  "completed_at": "2026-12-29T17:48:13.315Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T16:51:39.862Z",
+    "end": "2026-12-29T17:48:13.315Z",
+    "basis": "Previous verified observation close to current observation close; adjacent dates screened for supplementary recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest listing December 24; latest situation report December 17 posted December 18."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Regional situation reports inaccessible via web retrieval."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Landing page inspected; no new direct WHO update surfaced."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "status": "accessible",
+        "note": "December 28 briefing previously screened."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza December 29",
+      "WHO Gaza December 29 2026 health"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 29 2026 latest casualties WAFA",
+      "Gaza December 29 2026 hospitals fuel ambulance medical evacuation",
+      "Gaza December 29 2026 UNRWA UNICEF WFP water aid",
+      "Gaza December 29 2026 crossing COGAT aid access",
+      "Gaza December 29 2026 flooding displacement tents",
+      "Gaza December 29 2026 ceasefire negotiations detainees hostages",
+      "site:english.wafa.ps Gaza \"29/December/2026\"",
+      "Gaza December 29 2026 latest Reuters AP humanitarian",
+      "Gaza December 29 2026 PRCS MSF ICRC health",
+      "Gaza December 29 2026 UN humanitarian update OCHA",
+      "Gaza December 29 2026 civilian infrastructure damage military",
+      "Gaza December 29 2026 hospital generators shutdown health ministry"
+    ],
+    "prior_heartbeats_screened": 13,
+    "prior_heartbeat_dates": [
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "dedup_scope": "All nine preceding December 29 heartbeats and four final December 28 heartbeats fetched and inspected; earlier records referenced via previous screening notes. Historical production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+        "reason": "New publication 16:58 GMT, updated 17:23 GMT, but named recent child and nurse deaths, milestone, flooding and aid restrictions previously screened; older November 23 and December 21 incidents retrospective; generic claim of talks next month lacks attributed schedule or specifics."
+      },
+      {
+        "url": "https://thepeninsulaqatar.com/article/29/12/2026/escalating-bombing-in-gaza-causes-civilian-casualties-and-damages-un-facilities-un",
+        "reason": "Repeats December 28 OCHA facility damage briefing."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-29-december-2026/",
+        "reason": "Retrospective December 23–28 roundup; hospital generator failures and crossings already screened."
+      },
+      {
+        "url": "https://shehabnews.net/en/post?id=174496&slug=gaza-health-ministry-three-killed-seven-injured-in-24-hours",
+        "reason": "Repeats earlier official December 29 MoH daily report."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261229-islamic-jihad-power-generator-shutdowns-at-gaza-hospitals-are-war-crimes-threatening-patients-lives/",
+        "reason": "Attributed political statement about known hospital generator failures; no independently verified new capacity change."
+      },
+      {
+        "url": "https://english.wafa.ps/",
+        "reason": "Latest Gaza entries match previously recorded flood, casualties and ceasefire proposal. Other entries screened were non-Gaza."
+      },
+      {
+        "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-57",
+        "reason": "December 2025, not 2026."
+      }
+    ],
+    "limitations": [
+      "WHO regional retrieval remains inaccessible.",
+      "No verified new qualifying operational development identified in bounded search; not proof none occurred.",
+      "Earlier December 28 and historical production records not independently rescanned.",
+      "Completed_at denotes observation close immediately before persistence."
+    ],
+    "production_changes": false
+  }
+}

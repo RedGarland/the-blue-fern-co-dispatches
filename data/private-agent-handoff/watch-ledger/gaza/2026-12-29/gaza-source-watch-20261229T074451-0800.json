@@ -1,0 +1,101 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T074451-0800",
+  "scheduled_for": "2026-12-29T07:44:51-08:00",
+  "started_at": "2026-12-29T07:47:25-08:00",
+  "completed_at": "2026-12-29T15:49:11.442Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T14:46:34.428Z",
+    "end": "2026-12-29T15:49:11.442Z",
+    "basis": "Previous persisted observation close through current observation close; adjacent publication dates for supplementary recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest listed update December 24; situation report dated December 17, posted December 18."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Both regional landing page and emergency situation reports returned inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "No matching December 2026 text."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza humanitarian update",
+      "WHO Gaza December 29 2026 health evacuation"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "site:english.wafa.ps Gaza \"29/December/2026\"",
+      "Gaza December 29 2026 latest aid crossings fuel hospital ambulance",
+      "Gaza December 29 2026 displaced flooding water food UNICEF UNRWA WFP",
+      "Gaza December 29 2026 ceasefire negotiations hostages detention Reuters AP",
+      "Gaza December 29 2026 Palestinian casualties latest strike civilian",
+      "site:aljazeera.com Gaza December 29 2026 live",
+      "site:unocha.org Gaza December 29 2026 humanitarian aid",
+      "site:reliefweb.int Gaza December 29 2026 humanitarian medical",
+      "Gaza December 29 2026 civil defence building collapse storm rescue",
+      "Gaza December 29 2026 hospital generator oxygen fuel ministry latest",
+      "Gaza December 29 2026 Rafah medical evacuation aid trucks COGAT",
+      "Gaza December 29 2026 Palestinian prisoners release ceasefire Cairo talks"
+    ],
+    "prior_heartbeats_screened": 7,
+    "prior_heartbeat_dates": [
+      "2026-12-29"
+    ],
+    "dedup_scope": "All seven earlier December 29 heartbeat records retrieved and screened. December 28 screening attempted but tool-call limit prevented complete independent reread; relied on previous persisted screening summaries for older exclusions. Historical production not rescanned.",
+    "exclusions": [
+      {
+        "url": "https://english.wafa.ps/Pages/LastNews",
+        "reason": "Latest Gaza items already recorded: flooding, central Gaza casualties and Ramadan proposal."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
+        "reason": "Previously captured winter committee assessment; additional context in same article does not establish a new event or new update."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-29-december-2026/",
+        "reason": "Previously screened retrospective weekly crossing and hospital information; not a new update."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178225",
+        "reason": "December 28 statement; no verified new evacuation or referral operations."
+      },
+      {
+        "url": "https://www.unocha.org/publications/report/occupied-palestinian-territory/humanitarian-situation-update-351-gaza-strip",
+        "reason": "December 2025 report, not 2026."
+      },
+      {
+        "url": "https://aa.com.tr/en/middle-east/israeli-army-kills-10-year-old-palestinian-girl-blows-up-buildings-in-gaza/4174210",
+        "reason": "Already captured child death and demolition report."
+      }
+    ],
+    "limitations": [
+      "WHO regional retrieval remains inaccessible.",
+      "December 28 heartbeat full reread not completed due to tool-call limit; previous screening summaries used.",
+      "No newly verified changes in operational capacity, aid access, crossings, casualties or negotiations identified in bounded results.",
+      "Historical production records not independently rescanned.",
+      "Completed_at denotes observation close immediately before persistence."
+    ],
+    "production_changes": false
+  }
+}

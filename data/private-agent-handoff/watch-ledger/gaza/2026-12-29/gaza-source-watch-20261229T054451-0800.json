@@ -1,0 +1,106 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T054451-0800",
+  "scheduled_for": "2026-12-29T05:44:51-08:00",
+  "started_at": "2026-12-29T05:40:42-08:00",
+  "completed_at": "2026-12-29T13:42:10.324Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T12:47:03.041Z",
+    "end": "2026-12-29T13:42:10.324Z",
+    "basis": "Previous persisted observation close through current close; adjacent publication dates screened for recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest listed publication December 24; latest situation report December 17, posted December 18."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct retrieval inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "No new qualifying development identified from priority search and global page."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "status": "accessible",
+        "note": "December 28 briefing previously screened."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza health December 29 2026"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 29 2026 latest casualties displacement WAFA",
+      "Gaza December 29 2026 hospital fuel ambulance evacuation",
+      "Gaza December 29 2026 aid crossings water food UN",
+      "Gaza December 29 2026 flooding shelter UNICEF UNRWA",
+      "Gaza December 29 2026 ceasefire negotiations hostages detention",
+      "Gaza December 29 2026 infrastructure demolition civilian Reuters AP",
+      "site:english.wafa.ps Gaza \"29/December/2026\"",
+      "site:aljazeera.com Gaza December 29 2026 flooding hospital live",
+      "site:aa.com.tr Gaza December 29 2026 aid casualties",
+      "Gaza December 29 2026 Red Crescent medical evacuation MSF",
+      "Gaza December 29 2026 UN humanitarian aid access OCHA UNICEF WFP",
+      "Gaza December 29 2026 Palestinian detainees crossings ceasefire latest"
+    ],
+    "prior_heartbeats_screened": 5,
+    "prior_heartbeat_dates": [
+      "2026-12-29"
+    ],
+    "dedup_scope": "All five December 29 heartbeat files retrieved and screened; previous day's exclusions and findings referenced through those records and prior conversation summaries; December 28 files not independently reread this run.",
+    "exclusions": [
+      {
+        "url": "https://sana.sy/en/middle-east/2372376/",
+        "reason": "Derivative WAFA reporting of child death, Nuseirat death, Maghazi injuries, Jabalia demolition and Khan Yunis tent gunfire; previously captured, not independent corroboration."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261229-islamic-jihad-power-generator-shutdowns-at-gaza-hospitals-are-war-crimes-threatening-patients-lives/",
+        "reason": "Political statement about previously reported generator failures; no independently documented new operational change."
+      },
+      {
+        "url": "https://shehabnews.net/en/post?id=174496&slug=gaza-health-ministry-three-killed-seven-injured-in-24-hours",
+        "reason": "Repeats official daily ministry report captured at 04:44."
+      },
+      {
+        "url": "https://www.aljazeera.com/tag/gaza/",
+        "reason": "Flooding and 230,000 families at risk already captured."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/palestinian-presidency-reports-110-deaths-since-eisenkot-assumed-office/4174092",
+        "reason": "Previously identified aggregate discrepancy; no incremental deaths inferred."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-29-december-2026/",
+        "reason": "Previously screened weekly retrospective crossing figures."
+      }
+    ],
+    "limitations": [
+      "WHO regional retrieval failed; alternate coverage useful.",
+      "Search results sparse and largely duplicate or retrospective.",
+      "Earlier heartbeat files and production records not independently rescanned.",
+      "Run began before nominal scheduled time; actual observation close recorded before persistence."
+    ],
+    "production_changes": false
+  }
+}

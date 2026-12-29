@@ -1,0 +1,102 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T004451-0800",
+  "scheduled_for": "2026-12-29T00:44:51-08:00",
+  "started_at": "2026-12-29T00:45:44-08:00",
+  "completed_at": "2026-12-29T08:47:46.035Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T07:44:27.142Z",
+    "end": "2026-12-29T08:47:46.035Z",
+    "basis": "Prior persisted observation close to current close; search included adjacent Gaza-local publication dates for bounded recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest listed publication December 24; no newer item established."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct retrieval inaccessible in this run."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "No December 2026 matching text; priority search surfaced historical referral coverage."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "status": "accessible",
+        "note": "December 28 Gaza section read; no distinct change relative to previous ledger."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza humanitarian updates",
+      "WHO Gaza December 29 2026 medical evacuation health"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 29 2026 casualties WAFA strikes",
+      "Gaza December 29 2026 hospital fuel ambulance medical evacuation",
+      "Gaza December 29 2026 displacement rain flooding shelter",
+      "Gaza December 29 2026 WFP UNICEF water food aid",
+      "Gaza December 29 2026 crossings Rafah Kerem Shalom COGAT",
+      "Gaza December 29 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza December 29 2026 latest site:english.wafa.ps",
+      "Gaza December 29 2026 latest site:aljazeera.com",
+      "Gaza December 29 2026 latest site:aa.com.tr",
+      "Gaza December 29 2026 PRCS MSF ICRC humanitarian",
+      "Gaza December 28 29 2026 UN humanitarian update aid",
+      "Gaza December 29 2026 military civilian infrastructure latest"
+    ],
+    "prior_heartbeats_screened": 24,
+    "prior_heartbeat_dates": [
+      "2026-12-28"
+    ],
+    "dedup_scope": "All 24 nominal hourly files for December 28 retrieved and finding arrays or full prior heartbeat inspected; older production and earlier dates not rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt",
+        "reason": "Weekly retrospective; casualty aggregates and earlier incidents not additive. Generator restart at Al-Rantisi with UNICEF oil lacks event date or original confirmation of a fresh capacity change; linked generator-failure report dated Dec 24. Aid truck figure linked to Dec 22 article; political coverage refers to earlier meeting and reported deadline without a newly verified announcement. Excluded as recap, not new incident."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+        "reason": "Previously screened Dec 28 casualties, hospital failures and storm forecast; no verified fresh update in observation window."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178223",
+        "reason": "Previously recorded Ministry of Health referral readiness statement."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-29-december-2026/",
+        "reason": "Previously screened crossing statistics for Dec 18–24; original authority bulletin not independently available."
+      },
+      {
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "reason": "Dec 28 infrastructure damage, infant warmers, flood mitigation and ration warning already screened; no incremental change established."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO direct retrieval remains inaccessible; useful alternative coverage remains.",
+      "Supplementary search batches returned sparse, mostly historical or retrospective results; exact hourly publication times often unavailable.",
+      "Historical production records and heartbeats before December 28 not independently rescanned.",
+      "Completed_at marks observation close immediately before persistence."
+    ],
+    "production_changes": false
+  }
+}

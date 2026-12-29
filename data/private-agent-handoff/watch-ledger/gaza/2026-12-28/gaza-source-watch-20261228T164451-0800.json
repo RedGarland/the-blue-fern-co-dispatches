@@ -1,0 +1,103 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261228T164451-0800",
+  "scheduled_for": "2026-12-28T16:44:51-08:00",
+  "started_at": "2026-12-28T16:42:19-08:00",
+  "completed_at": "2026-12-29T00:43:48.017Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-28",
+    "start": "2026-12-28T23:46:36.401Z",
+    "end": "2026-12-29T00:43:48.017Z",
+    "basis": "Previous persisted observation end through current observation; newly substantiated material recall eligible."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Searched first; homepage latest item December 24."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Both regional news and situation report endpoints inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "No December 2026 text match on emergency page; targeted WHO search yielded previously reported developments."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "status": "accessible",
+        "note": "Full Gaza section reviewed; unchanged December 28 update."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza latest",
+      "WHO Gaza December 28 2026 health evacuation"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 29 2026 latest casualties overnight WAFA",
+      "Gaza December 28 2026 evening casualties displacement aid",
+      "Gaza December 28 2026 hospital ambulance medical evacuation fuel",
+      "Gaza December 28 2026 WFP cash aid distribution Paltoday",
+      "Gaza December 28 2026 UNRWA UNICEF ICRC MSF humanitarian",
+      "Gaza December 28 2026 crossing food water aid deliveries",
+      "غزة 29 ديسمبر 2026 فجر إصابات قصف مخيمات",
+      "غزة 28 ديسمبر 2026 مساء الدفاع المدني غرق خيام",
+      "Gaza December 29 2026 ceasefire hostages detention",
+      "Gaza December 28 2026 crossings authority weekly bulletin ambulances December 24",
+      "Gaza December 28 2026 latest humanitarian OCHA UN news",
+      "غزة 28 ديسمبر 2026 برنامج الأغذية العالمي دفعة 750 شيكل فلسطين اليوم"
+    ],
+    "prior_heartbeats_screened": 16,
+    "prior_heartbeat_dates": [
+      "2026-12-28"
+    ],
+    "dedup_scope": "All 16 earlier same-day finding arrays and full most recent heartbeat; older dates and production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://apnews.com/article/caae1c4f5e21e59d72c222e2c4868425",
+        "reason": "Previously logged nurse fatality and cumulative casualty milestone."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+        "reason": "Previously screened casualties and generator failures; no new developments identified."
+      },
+      {
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "reason": "Unchanged official update, three previously logged findings; undated ration warning previously screened. Linked WFP statement could not be opened."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-29-december-2026/",
+        "reason": "Already identified in prior check; dated December 28, headline dated December 29. The weekly crossings data (December 18–24) are attributed to Gaza Crossings Authority bulletin, but direct bulletin unavailable and prior check screened this source. No new hourly event established. Retain as a lead for production reconciliation: reported weekly aid trucks 290 to 178; medical/health supplies 34 to 12; two ambulances entered."
+      },
+      {
+        "url": "https://www.saba.ye/en/news3870332.htm?cid=15",
+        "reason": "Previously screened 35-patient evacuation from December 27, no new evacuation established."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO regional news and situation-report endpoints inaccessible.",
+      "Linked original WFP ration warning inaccessible; cash assistance distribution lead not substantiated.",
+      "Most supplementary results were stale, sparse or duplicates.",
+      "Historical production and prior-date heartbeats not independently rescanned.",
+      "Started before nominal scheduled time based on supplied run context; completed_at is observation end before persistence."
+    ],
+    "production_changes": false
+  }
+}

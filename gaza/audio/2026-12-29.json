@@ -1,0 +1,17 @@
+{
+  "dispatch_slug": "gaza",
+  "edition_date": "2026-12-29",
+  "generated_at": "2026-12-29T17:35:43.815192Z",
+  "audio_status": "audio_file_ready",
+  "audio_file": "2026-12-29.mp3",
+  "audio_url": "/gaza/audio/2026-12-29.mp3",
+  "audio_mime_type": "audio/mpeg",
+  "tts_provider": "openai",
+  "tts_model": "gpt-4o-mini-tts",
+  "tts_voice": "alloy",
+  "audio_duration_seconds": 48.12,
+  "audio_file_size_bytes": 769920,
+  "transcript_url": "https://dispatches.thebluefernco.com/gaza/audio/2026-12-29-transcript.html",
+  "edition_url": "https://dispatches.thebluefernco.com/gaza/editions/2026-12-29/",
+  "script_text": "This is the Gaza Dispatch audio briefing for December 29, 2026.\n\nHere are the key source-backed developments from today's edition.\n\n1. Winter rains flood displacement camps in Gaza. Heavy rain flooded displacement camps in Gaza, Al Jazeera reported Tuesday, citing the local Winter Emergency Committee. This was reported by Al Jazeera and UN OCHA.\n\n2. Hospital staff report a child died after being shot in Beit Lahia. Staff at al-Shifa hospital told The Guardian that a 10-year-old Palestinian girl died of her wounds after Israeli troops shot her in Beit Lahia. This was reported by The Guardian.\n\nFor the full source-backed dispatch, read the December 29, 2026 Gaza edition at dispatches.thebluefernco.com."
+}

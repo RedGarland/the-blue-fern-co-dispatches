@@ -1,0 +1,135 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T064451-0800",
+  "scheduled_for": "2026-12-29T06:44:51-08:00",
+  "started_at": "2026-12-29T06:43:59-08:00",
+  "completed_at": "2026-12-29T14:46:34.428Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T13:42:10.324Z",
+    "end": "2026-12-29T14:46:34.428Z",
+    "basis": "Previous persisted observation close to current close; adjacent publication dates screened for newly discovered missed items, not proof of first publication or event within the hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261229-wafa-178242-ramadan-ceasefire-initiative",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178242",
+      "title": "Arab League Secretary-General places Palestine at forefront of Ramadan ceasefire initiative",
+      "publisher": "WAFA (Palestinian official news agency)",
+      "source_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip and West Bank; regional diplomatic initiative",
+      "affected_population": "Palestinian civilians potentially affected by proposed cessation of hostilities and humanitarian access; number unknown",
+      "affected_system": "Ceasefire diplomacy and humanitarian access",
+      "exact_supporting_passage": "a cessation of hostilities and fighting in conflict zones beginning February 8, 2027, and lasting throughout the holy month",
+      "source_type": "Official Palestinian news agency reporting attributed Arab League Secretary-General initiative",
+      "classification": "new",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza December 29 2026 ceasefire negotiations hostages detention; direct WAFA news index and article 178242 inspection",
+        "discovered_at": "2026-12-29T14:46:34.428Z",
+        "source_displayed_time": "29/December/2026 10:12 AM",
+        "source_timezone_verified": false,
+        "recall_reason": "Distinct dated diplomatic proposal attributed to Nabil Fahmy: diplomatic outreach from December 31, proposed Ramadan cessation from February 8, 2027 and political negotiations from February 10; calls for unrestricted aid. No matching finding or initiative keywords in 30 preceding heartbeat records. Publication likely predates hourly window; newly discovered supplementary recall.",
+        "limitations": "Original Arab League statement not retrieved; proposal only, no evidence of acceptance, implementation, actual negotiation start, or change in current ceasefire conditions."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest listing December 24; latest situation report December 17 posted December 18."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Regional news index and situation report page inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "No matching December 2026 text; no fresh development identified."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "status": "accessible",
+        "note": "December 28 report unchanged; previously screened."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza update",
+      "WHO Gaza health December 29 2026"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 29 2026 WAFA casualties flooding",
+      "Gaza December 29 2026 hospital fuel ambulance evacuation",
+      "Gaza December 29 2026 aid crossing water food UN",
+      "Gaza December 29 2026 ceasefire negotiations hostages detention",
+      "Gaza December 29 2026 Reuters AP latest",
+      "Gaza December 29 2026 UNRWA UNICEF MSF ICRC",
+      "Gaza latest December 29 2026 Al Jazeera live updates",
+      "site:english.wafa.ps Gaza December 29 2026 afternoon",
+      "site:aa.com.tr Gaza December 29 2026 hospital flooding",
+      "Gaza December 29 2026 medical evacuation health ministry generators restart",
+      "Gaza December 29 2026 humanitarian aid crossings OCHA UN news",
+      "Gaza December 29 2026 civil defence rescue collapse rain"
+    ],
+    "prior_heartbeats_screened": 30,
+    "prior_heartbeat_dates": [
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "dedup_scope": "All 24 December 28 and six December 29 heartbeat finding arrays inspected; initiative keywords checked across records; historical production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
+        "reason": "Already captured storm assessment and casualties."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-29-december-2026/",
+        "reason": "Previously screened retrospective crossing statistics."
+      },
+      {
+        "url": "https://www.middleeastmonitor.com/20261229-islamic-jihad-power-generator-shutdowns-at-gaza-hospitals-are-war-crimes-threatening-patients-lives/",
+        "reason": "Political statement about previously recorded generator failures, no verified operational change."
+      },
+      {
+        "url": "https://images.wafa.ps/album/Details/12127",
+        "reason": "Displacement photo album originally published October 7, 2024."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178241",
+        "reason": "Tubas, West Bank, outside Gaza scope."
+      },
+      {
+        "url": "https://www.arabnews.com/middle-east/palestinian-girl-10-killed-by-israeli-gunfire-in-northern-gaza-health-officials-3018160",
+        "reason": "Previously recorded child death."
+      }
+    ],
+    "limitations": [
+      "WHO regional retrieval remains inaccessible.",
+      "No verified new operational change in medical capacity, aid access or crossings identified in bounded results.",
+      "Original Arab League statement not independently retrieved; publication time zone unknown.",
+      "Historical production records not independently rescanned.",
+      "Completed_at marks observation close immediately before persistence."
+    ],
+    "production_changes": false
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261228T194451-0800",
+  "scheduled_for": "2026-12-28T19:44:51-08:00",
+  "started_at": "2026-12-28T19:40:20-08:00",
+  "completed_at": "2026-12-29T03:41:48.801Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-28",
+    "start": "2026-12-29T02:48:11.521Z",
+    "end": "2026-12-29T03:41:48.801Z",
+    "basis": "Previous persisted observation close through current observation close; newly substantiated recall eligible, not necessarily newly occurring events."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Checked first. Latest listed update December 24; latest situation report December 17 posted December 18."
+      },
+      {
+        "source": "WHO EMRO",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Both regional homepage and situation report index inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "No new direct WHO update established."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory",
+        "status": "accessible",
+        "note": "December 28 Gaza section retrieved; previously screened operational updates."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza health December 28 2026"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 29 2026 latest casualties civilian WAFA Reuters AP",
+      "Gaza December 29 2026 hospital fuel ambulances oxygen medical evacuation",
+      "Gaza December 28 29 2026 UNRWA UNICEF humanitarian shelter displacement flood",
+      "Gaza December 28 29 2026 water food WFP aid crossings",
+      "Gaza December 29 2026 ceasefire negotiations detainees hostages Egypt Qatar",
+      "Gaza December 29 2026 infrastructure damage military operations civilian impact",
+      "site:english.wafa.ps Gaza December 29 2026 December 28 latest",
+      "غزة 29 ديسمبر 2026 مستشفى إصابات مساعدات معبر",
+      "site:aa.com.tr Gaza December 29 2026 attacks humanitarian",
+      "site:aljazeera.com Gaza December 29 2026 latest",
+      "Gaza December 29 2026 Palestinian Red Crescent civil defence fuel",
+      "Gaza December 28 29 2026 site:un.org OR site:unrwa.org OR site:wfp.org OR site:reliefweb.int"
+    ],
+    "prior_heartbeats_screened": 19,
+    "prior_heartbeat_dates": [
+      "2026-12-28"
+    ],
+    "dedup_scope": "All 19 earlier same-day finding arrays and latest prior coverage notes; historical production records not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://apnews.com/article/caae1c4f5e21e59d72c222e2c4868425",
+        "reason": "Previously recorded fatality and cumulative milestone."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178222",
+        "reason": "Previously recorded casualty bulletin."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178225",
+        "reason": "Previously recorded ministry medical referral statement; apparent alternate URL."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+        "reason": "Previously screened incidents and generator failures."
+      },
+      {
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-29-december-2026/",
+        "reason": "Previously screened December 18–24 crossing figures; original bulletin not independently retrieved."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/palestinian-presidency-reports-110-deaths-since-eisenkot-assumed-office/4174092",
+        "reason": "Dated December 29 report of December 28 presidency statement; cumulative claim of 107 Gaza deaths since December 10 differs from AP's 84, without reconciled scope, case list, civilian breakdown or distinct new incident. Retain as reconciliation lead only; not an additive count."
+      }
+    ],
+    "limitations": [
+      "WHO EMRO inaccessible; useful coverage remains.",
+      "Supplementary search output sparse and largely duplicates or older reports.",
+      "Historical production records and prior-day heartbeats not independently rescanned.",
+      "Current invocation began before nominal scheduled slot; scheduled_for records nominal slot and completed_at records observation close before persistence."
+    ],
+    "production_changes": false
+  }
+}

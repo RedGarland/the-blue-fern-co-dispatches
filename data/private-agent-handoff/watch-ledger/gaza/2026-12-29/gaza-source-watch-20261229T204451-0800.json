@@ -1,0 +1,102 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T204451-0800",
+  "scheduled_for": "2026-12-29T20:44:51-08:00",
+  "started_at": "2026-12-29T20:41:49-08:00",
+  "completed_at": "2026-12-29T20:43:38-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T19:42:57.703-08:00",
+    "end": "2026-12-29T20:43:38-08:00",
+    "basis": "Previous persisted completion through observed close; adjacent Gaza-local dates searched for recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest listed update December 24; latest situation report December 17, posted December 18."
+      },
+      {
+        "source": "WHO regional",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct retrieval returned inaccessible error."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Overview accessible; no new dated primary evidence surfaced."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ethiopia-occupied-palestinian-territory-yemen",
+        "status": "accessible",
+        "note": "December 29 flood assessment previously recorded."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza health December 29 2026 medical evacuation"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 30 2026 casualties strike civilians December 29",
+      "Gaza December 29 30 2026 humanitarian aid water food WFP UNICEF UNRWA",
+      "Gaza December 29 30 2026 hospital ambulance fuel evacuation PRCS",
+      "Gaza December 29 30 2026 crossings aid trucks Rafah Kerem Shalom",
+      "Gaza December 29 30 2026 displacement floods infrastructure civil defense",
+      "Gaza December 29 30 2026 detainees hostages ceasefire negotiations Reuters AP",
+      "Gaza \"December 30, 2026\" WAFA casualties Gaza",
+      "Gaza \"December 29, 2026\" site:english.wafa.ps Gaza hospital aid",
+      "Gaza December 29 2026 site:reliefweb.int Gaza update",
+      "Gaza December 29 2026 latest site:aljazeera.com Gaza",
+      "Gaza December 29 2026 site:un.org Gaza humanitarian",
+      "Gaza December 29 2026 site:palsawa.com Gaza crossing hospital"
+    ],
+    "prior_heartbeats_screened": 20,
+    "prior_heartbeat_dates": [
+      "2026-12-29"
+    ],
+    "dedup_scope": "All 20 listed December 29 files successfully read in smaller batches after initial batch exceeded tool call limit. Earlier dates and production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
+        "reason": "Previously recorded storm warning and casualty developments; no new material update verified."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/29/red-crescent-evacuates-21-gaza-patients-abroad-via-rafah-crossing",
+        "reason": "Previously recorded evacuation."
+      },
+      {
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ethiopia-occupied-palestinian-territory-yemen",
+        "reason": "Previously recorded flood assessment."
+      },
+      {
+        "url": "https://apnews.com/article/caae1c4f5e21e59d72c222e2c4868425",
+        "reason": "Previously recorded cumulative toll and nurse fatality."
+      },
+      {
+        "url": "https://www.jpost.com/middle-east/article-919740",
+        "reason": "No demonstrated new service disruption or access change; previously excluded."
+      }
+    ],
+    "limitations": [
+      "WHO regional remains inaccessible.",
+      "Combined search results sparse and not separately attributable to every query; no finding is not proof of no events.",
+      "Earlier dates and historical production not independently rescanned.",
+      "Completed_at is last observed pre-persistence time; invoked before nominal scheduled time."
+    ],
+    "production_changes": false
+  }
+}

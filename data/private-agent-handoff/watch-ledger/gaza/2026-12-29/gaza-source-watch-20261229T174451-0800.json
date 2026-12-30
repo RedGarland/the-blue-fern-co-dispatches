@@ -1,0 +1,128 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T174451-0800",
+  "scheduled_for": "2026-12-29T17:44:51-08:00",
+  "started_at": "2026-12-29T17:41:08-08:00",
+  "completed_at": "2026-12-29T17:42:56-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T16:49:10-08:00",
+    "end": "2026-12-29T17:42:56-08:00",
+    "basis": "Previous persisted observation close through current observed close; adjacent dates considered for supplementary recall."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261229-efe-rantisi-nurse-workforce-followup",
+      "canonical_source_url": "https://efe.com/english/latest-news/2026-12-28/gaza-death-toll-75000-nurse-killed/",
+      "title": "Gaza death toll tops 75,000 after nurse killed",
+      "publisher": "EFE",
+      "source_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "publication_timestamp": null,
+      "event_date": "2026-12-28",
+      "event_time": null,
+      "location": "Al Sudaniya, northwest Gaza City; Al-Rantisi pediatric hospital",
+      "affected_population": "Anwar Abu Riyala, nurse; health workforce",
+      "affected_system": "Pediatric healthcare workforce and civilian protection",
+      "exact_supporting_passage": "Anwar is a nurse, he used to work at Shifa Hospital, before, and now he works at the Al Rantisi pediatric hospital",
+      "source_type": "Established wire service quoting named hospital director and ministry casualty official",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza December 29 2026 Anwar Abu Riala nurse shooting military review; EFE article opened",
+        "discovered_at": "2026-12-29T17:42:56-08:00",
+        "prior_finding_id": "gaza-20261228-ap-caae1c4f5e21e59d72c222e2c4868425-nurse-identification",
+        "recall_reason": "Newly recovered direct named hospital director attribution of current pediatric hospital employment and prior Shifa employment, and named health department official reports cumulative health worker deaths of 1,728. AP indexed summary additionally reports military review of the shooting; AP direct access failed. Same death as earlier record, not an additional casualty.",
+        "secondary_source_url": "https://apnews.com/article/caae1c4f5e21e59d72c222e2c4868425",
+        "limitations": "December 28 report, not evidence of new event this hour. EFE page date and URL show December 28 but article dateline says Oct 28, likely an error; event date corroborated by AP/Anadolu. No verified staffing or service capacity reduction. Ministry count attributed, not independently audited. Exact age disputed in prior reporting."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest listing December 24; situation report December 17 posted December 18."
+      },
+      {
+        "source": "WHO regional",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Regional homepage and emergency reports page inaccessible."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Overview accessible; targeted site search returned no new dated WHO update."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ethiopia-occupied-palestinian-territory-yemen",
+        "status": "accessible",
+        "note": "December 29 flooding assessment previously recorded."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza December 29",
+      "WHO Gaza health December 29 2026",
+      "site:who.int Gaza December 2026 evacuation health December 29"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 29 2026 latest casualties WAFA Reuters AP",
+      "Gaza December 29 2026 humanitarian aid crossing food water fuel UN",
+      "Gaza December 29 2026 hospital ambulance medical evacuation PRCS",
+      "Gaza December 29 2026 displacement flooding infrastructure UNRWA UNICEF",
+      "Gaza December 29 2026 ceasefire negotiations hostages detention Reuters",
+      "site:english.wafa.ps Gaza December 29 2026 evening killed injured",
+      "غزة 29 ديسمبر 2026 مساء إصابات معابر مستشفيات",
+      "Gaza December 29 2026 latest UNRWA WFP UNICEF MSF humanitarian",
+      "Gaza December 29 2026 aid access water flour ambulance civil defence",
+      "Gaza December 29 2026 latest evening strikes ceasefire news",
+      "site:palestinercs.org Gaza December 29 2026",
+      "Gaza December 29 2026 Anwar Abu Riala nurse shooting military review"
+    ],
+    "prior_heartbeats_screened": 41,
+    "prior_heartbeat_dates": [
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "dedup_scope": "All 17 earlier December 29 and all 24 December 28 heartbeats retrieved and screened; production and older dates not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+        "reason": "Previously captured child death and casualty update; ongoing conditions."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/29/red-crescent-evacuates-21-gaza-patients-abroad-via-rafah-crossing",
+        "reason": "Previously captured evacuation."
+      },
+      {
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-flood-2026-dref-operation-appeal-mdrps016",
+        "reason": "Previously captured IFRC report."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178231",
+        "reason": "Previously recorded December 28 woman killed."
+      }
+    ],
+    "limitations": [
+      "WHO regional direct retrieval failed; AP direct retrieval failed but indexed reporting available.",
+      "Several supplementary searches returned no separately displayed results in combined response.",
+      "No verified new event occurring within observation interval. One documentary follow-up to December 28 incident.",
+      "Completed_at is last observed timestamp before persistence; execution began ahead of scheduled minute.",
+      "Production and earlier dates not independently rescanned."
+    ],
+    "production_changes": false
+  }
+}

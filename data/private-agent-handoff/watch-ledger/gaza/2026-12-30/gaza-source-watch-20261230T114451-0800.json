@@ -1,0 +1,96 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T114451-0800",
+  "scheduled_for": "2026-12-30T11:44:51-08:00",
+  "started_at": "2026-12-30T11:46:36-08:00",
+  "completed_at": "2026-12-30T19:48:35.949Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-30T10:43:38.733-08:00",
+    "end": "2026-12-30T19:48:35.949Z",
+    "basis": "Previous persisted search close through this search close; same-day reporting screened for new recall misses."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261230-erc-345th-aid-convoy",
+      "canonical_source_url": "https://english.ahram.org.eg/News/587020.aspx",
+      "title": "Egypt sends 1,724 tons of humanitarian aid to Gaza in 345th convoy",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "publication_timestamp": null,
+      "event_date": "2026-12-30",
+      "event_time": null,
+      "location": "Egypt; Gaza Strip (intended destination)",
+      "affected_population": "Displaced families and people requiring food and medical services in Gaza",
+      "affected_system": "Humanitarian supply logistics, hospital and bakery fuel, winter shelter",
+      "exact_supporting_passage": "The latest shipment comprises more than 1,003 tons of food parcels and flour, 511 tons of relief materials and medicines, and 210 tons of fuel",
+      "source_type": "Established Egyptian newspaper reporting attributed to Egyptian Red Crescent statement",
+      "classification": "new",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza December 30 2026 Palestinian Red Crescent health ministry hospital",
+        "retrieval_path": "Ahram related article link from https://english.ahram.org.eg/News/586853.aspx, followed after targeted aid convoy search",
+        "discovered_at": "2026-12-30T19:48:35.949Z",
+        "source_displayed_time": null,
+        "source_timezone_verified": false,
+        "recall_reason": "Distinct December 30 dispatch with concrete cargo quantities, including reported 2,122 tents and 210 tons of fuel; no matching finding in eleven earlier December 30 heartbeats.",
+        "window_assessment": "Same-day newly discovered recall miss; publication and dispatch hour unknown, not confirmed within the latest observation window.",
+        "limitations": "ERC original statement not independently retrieved. Dispatch does not establish crossing clearance, receipt in Gaza, delivery to beneficiaries, or increased functioning capacity."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "checked",
+      "url": "https://www.ochaopt.org/",
+      "note": "Latest homepage item December 24; latest situation report December 17 posted December 18. No newer listed update."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Both regional landing page and situation-report URL inaccessible. Global emergency page accessible; no December 2026 text match; targeted WHO search surfaced older or indirect reports."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza December 30 2026",
+      "WHO Gaza December 30 2026 health evacuation"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "site:wafa.ps Gaza December 30 2026 strike wounded killed",
+      "Gaza December 30 2026 aid crossings food water displacement flood",
+      "Gaza December 30 2026 hospital fuel ambulance medical evacuation",
+      "Gaza December 30 2026 ceasefire talks hostages detainees",
+      "Gaza latest December 30 2026 Reuters AP Anadolu Al Jazeera strike aid",
+      "site:reliefweb.int Gaza December 30 2026 humanitarian",
+      "Gaza December 30 2026 UNICEF UNRWA WFP MSF ICRC",
+      "Gaza December 30 2026 Palestinian Red Crescent health ministry hospital",
+      "Gaza December 30 2026 Rafah crossing aid convoy Egypt",
+      "Gaza December 30 2026 Palestinian prisoners released Gaza detention",
+      "Gaza December 30 2026 latest infrastructure shelter damage UN news",
+      "Gaza December 30 2026 evening latest attacks humanitarian news"
+    ],
+    "deduplication": "Listed and directly read all eleven earlier December 30 heartbeat files (00–10), including previous findings and exclusion notes. Earlier dates and production not independently rescanned.",
+    "excluded": [
+      "WAFA https://english.wafa.ps/Pages/Details/178268 corroborates previously logged Bureij strike with same names and toll; not a separate finding. WAFA 178259 and 178263 already logged.",
+      "WAFA 178254 and Al Jazeera flooding report repeat previously screened OCHA figures; IFRC MDRPS016 and PRCS evacuation previously recorded per ledger notes.",
+      "Egypt Independent 344th convoy https://www.egyptindependent.com/erc-launches-344th-aid-convoy-to-gaza-carrying-over-1253-tons-of-supplies/ describes December 29 launch; not a current-day dispatch; no new crossing receipt established.",
+      "Petra December 30 prisoner and women's affairs annual reports describe retrospective cumulative data; no new discrete Gaza detention event or contemporaneous change established. Underlying reports not independently retrieved.",
+      "December 23 medical evacuation letter, older casualty reports, retrospective analysis and military claims without documented new civilian impact excluded."
+    ],
+    "limitations": [
+      "Persistent material WHO regional access failure.",
+      "Web search coverage not exhaustive; same-day publication times often unavailable.",
+      "Historical production and prior-date ledger not independently rescanned.",
+      "Completion timestamp marks search close before commit."
+    ],
+    "production_unchanged": true
+  }
+}

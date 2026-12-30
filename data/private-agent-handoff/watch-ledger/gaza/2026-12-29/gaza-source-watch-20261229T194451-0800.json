@@ -1,0 +1,102 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T194451-0800",
+  "scheduled_for": "2026-12-29T19:44:51-08:00",
+  "started_at": "2026-12-29T19:41:41-08:00",
+  "completed_at": "2026-12-30T03:42:57.703Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T18:44:15-08:00",
+    "end": "2026-12-30T03:42:57.703Z",
+    "basis": "Previous persisted observation close through current observed close; adjacent Gaza-local dates searched for supplementary recall, not proof of within-window event occurrence."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest listed item December 24; latest situation report December 17, posted December 18."
+      },
+      {
+        "source": "WHO regional",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct retrieval failed again."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "Emergency overview accessible; priority search did not surface new dated WHO primary evidence."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ethiopia-occupied-palestinian-territory-yemen",
+        "status": "accessible",
+        "note": "December 29 flood assessment already recorded."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza December 29 2026",
+      "WHO Gaza December 29 2026 health evacuation"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 12,
+    "additional_search_queries_submitted": 12,
+    "search_queries": [
+      "Gaza December 29 2026 humanitarian OCHA UN briefing",
+      "Gaza December 29 2026 killed wounded civilian WAFA",
+      "Gaza December 30 2026 casualties displacement",
+      "Gaza December 29 2026 hospital ambulance fuel PRCS",
+      "Gaza December 29 2026 water food aid crossings WFP UNICEF",
+      "Gaza December 29 2026 ceasefire negotiations hostage detention Reuters AP",
+      "site:english.wafa.ps Gaza \"30 December 2026\"",
+      "غزة 30 ديسمبر 2026 قصف إصابات مستشفيات معابر",
+      "Gaza December 30 2026 humanitarian aid UNRWA ICRC MSF",
+      "site:unocha.org Gaza December 29 2026 flooding",
+      "Gaza December 29 30 2026 latest crossing fuel water infrastructure",
+      "Gaza December 29 30 2026 detainees release ceasefire talks"
+    ],
+    "prior_heartbeats_screened": 19,
+    "prior_heartbeat_dates": [
+      "2026-12-29"
+    ],
+    "dedup_scope": "All 19 existing December 29 hourly files retrieved and findings screened; prior dates and production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+        "reason": "Child fatality and military response previously recorded; no verified material ceasefire change."
+      },
+      {
+        "url": "https://observerbd.com/news/617207",
+        "reason": "Republication of already recorded storm warning, central Gaza injuries and child fatality."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/29/red-crescent-evacuates-21-gaza-patients-abroad-via-rafah-crossing",
+        "reason": "Previously recorded evacuation."
+      },
+      {
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ethiopia-occupied-palestinian-territory-yemen",
+        "reason": "Previously recorded OCHA flood assessment."
+      },
+      {
+        "url": "https://www.jpost.com/middle-east/article-919740",
+        "reason": "Allegation regarding recipient of WHO supplies; no demonstrated new service disruption or change in aid access or capacity."
+      }
+    ],
+    "limitations": [
+      "WHO regional page inaccessible.",
+      "Combined supplementary searches exposed sparse results, not distinct results per query; absence of results is not proof of no events.",
+      "Prior-day records and production not independently rescanned.",
+      "Completion timestamp is the last observed time before persistence; execution was invoked before nominal scheduled time."
+    ],
+    "production_changes": false
+  }
+}

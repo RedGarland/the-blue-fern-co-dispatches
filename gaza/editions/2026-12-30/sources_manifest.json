@@ -1,0 +1,74 @@
+[
+  {
+    "source_record_id": "gaza-2026-12-30-ocha-floods",
+    "source_id": "gaza-2026-12-30-ocha-floods",
+    "url": "https://www.unocha.org/news/todays-top-news-sudan-ethiopia-occupied-palestinian-territory-yemen",
+    "canonical_url": "https://www.unocha.org/news/todays-top-news-sudan-ethiopia-occupied-palestinian-territory-yemen",
+    "publisher": "UN OCHA",
+    "published_at": "2026-12-29",
+    "retrieved_at": "2026-12-30T16:37:05.586792+00:00",
+    "source_type": "article",
+    "region_scope": "Gaza",
+    "dispatch_slug": "gaza",
+    "edition_date": "2026-12-30",
+    "used_in_story_ids": [
+      "gaza-story-2026-12-30-001"
+    ],
+    "title": "Flooding affects displaced families in Gaza",
+    "summary_or_snippet": "The UN humanitarian office reported that floods affected more than 3,100 people from 586 households at 16 sites. Aid teams were draining water and reinforcing shelters, but equipment and fuel were scarce."
+  },
+  {
+    "source_record_id": "gaza-2026-12-30-aj-floods",
+    "source_id": "gaza-2026-12-30-aj-floods",
+    "url": "https://www.aljazeera.com/amp/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day",
+    "canonical_url": "https://www.aljazeera.com/amp/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day",
+    "publisher": "Al Jazeera",
+    "published_at": "2026-12-30",
+    "retrieved_at": "2026-12-30T16:37:05.586792+00:00",
+    "source_type": "article",
+    "region_scope": "Gaza",
+    "dispatch_slug": "gaza",
+    "edition_date": "2026-12-30",
+    "used_in_story_ids": [
+      "gaza-story-2026-12-30-001"
+    ],
+    "title": "Rain and wastewater threaten displacement shelters",
+    "summary_or_snippet": "Al Jazeera reported Wednesday that families had lost shelter and belongings as flooding continued; sewage contamination and limited rescue equipment complicated relief."
+  },
+  {
+    "source_record_id": "gaza-2026-12-30-unicef-roster",
+    "source_id": "gaza-2026-12-30-unicef-roster",
+    "url": "https://www.unicef.org/executiveboard/membership",
+    "canonical_url": "https://www.unicef.org/executiveboard/membership",
+    "publisher": "UNICEF",
+    "published_at": null,
+    "retrieved_at": "2026-12-30T16:37:05.586792+00:00",
+    "source_type": "official_record",
+    "region_scope": "Gaza",
+    "dispatch_slug": "gaza",
+    "edition_date": "2026-12-30",
+    "used_in_story_ids": [
+      "gaza-story-2026-12-30-002"
+    ],
+    "title": "UNICEF executive board membership for 2027",
+    "summary_or_snippet": "The UNICEF membership roster reviewed December 30 lists Israel among the 2027 executive board members. The roster is an official membership reference, not a dated news release."
+  },
+  {
+    "source_record_id": "gaza-2026-12-30-aj-unicef",
+    "source_id": "gaza-2026-12-30-aj-unicef",
+    "url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children",
+    "canonical_url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children",
+    "publisher": "Al Jazeera",
+    "published_at": "2026-12-30",
+    "retrieved_at": "2026-12-30T16:37:05.586792+00:00",
+    "source_type": "article",
+    "region_scope": "Gaza",
+    "dispatch_slug": "gaza",
+    "edition_date": "2026-12-30",
+    "used_in_story_ids": [
+      "gaza-story-2026-12-30-002"
+    ],
+    "title": "Israel’s upcoming UNICEF board membership draws criticism",
+    "summary_or_snippet": "Al Jazeera reported criticism of the appointment from aid organizations over harm to children in Gaza. Israel’s foreign ministry said it intended to contribute expertise in trauma recovery and emergency response."
+  }
+]

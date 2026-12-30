@@ -1,0 +1,93 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T154451-0800",
+  "scheduled_for": "2026-12-30T15:44:51-08:00",
+  "started_at": "2026-12-30T15:43:14-08:00",
+  "completed_at": "2026-12-30T23:44:45.961Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-30T22:45:44.113Z",
+    "end": "2026-12-30T23:44:45.961Z",
+    "basis": "Previous persisted search close to current search close; earlier same-day recall discoveries explicitly distinguished from in-window events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261230-petra-womens-affairs-annual-food-insecurity-assessment",
+      "canonical_source_url": "https://petra.gov.jo/en/news/palestinian-ministry-over-12500-women-killed-in-gaza-since-2023",
+      "title": "Palestinian Ministry: Over 12,500 Women Killed in Gaza Since 2023",
+      "publisher": "Jordan News Agency (Petra)",
+      "source_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "publication_timestamp": null,
+      "event_date": "2026-12-30",
+      "event_time": null,
+      "location": "Gaza Strip; report issued by Palestinian Ministry of Women's Affairs",
+      "affected_population": "Women and girls in Gaza, including female-headed households and displaced people",
+      "affected_system": "Food security, displacement, safe drinking water, shelter, healthcare and household support",
+      "exact_supporting_passage": "702,000 women and girls face acute food insecurity amid the collapse of the health care system",
+      "source_type": "Official Jordanian news agency reporting on a named Palestinian ministry report; underlying report not independently retrieved",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "WHO Gaza Palestine December 30 2026 health",
+        "discovered_at": "2026-12-30T23:44:45.961Z",
+        "source_displayed_time": "30/12/2026 | 15:59:11",
+        "source_timezone_verified": false,
+        "window_assessment": "Earlier same-day publication if displayed time is Jordan local time; new recall discovery, not confirmed in-hour event or publication. Event date refers to report issuance, not underlying humanitarian events.",
+        "recall_reason": "Newly surfaced December 30 ministry report titled Conditions of Women and Girls in Palestine 2026: Between Loss, Breadwinning and Resilience. Reports 702,000 women and girls facing acute food insecurity, about one million displaced women and girls, 86,290 female-headed households, and over 12,500 women killed between October 2023 and October 12, 2026. No matching finding in all 15 earlier same-day heartbeats.",
+        "limitations": "Original ministry report and methodology not retrieved; reference dates for displacement, food insecurity and household estimates unspecified; no independently verified change from a previous baseline. Cumulative figures are not new incidents; do not add to casualty counts."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "checked",
+      "url": "https://www.ochaopt.org/",
+      "note": "Homepage latest December 24; global OCHA index lists December 30 update, already logged at 12:44; direct global update retrieval failed on this run."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional report page inaccessible; global page accessible; no new December 30 WHO Gaza report surfaced."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza Palestine December 30 2026 health"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 30 2026 latest casualties strikes WAFA Anadolu",
+      "Gaza December 30 2026 hospital ambulance fuel medical evacuation",
+      "Gaza December 30 2026 aid crossings water food displacement",
+      "Gaza December 30 2026 ceasefire negotiations detention hostages",
+      "Gaza December 30 2026 UNICEF UNRWA ICRC WFP",
+      "Gaza December 30 2026 flooding infrastructure humanitarian OCHA",
+      "Gaza December 30 2026 killed injured hospital Palestine latest",
+      "Gaza December 30 2026 aid health Palestine WAFA Sawa",
+      "Gaza 30 December 2026 Palestinian women ministry report displacement",
+      "Gaza December 30 2026 latest Reuters AP ceasefire",
+      "site:english.wafa.ps Gaza December 30 2026",
+      "site:reliefweb.int Gaza December 30 2026 humanitarian"
+    ],
+    "deduplication": "Read all 15 preceding same-day ledger files and compared findings. Earlier dates and production records not independently rescanned.",
+    "excluded": [
+      "WAFA Jabalia and Deir al-Balah casualty report, daily hospital intake report, B'Tselem annual assessment, OCHA flooding update, and Al Jazeera conflict displacement already covered or excluded in earlier checks.",
+      "Petra detainee annual report: cumulative claims and no clearly dated new Gaza-specific incident; underlying original report not independently retrieved, novelty uncertain.",
+      "Older AP/Reuters casualty reports, IOM November activity report, and Guardian December 24 aid analysis outside current recall window."
+    ],
+    "limitations": [
+      "WHO regional access and direct OCHA global update retrieval degraded.",
+      "No confirmed publication or event within latest observation hour; retained report issued earlier today with specific new-to-watch humanitarian metrics.",
+      "Earlier-date and production deduplication not performed.",
+      "Completed_at denotes search close immediately before heartbeat persistence."
+    ],
+    "production_unchanged": true
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T104451-0800",
+  "scheduled_for": "2026-12-30T10:44:51-08:00",
+  "started_at": "2026-12-30T10:41:57-08:00",
+  "completed_at": "2026-12-30T18:43:38.733Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-30T09:45:27.317-08:00",
+    "end": "2026-12-30T18:43:38.733Z",
+    "basis": "Previous persisted observation close through current search close; adjacent same-day reporting screened for recall."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261230-bureij-residential-strike-taha-al-sharif",
+      "canonical_source_url": "https://www.arabnews.com/middle-east/2-palestinians-killed-9-wounded-in-israeli-strike-on-gaza-refugee-camp-3018328",
+      "title": "2 Palestinians killed, 9 wounded in Israeli strike on Gaza refugee camp",
+      "publisher": "Arab News",
+      "source_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "publication_timestamp": null,
+      "event_date": "2026-12-30",
+      "event_time": null,
+      "location": "Bureij refugee camp, central Gaza Strip",
+      "affected_population": "Baraa Taha and Bilal Al-Sharif (reported killed), nine unnamed injured people; individual civilian/combatant status not established",
+      "affected_system": "Residential shelter and conflict casualty reporting",
+      "exact_supporting_passage": "killing two Palestinians and wounding nine, according to local medical sources.",
+      "source_type": "Established newspaper reporting attributed to local medical sources; names attributed to WAFA",
+      "classification": "new",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "WHO Gaza medical evacuations December 30 2026; surfaced during mandatory source search and opened after supplementary batch",
+        "discovered_at": "2026-12-30T18:43:38.733Z",
+        "source_displayed_time": "December 30, 2026 21:28",
+        "source_timezone_verified": false,
+        "window_assessment": "If publisher timestamp uses Saudi Arabia local time, it corresponds to 10:28 PT within the observation window; timezone and exact event time not verified. First discovery in this watch.",
+        "recall_reason": "Distinct residential strike in Bureij; no matching finding among all ten earlier same-day ledger entries.",
+        "limitations": "Single retrieved report with unnamed medical attribution; WAFA original not separately verified. Civilian status and any overlap with cumulative casualty totals unknown; do not add to aggregates."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "checked",
+      "url": "https://www.ochaopt.org/",
+      "note": "Latest listed item December 24; latest situation report December 17 posted December 18."
+    },
+    "ocha_global": {
+      "status": "checked",
+      "url": "https://www.unocha.org/occupied-palestinian-territory",
+      "note": "Latest listed news December 29, previously screened."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional URL inaccessible; global page accessible with no December 2026 text match. WHO-specific search returned older or indirect reports."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza humanitarian update",
+      "WHO Gaza medical evacuations December 30 2026"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 30 2026 refugee camp strike killed wounded",
+      "Gaza December 30 2026 WAFA casualties hospital",
+      "Gaza December 30 2026 aid access crossings displacement",
+      "Gaza December 30 2026 UN humanitarian flooding water food",
+      "Gaza December 30 2026 hospital fuel ambulance evacuation",
+      "Gaza December 30 2026 ceasefire negotiations detainees hostages",
+      "Gaza December 30 2026 Reuters AP Israeli strike",
+      "Gaza December 30 2026 Anadolu Al Jazeera casualties",
+      "Gaza December 30 2026 UNRWA UNICEF WFP ICRC",
+      "Gaza December 30 2026 infrastructure shelter damage",
+      "Gaza December 30 2026 senators medical evacuations letter",
+      "Gaza December 30 2026 OCHA UN news aid"
+    ],
+    "deduplication": "Listed and directly read ten earlier December 30 heartbeats (00–09). Prior-day records screened indirectly via exclusions; production not independently rescanned.",
+    "excluded": [
+      "WAFA 178254 flooding repeats earlier OCHA findings already screened.",
+      "December 23 senators' medical evacuation letter previously reported; no confirmed reopening or policy change.",
+      "Older casualty totals and situation reports, retrospective analysis and non-Gaza results excluded."
+    ],
+    "limitations": [
+      "Persistent material WHO regional coverage gap.",
+      "Search results sparse and often older than requested.",
+      "Production and earlier historical ledger not independently rescanned.",
+      "Completion marks search close before commit."
+    ],
+    "production_unchanged": true
+  }
+}

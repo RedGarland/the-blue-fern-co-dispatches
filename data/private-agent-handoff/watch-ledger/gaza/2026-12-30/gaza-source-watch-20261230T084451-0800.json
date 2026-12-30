@@ -1,0 +1,99 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T084451-0800",
+  "scheduled_for": "2026-12-30T08:44:51-08:00",
+  "started_at": "2026-12-30T08:43:40-08:00",
+  "completed_at": "2026-12-30T16:45:14.427Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-30T15:44:43Z",
+    "end": "2026-12-30T16:45:14.427Z",
+    "basis": "Prior persisted search close through current search close; adjacent same-day reporting screened for recall, not assumed to be newly occurring."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261230-wafa-178263-daily-casualty-update",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178263",
+      "title": "Death toll from Israeli aggression on Gaza rises to 75,004, with 176,828 injured",
+      "publisher": "WAFA (Palestinian News and Information Agency)",
+      "source_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip",
+      "affected_population": "People killed or injured and received by Gaza hospitals; civilian/combatant breakdown not provided",
+      "affected_system": "Hospital casualty intake and conflict casualty surveillance",
+      "exact_supporting_passage": "Medical sources reported that hospitals across the Strip received two fatalities and 11 injured people over the past 24 hours.",
+      "source_type": "Official Palestinian news agency reporting attributed to unnamed medical sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "site:english.wafa.ps Gaza December 30 2026",
+        "discovered_at": "2026-12-30T16:45:14.427Z",
+        "source_displayed_time": "30/December/2026 05:18 PM",
+        "source_timezone_verified": false,
+        "recall_reason": "Newly surfaced dated daily hospital intake report with updated cumulative totals, absent from eight preceding same-day heartbeats. Since-ceasefire totals reported as 1,853 fatalities and 6,676 injured, versus 1,851 and 6,666 cited by Anadolu earlier today. Do not add individual case reports to these aggregates.",
+        "window_assessment": "If displayed time is Palestine local time, published at 07:18 PT, before prior search close; retained as a same-day recall miss rather than confirmed in-window publication or event.",
+        "limitations": "Underlying primary medical bulletin not independently retrieved; intake counts are not necessarily deaths or injuries occurring in the same reporting interval. No civilian breakdown or independent corroboration of latest figures."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "checked",
+      "url": "https://www.ochaopt.org/",
+      "note": "Accessible, newest listed update Dec 24; situation report Dec 17 posted Dec 18."
+    },
+    "ocha_global": {
+      "status": "checked",
+      "url": "https://www.unocha.org/occupied-palestinian-territory",
+      "note": "Newest listed briefing Dec 29; previously screened."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional homepage and reports page both inaccessible; global overview accessible, no December 2026 match. Targeted WHO query returned older or indirect coverage."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza December 30 2026 health update"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 30 2026 casualties shooting WAFA Anadolu",
+      "Gaza December 30 2026 aid crossings food water access",
+      "Gaza December 30 2026 hospitals ambulance fuel medical evacuation",
+      "Gaza December 30 2026 displacement flooding infrastructure",
+      "Gaza December 30 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza December 30 2026 UN OCHA humanitarian update",
+      "Gaza December 30 2026 UNRWA UNICEF WFP ICRC",
+      "Gaza December 30 2026 PRCS MSF health ministry cold",
+      "site:english.wafa.ps Gaza December 30 2026",
+      "Gaza December 30 2026 Al Jazeera live civilian attacks",
+      "Gaza December 30 2026 humanitarian reliefweb updates",
+      "Gaza December 30 2026 latest Israel Gaza Reuters AP"
+    ],
+    "deduplication": "Listed and read all eight preceding Dec 30 heartbeats (00–07); earlier dates screened indirectly through prior exclusions. Production not independently rescanned.",
+    "excluded": [
+      "WAFA 178259 individual casualties previously recorded; Anadolu https://aa.com.tr/en/middle-east/israeli-fire-kills-palestinian-injures-another-in-latest-gaza-ceasefire-violations/4175861 gives age 74 for likely same Deir al-Balah injury and a different named fatality (Ahmed Suheil Muhanna, 39) in similar Jabalia-area circumstances. Separate fatality not established or counted; medical source unnamed, identity conflict unresolved, civilian status unknown.",
+      "WAFA 178254 and 178256, Egyptian Gazette and QNN storm coverage repeat earlier OCHA and committee reports.",
+      "Sawa cold deaths report https://palsawa.com/en/palestinian-news/2026/12/30/gaza-extreme-cold-claims-over-21-lives-amid-acute-medical-shortages was indexed with a named health information official but full retrieval failed; displayed 09:48 date/time predates window if Gaza local, prior cold-related totals not reconciled; not promoted.",
+      "Earlier AP/Washington Post 75,000 threshold coverage and Guardian aid investigation excluded as older reporting; WAFA 178263 differs by new 24-hour hospital intake figures."
+    ],
+    "limitations": [
+      "Persistent WHO regional coverage gap.",
+      "Historical and production deduplication incomplete.",
+      "Finding is a newly discovered recall miss, not confirmed in-window publication or occurrence.",
+      "Run began before nominal schedule; completion marks search close before commit."
+    ],
+    "production_unchanged": true
+  }
+}

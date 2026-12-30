@@ -1,0 +1,72 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T064451-0800",
+  "scheduled_for": "2026-12-30T06:44:51-08:00",
+  "started_at": "2026-12-30T06:40:44-08:00",
+  "completed_at": "2026-12-30T14:43:02.454Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-30T05:45:20-08:00",
+    "end": "2026-12-30T14:43:02.454Z",
+    "basis": "Previous persisted observation close through current search close; adjacent Gaza-local dates screened for recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "checked",
+      "url": "https://www.ochaopt.org/",
+      "note": "Direct homepage accessible; latest listed update December 24, situation report December 17 posted December 18."
+    },
+    "ocha_global": {
+      "status": "checked",
+      "url": "https://www.unocha.org/occupied-palestinian-territory",
+      "note": "Latest listed briefing December 29; previously recorded."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional direct retrieval failed; global emergency overview accessible but no December 2026 matching text. Targeted WHO search returned older material and previously screened medical evacuation."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza Palestine December 30 2026 health medical evacuation"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 30 2026 Rawan Marnakh AP Reuters Beit Lahia",
+      "Gaza December 30 2026 aid crossings OCHA UN humanitarian",
+      "Gaza December 30 2026 WAFA casualty hospital shooting",
+      "Gaza December 30 2026 UNICEF WFP UNRWA water food shelter",
+      "Gaza December 30 2026 PRCS MSF hospital fuel ambulance",
+      "Gaza December 30 2026 ceasefire negotiations hostages detention Reuters AP",
+      "Gaza Rawan al-Marnakh December 29 2026 WAFA Associated Press",
+      "site:english.wafa.ps Gaza December 30 2026 latest",
+      "Gaza December 30 2026 Al Jazeera civilian killed latest",
+      "Gaza December 30 2026 infrastructure displacement flooding municipality",
+      "site:reliefweb.int Gaza December 30 2026 humanitarian",
+      "Gaza December 30 2026 AP Reuters latest girl killed"
+    ],
+    "deduplication": "Directly read all six preceding December 30 heartbeats (00–05) and six December 29 heartbeats (18–23); earlier records screened indirectly through prior notes. Attempt to list full December 29 directory returned truncated JSON; full 24-file retrieval exceeded call limit. Production records not independently rescanned.",
+    "excluded": [
+      "WAFA 178259 Jabalia death and Deir al-Balah injury already recorded in 04:44 heartbeat.",
+      "WAFA 178254 and 178256 and QNN storm story repeat earlier OCHA and Winter Emergency Committee reports; IFRC MDRPS016 already recorded.",
+      "PRCS December 29 evacuation of 21 patients and 23 companions and AP cumulative casualty tally previously recorded.",
+      "Antigua News https://antigua.news/2026/12/30/gaza-rawan-al-marnakh-beit-lahia-girl-shot indexed report on 10-year-old Rawan al-Marnakh cites older WAFA/AP reporting; displayed publication 07:05 AST (03:05 PT), event reported Monday December 28, and hospital attribution Tuesday. Direct retrieval failed and original WAFA/AP article not surfaced by targeted searches. Not promoted as a new development; earlier historical ledger match not established.",
+      "UNICEF board article does not establish a new Gaza civilian-impact or humanitarian operational change; retrospectives and unrelated/older articles excluded."
+    ],
+    "limitations": [
+      "WHO regional coverage inaccessible; relevant current-date results sparse.",
+      "Secondary casualty candidate could not be directly retrieved or independently corroborated with original reporting; outside strict hourly publication window.",
+      "Historical ledger and production deduplication incomplete.",
+      "Run started before nominal scheduled time per supplied run clock; actual completion recorded in UTC."
+    ],
+    "production_unchanged": true
+  }
+}

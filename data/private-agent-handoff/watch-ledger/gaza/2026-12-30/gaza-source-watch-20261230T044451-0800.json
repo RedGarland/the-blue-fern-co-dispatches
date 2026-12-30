@@ -1,0 +1,126 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T044451-0800",
+  "scheduled_for": "2026-12-30T04:44:51-08:00",
+  "started_at": "2026-12-30T04:46:45-08:00",
+  "completed_at": "2026-12-30T04:47:57.744-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-30T03:50:56.247-08:00",
+    "end": "2026-12-30T04:47:57.744-08:00",
+    "basis": "Previous persisted completion through current observation close; adjacent Gaza-local publication dates screened for newly discovered recall misses."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178259",
+      "title": "Palestinian succumbs to wounds sustained in Israeli drone strike on Jabalia Camp",
+      "publisher": "WAFA (Palestinian News and Information Agency)",
+      "source_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "publication_timestamp": null,
+      "event_date": "2026-12-30",
+      "event_time": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261230-ibrahim-mohammad-al-ghandour-death",
+      "location": "Jabalia refugee camp, northern Gaza Strip (original injury); place of death unknown",
+      "affected_population": "Ibrahim Mohammad al-Ghandour; civilian/combatant status unverified",
+      "affected_system": "Conflict-related casualty reporting",
+      "exact_supporting_passage": "Ibrahim Mohammad al-Ghandour died on Wednesday from wounds sustained several days ago",
+      "source_type": "Official Palestinian news agency reporting; original medical or other attribution not specified for death",
+      "classification": "follow-up",
+      "discovery_context": {
+        "query": "site:english.wafa.ps Gaza December 30 2026 latest",
+        "discovered_at": "2026-12-30T12:47:57.744Z",
+        "source_displayed_time": "30/December/2026 01:16 PM",
+        "source_timezone_verified": false,
+        "window_assessment": "First surfaced in this bounded watch and absent from the four December 30 prior heartbeats reviewed. If source time is Palestine local time, publication was at 03:16 PT, before prior watch close; exact event times unknown. Retained as a recall miss, not confirmed in-window occurrence.",
+        "limitations": "Single retrieved WAFA report; no independent corroboration or verified civilian/combatant status; historical production records not searched.",
+        "recall_reason": "Newly reported fatal outcome of injuries sustained several days earlier in an Israeli attack according to WAFA; distinct from earlier injury. Exact attack date unknown."
+      }
+    },
+    {
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178259",
+      "title": "Palestinian succumbs to wounds sustained in Israeli drone strike on Jabalia Camp",
+      "publisher": "WAFA (Palestinian News and Information Agency)",
+      "source_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "publication_timestamp": null,
+      "event_date": "2026-12-30",
+      "event_time": null,
+      "confidence": "medium",
+      "finding_id": "gaza-20261230-deir-al-balah-elderly-man-gunfire-injury",
+      "location": "East of Deir al-Balah, central Gaza Strip",
+      "affected_population": "Unnamed elderly man; civilian/combatant status unverified",
+      "affected_system": "Conflict-related casualty reporting",
+      "exact_supporting_passage": "an elderly man was wounded by Israeli forces’ gunfire east of Deir al-Balah",
+      "source_type": "Official Palestinian news agency reporting attributed to Al-Aqsa Martyrs Hospital",
+      "classification": "new",
+      "discovery_context": {
+        "query": "site:english.wafa.ps Gaza December 30 2026 latest",
+        "discovered_at": "2026-12-30T12:47:57.744Z",
+        "source_displayed_time": "30/December/2026 01:16 PM",
+        "source_timezone_verified": false,
+        "window_assessment": "First surfaced in this bounded watch and absent from the four December 30 prior heartbeats reviewed. If source time is Palestine local time, publication was at 03:16 PT, before prior watch close; exact event times unknown. Retained as a recall miss, not confirmed in-window occurrence.",
+        "limitations": "Single retrieved WAFA report; no independent corroboration or verified civilian/combatant status; historical production records not searched.",
+        "recall_reason": "Separate newly surfaced injury reported by a named hospital; not the Jabalia death. No injury severity or name available."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "checked",
+      "url": "https://www.ochaopt.org/",
+      "note": "Direct homepage accessible; latest listed update Dec 24 and situation report Dec 17 posted Dec 18."
+    },
+    "ocha_global": {
+      "status": "checked",
+      "url": "https://www.unocha.org/occupied-palestinian-territory",
+      "note": "Latest listed briefing Dec 29, previously recorded."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional direct retrieval failed; global emergency overview accessible, no matching December 2026 update found; primary search returned recycled casualty coverage and older WHO material."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza humanitarian updates",
+      "WHO Gaza health update December 30 2026"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 30 2026 today casualties airstrike WAFA",
+      "Gaza December 30 2026 aid crossings food water WFP UNRWA",
+      "Gaza December 30 2026 hospitals ambulances medical evacuation fuel PRCS",
+      "Gaza December 30 2026 displaced flooding shelters infrastructure UN",
+      "Gaza December 30 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza December 30 2026 humanitarian update OCHA UN news",
+      "site:english.wafa.ps Gaza December 30 2026 latest",
+      "site:reliefweb.int Gaza December 30 2026 humanitarian",
+      "Gaza December 30 2026 Palestine Red Crescent health ministry latest",
+      "Gaza December 30 2026 Reuters AP Anadolu Al Jazeera latest",
+      "Gaza December 30 2026 UNICEF WFP UNRWA humanitarian update",
+      "Gaza December 30 2026 latest civilian humanitarian news"
+    ],
+    "deduplication": "Listed December 30 ledger and independently read all four earlier files (00–03); December 29 and earlier screened through recorded exclusions and previous run summaries. Production not independently rescanned.",
+    "excluded": [
+      "WAFA 178254 and 178256 repeat previously screened storm and OCHA flood figures.",
+      "IFRC MDRPS016 and cumulative 75,000 death toll previously recorded.",
+      "WAFA 178260 concerns a West Bank detainee; Gaza references are undated cumulative uncertainty, not a new Gaza-specific development.",
+      "Older agency reports, opinion and year-end retrospectives excluded."
+    ],
+    "limitations": [
+      "WHO regional inaccessible; search results sparse.",
+      "Both findings are newly surfaced recall misses; no confirmed occurrence within the strict hourly window; exact time and source timezone unknown.",
+      "No independent corroboration for WAFA reports and civilian status not established.",
+      "No full historical or production deduplication."
+    ],
+    "production_unchanged": true
+  }
+}

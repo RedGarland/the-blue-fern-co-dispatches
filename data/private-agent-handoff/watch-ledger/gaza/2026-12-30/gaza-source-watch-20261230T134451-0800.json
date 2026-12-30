@@ -1,0 +1,120 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T134451-0800",
+  "scheduled_for": "2026-12-30T13:44:51-08:00",
+  "started_at": "2026-12-30T13:40:48-08:00",
+  "completed_at": "2026-12-30T13:42:00-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-30T20:41:57.441Z",
+    "end": "2026-12-30T13:42:00-08:00",
+    "basis": "Previous persisted search close to current search close; earlier same-day recall misses screened separately, not claimed as in-hour events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261230-sawa-diagnostic-iv-capacity",
+      "canonical_source_url": "https://palsawa.com/en/palestinian-news/2026/12/30/gaza-extreme-cold-claims-over-21-lives-amid-acute-medical-shortages",
+      "title": "Gaza: Extreme cold kills over 21 amid severe medical shortages",
+      "publisher": "Sawa news agency",
+      "source_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "publication_timestamp": null,
+      "event_date": "2026-12-30",
+      "event_time": null,
+      "location": "Gaza Strip",
+      "affected_population": "Patients requiring diagnostic tests, emergency care, surgery, intensive care or dialysis",
+      "affected_system": "Diagnostic equipment, laboratory supplies and intravenous solution availability",
+      "exact_supporting_passage": "around 70% of diagnostic devices across the Gaza Strip are now out of service or damaged",
+      "source_type": "Local news reporting of named health official radio interview; AI-translated English article",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "WHO Gaza December 30 2026 health update; Gaza December 30 2026 cold deaths Al Waheidi medical shortages",
+        "discovered_at": "2026-12-30T13:42:00-08:00",
+        "source_displayed_time": "09:48 AM",
+        "source_timezone_verified": false,
+        "window_assessment": "Earlier same-day report, newly accessible in this run; not an in-hour event or publication.",
+        "recall_reason": "08:44 heartbeat explicitly withheld this article because full retrieval failed. Full body now retrieved: Gaza Health Information Center director Zaher al-Waheidi reported deficits of 50% of essential medicines, 60% of consumables/supplies, over 70% of laboratory testing materials; around 70% of diagnostic devices out of service or damaged; IV and dextrose stocks sufficient for only a few days. These specific capacity metrics not found in 13 earlier same-day heartbeat findings. Do not interpret as measured changes from earlier baseline.",
+        "limitations": "English text is AI-translated; underlying radio interview and figures not independently corroborated. Exclude overlapping winter death count."
+      }
+    },
+    {
+      "finding_id": "gaza-20261230-sawa-rantisi-generator-oil-60l",
+      "canonical_source_url": "https://palsawa.com/en/palestinian-news/2026/12/30/warning-of-gaza-hospital-shutdowns-amid-severe-oil-shortages-disease-outbreaks",
+      "title": "Warning of Gaza hospital shutdowns amid severe oil shortages, disease outbreaks",
+      "publisher": "Sawa news agency",
+      "source_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Al-Rantisi Hospital, Gaza Strip",
+      "affected_population": "Hospital patients dependent on electricity and clinical services",
+      "affected_system": "Hospital generator functionality and engine oil supply",
+      "exact_supporting_passage": "the first and second generators at Al-Rantisi Hospital broke down before UNICEF supplied 60 liters to run the main generator for a limited period.",
+      "source_type": "Local news reporting of named humanitarian medical official radio interview; AI-translated English article",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza December 30 2026 cold deaths Al Waheidi medical shortages",
+        "retrieval_path": "Related article link in Sawa cold/medical shortages report",
+        "discovered_at": "2026-12-30T13:42:00-08:00",
+        "source_displayed_time": "09:42 AM",
+        "source_timezone_verified": false,
+        "window_assessment": "Same-day publication displayed, earlier than this search if local time; date of specific failure and delivery unknown.",
+        "recall_reason": "Palestinian Medical Relief Society Gaza director Dr. Bassam Zaqout reported two generator failures at Al-Rantisi and a limited temporary restoration supported by 60 liters supplied by UNICEF. Specific restoration detail absent from 13 earlier same-day heartbeat findings; general generator crisis predates run.",
+        "limitations": "Underlying interview and UNICEF delivery not independently verified; AI translation; duration and current operating status unknown."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "checked",
+      "url": "https://www.ochaopt.org/",
+      "note": "Homepage latest news December 24; no newer local update surfaced."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional page returned inaccessible error; global page accessible, no December 2026 text match."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza December 30 2026 health update"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 30 2026 latest casualties WAFA Reuters",
+      "Gaza December 30 2026 hospital ambulance evacuation fuel health ministry",
+      "Gaza December 30 2026 aid crossing water food flooding UN OCHA",
+      "Gaza December 30 2026 ceasefire negotiations detainees hostages",
+      "Gaza December 30 2026 UNICEF UNRWA WFP ICRC MSF",
+      "Gaza December 30 2026 displacement infrastructure shelter latest",
+      "site:english.wafa.ps Gaza December 30 2026 killed wounded",
+      "site:unocha.org Gaza December 30 2026 humanitarian update",
+      "Gaza December 30 2026 cold deaths Al Waheidi medical shortages",
+      "Gaza December 30 2026 latest crossing medical evacuation Red Crescent",
+      "Gaza December 30 2026 latest ceasefire humanitarian Al Jazeera AP",
+      "Gaza December 30 2026 water sanitation hospital generators aid latest"
+    ],
+    "deduplication": "Retrieved all 13 preceding same-day heartbeat files (00–12) and reviewed findings and exclusions. Prior dates and production not independently rescanned.",
+    "excluded": [
+      "Bureij strike duplicate, WAFA OCHA 586-household flood report duplicate, B'Tselem retrospective duplicate, Anadolu Jabalia identity discrepancy already withheld, previous cold mortality count not reconciled, older OCHA situation reports and general Fatah political statement."
+    ],
+    "limitations": [
+      "Persistent WHO regional retrieval failure.",
+      "Search results limited by multi-query result ranking.",
+      "Both findings are same-day recall discoveries, not verified new in-hour developments. The underlying interviews are not retrieved independently.",
+      "Historical production and prior-date ledger not independently rescanned.",
+      "Completion timestamp is search close before persistence; start before nominal scheduled time."
+    ],
+    "production_unchanged": true
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T124451-0800",
+  "scheduled_for": "2026-12-30T12:44:51-08:00",
+  "started_at": "2026-12-30T12:40:16-08:00",
+  "completed_at": "2026-12-30T20:41:57.441Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-30T11:48:35.949-08:00",
+    "end": "2026-12-30T20:41:57.441Z",
+    "basis": "Previous persisted search close through current search close; same-day recall misses screened; publication hour not presumed."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261230-ocha-third-day-flooding-200-households",
+      "canonical_source_url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-occupied-palestinian-territory-yemen",
+      "title": "Today's top news: Sudan, Ukraine, Occupied Palestinian Territory, Yemen",
+      "publisher": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+      "source_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "publication_timestamp": null,
+      "event_date": "2026-12-30",
+      "event_time": null,
+      "location": "Gaza Strip; 14 reporting locations not individually named",
+      "affected_population": "Nearly 200 households affected by rain-related impacts, estimated from December 30 requests for help; displaced families",
+      "affected_system": "Displacement shelter, flood drainage, sanitation and winter heating",
+      "exact_supporting_passage": "Based on today’s calls for help alone, they estimate that flooding and other rain-related impacts affected nearly 200 households.",
+      "source_type": "Primary official UN humanitarian coordination update, citing humanitarian partners",
+      "classification": "follow-up",
+      "confidence": "high",
+      "discovery_context": {
+        "query": "OCHA OPT Gaza updates",
+        "retrieval_path": "OCHA global OPT country page https://www.unocha.org/occupied-palestinian-territory then December 30 daily news update",
+        "discovered_at": "2026-12-30T20:41:57.441Z",
+        "source_displayed_time": null,
+        "source_timezone_verified": false,
+        "window_assessment": "December 30 update first retrieved in this run; publication hour unknown, so not confirmed in-hour publication or occurrence.",
+        "recall_reason": "New third-day flooding assessment, based on December 30 requests for assistance from 14 locations; prior OCHA figures of 586 families at 16 displacement sites refer to earlier reporting. Heating points installed at nearly 60 sites so far this winter; continuing fuel funding required.",
+        "limitations": "Household figure is an estimate based on requests for help, not a comprehensive count; overlap with previous figures unknown; do not sum. Heating-point installation dates unspecified."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "checked",
+      "url": "https://www.ochaopt.org/",
+      "note": "Local homepage latest item December 24; global OCHA OPT page subsequently listed and linked a new December 30 briefing, directly retrieved and retained."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional landing page and situation reports inaccessible; global page accessible with no December 2026 text match."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza Palestine December 30 2026 health evacuation"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 30 2026 killed wounded WAFA latest",
+      "Gaza December 30 2026 displacement flooding shelter UNRWA UNICEF",
+      "Gaza December 30 2026 aid crossing food water WFP",
+      "Gaza December 30 2026 hospital ambulance fuel evacuation PRCS",
+      "Gaza December 30 2026 infrastructure sewage electricity damage",
+      "Gaza December 30 2026 detainees prisoners hostages ICRC",
+      "site:english.wafa.ps Gaza December 30 2026",
+      "Gaza December 30 2026 ceasefire negotiations Egypt Qatar latest",
+      "Gaza December 30 2026 UN humanitarian update site:un.org",
+      "Gaza December 30 2026 latest Reuters AP Anadolu Al Jazeera",
+      "Gaza December 30 2026 reliefweb MSF humanitarian",
+      "Gaza December 30 2026 evening strike killed latest"
+    ],
+    "deduplication": "Listed and retrieved all 12 earlier December 30 heartbeats (00–11); reviewed findings and exclusions. Prior dates and production not independently rescanned.",
+    "excluded": [
+      "WAFA 178259 and 178263 and Arab News Bureij residential strike already recorded; WAFA 178254 and 178256 repeat earlier flooding assessments.",
+      "Drop Site December 30 recap repeats prior casualty and flood reporting; West Bank detention figures not a new Gaza-specific event.",
+      "B'Tselem year-end report already screened; December 29 Ahram negotiations article describes earlier meetings and anticipated future talks, not confirmed new in-window negotiations.",
+      "December 28 medical evacuation ministry statement and December 23 senators' letter previously screened; no actual reopening confirmed.",
+      "UNICEF board article and political analysis do not establish a new humanitarian operational change."
+    ],
+    "limitations": [
+      "Persistent WHO regional access failure.",
+      "Search results in multi-query batches were limited; coverage not exhaustive.",
+      "Historical production and prior-date ledger not independently rescanned.",
+      "Completion timestamp denotes search close before commit; execution began before nominal scheduled time."
+    ],
+    "production_unchanged": true
+  }
+}

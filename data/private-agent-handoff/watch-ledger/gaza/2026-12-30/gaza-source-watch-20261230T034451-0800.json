@@ -1,0 +1,69 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T034451-0800",
+  "scheduled_for": "2026-12-30T03:44:51-08:00",
+  "started_at": "2026-12-30T03:49:13-08:00",
+  "completed_at": "2026-12-30T11:50:56.247Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-30T02:42:29-08:00",
+    "end": "2026-12-30T11:50:56.247Z",
+    "basis": "Prior persisted observation close through current search close; adjacent Gaza-local dates screened for recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "checked",
+      "url": "https://www.ochaopt.org/",
+      "note": "Homepage accessible; latest listed update Dec 24, situation report Dec 17 posted Dec 18."
+    },
+    "ocha_global": {
+      "status": "checked",
+      "url": "https://www.unocha.org/occupied-palestinian-territory",
+      "note": "Latest indexed briefing Dec 29; previously recorded."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional URL inaccessible; global overview accessible. WHO-targeted search returned older material, previously recorded Dec 29 evacuation and recycled reports."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza December 30 2026 health medical evacuation"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 30 2026 civilian killed wounded strikes WAFA",
+      "Gaza December 30 2026 aid crossing flour water fuel",
+      "Gaza December 30 2026 hospitals ambulances medical evacuation PRCS",
+      "Gaza December 30 2026 displacement flooding infrastructure",
+      "Gaza December 30 2026 ceasefire negotiations detainees hostages",
+      "Gaza December 30 2026 UN UNICEF WFP UNRWA humanitarian",
+      "site:english.wafa.ps Gaza December 30, 2026",
+      "site:reliefweb.int Gaza December 30 2026 humanitarian updates",
+      "Gaza December 30 2026 Reuters AP Anadolu latest civilians",
+      "Gaza December 30 2026 Palestine Red Crescent health ministry latest",
+      "Gaza December 30 2026 latest news today Gaza humanitarian",
+      "Gaza December 30 2026 UN OCHA Gaza latest flood aid site:un.org"
+    ],
+    "deduplication": "Listed Dec 29 and Dec 30 directories; directly read eight preceding heartbeats (Dec 29 19–23 and Dec 30 00–02). Earlier findings screened via prior notes, not a full historical or production rescan.",
+    "excluded": [
+      "WAFA https://english.wafa.ps/Pages/Details/178256 and https://english.wafa.ps/Pages/Details/178254 repeat previously screened storm and OCHA flood figures.",
+      "IFRC https://reliefweb.int/report/occupied-palestinian-territory/palestine-flood-2026-dref-operation-mdrps016 and Sawa https://palsawa.com/en/palestinian-news/2026/12/29/red-crescent-evacuates-21-gaza-patients-abroad-via-rafah-crossing previously recorded.",
+      "Times of Israel https://www.timesofisrael.com/idf-says-it-killed-3-hamas-operatives-including-hostage-holder-oct-7-invader/ reports Dec 23 strikes based on military claims and an overnight fatal shooting of a person described by IDF as an operative; no documented new civilian impact or change in hostage status, and displayed publication time 10:02 am is likely before observation window if Israel local time. Cumulative casualty tally from Tuesday not new in-window evidence.",
+      "AP cumulative death toll and nurse fatality previously recorded; older reports, opinion and retrospective coverage excluded."
+    ],
+    "limitations": [
+      "WHO regional source inaccessible; supplementary searches sparse and sometimes returned older material despite recency filters.",
+      "No independent full historical ledger or production rescan; no qualifying new in-window development verified."
+    ],
+    "production_unchanged": true
+  }
+}

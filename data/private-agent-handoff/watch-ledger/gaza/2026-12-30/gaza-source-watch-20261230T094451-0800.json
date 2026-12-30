@@ -1,0 +1,71 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T094451-0800",
+  "scheduled_for": "2026-12-30T09:44:51-08:00",
+  "started_at": "2026-12-30T09:43:56-08:00",
+  "completed_at": "2026-12-30T17:45:27.317Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-30T16:45:14.427Z",
+    "end": "2026-12-30T17:45:27.317Z",
+    "basis": "Prior persisted observation close through this search close; adjacent same-day results screened for recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "checked",
+      "url": "https://www.ochaopt.org/",
+      "note": "Accessible; latest listed item December 24, latest situation report December 17 posted December 18."
+    },
+    "ocha_global": {
+      "status": "checked",
+      "url": "https://www.unocha.org/occupied-palestinian-territory",
+      "note": "Latest listed briefing December 29, previously screened."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional situation reports URL inaccessible; global page accessible, no December 2026 match. WHO-specific search returned older or indirect results."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza December 30",
+      "WHO Gaza December 30 2026 health evacuation"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "site:who.int Gaza December 2026 after:2026-12-29",
+      "Gaza December 30 2026 casualties WAFA Anadolu",
+      "Gaza December 30 2026 humanitarian aid crossings displacement flooding UN",
+      "Gaza December 30 2026 hospitals ambulance fuel evacuation Red Crescent",
+      "Gaza December 30 2026 food water sanitation WFP UNICEF",
+      "Gaza December 30 2026 ceasefire negotiations detention hostages Reuters AP",
+      "site:english.wafa.ps Gaza December 30 2026 latest",
+      "Gaza December 30 2026 site:aa.com.tr/en humanitarian civilian",
+      "Gaza December 30 2026 UN News UNRWA humanitarian update",
+      "Gaza December 30 2026 Al Jazeera BBC latest civilian attacks",
+      "Gaza December 30 2026 MSF ICRC health aid access",
+      "Gaza December 30 2026 latest Palestinian crossings infrastructure"
+    ],
+    "deduplication": "Listed and directly read all nine earlier December 30 heartbeats (00–08). Older records screened indirectly via their exclusions; production not independently rescanned.",
+    "excluded": [
+      "WAFA 178263 daily hospital intake already recorded at 08:44; WAFA 178259 individual casualty reports already recorded at 04:44; WAFA 178254/178256 repeat previously screened flood figures.",
+      "WAFA https://english.wafa.ps/Pages/Details/178266 is a December 30 re-report of B'Tselem's primary December 29 year-end data release, https://www.btselem.org/press_releases/20261229_israel_killed_a_palestinian_child_every_34_hours_on_average_in_2026 (report explicitly dated December 29, figures generally through December 28); no new incident or data revision established. Primary source retrieved; prior-day ledger match not independently established.",
+      "WAFA https://english.wafa.ps/Pages/Details/178265 reports German minister's hopes for increased aid and possible renewed discussions, not a confirmed change in aid access or negotiations.",
+      "JNS senators' medical evacuation letter previously screened; PRCS December 29 evacuation and IFRC MDRPS016 previously recorded; older reports, retrospective analysis and non-Gaza items excluded."
+    ],
+    "limitations": [
+      "Persistent material WHO regional coverage gap, not newly worsened.",
+      "Search results sparse and often older than requested; no qualifying new development verified, not evidence of absence.",
+      "Earlier historical ledger and production not independently rescanned.",
+      "Completion marks search close before commit."
+    ],
+    "production_unchanged": true
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T024451-0800",
+  "scheduled_for": "2026-12-30T02:44:51-08:00",
+  "started_at": "2026-12-30T02:41:30-08:00",
+  "completed_at": "2026-12-30T02:42:29-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-30T01:45:14.868-08:00",
+    "end": "2026-12-30T02:42:29-08:00",
+    "basis": "Previous persisted completion normalized from UTC through current search close; adjacent Gaza-local dates screened for recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "checked",
+      "url": "https://www.ochaopt.org/",
+      "note": "Direct homepage accessible; latest listed update Dec 24 and latest situation report Dec 17 (posted Dec 18)."
+    },
+    "ocha_global": {
+      "status": "checked",
+      "url": "https://www.unocha.org/occupied-palestinian-territory",
+      "note": "Latest indexed briefing Dec 29, previously recorded."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional situation reports inaccessible; regional resource index returned an eight-month-old cached template, global overview accessible; WHO-specific search yielded previously recorded evacuation and older material."
+    },
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 30 2026 casualties strike civilian WAFA",
+      "Gaza December 30 2026 aid crossings food water fuel",
+      "Gaza December 30 2026 hospital ambulance medical evacuation PRCS",
+      "Gaza December 30 2026 displacement floods infrastructure shelter",
+      "Gaza December 30 2026 ceasefire negotiations hostages detention Reuters AP",
+      "Gaza December 30 2026 UN OCHA UNICEF WFP UNRWA humanitarian",
+      "site:english.wafa.ps Gaza December 30 2026",
+      "site:reliefweb.int Gaza December 30 2026 humanitarian",
+      "Gaza December 30 2026 Reuters AP Anadolu civilian attack",
+      "Gaza December 30 2026 Palestine Red Crescent hospital health ministry",
+      "Gaza December 30 2026 latest humanitarian news",
+      "Gaza December 30 2026 \"al-Najjar\" winter emergency committee"
+    ],
+    "deduplication": "Read four preceding heartbeats directly (Dec 29 22:44, 23:44; Dec 30 00:44, 01:44). Earlier records screened via these notes, including prior full-day screening; production not independently rescanned.",
+    "excluded": [
+      "Al Jazeera Dec 30 https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day repeats OCHA flooding figures and names Winter Emergency Committee spokesperson Hassan al-Najjar for previously reported cumulative storm deaths and flood risk; Dec 29 Sawa and PIC already attributed those claims to the committee. No verified in-window publication time or new discrete event; field report describes ongoing displacement/rescue constraints without a distinct dated change. Civil Defence building-collapse risk figure is not a verified new damage count.",
+      "Earlier named-source reports: https://palsawa.com/en/palestinian-news/2026/12/29/after-22-deaths-gaza-emergency-committee-warns-of-harsh-cold-snap-calls-for-urgent-aid ; https://english.palinfo.com/news/2026/12/29/376338/ ; https://shehabnews.net/share/174507 .",
+      "WAFA Dec 30 articles 178254 and 178256 previously screened; IFRC flood report and PRCS 21 patient evacuation previously recorded; older reports and retrospective commentary excluded."
+    ],
+    "limitations": [
+      "WHO regional situation report retrieval remains unavailable; cached resource index does not establish fresh coverage.",
+      "Exact publication time for Al Jazeera article unknown; no new qualifying in-window development verified.",
+      "Earlier historical ledger and production records not independently rescanned.",
+      "Execution began before nominal scheduled time per supplied run clock; timestamps reflect actual search observation close, not a fabricated later time."
+    ],
+    "production_unchanged": true
+  }
+}

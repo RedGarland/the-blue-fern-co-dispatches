@@ -1,0 +1,17 @@
+{
+  "dispatch_slug": "gaza",
+  "edition_date": "2026-12-30",
+  "generated_at": "2026-12-30T19:09:33.213602Z",
+  "audio_status": "audio_file_ready",
+  "audio_file": "2026-12-30.mp3",
+  "audio_url": "/gaza/audio/2026-12-30.mp3",
+  "audio_mime_type": "audio/mpeg",
+  "tts_provider": "openai",
+  "tts_model": "gpt-4o-mini-tts",
+  "tts_voice": "alloy",
+  "audio_duration_seconds": 49.56,
+  "audio_file_size_bytes": 792960,
+  "transcript_url": "https://dispatches.thebluefernco.com/gaza/audio/2026-12-30-transcript.html",
+  "edition_url": "https://dispatches.thebluefernco.com/gaza/editions/2026-12-30/",
+  "script_text": "This is the Gaza Dispatch audio briefing for December 30, 2026.\n\nHere are the key source-backed developments from today's edition.\n\n1. Flooding deepens Gaza shelter crisis. On December 29, the UN humanitarian office reported that flooding had affected 586 households, more than 3,100 people, across 16 displacement sites. This was reported by UN OCHA and Al Jazeera.\n\n2. Israel listed on UNICEF’s 2027 executive board. UNICEF’s official membership roster lists Israel among the board members for 2027. This was reported by UNICEF and Al Jazeera.\n\nFor the full source-backed dispatch, read the December 30, 2026 Gaza edition at dispatches.thebluefernco.com."
+}

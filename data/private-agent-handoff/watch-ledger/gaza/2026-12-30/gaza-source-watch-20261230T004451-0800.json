@@ -1,0 +1,94 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T004451-0800",
+  "scheduled_for": "2026-12-30T00:44:51-08:00",
+  "started_at": "2026-12-30T00:46:09-08:00",
+  "completed_at": "2026-12-30T08:47:29.949Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-29T23:48:11.937-08:00",
+    "end": "2026-12-30T08:47:29.949Z",
+    "basis": "Previous persisted observation close through current search close; adjacent Gaza-local publication dates screened for recall."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261230-wam-awqaf-20m-aed-relief-contribution",
+      "canonical_source_url": "https://www.gulftoday.ae/news/2026/12/30/awqaf-contributes-dhs20-million-to-operation-chivalrous-knight-3-in-gaza",
+      "title": "Awqaf contributes Dhs20 million to Operation Chivalrous Knight 3 in Gaza",
+      "publisher": "Gulf Today (WAM / Emirates News Agency syndicated report)",
+      "source_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip; United Arab Emirates donor",
+      "affected_population": "Palestinian residents and displaced families in Gaza",
+      "affected_system": "Humanitarian relief financing and potential aid delivery capacity",
+      "exact_supporting_passage": "has contributed Dhs20 million to support humanitarian and relief initiatives under Operation Chivalrous Knight 3",
+      "source_type": "State news agency report syndicated by established newspaper; article directly retrieved",
+      "classification": "new",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza December 30 2026 site:un.org / adjacent targeted query batch",
+        "discovered_at": "2026-12-30T08:47:29.949Z",
+        "recall_reason": "Newly retrieved concrete contribution of AED 20 million to a Gaza humanitarian operation; no corresponding finding in 24 December 29 ledger files. Classified as relief financing, not a confirmed improvement in access or deliveries.",
+        "source_displayed_time": "Last updated December 30, 2026 | 12:09",
+        "source_timezone_verified": false,
+        "limitations": "Original contribution date and transfer/disbursement details unknown; displayed update time is consistent with the observation window if UAE local time, but timezone not specified. Original WAM page not separately retrieved. No verified change in crossing access, aid delivered or beneficiary counts."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "degraded",
+      "url": "https://www.ochaopt.org/",
+      "note": "Fresh direct homepage retrieval failed; indexed OCHA OPT reports were accessible but older, including December 10 report."
+    },
+    "ocha_global": {
+      "status": "checked",
+      "url": "https://www.unocha.org/occupied-palestinian-territory",
+      "note": "Latest listed news December 29 flooding briefing, previously recorded; latest situation report listed December 17."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Both regional direct URLs inaccessible; global emergency page accessible. WHO search surfaced older reports and previously recorded PRCS evacuation."
+    },
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 30 2026 killed wounded WAFA",
+      "Gaza December 30 2026 aid displacement flooding UN OCHA",
+      "Gaza December 30 2026 hospital ambulance fuel PRCS",
+      "Gaza December 30 2026 crossings food water WFP UNICEF",
+      "Gaza December 30 2026 ceasefire negotiations hostages Reuters AP",
+      "Gaza December 30 2026 demolition infrastructure civilian Al Jazeera",
+      "Gaza \"December 30, 2026\" Palestinian killed hospital",
+      "Gaza \"December 30, 2026\" humanitarian aid latest",
+      "Gaza \"December 30, 2026\" ceasefire Rafah",
+      "Gaza today December 30 2026 site:english.wafa.ps",
+      "Gaza December 29 30 2026 site:reliefweb.int",
+      "Gaza December 30 2026 site:un.org"
+    ],
+    "deduplication": "Independently read all 24 December 29 hourly heartbeat files, including immediately prior observation close; no older dates or production records independently rescanned.",
+    "excluded": [
+      "December 30 WAFA flooding story repeats OCHA December 29 figures",
+      "IFRC MDRPS016 flood and healthcare assessment previously recorded in 12:44 PT heartbeat",
+      "PRCS 21 patients and 23 companions previously recorded",
+      "75,000 cumulative fatalities and nurse death previously reported; year-end retrospectives and prior-year results excluded"
+    ],
+    "limitations": [
+      "OCHA OPT homepage and WHO regional direct retrieval failed; global fallbacks accessible",
+      "Sparse relevant current-date results; no confirmed new civilian event during observation window",
+      "Funding finding is a reported contribution, not verified aid delivery or improved access; original WAM release not independently retrieved",
+      "Earlier-date ledger and production records not independently rescanned"
+    ],
+    "production_unchanged": true
+  }
+}

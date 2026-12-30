@@ -1,0 +1,66 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T224451-0800",
+  "scheduled_for": "2026-12-29T22:44:51-08:00",
+  "started_at": "2026-12-29T22:49:36-08:00",
+  "completed_at": "2026-12-29T22:51:18.150-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T21:46:27-08:00",
+    "end": "2026-12-29T22:51:18.150-08:00",
+    "basis": "Previous persisted completion through current observation close; adjacent Gaza-local dates searched."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "checked",
+      "url": "https://www.ochaopt.org/",
+      "note": "Latest homepage item December 24; latest situation report December 17, published December 18. No new qualifying update."
+    },
+    "ocha_global": {
+      "status": "checked",
+      "url": "https://www.unocha.org/news/todays-top-news-sudan-ethiopia-occupied-palestinian-territory-yemen",
+      "note": "December 29 briefing on flooding already recorded."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional page inaccessible; global page accessible; indexed medical evacuation and Senate appeal already reported."
+    },
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "site:unocha.org Gaza December 29 30 2026 humanitarian briefing",
+      "Gaza December 30 2026 casualties shooting civilians WAFA Reuters AP",
+      "Gaza December 30 2026 Gaza hospitals ambulance fuel evacuation PRCS",
+      "Gaza December 30 2026 aid crossings food water WFP UNRWA",
+      "Gaza December 30 2026 displaced flooding shelter UNICEF IOM",
+      "Gaza December 30 2026 ceasefire negotiations detainees hostages",
+      "Gaza December 29 2026 latest casualties shelling Gaza WAFA Anadolu",
+      "Gaza December 29 2026 humanitarian aid water fuel crossings flour",
+      "Gaza December 29 2026 hospital ambulance medical evacuation health cluster",
+      "Gaza December 29 2026 flooding displacement civil defense UN",
+      "Gaza December 29 2026 ceasefire negotiations detainees military civilian",
+      "site:reliefweb.int Gaza December 29 2026 humanitarian"
+    ],
+    "deduplication": "Five preceding hourly ledger files (17:44 through 21:44 PT) independently read. Earlier same-day findings compared against available prior run reports, not fully reread; bulk retrieval exceeded tool limit. Production history not independently rescanned.",
+    "excluded": [
+      "December 29 OCHA flooding figures and PRCS 21 patients evacuated previously recorded",
+      "Senators' appeal and pediatric bed capacity previously recorded; pediatric capacity also appears in OCHA December 10 report",
+      "Weekly medical evacuation figure of 129 lacks reliable original source",
+      "Older OCHA, CARE and humanitarian plan reports outside window; year-end retrospective excluded"
+    ],
+    "limitations": [
+      "WHO regional retrieval failed",
+      "Sparse supplementary results; no newly qualifying event verified",
+      "Earlier daily heartbeats and production history not fully reread"
+    ],
+    "production_unchanged": true
+  }
+}

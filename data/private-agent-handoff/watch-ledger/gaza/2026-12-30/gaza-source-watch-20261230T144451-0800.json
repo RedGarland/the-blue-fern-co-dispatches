@@ -1,0 +1,95 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T144451-0800",
+  "scheduled_for": "2026-12-30T14:44:51-08:00",
+  "started_at": "2026-12-30T14:43:34-08:00",
+  "completed_at": "2026-12-30T22:45:44.113Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-30T13:42:00-08:00",
+    "end": "2026-12-30T22:45:44.113Z",
+    "basis": "Previous persisted search close to current search close; same-day recall discoveries separately labeled."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261230-aj-shelling-families-westward-displacement",
+      "canonical_source_url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day",
+      "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "publication_timestamp": null,
+      "event_date": "2026-12-30",
+      "event_time": null,
+      "location": "Eastern Gaza City and southern Gaza Strip; westward displacement areas not individually specified",
+      "affected_population": "Families displaced or re-displaced by reported shelling and gunfire; number unknown",
+      "affected_system": "Civilian displacement and crowded shelter capacity",
+      "exact_supporting_passage": "artillery shelling and gunfire in eastern Gaza City and the south were pushing more families into crowded western areas.",
+      "source_type": "Established international news outlet, attributed on-the-ground correspondent reporting",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza December 30 2026 displacement flooding shelter OCHA",
+        "discovered_at": "2026-12-30T22:45:44.113Z",
+        "source_displayed_time": null,
+        "source_timezone_verified": false,
+        "window_assessment": "Same-day report; publication hour and precise timing of displacement unknown. Not confirmed within latest hour.",
+        "recall_reason": "Specific reported conflict-driven westward displacement distinct from flooding figures; absent from findings in all 14 earlier same-day heartbeats.",
+        "limitations": "Unquantified movement; no independent corroboration, named origin or destination sites, or verified household count. Earlier production coverage and prior-date ledger not verified."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "checked",
+      "url": "https://www.ochaopt.org/",
+      "note": "Homepage latest December 24; global OCHA December 30 update retrieved again and duplicates prior 12:44 finding."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional homepage and emergency reports page inaccessible; global page accessible, no fresh Gaza report surfaced."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza December 30",
+      "WHO Gaza December 30 2026 health evacuation"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 30 2026 casualties wounded WAFA evening",
+      "Gaza December 30 2026 hospital ambulance fuel medical evacuation",
+      "Gaza December 30 2026 aid crossing food water UNRWA WFP UNICEF",
+      "Gaza December 30 2026 displacement flooding shelter OCHA",
+      "Gaza December 30 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza December 30 2026 Palestinian prisoners detention Gaza released",
+      "site:english.wafa.ps Gaza December 30 2026 evening wounded killed",
+      "site:unocha.org Gaza December 30 2026 humanitarian update",
+      "Gaza December 30 2026 ICRC MSF PRCS hospital",
+      "Gaza December 30 2026 latest crossing humanitarian truck fuel",
+      "Gaza December 30 2026 latest news military strike displacement evening",
+      "Gaza December 30 2026 prisons detainees report torture Palestinian Gaza"
+    ],
+    "deduplication": "Read all 14 preceding same-day files and compared findings. Attempt to retrieve additional prior-day files exceeded tool-call limit; earlier production records not independently rescanned.",
+    "excluded": [
+      "WAFA corroboration of Bureij strike is duplicate of 10:44 finding (https://english.wafa.ps/Pages/Details/178268).",
+      "OCHA third-day flood figures already logged; 586-family figure and flood response recycled.",
+      "Egypt Independent report of 344th convoy describes December 29 dispatch; exclude as older event with incomplete prior-date deduplication, not the previously logged 345th convoy.",
+      "Older medical evacuation and cumulative death reports; commentary about policy; general detention reporting not established as new Gaza-specific development.",
+      "Al Jazeera building-risk and winter death estimates not retained because novelty and reconciliation with earlier figures uncertain."
+    ],
+    "limitations": [
+      "WHO regional access remains degraded.",
+      "Publication and event hours of retained finding unverified; qualitative reported displacement only.",
+      "Prior-date deduplication attempt exceeded tool-call limit; production records not rescanned.",
+      "Completion timestamp is search close before persistence."
+    ],
+    "production_unchanged": true
+  }
+}

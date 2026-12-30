@@ -1,0 +1,108 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261229T164451-0800",
+  "scheduled_for": "2026-12-29T16:44:51-08:00",
+  "started_at": "2026-12-29T16:48:00-08:00",
+  "completed_at": "2026-12-29T16:49:10-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-29",
+    "start": "2026-12-29T15:41:44.988-08:00",
+    "end": "2026-12-29T16:49:10-08:00",
+    "basis": "Previous persisted observation close through current observation close; adjacent dates considered for recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "priority_sources": [
+      {
+        "source": "OCHA OPT",
+        "url": "https://www.ochaopt.org/",
+        "status": "accessible",
+        "note": "Latest listing December 24; situation report December 17 posted December 18."
+      },
+      {
+        "source": "WHO regional",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "status": "failed",
+        "note": "Direct retrieval failed."
+      },
+      {
+        "source": "WHO global",
+        "url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+        "status": "accessible",
+        "note": "No December 2026 dated update found on overview."
+      },
+      {
+        "source": "OCHA global",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ethiopia-occupied-palestinian-territory-yemen",
+        "status": "accessible",
+        "note": "December 29 flood briefing previously captured."
+      }
+    ],
+    "priority_search_queries": [
+      "OCHA OPT Gaza WHO updates",
+      "site:who.int Gaza December 29 2026 WHO medical evacuation"
+    ],
+    "search_budget": 12,
+    "additional_targeted_searches": 13,
+    "additional_search_queries_submitted": 13,
+    "search_queries": [
+      "Gaza December 29 2026 latest casualties displacement aid",
+      "Gaza December 29 2026 hospital ambulance medical evacuation fuel",
+      "Gaza December 29 2026 crossings trucks food water",
+      "Gaza December 29 2026 ceasefire negotiations hostages detention",
+      "site:unocha.org Gaza December 29 2026 flooding",
+      "site:reliefweb.int Gaza December 29 2026 humanitarian",
+      "site:english.wafa.ps Gaza December 29, 2026 killed wounded",
+      "Gaza December 29 2026 PRCS UNICEF WFP UNRWA latest aid",
+      "Gaza December 29 2026 Reuters Anadolu AP latest Gaza strikes",
+      "Gaza December 29 2026 hospital medical supplies latest Gaza news Arabic",
+      "غزة 29 ديسمبر 2026 شهداء مستشفيات معابر مساء",
+      "Gaza December 29 2026 humanitarian aid UN news latest",
+      "Gaza December 29 2026 PRCS latest aid UNICEF WFP UNRWA"
+    ],
+    "prior_heartbeats_screened": 16,
+    "prior_heartbeat_dates": [
+      "2026-12-29"
+    ],
+    "dedup_scope": "All 16 earlier same-day heartbeats fetched and parsed; earlier dates and production not independently rescanned.",
+    "exclusions": [
+      {
+        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+        "reason": "Previously captured child death, casualty updates and continuing conditions."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178244",
+        "reason": "Previously captured flooding."
+      },
+      {
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ethiopia-occupied-palestinian-territory-yemen",
+        "reason": "Previously captured flood assessment."
+      },
+      {
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-flood-2026-dref-operation-appeal-mdrps016",
+        "reason": "Previously captured IFRC assessment."
+      },
+      {
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-emergency-response-activity-update-62-1-30-november-2026-enar",
+        "reason": "December 28 publication covering November; retrospective, no newly verified operational change."
+      },
+      {
+        "url": "https://gazanews.live/en/day/2026-12-29",
+        "reason": "Aggregator claims on flour allocation, ambulances and civil defence fuel lacked traceable primary confirmation in returned evidence; not promoted."
+      }
+    ],
+    "limitations": [
+      "WHO regional retrieval failed.",
+      "One supplementary search exceeded the explicit 12-query cap; no further searches performed.",
+      "Search indexing and same-day deduplication are bounded; earlier-date and production records not independently rescanned.",
+      "No new qualifying development verified; not evidence of absence of events.",
+      "completed_at is last observed local timestamp before persistence."
+    ],
+    "production_changes": false
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T224451-0800",
+  "scheduled_for": "2026-12-30T22:44:51-08:00",
+  "started_at": "2026-12-30T22:44:37-08:00",
+  "completed_at": "2026-12-31T06:47:07.374Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-31T05:45:56.112Z",
+    "end": "2026-12-31T06:47:07.374Z",
+    "basis": "Previous persisted observation close; same-day recall and adjacent Gaza-local date screened; earlier reports identified as recall misses."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261230-petroleum-authority-cooking-gas-11557-beneficiaries",
+      "canonical_source_url": "https://shehabnews.net/en/post?id=174668&slug=gaza-petroleum-authority-announces-cooking-gas-distribution-plan-after-five-trucks-enter",
+      "title": "Gaza Petroleum Authority Announces Cooking Gas Distribution Plan After Five Trucks Enter",
+      "publisher": "Shehab News Agency",
+      "source_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "publication_timestamp": null,
+      "event_date": "2026-12-30",
+      "event_time": null,
+      "location": "Gaza Strip, all governorates; crossing unspecified",
+      "affected_population": "Approximately 11,557 listed beneficiaries of cooking gas distribution",
+      "affected_system": "Household cooking fuel access and distribution",
+      "exact_supporting_passage": "The shipment will be distributed to about 11,557 citizens on approved lists.",
+      "source_type": "Local news agency quoting named Gaza General Petroleum Authority statement; corroborating local reporting of same statement",
+      "classification": "new",
+      "confidence": "medium",
+      "discovery_context": {
+        "query": "Gaza cooking gas 11557 five trucks December 30 2026 petroleum corporation",
+        "discovered_at": "2026-12-31T06:47:07.374Z",
+        "recall_reason": "Distinct dated shipment and planned beneficiary allocation absent from all 22 previous same-day heartbeat findings; surfaced via Al-Quds overview and targeted search. Not a confirmed event during the past hour.",
+        "source_displayed_time": "December 30 2026 18:36, timezone not explicitly assigned to article",
+        "source_timezone_verified": false,
+        "corroborating_urls": [
+          "https://palsawa.com/en/palestinian-news/2026/12/30/gaza-5-cooking-gas-trucks-enter-distributed-to-11-557-beneficiaries",
+          "https://safa.ps/post/428072/%D8%AF%D8%AE%D9%88%D9%84-5-%D8%B4%D8%A7%D8%AD%D9%86%D8%A7%D8%AA-%D8%BA%D8%A7%D8%B2-%D9%84%D8%BA%D8%B2%D8%A9"
+        ],
+        "limitations": "Underlying authority statement not separately obtained. Multiple reports cite same authority, not independent confirmation. Reports describe five trucks but Safa's quoted statement specifies 4.5 truckloads; exact delivered volume uncertain. Planned 11,352 recipients of 8 kg and 205 recipients of 6 kg; actual distribution completion not verified. Safa publication explicitly 18:33 Jerusalem time (08:33 PT), before window."
+      }
+    }
+  ],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "success",
+      "url": "https://www.ochaopt.org/",
+      "note": "Latest homepage update December 24. OCHA global December 30 bulletin accessible; flooding already logged."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional homepage and situation reports inaccessible; global emergency page accessible; targeted WHO search returned no new WHO update."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza latest update",
+      "WHO Gaza December 30 2026 health evacuation"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 31 2026 latest killed injured WAFA",
+      "Gaza December 30 31 2026 hospital ambulance fuel medical evacuation",
+      "Gaza December 30 31 2026 aid crossings trucks food water",
+      "Gaza December 30 31 2026 flooding displacement shelters infrastructure",
+      "Gaza December 30 31 2026 ceasefire negotiations hostages detainees Reuters AP",
+      "Gaza December 30 31 2026 UN OCHA humanitarian update",
+      "Gaza latest December 31 2026 Palestine news this morning",
+      "Gaza December 30 2026 site:aljazeera.com Gaza latest",
+      "Gaza December 31 2026 site:aa.com.tr Gaza",
+      "Gaza December 30 2026 site:reliefweb.int Gaza humanitarian",
+      "Gaza December 30 2026 site:un.org Gaza aid flooding",
+      "Gaza cooking gas 11557 five trucks December 30 2026 petroleum corporation"
+    ],
+    "deduplication": "Retrieved and parsed all 22 preceding same-day heartbeat files; compared findings and previous run exclusion notes. Prior-day and production records not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178268",
+        "reason": "Bureij strike previously logged."
+      },
+      {
+        "url": "https://www.anews.com.tr/world/2026/12/30/3-more-gazans-killed-11-injured-in-israeli-attacks-despite-ceasefire",
+        "reason": "Bureij and Deir al-Balah reports duplicate; Jabalia fatality identity conflicts with earlier WAFA report and was not independently resolved."
+      },
+      {
+        "url": "https://alquds.com/en/posts/534685-occupation-army-helicopter-raid-targets-a-house-in-al-shati-camp-resulting-in",
+        "reason": "Unnamed sources/no clear attribution for three injuries or flooding breakdown; not independently verified."
+      },
+      {
+        "url": "https://alquds.com/en/posts/534693-palestinians-killed-and-others-injured-in-occupation-army-shelling-on-gaza",
+        "reason": "Overlapping casualties and flooding; additional injury and evacuation death claims lack sufficiently specific attribution. Cooking gas claim traced separately to named authority."
+      },
+      {
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-occupied-palestinian-territory-yemen",
+        "reason": "Previously logged flooding update."
+      }
+    ],
+    "limitations": [
+      "WHO regional access remains degraded.",
+      "Finding is an earlier same-day recall miss, not confirmed new within hourly window.",
+      "Historical production and prior-day records not independently rescanned.",
+      "completed_at denotes observation close before persistence."
+    ],
+    "production_unchanged": true
+  }
+}

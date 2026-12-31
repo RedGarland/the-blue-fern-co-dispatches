@@ -1,0 +1,94 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T194451-0800",
+  "scheduled_for": "2026-12-30T19:44:51-08:00",
+  "started_at": "2026-12-30T19:48:07-08:00",
+  "completed_at": "2026-12-31T03:49:37.816Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-31T02:42:16.977Z",
+    "end": "2026-12-31T03:49:37.816Z",
+    "basis": "Previous persisted observation close through current search close; same-day recall and adjacent Gaza-local date screened."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "success",
+      "url": "https://www.ochaopt.org/",
+      "note": "Direct homepage accessible; latest listed update December 24. Global December 30 daily bulletin accessible; previously logged flooding assessment."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional emergency situation reports returned internal error. Global emergency page accessible; no December 2026 match on page or new WHO Gaza update in mandatory query."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza December 30 2026",
+      "WHO Gaza health update December 30 2026"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 31 2026 latest WAFA killed injured",
+      "Gaza December 30 31 2026 hospital ambulance evacuation fuel",
+      "Gaza December 31 2026 aid crossings food water",
+      "Gaza December 30 31 2026 displacement flooding infrastructure",
+      "Gaza December 30 31 2026 ceasefire negotiations detainees hostages",
+      "Gaza December 30 31 2026 UNICEF UNRWA WFP ICRC MSF",
+      "غزة 31 ديسمبر 2026 قصف مستشفيات معابر",
+      "Gaza after:2026-12-30 before:2027-01-01 site:english.wafa.ps",
+      "Gaza after:2026-12-30 before:2027-01-01 site:aa.com.tr",
+      "Gaza December 30 2026 latest AP Reuters Al Jazeera evening",
+      "Gaza after:2026-12-30 before:2027-01-01 site:reliefweb.int",
+      "Gaza December 31 2026 Ahmed Muhanna Ibrahim al Ghandour"
+    ],
+    "deduplication": "Retrieved all 19 previous December 30 heartbeats (00–18); checked prior exclusion notes as needed. No new qualifying finding established. Prior-day ledger content not independently reread; production not rescanned.",
+    "excluded": [
+      {
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-occupied-palestinian-territory-yemen",
+        "reason": "Already recorded in 12:44 heartbeat."
+      },
+      {
+        "url": "https://apnews.com/article/mideast-syria-israel-turkey-december-30-2026-3f071bcb9d946e62e5ffb7f6c6fe8bad",
+        "reason": "AP corroborates previously logged Bureij apartment strike and two fatalities; also reports military confirmation and claimed targeting of military operatives. No new incident or established civilian status; corroboration only, not a new qualifying finding."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/3-palestinians-killed-11-injured-in-israeli-attacks-in-gaza-despite-ceasefire/4176171",
+        "reason": "Bureij strike and Deir al-Balah injury already recorded. Conflicting or potentially distinct northern fatality identity remains unresolved; no new independent corroboration. Not counted."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178259",
+        "reason": "Previously logged individual casualty reports."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178263",
+        "reason": "Previously logged daily toll."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178256",
+        "reason": "Previously screened winter emergency committee risk estimates and OCHA flood figures; no new verified change."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178254",
+        "reason": "Previously screened OCHA flood figures."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children",
+        "reason": "Previously screened governance story; no documented new Gaza humanitarian operational or civilian-impact change."
+      }
+    ],
+    "limitations": [
+      "Regional WHO retrieval failure; global fallback accessible.",
+      "Search responses surfaced a limited set of overlapping results; absence of new findings is not proof of absence of developments.",
+      "Prior-day ledger and production not rescanned.",
+      "Completed_at denotes observation close before persistence."
+    ],
+    "production_unchanged": true
+  }
+}

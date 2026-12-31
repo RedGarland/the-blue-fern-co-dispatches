@@ -1,0 +1,94 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T154451-0800",
+  "scheduled_for": "2026-12-31T15:44:51-08:00",
+  "started_at": "2026-12-31T15:46:46-08:00",
+  "completed_at": "2026-12-31T15:47:52-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T22:44:20.000Z",
+    "end": "2026-12-31T15:47:52-08:00",
+    "basis": "Prior heartbeat observation close through current close, with bounded same-day recall; source posting times not verified."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261231-ocha-unosat-early-december-shelter-flood-extent",
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "title": "Humanitarian Situation Report | 31 December 2026",
+      "publisher": "UN OCHA",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_date_start": "2026-12-04",
+      "event_date_end": "2026-12-08",
+      "location": "Four Gaza governorates, excluding Rafah",
+      "affected_population_system": "Preliminary UNOSAT analysis estimates flooding, rain and wind affected about 53,850 shelters accommodating about 236,000 people in the December 4–8 period.",
+      "affected_population": "Approximately 236,000 people living in affected shelters",
+      "affected_system": "Displacement shelter and winter protection",
+      "exact_supporting_passage": "affected approximately 53,850 shelters, where about 236,000 people were living",
+      "source_type": "Official UN humanitarian report relaying preliminary satellite-based assessment",
+      "classification": "new",
+      "confidence": "high",
+      "bounded_discovery_context": "December 31 OCHA report retrieved in mandatory check and additional flooding query. Newly recorded quantitative assessment for December 4–8, distinct from previous December 16–17 flood record; possible population overlap, do not sum. Preliminary estimate, not a new hourly event; original UNOSAT analysis not independently retrieved.",
+      "corroborating_urls": []
+    },
+    {
+      "finding_id": "gaza-20261231-btselem-annual-child-injury-assessment",
+      "canonical_source_url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says",
+      "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+      "publisher": "Al Jazeera",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_date_start": "2026-01-01",
+      "event_date_end": "2026-12-28",
+      "location": "Gaza Strip",
+      "affected_population_system": "B’Tselem annual review, as reported by Al Jazeera, counts 5,520 wounded in Gaza, including 1,628 children and teenagers; age breakdown not previously logged in reviewed watch records.",
+      "affected_population": "Injured Palestinians, including children and teenagers",
+      "affected_system": "Civilian protection and healthcare burden",
+      "exact_supporting_passage": "another 5,520 were wounded, including 1,628 children and teenagers",
+      "source_type": "Established reporting of named human rights monitoring organization’s annual assessment",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": "Found in December 31 Al Jazeera targeted search; article says annual review primarily covers January 1–December 28. Underlying B’Tselem review not retrieved. Newly identified age-disaggregated assessment, not incremental casualties or confirmed hourly event. Do not add to existing injury tallies.",
+      "corroborating_urls": []
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "December 31 humanitarian report retrieved.",
+      "who_regional": "Regional situation-report endpoint inaccessible.",
+      "who_global": "Global conflict emergency page accessible; no distinct same-day direct WHO update retrieved."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 39,
+    "prior_heartbeat_dates": [
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "General Gaza casualties, hospitals, aid and crossings",
+      "WAFA evening Gaza",
+      "Anadolu Gaza aid, hospitals and ceasefire",
+      "Al Jazeera Gaza",
+      "UNRWA report 242",
+      "UNICEF, WFP, ICRC, MSF",
+      "B’Tselem annual review",
+      "Reuters/AP crossing, detainees and ceasefire",
+      "Hospital, ambulance and medical evacuation",
+      "Flooding, displacement, water and aid",
+      "WAFA dated casualty updates",
+      "UNRWA report 242 alternate query"
+    ],
+    "excluded": "Previously logged OCHA hospital generator, WASH, mid-December flooding, winter shelter, food aid, logistics, rehabilitation and health surveillance; prior WAFA and Anadolu casualty reports, dialysis, medical evacuation, OHCHR assessment; general repeated descriptions; West Bank-only reports; UNRWA landing page lacks report substance.",
+    "limitations": "Regional WHO endpoint inaccessible. UNRWA report 242 title and publication date retrieved but no report body. Primary UNOSAT and B’Tselem analyses not independently retrieved. Both findings are newly recorded assessments rather than demonstrated events within the hourly window. Prior 39 heartbeat files across December 30–31 reviewed for duplication; historical production records not rescanned. completed_at is observation close before persistence. No approval, publishing or schedule changes."
+  }
+}

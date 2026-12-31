@@ -1,0 +1,94 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T234451-0800",
+  "scheduled_for": "2026-12-31T07:44:51Z",
+  "started_at": "2026-12-31T07:49:32Z",
+  "completed_at": "2026-12-31T07:51:09.645Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-31T06:47:07.374Z",
+    "end": "2026-12-31T07:51:09.645Z",
+    "basis": "Previous persisted observation close; same-day and adjacent Gaza-local date recall screened."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "success",
+      "url": "https://www.ochaopt.org/",
+      "note": "Latest homepage update December 24; OCHA global December 30 bulletin read, flooding previously logged."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional homepage and regional situation report page both inaccessible. Global page accessible; no new December 2026 item identified there or in targeted search."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza health December 30 2026"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 31 2026 casualties aid WAFA",
+      "Gaza December 30 2026 OCHA UN humanitarian update",
+      "Gaza December 31 2026 hospital ambulance fuel evacuation",
+      "Gaza December 30 31 2026 WFP UNICEF UNRWA water food shelter",
+      "Gaza December 31 2026 crossing ceasefire hostage detention Reuters AP",
+      "Gaza December 31 2026 displacement flood infrastructure civil defence",
+      "Gaza December 31 2026 Palestine Red Crescent MSF ICRC",
+      "غزة 31 ديسمبر 2026 إصابات مساعدات مستشفيات",
+      "Gaza December 30 2026 cooking gas trucks distribution humanitarian",
+      "Gaza December 31 2026 latest attacks aid Al Jazeera Anadolu",
+      "Gaza 31 December 2026 latest Palestinian news this morning",
+      "Gaza 30 December 2026 humanitarian aid crossing hospital latest site:reliefweb.int"
+    ],
+    "deduplication": "All 23 preceding same-day heartbeat files retrieved and parsed in three bounded batches; findings compared and latest exclusion notes consulted. Prior-day and production records not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178268",
+        "reason": "Bureij incident previously logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178263",
+        "reason": "Daily casualty update previously logged."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/30/gaza-extreme-cold-claims-over-21-lives-amid-acute-medical-shortages",
+        "reason": "Medical shortage report previously logged."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/30/gaza-5-cooking-gas-trucks-enter-distributed-to-11-557-beneficiaries",
+        "reason": "Previous hourly finding, same authority statement."
+      },
+      {
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-occupied-palestinian-territory-yemen",
+        "reason": "Flooding bulletin previously logged."
+      },
+      {
+        "url": "https://alquds.com/en/posts/534693-palestinians-killed-and-others-injured-in-occupation-army-shelling-on-gaza",
+        "reason": "Previously screened; overlapping incidents and unattributed additional claims remain uncorroborated."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says",
+        "reason": "Previously screened year-end assessment, no verified new Gaza development identified."
+      },
+      {
+        "url": "https://en.yenisafak.com/world/israeli-attacks-kill-3-palestinians-in-gaza-injure-11-3727352",
+        "reason": "Overlapping casualty reports; identity conflict unresolved."
+      }
+    ],
+    "limitations": [
+      "WHO regional access remains degraded.",
+      "Search indexing and publication time precision limit hourly coverage; no claim of exhaustive absence.",
+      "Historical production and prior-day records not independently rescanned.",
+      "completed_at denotes observation close before persistence."
+    ],
+    "production_unchanged": true
+  }
+}

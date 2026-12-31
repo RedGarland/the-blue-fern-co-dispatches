@@ -1,0 +1,77 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T134451-0800",
+  "scheduled_for": "2026-12-31T13:44:51-08:00",
+  "started_at": "2026-12-31T13:40:41-08:00",
+  "completed_at": "2026-12-31T21:43:33.405Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T12:42:40-08:00",
+    "end": "2026-12-31T21:43:33.405Z",
+    "basis": "Prior recorded observation close to current observation close; bounded same-day recall. Nominal scheduled slot differs from actual start."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261231-ocha-snapshot-medical-evacuations-dec16-29",
+      "canonical_source_url": "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-30-december-2026",
+      "title": "Reported impact snapshot | Gaza Strip (30 December 2026)",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_date_start": "2026-12-16",
+      "event_date_end": "2026-12-29",
+      "event_time": null,
+      "location": "Gaza Strip; Rafah and Kerem Shalom crossings",
+      "affected_population_system": "124 patients including 27 children and 145 companions reportedly evacuated during December 16–29. Distinct realized throughput across both crossings, not an increase or decrease inferred from earlier reported permitted capacity.",
+      "affected_population": "Patients requiring treatment outside Gaza, including children, and their companions",
+      "affected_system": "Medical evacuation and crossing access",
+      "exact_supporting_passage": "124 patients, including 27 children, and 145 companions were evacuated via Rafah and Kerem Shalom crossings.",
+      "supporting_passage": "124 patients, including 27 children, and 145 companions were evacuated via Rafah and Kerem Shalom crossings.",
+      "source_type": "Primary UN humanitarian impact snapshot, extracted PDF text",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": "OCHA search returned December 30 snapshot and December 31 ReliefWeb posting. Direct OCHA landing page and PDF text were retrieved; screenshot failed. Exact original posting time unknown. Reviewed 37 prior December 30–31 heartbeat finding arrays; prior entries describe permitted Rafah throughput and waiting lists, not this realized two-crossing count. Not a newly occurring hourly event; production records not rescanned.",
+      "corroborating_urls": [
+        "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-30-december-2026"
+      ],
+      "supporting_document_url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_30_December_2026.pdf"
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "December 31 situation report indexed and prior findings screened; December 30 impact snapshot landing page and PDF text retrieved; screenshot inaccessible.",
+      "who_regional": "Regional situation report endpoint inaccessible.",
+      "who_global": "Global emergency page retrieved; targeted WHO search did not identify a newer direct update."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 37,
+    "prior_heartbeat_dates": [
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "WAFA and Anadolu casualty reports",
+      "aid crossing fuel hospital dialysis evacuation",
+      "ceasefire negotiations detention hostages",
+      "UNICEF WFP UNRWA ICRC displacement water",
+      "Al Jazeera Middle East Eye i24 B'Tselem human shields",
+      "infrastructure shelter weather",
+      "Anadolu Gaza City injuries",
+      "B'Tselem annual review primary search",
+      "WAFA evening casualties",
+      "UN December 31 briefing",
+      "latest humanitarian access and medical evacuation",
+      "B'Tselem annual review Gaza"
+    ],
+    "excluded": "Already recorded WAFA daily casualties, Halawa and al-Mawasi deaths and injury follow-up, Al-Shati and Tuffah injuries, annual evacuation deaths and Rafah capacity, previously assessed OCHA material and annual B'Tselem retrospective; unverified ten-patient departure report from secondary and AI-assisted sites excluded; no independently verified newer hourly event established.",
+    "limitations": "WHO regional endpoint failed; UN briefing direct retrieval and OCHA PDF screenshot failed, though useful coverage remained. PDF text used only for explicit prose count, not uncertain graphic/table extraction. Prior ledger review recovered after initial oversized tool batch. Historical production and earlier ledger dates not independently rescanned. No approvals, publication, or scheduling changes. completed_at is observation close before durable write."
+  }
+}

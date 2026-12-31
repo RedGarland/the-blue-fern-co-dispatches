@@ -1,0 +1,135 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T034451-0800",
+  "scheduled_for": "2026-12-31T03:44:51-08:00",
+  "started_at": "2026-12-31T03:48:25-08:00",
+  "completed_at": "2026-12-31T03:49:53-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T02:48:06.915-08:00",
+    "end": "2026-12-31T03:49:53-08:00",
+    "basis": "Prior persisted observation close to current search close, with bounded adjacent-date recall."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://english.palinfo.com/reports/2026/12/30/376380/",
+      "title": "Gaza’s healthcare 2026: Hospitals struggle, patients suffer",
+      "publisher": "Palestinian Information Center",
+      "source_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip",
+      "source_type": "Local news report directly attributing figures to named Gaza Health Ministry spokesperson Zaher al-Wahidi",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "corroborating_urls": [],
+      "finding_id": "gaza-20261230-pic-hospital-generator-operational-inventory",
+      "affected_population_system": "Patients relying on hospital power; ministry spokesperson reports 44 of 116 generators operating (38%); ICU, neonatal, dialysis and emergency services at risk.",
+      "supporting_passage": "only 44 of the territory’s 116 generators remained operational",
+      "bounded_discovery_context": "Newly retrieved December 30 year-end assessment; quantified territory-wide operational generator inventory was absent from 27 prior heartbeat findings. Previous Rantisi temporary restoration already recorded. Exact assessment time and ministry original statement unavailable; no hourly change inferred. EUPAC December 31 derivative search excerpt cites same figures, but full page inaccessible and not independent."
+    },
+    {
+      "canonical_source_url": "https://english.palinfo.com/reports/2026/12/30/376380/",
+      "title": "Gaza’s healthcare 2026: Hospitals struggle, patients suffer",
+      "publisher": "Palestinian Information Center",
+      "source_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip",
+      "source_type": "Local news report directly attributing figures to named Gaza Health Ministry spokesperson Zaher al-Wahidi",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "corroborating_urls": [],
+      "finding_id": "gaza-20261230-pic-medical-referral-backlog-year-end",
+      "affected_population_system": "Approximately 20,800 patients awaiting external treatment referral, including children and cancer patients; report also attributes 580 deaths while waiting during 2026 to ministry spokesperson, versus 380 in earlier December 27 update; definitions and reconciliation unverified.",
+      "supporting_passage": "approximately 20,800 patients were awaiting referral for treatment abroad",
+      "bounded_discovery_context": "Newly retrieved December 30 assessment, absent from 27 prior heartbeat findings; not established as in-hour publication or event. Earlier December 27 estimate was approximately 20,000 awaiting travel approvals, a potentially different measure. Do not infer 800 additional patients or 200 additional deaths over three days. Ministry original statement unavailable; use as attributed recall only."
+    }
+  ],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "success",
+      "url": "https://www.ochaopt.org/",
+      "note": "Homepage latest update December 24; no new dated bulletin."
+    },
+    "ocha_global": {
+      "status": "success",
+      "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-occupied-palestinian-territory-yemen",
+      "note": "December 30 flooding update previously logged."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional landing and situation reports inaccessible; global page accessible and latest listed updates predate window."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza latest",
+      "WHO Gaza December 31 2026 health update"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 31 2026 casualties WAFA airstrike injury",
+      "Gaza December 31 2026 health ministry generators shortages hospital Wahidi",
+      "Gaza December 31 2026 UN humanitarian aid displacement flooding water",
+      "Gaza December 31 2026 crossings fuel food aid trucks",
+      "Gaza December 31 2026 ceasefire negotiations detention hostages Reuters AP",
+      "Gaza December 31 2026 ambulance medical evacuation Red Crescent",
+      "Gaza \"44\" \"116\" generators December 2026 health ministry",
+      "Gaza December 31 2026 site:palinfo.com hospitals generators",
+      "Gaza December 31 2026 site:un.org OR site:unicef.org OR site:wfp.org OR site:icrc.org",
+      "Gaza December 31 2026 غزة مستشفيات إصابات معابر",
+      "Gaza December 31 2026 latest site:aa.com.tr OR site:aljazeera.com OR site:reuters.com",
+      "Gaza December 31 2026 health hospital patients backlog Palestinian Information Center"
+    ],
+    "deduplication": "Read and compared findings from all 24 December 30 and three December 31 prior heartbeat files. Historical production and earlier days not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178268",
+        "reason": "Duplicate Bureij incident."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178263",
+        "reason": "Duplicate daily tally."
+      },
+      {
+        "url": "https://aa.com.tr/en/middle-east/israeli-airstrike-gunfire-injure-4-palestinians-in-gaza-city-in-fresh-ceasefire-violations/4176508",
+        "reason": "Duplicate Al-Shati and Tuffah findings."
+      },
+      {
+        "url": "https://en.antaranews.com/amp/news/452129/twenty-five-tnimedical-personnel-complete-gaza-relief-mission",
+        "reason": "Duplicate medical rotation."
+      },
+      {
+        "url": "https://english.palinfo.com/news/2026/12/30/376403/",
+        "reason": "Duplicate Rantisi restoration."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says",
+        "reason": "Prior year-end assessment, no new dated development established."
+      },
+      {
+        "url": "https://themalteseherald.com/2026/12/31/up-to-four-children-killed-in-gaza-by-israeli-forces-since-christmas/",
+        "reason": "Retrospective incidents outside observation window; no independently retrieved source confirming new death timing; do not promote."
+      }
+    ],
+    "limitations": [
+      "WHO regional unavailable.",
+      "EUPAC derivative report full retrieval failed; PIC source accessible.",
+      "Two newly discovered metrics from same named official and report, not independently corroborated or confirmed hourly changes.",
+      "Search engine returned some stale or unrelated matches despite recency constraints.",
+      "No production rescan."
+    ],
+    "production_unchanged": true
+  }
+}

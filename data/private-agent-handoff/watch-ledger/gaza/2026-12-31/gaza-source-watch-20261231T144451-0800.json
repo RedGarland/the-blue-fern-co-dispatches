@@ -1,0 +1,96 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T144451-0800",
+  "scheduled_for": "2026-12-31T14:44:51-08:00",
+  "started_at": "2026-12-31T14:42:10-08:00",
+  "completed_at": "2026-12-31T22:44:20.000Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T13:43:33.405-08:00",
+    "end": "2026-12-31T22:44:20.000Z",
+    "basis": "Prior recorded observation close through current observation close, with bounded same-day recall; exact source posting times unavailable."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261231-ocha-fao-unosat-cropland-resumed",
+      "canonical_source_url": "https://www.unocha.org/news/todays-top-news-sudan-mozambique-occupied-palestinian-territory-lebanon",
+      "title": "Today's top news: Sudan, Mozambique, Occupied Palestinian Territory, Lebanon",
+      "publisher": "UN OCHA",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_date_start": null,
+      "event_date_end": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Farmers have started or resumed cultivation on over two square kilometres, mostly previously damaged cropland; limited recovery of local food production.",
+      "affected_population": "Gaza farmers and people reliant on local food production",
+      "affected_system": "Agriculture and food access",
+      "exact_supporting_passage": "farmers have begun or resumed cultivation of over 2 square kilometres of land within Gaza.",
+      "source_type": "Official UN humanitarian briefing relaying FAO and UNOSAT assessment",
+      "classification": "new",
+      "confidence": "high",
+      "bounded_discovery_context": "December 31 OCHA briefing recovered via OCHA country index. OCHA says the assessment was released today; exact posting time and cultivation dates unknown. Original FAO/UNOSAT assessment not independently retrieved. Distinct from prior ledger food-aid and bread-production records; same-day recall, not a confirmed hourly event.",
+      "corroborating_urls": []
+    },
+    {
+      "finding_id": "gaza-20261231-ohchr-december-airstrike-intensification",
+      "canonical_source_url": "https://palestine.ohchr.org/node/282",
+      "title": "Israeli violations of Palestinian rights continued unabated through the end of 2026",
+      "publisher": "UN Human Rights Office – Palestine",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_date_start": null,
+      "event_date_end": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "OHCHR documents an intensification of airstrikes in the second half of December, predominantly affecting displaced families' tents and residential buildings.",
+      "affected_population": "Displaced families and residents in Gaza",
+      "affected_system": "Civilian protection and shelter",
+      "exact_supporting_passage": "Airstrikes intensified in the second half of the month, mostly hitting tents housing displaced families and residential buildings.",
+      "source_type": "Primary UN human rights monitoring statement",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": "Reached directly from December 31 OCHA briefing. Newly recorded period-level pattern, not a new individual strike; no duplication of previously recorded specific casualty incidents or addition to casualty totals. Exact publication and incident times unknown.",
+      "corroborating_urls": [
+        "https://www.unocha.org/news/todays-top-news-sudan-mozambique-occupied-palestinian-territory-lebanon"
+      ]
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "December 31 report retrieved; previously recorded items screened; OCHA global daily briefing retrieved.",
+      "who_regional": "Regional situation report endpoint inaccessible.",
+      "who_global": "Global emergency page accessible; no distinct direct update identified in targeted search."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 38,
+    "prior_heartbeat_dates": [
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "WHO global rehabilitation and evacuation",
+      "hospital generators engine oil",
+      "WAFA and Anadolu civilian casualties",
+      "aid crossings ceasefire negotiations detainees",
+      "UNRWA flooding shelter food water",
+      "UNICEF WFP ICRC humanitarian access",
+      "WAFA latest",
+      "Anadolu latest",
+      "Al Jazeera latest",
+      "Reuters AP aid and healthcare",
+      "UNRWA report 242",
+      "OCHA daily briefing"
+    ],
+    "excluded": "Previously recorded OCHA generator, WASH, cash assistance, shelter, logistics, rehabilitation, respiratory disease, meningitis, hearing aid and bread findings; already recorded WAFA and Anadolu casualties, dialysis and medical evacuation material; unrelated or recycled sources; UNRWA 242 landing page has title/date only, no report substance retrieved.",
+    "limitations": "WHO regional inaccessible; UNRWA report 242 substance unavailable; original FAO/UNOSAT assessment not retrieved. Prior 38 heartbeat finding summaries screened across December 30–31, not historical production records. Exact posting times unavailable, so same-day newly identified assessments rather than confirmed hourly developments. completed_at denotes observation close before write. No approval, publication or schedule changes."
+  }
+}

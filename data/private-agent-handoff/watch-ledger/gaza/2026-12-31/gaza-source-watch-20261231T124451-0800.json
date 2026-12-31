@@ -1,0 +1,75 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T124451-0800",
+  "scheduled_for": "2026-12-31T12:44:51-08:00",
+  "started_at": "2026-12-31T12:41:27-08:00",
+  "completed_at": "2026-12-31T12:42:40-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T11:48:27-08:00",
+    "end": "2026-12-31T12:42:40-08:00",
+    "basis": "Prior persisted observation close to current search close; bounded same-day recall of material new information. Scheduled slot is nominal; observed start and close preceded it."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261231-halawa-camp-nine-injured-followup",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/palestinian-woman-killed-9-injured-in-israeli-strike-on-gaza-displacement-camp/4177431",
+      "title": "Palestinian woman killed, 9 injured in Israeli strike on Gaza displacement camp",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": "2026-12-31",
+      "event_time": null,
+      "location": "Halawa displacement camp, northern Gaza Strip",
+      "affected_population_system": "Nine people reportedly injured in the previously identified Halawa camp strike; individual status and identities not established. Previously logged woman's fatality not counted again.",
+      "affected_population": "Nine unnamed injured people",
+      "affected_system": "Displacement camp and civilian protection",
+      "supporting_passage": "nine others were injured in an Israeli strike on a displacement camp in the northern Gaza Strip",
+      "exact_supporting_passage": "nine others were injured in an Israeli strike on a displacement camp in the northern Gaza Strip",
+      "source_type": "Established news agency report citing unnamed medical source",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": "Surfaced during WHO-targeted search and confirmed through targeted Halawa casualty search and direct Anadolu article retrieval. Previous 11:44 slot recorded the woman's death but not nine injuries; prior December 30 Bureij nine-injury report concerns a different location and date. Reviewed 36 December 30–31 heartbeats. Publication and event hour unknown; not represented as an hourly occurrence. No independent confirmation of injury count; possible overlap with aggregate casualty statistics.",
+      "corroborating_urls": [
+        "https://mobile.aa.com.tr/en/middle-east/palestinian-woman-child-killed-in-separate-israeli-attacks-in-gaza/4177431",
+        "https://english.wafa.ps/Pages/Details/178289"
+      ]
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Homepage indexed and December 31 situation report indexed text accessible; direct report URL inaccessible. ReliefWeb mirror retrieved. No newer report identified.",
+      "who_regional": "Regional situation reports URL inaccessible.",
+      "who_global": "Global emergency page accessible; WHO-targeted search returned no newer primary Gaza-specific update."
+    },
+    "supplementary_searches": 10,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 36,
+    "prior_heartbeat_dates": [
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "OCHA OPT latest and December 31 report",
+      "WHO regional/global and WHO-targeted search",
+      "WAFA/Anadolu casualties",
+      "UNRWA/WFP/UNICEF aid, food, water and displacement",
+      "WHO/MSF/ICRC medical capacity and evacuation",
+      "Reuters/AP ceasefire, negotiations and detention",
+      "Halawa camp targeted follow-up",
+      "latest casualties/displacement/infrastructure",
+      "PRCS ambulance, fuel and crossings",
+      "UN humanitarian shelter and water",
+      "detainees and negotiations",
+      "Halawa medical source corroboration"
+    ],
+    "excluded": "Previously logged Halawa and al-Mawasi fatalities, previously reviewed OCHA assessments, annual medical evacuation interview with prior findings, earlier incidents and syndicated duplicates, older IPC report resurfaced by indexing, general commentary and year-end retrospectives. No separate qualifying change in other classes established.",
+    "limitations": "WHO regional unavailable; OCHA direct report unavailable but indexed and mirrored coverage useful. Anadolu Arabic/mobile and syndicated versions are not independent evidence. Exact publication and event hour unknown. December 30 ledger listing initially failed with trailing slash and oversized read batch exceeded call limit; recovered with corrected path and separate batches. Historical production records and older ledger dates not independently rescanned. No approvals, publications or scheduling changes."
+  }
+}

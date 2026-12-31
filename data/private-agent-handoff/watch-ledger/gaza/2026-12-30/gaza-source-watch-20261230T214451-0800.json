@@ -1,0 +1,94 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T214451-0800",
+  "scheduled_for": "2026-12-30T21:44:51-08:00",
+  "started_at": "2026-12-30T21:43:32-08:00",
+  "completed_at": "2026-12-31T05:45:56.112Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-30T20:44:31-08:00",
+    "end": "2026-12-31T05:45:56.112Z",
+    "basis": "Previous persisted observation close to current observation close; adjacent Gaza-local date and same-day recall screened."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "success",
+      "url": "https://www.ochaopt.org/",
+      "note": "Homepage latest item December 24; global December 30 bulletin accessible and flooding figures already logged at 12:44."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional report page returned internal access error; WHO global emergency page accessible; targeted WHO search yielded no new WHO-attributed update."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza health December 30 2026"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 30 31 2026 latest civilian killed injured WAFA",
+      "Gaza December 30 2026 humanitarian update UN OCHA",
+      "Gaza December 30 31 2026 hospital ambulance evacuation fuel health",
+      "Gaza December 30 31 2026 aid crossing food water UNICEF WFP",
+      "Gaza December 30 31 2026 displacement floods infrastructure",
+      "Gaza December 30 31 2026 ceasefire negotiations hostages detention",
+      "Gaza December 31 2026 latest overnight WAFA Anadolu",
+      "Gaza December 30 31 2026 UNRWA UNICEF ICRC MSF",
+      "غزة 31 ديسمبر 2026 قصف مستشفيات معابر",
+      "Gaza after:2026-12-30 before:2027-01-01 site:english.wafa.ps",
+      "Gaza December 30 31 2026 latest AP Reuters Al Jazeera",
+      "Gaza after:2026-12-30 before:2027-01-01 site:reliefweb.int"
+    ],
+    "deduplication": "Listed and retrieved all 21 preceding same-day heartbeat files, comparing finding titles and URLs and prior run exclusion notes.",
+    "excluded": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178268",
+        "reason": "Bureij strike already logged; matching named fatalities and injury count."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/30/gaza-health-ministry-two-killed-11-injured-in-past-24-hours",
+        "reason": "Duplicate daily ministry casualty report."
+      },
+      {
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-occupied-palestinian-territory-yemen",
+        "reason": "Previously logged December 30 flooding update."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/30/gaza-extreme-cold-claims-over-21-lives-amid-acute-medical-shortages",
+        "reason": "Previously logged source."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178256",
+        "reason": "Earlier same-day flooding reporting overlapping known crisis; no hourly change established."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178266",
+        "reason": "Retrospective annual assessment; originating B'Tselem press release indexed December 29, not new operational development within observation window. Primary index https://www.btselem.org/press_releases."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178267",
+        "reason": "West Bank health briefing, outside Gaza scope."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178260",
+        "reason": "Specific body return concerns Jenin detainee; Gaza references are general background."
+      }
+    ],
+    "limitations": [
+      "WHO regional access degraded.",
+      "Prior-day and production records not independently rescanned.",
+      "No qualifying result does not establish absence of developments.",
+      "Completed_at is observation close before persistence."
+    ],
+    "production_unchanged": true
+  }
+}

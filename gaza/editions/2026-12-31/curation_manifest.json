@@ -1,0 +1,88 @@
+[
+  {
+    "story_id": "gaza-story-2026-12-31-001",
+    "category": "humanitarian",
+    "generated_at": "2026-12-31T14:00:56.622224+00:00",
+    "title": "UN reports worsening winter shelter needs in Gaza",
+    "summary": "OCHA reports that successive rainstorms have damaged shelters, destroyed belongings and disrupted essential services in Gaza. The UN humanitarian office says shortages of equipment and restrictions on supplies continue to constrain relief.",
+    "story_scope": "core_gaza",
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-31-ocha-opt-updates-ffb6bbbb4d04"
+    ],
+    "source_ids": [
+      "gaza-2026-12-31-ocha-opt-updates-ffb6bbbb4d04"
+    ],
+    "source_urls": [
+      "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026"
+    ],
+    "publisher_names": [
+      "OCHA"
+    ],
+    "public_rendered": true,
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-31-ocha-opt-updates-ffb6bbbb4d04",
+        "source_id": "gaza-2026-12-31-ocha-opt-updates-ffb6bbbb4d04",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+        "canonical_url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+        "publisher": "OCHA",
+        "published_at": "2026-12-31T12:00:00Z",
+        "retrieved_at": "2026-12-31T14:00:43.651773+00:00",
+        "source_type": "official_report",
+        "region_scope": "Gaza",
+        "dispatch_slug": "gaza",
+        "edition_date": "2026-12-31",
+        "title": "UN humanitarian situation report for December 31",
+        "summary_or_snippet": "OCHA reported shelter damage, disruption of essential services and constraints on humanitarian relief following heavy rainfall.",
+        "used_in_story_ids": [
+          "gaza-story-2026-12-31-001"
+        ]
+      }
+    ]
+  },
+  {
+    "story_id": "gaza-story-2026-12-31-003",
+    "category": "conflict",
+    "generated_at": "2026-12-31T14:00:56.622224+00:00",
+    "title": "Palestinians look toward 2027",
+    "summary": "Al Jazeera reports that Palestinians in Gaza hope for peace and security in the new year, with many hoping to return to their homes.",
+    "story_scope": "other_gaza",
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2026-12-31-aljazeera-middle-east-c9ee1a750a81"
+    ],
+    "source_ids": [
+      "gaza-2026-12-31-aljazeera-middle-east-c9ee1a750a81"
+    ],
+    "source_urls": [
+      "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss"
+    ],
+    "publisher_names": [
+      "Al Jazeera"
+    ],
+    "public_rendered": true,
+    "source_records": [
+      {
+        "source_record_id": "gaza-2026-12-31-aljazeera-middle-east-c9ee1a750a81",
+        "source_id": "gaza-2026-12-31-aljazeera-middle-east-c9ee1a750a81",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+        "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+        "publisher": "Al Jazeera",
+        "published_at": "2026-12-31T09:51:41+00:00",
+        "retrieved_at": "2026-12-31T14:00:43.651773+00:00",
+        "source_type": "rss",
+        "region_scope": "Gaza",
+        "dispatch_slug": "gaza",
+        "edition_date": "2026-12-31",
+        "title": "Palestinians look toward peace in 2027",
+        "summary_or_snippet": "Al Jazeera reported Palestinians' hopes for peace, safety and returning home.",
+        "used_in_story_ids": [
+          "gaza-story-2026-12-31-003"
+        ]
+      }
+    ]
+  }
+]

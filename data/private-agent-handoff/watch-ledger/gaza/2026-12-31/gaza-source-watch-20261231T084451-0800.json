@@ -1,0 +1,117 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T084451-0800",
+  "scheduled_for": "2026-12-31T08:44:51-08:00",
+  "started_at": "2026-12-31T08:47:07-08:00",
+  "completed_at": "2026-12-31T16:48:39Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T15:44:56.929Z",
+    "end": "2026-12-31T16:48:39Z",
+    "basis": "Prior persisted observation close to current observation close; bounded same-day assessment recall, including linked official underlying reports."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261231-wfp-500000-monthly-assistance-gap",
+      "canonical_source_url": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-emergency-response-external-situation-report-102-23-december-2026-reporting-period-1-15-december-2026",
+      "title": "WFP Palestine Emergency Response External Situation Report #102, 23 December 2026 (Reporting period: 1-15 December 2026)",
+      "publisher": "World Food Programme (via ReliefWeb)",
+      "source_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "WFP reports funding shortfalls have left 500,000 people without monthly assistance since October 2026. Distinct from previously recorded prospective January cash assistance reductions measured in households; do not add these counts.",
+      "supporting_passage": "funding shortfalls have already left 500,000 people in Gaza without monthly assistance since October",
+      "source_type": "Official WFP situation report republished by UN ReliefWeb",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": "Retrieved directly through link in current OCHA December 31 situation report, line 32; absent as a distinct quantified finding in 32 prior December 30–31 heartbeat finding arrays. Earlier source and retrospective impact, not a verified hourly event. Historical production and earlier ledger dates not checked.",
+      "corroborating_urls": [
+        "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026"
+      ]
+    },
+    {
+      "finding_id": "gaza-20261231-who-first-hearing-aid-entry",
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "title": "Humanitarian Situation Report | 31 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "WHO reported on December 18 facilitating entry of 2,450 hearing aids, the first since the conflict began; 21,000 assistive products delivered of 32,000 identified as needed. Beneficiaries and patient-level distribution not verified.",
+      "supporting_passage": "2,450 hearing aids into Gaza, the first to enter since the conflict began",
+      "source_type": "Official UN humanitarian report attributing delivery to WHO",
+      "classification": "new",
+      "confidence": "high",
+      "bounded_discovery_context": "Distinct rehabilitation supply entry reported in OCHA December 31 health section line 76; earlier WHO report date December 18, exact entry date unknown. Not a new hourly event or new publication; absent as a distinct finding in 32 previous December 30–31 heartbeat arrays. Prior prosthetic capacity finding concerns a different device/service. Historical production not checked.",
+      "corroborating_urls": []
+    }
+  ],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "success",
+      "url": "https://www.ochaopt.org/",
+      "note": "December 31 situation report remains latest listed. Direct report and linked WFP and UN Geneva text reviewed."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional endpoint inaccessible; global page accessible; WHO search returned OCHA and previously captured reporting."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza December 31",
+      "WHO Gaza December 31 2026 health update"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 31 2026 WAFA latest injured crossing",
+      "Gaza December 31 2026 UNICEF WFP UNRWA aid food water",
+      "Gaza December 31 2026 hospital ambulance fuel ICRC MSF",
+      "Gaza December 31 2026 ceasefire negotiations hostages detention Reuters AP",
+      "Gaza December 31 2026 displacement flooding shelter infrastructure",
+      "Gaza December 31 2026 strike civilians Al Jazeera Anadolu",
+      "site:english.wafa.ps Gaza December 31 2026 latest wounded",
+      "Gaza December 31 2026 Palestinian Red Crescent evacuations",
+      "Gaza December 31 2026 Egypt Rafah aid convoy",
+      "Gaza December 31 2026 detainees released ceasefire",
+      "Gaza December 31 2026 latest attacks today",
+      "Gaza December 31 2026 humanitarian health ReliefWeb UN News"
+    ],
+    "deduplication": "Successfully retrieved 24 December 30 and 8 December 31 previous heartbeat files in separate batches; compared finding identifiers, source URLs and affected systems. Initial 32-call attempt exceeded tool cap; recovered via 8/12/12 batches. No older dates or production records rescanned.",
+    "excluded": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178268",
+        "reason": "Bureij incident already recorded."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178259",
+        "reason": "Jabalia death and Deir al Balah injury already recorded."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/interview-580-gaza-patients-died-awaiting-medical-evacuation-in-2026-official/4176987",
+        "reason": "Prior assessment already captured."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family",
+        "reason": "West Bank detention; no direct Gaza connection established."
+      }
+    ],
+    "limitations": [
+      "WHO regional endpoint unavailable.",
+      "No verified hourly incident identified. Two distinct same-day recall findings from earlier underlying reporting surfaced in previously retrieved OCHA report.",
+      "Exact event dates not verified. Historical production and earlier ledger dates not independently checked.",
+      "Completion timestamp denotes observation close before persistence."
+    ],
+    "production_unchanged": true
+  }
+}

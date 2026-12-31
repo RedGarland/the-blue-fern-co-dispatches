@@ -1,0 +1,67 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T174451-0800",
+  "scheduled_for": "2026-12-30T17:44:51-08:00",
+  "started_at": "2026-12-30T17:45:03-08:00",
+  "completed_at": "2026-12-31T01:47:03.514Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-31T00:42:38.517Z",
+    "end": "2026-12-31T01:47:03.514Z",
+    "basis": "Prior persisted observation close through current search close; adjacent Gaza-local dates and same-day recall screened separately."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "checked",
+      "url": "https://www.ochaopt.org/",
+      "note": "Latest homepage update December 24; direct global December 30 update accessible again and matches previously logged 12:44 finding. December 29 global bulletin also accessible."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional landing page inaccessible; global page accessible; no fresh WHO Gaza update surfaced."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza December 30",
+      "Gaza WHO December 30 2026 health"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 30 31 2026 latest casualties WAFA Palestinian",
+      "Gaza December 30 2026 hospital ambulance fuel evacuation health",
+      "Gaza December 30 2026 aid crossings food water UNICEF WFP",
+      "Gaza December 30 2026 displacement flooding infrastructure",
+      "Gaza December 30 2026 ceasefire negotiations detention hostages",
+      "Gaza December 30 2026 Reuters AP Al Jazeera evening",
+      "Gaza after:2026-12-30 before:2027-01-01 WAFA killed injured Gaza",
+      "Gaza after:2026-12-30 UNRWA MSF ICRC PRCS emergency Gaza",
+      "غزة 31 ديسمبر 2026 قصف مستشفيات معابر",
+      "Gaza \"December 31, 2026\" aid hospital casualties",
+      "Gaza \"December 30, 2026\" Palestinian Red Crescent ambulance",
+      "Gaza \"December 30, 2026\" crossing detainees aid latest"
+    ],
+    "deduplication": "Listed and read all 17 preceding same-day heartbeats; attempted December 29 directory retrieval, response could not be parsed; production not rescanned.",
+    "excluded": [
+      "OCHA December 30 third-day flood update already logged at 12:44: https://www.unocha.org/news/todays-top-news-sudan-ukraine-occupied-palestinian-territory-yemen",
+      "Safa December 30 report of 586 households affected is recycled from official December 29 OCHA update: https://safa.ps/post/428002/ and https://www.unocha.org/news/todays-top-news-sudan-ethiopia-occupied-palestinian-territory-yemen",
+      "Rafah Now December 30 report of 43 UAE aid trucks cites December 29 WAM announcement; crossing dates unspecified: https://rafahnow.com/en/uae-aid-convoys-rafah-43-trucks-30dec2026/",
+      "AP central Gaza strike appears consistent with already logged Bureij event; WAFA daily toll and Sawa diagnostic shortages already logged.",
+      "Egypt 344th convoy and Nasser generator failure reports relate to December 29; older reports and annual summaries not new developments."
+    ],
+    "limitations": [
+      "WHO regional access remains degraded; OCHA global direct access recovered.",
+      "Prior-day ledger listing failed to parse; no prior-day or production deduplication completed.",
+      "No new qualifying development verified in bounded results.",
+      "Completed_at is observation close before persistence."
+    ],
+    "production_unchanged": true
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T184451-0800",
+  "scheduled_for": "2026-12-30T18:44:51-08:00",
+  "started_at": "2026-12-30T18:40:28-08:00",
+  "completed_at": "2026-12-31T02:42:16.977Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-31T01:47:03.514Z",
+    "end": "2026-12-31T02:42:16.977Z",
+    "basis": "Previous persisted observation close through current search close; screened same-day recall and adjacent Gaza-local date."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "degraded",
+      "url": "https://www.ochaopt.org/",
+      "note": "Indexed homepage retrieved; direct homepage open failed. OCHA global December 30 bulletin retrieved in full, confirming already logged flooding update. No newer update surfaced."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Both regional landing and emergency situation report direct access failed; global page accessible; no newer WHO Gaza update surfaced."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza December 30 2026 health"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 31 2026 latest killed injured WAFA",
+      "Gaza December 30 31 2026 hospital ambulance evacuation fuel",
+      "Gaza December 31 2026 aid crossings food water",
+      "Gaza December 30 31 2026 displacement flooding infrastructure",
+      "Gaza December 30 31 2026 ceasefire negotiations detainees hostages",
+      "Gaza December 30 31 2026 UNICEF UNRWA WFP ICRC MSF",
+      "غزة 31 ديسمبر 2026 قصف مستشفيات معابر",
+      "Gaza latest after:2026-12-30 before:2027-01-01 site:english.wafa.ps",
+      "Gaza after:2026-12-30 before:2027-01-01 site:aa.com.tr",
+      "Gaza December 30 2026 latest AP Reuters Al Jazeera evening",
+      "Gaza after:2026-12-30 before:2027-01-01 site:reliefweb.int",
+      "Gaza \"December 31, 2026\" humanitarian casualties"
+    ],
+    "deduplication": "Read all 18 previous December 30 heartbeats (00–17); listed 24 December 29 heartbeats but did not reread their content; no candidate remained after same-day and age screening. Production not rescanned.",
+    "excluded": [
+      {
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-occupied-palestinian-territory-yemen",
+        "reason": "Already logged at 12:44."
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/3-palestinians-killed-11-injured-in-israeli-attacks-in-gaza-despite-ceasefire/4176171",
+        "reason": "Bureij strike and elderly Deir al-Balah injury overlap prior findings; northern fatality named Ahmed Muhanna rather than Ibrahim al-Ghandour in earlier WAFA item. Possible conflicting or distinct casualty report; insufficient corroboration to establish a separate new event. Not counted. No exact event time verified."
+      },
+      {
+        "url": "https://en.yenisafak.com/world/israeli-attacks-kill-3-palestinians-in-gaza-injure-11-3727352",
+        "reason": "Anadolu republication, not independent."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178263",
+        "reason": "Daily toll already logged."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day",
+        "reason": "Previously reviewed article; flood impacts and displacement already covered; no verified newer change."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/30/gaza-extreme-cold-claims-over-21-lives-amid-acute-medical-shortages",
+        "reason": "Previously reviewed medical shortage report."
+      }
+    ],
+    "limitations": [
+      "Direct OCHA OPT homepage retrieval and WHO regional retrieval failed; global alternatives remained available.",
+      "No new qualifying development verified within the bounded search.",
+      "Prior-day content and production not rescanned.",
+      "Completed_at denotes observation close before persistence."
+    ],
+    "production_unchanged": true
+  }
+}

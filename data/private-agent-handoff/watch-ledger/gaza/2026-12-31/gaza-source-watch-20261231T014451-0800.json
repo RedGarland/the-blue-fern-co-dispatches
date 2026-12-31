@@ -1,0 +1,125 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T014451-0800",
+  "scheduled_for": "2026-12-31T01:44:51-08:00",
+  "started_at": "2026-12-31T01:44:36-08:00",
+  "completed_at": "2026-12-31T01:45:35-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T00:50:33-08:00",
+    "end": "2026-12-31T01:45:35-08:00",
+    "basis": "Previous persisted observation close; adjacent Gaza-local date recall included; event or publication hour not assumed."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://aa.com.tr/en/middle-east/israeli-airstrike-gunfire-injure-4-palestinians-in-gaza-city-in-fresh-ceasefire-violations/4176508",
+      "title": "Israeli airstrike, gunfire injure 4 Palestinians in Gaza City in fresh ceasefire violations",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": "2026-12-31",
+      "event_timezone": "Asia/Gaza",
+      "source_type": "established news agency, direct medical-source reporting",
+      "finding_id": "gaza-20261231-al-shati-three-injuries",
+      "location": "Al-Shati refugee camp, western Gaza City",
+      "affected_population_system": "Three Palestinians treated at Al-Shifa Hospital, two critically injured; civilian status not individually verified.",
+      "supporting_passage": "Three Palestinians, including two in critical condition, were admitted to Al-Shifa Hospital",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": "Earlier Al-Quds report explicitly withheld in December 30 22:44 heartbeat. Newly retrieved Anadolu hospital-source report substantiates injuries and severity; not a new event since prior observation. Al-Quds corroborates three injuries. Exact Anadolu publication time unknown.",
+      "corroborating_urls": [
+        "https://alquds.com/en/posts/534685-occupation-army-helicopter-raid-targets-a-house-in-al-shati-camp-resulting-in",
+        "https://tribune.com.pk/story/2648277/israeli-airstrike-gunfire-injure-four-palestinians-in-gaza-city-in-fresh-ceasefire-violations"
+      ]
+    },
+    {
+      "canonical_source_url": "https://aa.com.tr/en/middle-east/israeli-airstrike-gunfire-injure-4-palestinians-in-gaza-city-in-fresh-ceasefire-violations/4176508",
+      "title": "Israeli airstrike, gunfire injure 4 Palestinians in Gaza City in fresh ceasefire violations",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": "2026-12-31",
+      "event_timezone": "Asia/Gaza",
+      "source_type": "established news agency, direct medical-source reporting",
+      "finding_id": "gaza-20261231-tuffah-displaced-person-injury",
+      "location": "Tuffah neighborhood, northeastern Gaza City",
+      "affected_population_system": "Displaced Palestinians; one young Palestinian man reportedly moderately injured.",
+      "supporting_passage": "a young Palestinian man sustained moderate injuries",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": "Newly retrieved Anadolu article citing Al-Shifa medical source; separate from Al-Shati injury group; syndication not independent corroboration. Exact event and publication times unknown; not confirmed within the last hour.",
+      "corroborating_urls": []
+    }
+  ],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "success",
+      "url": "https://www.ochaopt.org/updates",
+      "note": "Latest listed update December 24; no new update."
+    },
+    "ocha_global": {
+      "status": "success",
+      "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-occupied-palestinian-territory-yemen",
+      "note": "Previously logged flooding bulletin."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional access failed; global accessible. Primary search found no new attributable WHO Gaza operational report."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza latest update",
+      "WHO Gaza health December 30 31 2026"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 31 2026 killed injured WAFA",
+      "Gaza December 31 2026 hospital ambulance fuel evacuation",
+      "Gaza December 31 2026 food water aid crossings",
+      "Gaza December 31 2026 displacement flooding shelter infrastructure",
+      "Gaza December 31 2026 ceasefire negotiations hostages detainees",
+      "Gaza December 30 31 2026 UN humanitarian update UNICEF WFP UNRWA",
+      "غزة 31 ديسمبر 2026 إصابات مستشفيات مساعدات",
+      "Gaza December 31 2026 Palestine Red Crescent MSF civil defence",
+      "Gaza December 31 2026 latest Reuters AP Anadolu Al Jazeera",
+      "Gaza December 30 31 2026 humanitarian site:reliefweb.int",
+      "Gaza December 31 2026 morning latest Palestine news",
+      "Anadolu Gaza Al Shati Tuffah four injured December 31 2026"
+    ],
+    "deduplication": "All 24 December 30 heartbeats plus December 31 00:44 heartbeat retrieved and screened; Al-Shati earlier excluded but no positive record; Tuffah distinct. Production and older historical records not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178263",
+        "reason": "Daily casualty tally previously logged."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178268",
+        "reason": "Bureij strike previously logged."
+      },
+      {
+        "url": "https://www.anews.com.tr/world/2026/12/30/3-more-gazans-killed-11-injured-in-israeli-attacks-despite-ceasefire",
+        "reason": "Bureij, Jabalia and Deir al-Balah previously covered; conflicting Jabalia identity unresolved."
+      },
+      {
+        "url": "https://alquds.com/en/posts/534693-palestinians-killed-and-others-injured-in-occupation-army-shelling-on-gaza",
+        "reason": "Mixed older reports; 580 evacuation-wait deaths cumulative without verified new reporting interval; additional Khan Younis injuries not sufficiently corroborated or attributed."
+      }
+    ],
+    "limitations": [
+      "WHO regional coverage degraded.",
+      "Exact publication time unavailable for Anadolu; findings are recall discoveries rather than confirmed events within hourly window.",
+      "Search indexes are not exhaustive; older historical and production records not rescanned.",
+      "completed_at denotes observation close before persistence; started_at supplied run start."
+    ],
+    "production_unchanged": true
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T114451-0800",
+  "scheduled_for": "2026-12-31T11:44:51-08:00",
+  "started_at": "2026-12-31T11:47:02-08:00",
+  "completed_at": "2026-12-31T19:48:27Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T18:51:18.036Z",
+    "end": "2026-12-31T19:48:27Z",
+    "basis": "Prior persisted completion to search completion; bounded adjacent-date recall. Publication times inferred from local Palestine time where offset absent."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178289",
+      "title": "Child and woman killed in Israeli shelling and gunfire in Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": "2026-12-31T21:01:00+02:00",
+      "event_date": "2026-12-31",
+      "event_time": null,
+      "classification": "new",
+      "confidence": "medium",
+      "corroborating_urls": [
+        "https://wafa.ps/news/2026/12/31/%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D9%85%D9%88%D8%A7%D8%B7%D9%86%D8%A9-%D9%88%D8%B7%D9%81%D9%84-%D8%A8%D8%B1%D8%B5%D8%A7%D8%B5-%D9%88%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%81%D9%8A"
+      ],
+      "finding_id": "gaza-20261231-halawa-camp-woman-death",
+      "location": "Halawa camp, northern Gaza Strip",
+      "affected_population_system": "A Palestinian woman reportedly died from injuries sustained in Israeli shelling of a tent. Date of original injury and identity unknown.",
+      "supporting_passage": "a woman succumbed to wounds sustained when Israeli forces shelled a tent in Halawa camp",
+      "source_type": "Palestinian news agency citing local sources",
+      "bounded_discovery_context": "Found in targeted casualty search, English WAFA publication 11:01 PT inferred, Arabic counterpart 10:47 PT inferred (just before previous completion). New to 35 reviewed December 30–31 heartbeats. Same-source bilingual confirmation only; not independent corroboration. Death reported December 31; event hour unknown. Possible overlap with aggregate casualties; do not add."
+    },
+    {
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178289",
+      "title": "Child and woman killed in Israeli shelling and gunfire in Gaza",
+      "publisher": "WAFA",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": "2026-12-31T21:01:00+02:00",
+      "event_date": "2026-12-31",
+      "event_time": null,
+      "classification": "new",
+      "confidence": "medium",
+      "corroborating_urls": [
+        "https://wafa.ps/news/2026/12/31/%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D9%85%D9%88%D8%A7%D8%B7%D9%86%D8%A9-%D9%88%D8%B7%D9%81%D9%84-%D8%A8%D8%B1%D8%B5%D8%A7%D8%B5-%D9%88%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%81%D9%8A"
+      ],
+      "finding_id": "gaza-20261231-al-mawasi-khan-yunis-child-death",
+      "location": "Al-Mawasi, Khan Yunis, southern Gaza Strip",
+      "affected_population_system": "A Palestinian child reportedly killed by Israeli gunfire, according to Nasser Medical Complex; age and identity unknown.",
+      "supporting_passage": "Nasser Medical Complex reported that a child was killed",
+      "source_type": "Palestinian news agency citing named medical complex",
+      "bounded_discovery_context": "Found in same targeted casualty search; English WAFA publication 11:01 PT inferred, Arabic counterpart 10:47 PT inferred (just before previous completion). Distinct from earlier east Khan Yunis child injury report; no linkage established. New to 35 reviewed December 30–31 heartbeats. Same-source bilingual confirmation only. Event hour unknown; possible overlap with aggregate casualties; do not add."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Homepage and December 31 report indexed text retrieved; direct report URL retrieval failed; OCHA global and ReliefWeb mirrors available. No newer report identified.",
+      "who_regional": "Direct regional situation report page inaccessible.",
+      "who_global": "Global emergency page accessible; targeted WHO-domain search no new Gaza-specific update."
+    },
+    "supplementary_searches": 12,
+    "prior_heartbeats_reviewed": 35,
+    "prior_heartbeat_dates": [
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "OCHA OPT",
+      "WHO regional/global and targeted WHO search",
+      "casualty reports WAFA/Anadolu",
+      "aid crossings food water displacement UN UNICEF UNRWA",
+      "healthcare ambulance fuel evacuation MSF ICRC",
+      "ceasefire detention Reuters/AP",
+      "infrastructure shelter flooding",
+      "Halawa casualty search",
+      "PRCS aid crossings",
+      "negotiations",
+      "detainee releases",
+      "UN humanitarian update",
+      "WAFA Halawa and al-Mawasi corroboration",
+      "latest broad humanitarian sweep"
+    ],
+    "excluded": "Previously captured OCHA assessments, annual evacuation interview figures, earlier injury incidents, aggregate casualty figures and recycled ceasefire reports with inconsistent event dates.",
+    "limitations": "WHO regional retrieval degraded; OCHA direct report failed but indexed report and mirrors available. Production records and older ledger dates not independently rescanned. Publication timezone inferred; original event hours unknown. Arabic and English WAFA are not independent sources. Initial oversized ledger batch failed; recovered by smaller batches. No approval, publication or scheduling changes."
+  }
+}

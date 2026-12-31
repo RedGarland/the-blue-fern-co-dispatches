@@ -1,0 +1,86 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T004451-0800",
+  "scheduled_for": "2026-12-31T00:44:51-08:00",
+  "started_at": "2026-12-31T00:49:00-08:00",
+  "completed_at": "2026-12-31T00:50:33-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-30T23:51:09.645-08:00",
+    "end": "2026-12-31T00:50:33-08:00",
+    "basis": "Previous persisted observation close; cross-midnight and adjacent Gaza-local date recall screened."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "success",
+      "url": "https://www.ochaopt.org/",
+      "note": "Latest homepage update December 24; OCHA global December 30 bulletin accessible, flooding previously logged."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional homepage and situation report page inaccessible; global page accessible, no new dated Gaza update identified."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza humanitarian updates",
+      "WHO Gaza health December 30 31 2026"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 31 2026 casualties WAFA hospital",
+      "Gaza December 31 2026 aid crossing fuel water",
+      "Gaza December 31 2026 displacement flooding shelter",
+      "Gaza December 31 2026 ceasefire negotiations detainees hostages",
+      "Gaza December 31 2026 UNRWA UNICEF WFP ICRC humanitarian",
+      "Gaza December 31 2026 hospital ambulance medical evacuation",
+      "غزة 31 ديسمبر 2026 إصابات مساعدات مستشفيات",
+      "Gaza December 31 2026 Rawan Marnakh girl Beit Lahia",
+      "Gaza December 31 2026 latest Palestine Red Crescent MSF civil defence",
+      "Gaza December 30 31 2026 humanitarian aid site:reliefweb.int",
+      "Gaza December 31 2026 latest Al Jazeera Anadolu Reuters AP",
+      "Gaza December 31 2026 Palestine news this morning crossing"
+    ],
+    "deduplication": "All 24 preceding-day hourly heartbeat files retrieved and parsed in three batches of eight; findings and last run exclusions compared. Earlier historical and production records not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://themalteseherald.com/2026/12/31/up-to-four-children-killed-in-gaza-by-israeli-forces-since-christmas/",
+        "reason": "December 31 retrospective repeats December 29 report of Rawan al-Marnakh's death; AP December 29 coverage confirms earlier reporting. No distinct new event established."
+      },
+      {
+        "url": "https://www.gjsentinel.com/news/us/10-year-old-palestinian-girl-killed-by-gunfire-in-gaza-and-other-mideast-news/article_50533978-8318-5398-a838-82c3cad6e442.html",
+        "reason": "AP December 29 report, outside bounded adjacent-date recall; used to establish recycled story."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178263",
+        "reason": "Daily casualty update already logged."
+      },
+      {
+        "url": "https://apnews.com/article/3f071bcb9d946e62e5ffb7f6c6fe8bad",
+        "reason": "Central Gaza strike overlaps previously logged Bureij casualty reporting; no distinct event established."
+      },
+      {
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-occupied-palestinian-territory-yemen",
+        "reason": "Flooding update previously logged."
+      },
+      {
+        "url": "https://www.nationofchange.org/2026/12/30/israels-blockade-determines-the-fate-of-palestinians-in-gaza/",
+        "reason": "Older contextual reporting; no verified new event established."
+      }
+    ],
+    "limitations": [
+      "WHO regional coverage remains degraded.",
+      "Search index and publication precision limit hourly recall; absence is not exhaustive.",
+      "Historical production and records before December 30 not rescanned.",
+      "completed_at denotes observation close before persistence; started_at is supplied run start."
+    ],
+    "production_unchanged": true
+  }
+}

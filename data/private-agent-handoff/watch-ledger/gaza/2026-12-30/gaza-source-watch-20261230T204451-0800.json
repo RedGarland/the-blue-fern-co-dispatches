@@ -1,0 +1,86 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261230T204451-0800",
+  "scheduled_for": "2026-12-30T20:44:51-08:00",
+  "started_at": "2026-12-30T20:43:32-08:00",
+  "completed_at": "2026-12-30T20:44:31-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-30",
+    "start": "2026-12-31T03:49:37.816Z",
+    "end": "2026-12-30T20:44:31-08:00",
+    "basis": "Prior persisted observation close to current search close; adjacent Gaza-local date and same-day recall screened."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "success",
+      "url": "https://www.ochaopt.org/",
+      "note": "Homepage search result accessible; December 30 global daily bulletin retrieved, previously recorded flooding assessment; no new qualifying update."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Both regional homepage and situation reports returned internal access errors; global emergency page accessible, WHO query yielded no new attributable WHO update."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza December 30 2026 health update"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 31 2026 Palestinian casualties overnight WAFA",
+      "Gaza December 30 2026 hospital ambulance fuel medical evacuation",
+      "Gaza December 30 31 2026 aid crossing water food UN WFP UNICEF",
+      "Gaza December 30 31 2026 displacement flooding infrastructure UNRWA",
+      "Gaza December 30 31 2026 ceasefire negotiations hostage detention Reuters AP",
+      "Gaza December 31 2026 latest news Al Jazeera Anadolu",
+      "Gaza December 30 31 2026 UNICEF UNRWA WFP ICRC MSF",
+      "غزة 31 ديسمبر 2026 قصف مستشفيات معابر",
+      "Gaza after:2026-12-30 before:2027-01-01 site:english.wafa.ps",
+      "Gaza after:2026-12-30 before:2027-01-01 site:aa.com.tr",
+      "Gaza December 30 2026 latest evening AP Reuters Al Jazeera",
+      "Gaza after:2026-12-30 before:2027-01-01 site:reliefweb.int"
+    ],
+    "deduplication": "Listed and retrieved all 20 preceding same-day heartbeat files; compared finding IDs, titles and URLs plus latest exclusion notes. No new qualifying finding established.",
+    "excluded": [
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-fire-kills-palestinian-injures-another-in-latest-gaza-ceasefire-violations/4175861",
+        "reason": "Previously screened conflicting or potentially distinct northern fatality identity; no new independent corroboration. Deir al-Balah injury already logged."
+      },
+      {
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-occupied-palestinian-territory-yemen",
+        "reason": "Flooding report already recorded."
+      },
+      {
+        "url": "https://www.arabnews.pk/middle-east/2-palestinians-killed-9-wounded-in-israeli-strike-on-gaza-refugee-camp-3011526",
+        "reason": "Duplicate Bureij incident."
+      },
+      {
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/30/gaza-extreme-cold-claims-over-21-lives-amid-acute-medical-shortages",
+        "reason": "Previously recorded source and assessment."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children",
+        "reason": "Previously screened governance story without new operational change."
+      },
+      {
+        "url": "https://arabcenterdc.org/resource/the-long-road-to-recovery-saving-palestinians-in-gaza-remains-key/",
+        "reason": "Analysis, not a new documented development."
+      }
+    ],
+    "limitations": [
+      "Regional WHO coverage degraded; global fallback accessible.",
+      "Search output predominantly overlapping or older reports; no finding is not proof of absence.",
+      "Prior-day heartbeats and production not independently rescanned.",
+      "Scheduled slot timestamp is used for stable run ID; observation started before scheduled minute according to supplied run context. Completed_at is observation close before persistence."
+    ],
+    "production_unchanged": true
+  }
+}

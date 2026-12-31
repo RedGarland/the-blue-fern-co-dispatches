@@ -1,0 +1,71 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T094451-0800",
+  "scheduled_for": "2026-12-31T09:44:51-08:00",
+  "started_at": "2026-12-31T09:49:06-08:00",
+  "completed_at": "2026-12-31T17:51:31.587Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T08:48:39-08:00",
+    "end": "2026-12-31T17:51:31.587Z",
+    "basis": "Prior persisted observation close; bounded adjacent-date recall, with publication and event timing distinguished."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261231-erc-346th-aid-convoy",
+      "canonical_source_url": "https://english.ahram.org.eg/NewsContentP/58/587080/War-on-Gaza/Egypt-sends-,-food-parcels,-,-tents-to-Gaza-in-th-.aspx",
+      "title": "Egypt sends 32,000 food parcels, 2,910 tents to Gaza in 346th aid convoy",
+      "publisher": "Ahram Online",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": "2026-12-31",
+      "event_time": null,
+      "location": "Egypt to Gaza Strip",
+      "affected_population_system": "Displaced Palestinian households; food, shelter and health facility fuel access. Egyptian Red Crescent dispatched convoy 346 with approximately 32,000 food parcels, 2,910 tents, medicines, flour and fuel. Entry, offloading and final distribution not verified.",
+      "supporting_passage": "carrying about 32,000 food parcels and 2,910 tents to help displaced Palestinians withstand harsh winter weather.",
+      "source_type": "Established news outlet reporting named humanitarian organization statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": "Found via targeted aid/crossing query and verified directly in Ahram article lines 44–54. Distinct from convoy 345 recorded December 30. Absent from 33 prior December 30–31 heartbeats screened. Publication hour and dispatch hour unavailable; not a confirmed in-hour event. Original ERC statement not independently retrieved.",
+      "corroborating_urls": []
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Accessible; December 31 bulletin previously captured; no newer situation report found.",
+      "who_regional": "Direct emergency situation reports URL inaccessible.",
+      "who_global": "Accessible; no new dated Gaza update on landing page."
+    },
+    "supplementary_searches": 12,
+    "prior_heartbeats_reviewed": 33,
+    "prior_heartbeat_dates": [
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "OCHA OPT",
+      "WHO regional",
+      "WHO global",
+      "civilian casualties and displacement",
+      "UNICEF/UNRWA",
+      "healthcare and evacuation",
+      "aid crossings and food",
+      "ceasefire and detention",
+      "infrastructure and WASH",
+      "WAFA and Al Jazeera",
+      "Egypt aid convoys",
+      "UNICEF child impact",
+      "dialysis",
+      "detainee releases",
+      "negotiations"
+    ],
+    "excluded": "Previously recorded casualty update, hospital shortages, evacuation backlog, earlier convoy and repeat OCHA assessments; undated or derivative claims not elevated. Other flood figures in convoy article not independently sourced in this run.",
+    "limitations": "WHO regional access degraded; source publication time unavailable for convoy; no production or older ledger dates independently checked. Attempted 24-file batch exceeded call limit; recovered by two 12-file batches, all 33 prior files successfully reviewed. No primary publisher actions or schedule changes."
+  }
+}

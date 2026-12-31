@@ -1,0 +1,89 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T104451-0800",
+  "scheduled_for": "2026-12-31T10:44:51-08:00",
+  "started_at": "2026-12-31T10:48:53-08:00",
+  "completed_at": "2026-12-31T18:51:18.036Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T17:51:31.587Z",
+    "end": "2026-12-31T18:51:18.036Z",
+    "basis": "Prior persisted completion; bounded adjacent-date recall for distinct previously unrecorded evidence. No claim of occurrence within the hour."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261231-khan-yunis-two-child-injuries",
+      "canonical_source_url": "https://alquds.com/en/posts/534802-six-palestinians-including-two-children-wounded-by-occupation-army-fire-in-the",
+      "title": "Six Palestinians, including two children, wounded by occupation army fire in the north and south of the Gaza Strip",
+      "publisher": "Al-Quds",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": "2026-12-31T11:07:00+02:00",
+      "event_date": "2026-12-31",
+      "event_time": null,
+      "location": "East of Khan Yunis, southern Gaza Strip",
+      "affected_population_system": "Two children reportedly wounded by Israeli gunfire and transported to hospital. Four other injuries reported in the same article are already in the ledger and excluded.",
+      "supporting_passage": "Medical sources reported that two children were wounded by occupation army gunfire",
+      "source_type": "Established local newspaper citing medical sources",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": "Located via related article link following targeted casualty search. Published 01:07 PT, before current hourly window; distinct recall miss not found in 34 December 30–31 prior heartbeats. Hospital identity and precise event time unknown. May overlap aggregate daily casualty count; do not add to it.",
+      "corroborating_urls": []
+    },
+    {
+      "finding_id": "gaza-20261231-anadolu-dialysis-citric-acid-risk",
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/interview-580-gaza-patients-died-awaiting-medical-evacuation-in-2026-official/4176987",
+      "title": "INTERVIEW - 580 Gaza patients died awaiting medical evacuation in 2026: Official",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Patients requiring dialysis; Gaza Health Ministry spokesperson Zaher al-Wahidi warned a shortage of citric acid solution threatens dialysis operations. No actual dialysis shutdown established.",
+      "supporting_passage": "a shortage of citric acid solution threatens to halt operations at dialysis departments.",
+      "source_type": "Established news agency direct interview with named health official",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": "Retrieved full interview through targeted health search. Same source previously recorded for evacuation throughput, but specific dialysis supply constraint absent from 34 prior December 30–31 heartbeat findings; distinct from general diagnostic and IV shortage. Publication hour and precise assessment date unavailable; not an in-hour change. Underlying ministry records not independently retrieved.",
+      "corroborating_urls": []
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Accessible; December 31 report previously captured, no newer report found on homepage.",
+      "who_regional": "Regional OPT news page inaccessible on direct retrieval.",
+      "who_global": "Accessible emergency landing page; no distinct new update identified."
+    },
+    "supplementary_searches": 12,
+    "prior_heartbeats_reviewed": 34,
+    "prior_heartbeat_dates": [
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "OCHA OPT",
+      "WHO regional",
+      "WHO global and targeted WHO search",
+      "civilian casualties and displacement",
+      "UNICEF/UNRWA",
+      "healthcare and medical evacuation",
+      "aid crossings and food",
+      "ceasefire and detention",
+      "infrastructure and WASH",
+      "local casualty coverage",
+      "medical evacuation mortality",
+      "Egypt aid convoys",
+      "prisoner and ceasefire developments",
+      "MSF/ICRC/PRCS/UN updates"
+    ],
+    "excluded": "Previously captured OCHA assessments, WAFA aggregate casualties, Al-Shati and Tuffah injuries, prior Bureij/Jabalia/Deir al Balah reports, cooking gas allocation, convoy 346, annual evacuation deaths and throughput; uncorroborated negotiation claims excluded. No verified newly occurring in-window event identified.",
+    "limitations": "WHO regional retrieval remains degraded. Both findings are recall misses, not proven hourly developments. Production and older ledger dates not independently rescanned. Earlier oversized batch and one directory parsing error recovered through smaller batches and retry. No approval, publication or scheduling changes."
+  }
+}

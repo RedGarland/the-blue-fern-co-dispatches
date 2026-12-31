@@ -1,0 +1,17 @@
+{
+  "dispatch_slug": "gaza",
+  "edition_date": "2026-12-31",
+  "generated_at": "2026-12-31T18:36:19.216881Z",
+  "audio_status": "audio_file_ready",
+  "audio_file": "2026-12-31.mp3",
+  "audio_url": "/gaza/audio/2026-12-31.mp3",
+  "audio_mime_type": "audio/mpeg",
+  "tts_provider": "openai",
+  "tts_model": "gpt-4o-mini-tts",
+  "tts_voice": "alloy",
+  "audio_duration_seconds": 48.048,
+  "audio_file_size_bytes": 768768,
+  "transcript_url": "https://dispatches.thebluefernco.com/gaza/audio/2026-12-31-transcript.html",
+  "edition_url": "https://dispatches.thebluefernco.com/gaza/editions/2026-12-31/",
+  "script_text": "This is the Gaza Dispatch audio briefing for December 31, 2026.\n\nHere are the key source-backed developments from today's edition.\n\n1. UN reports worsening winter shelter needs in Gaza. OCHA reports that successive rainstorms have damaged shelters, destroyed belongings and disrupted essential services in Gaza. This was reported by OCHA.\n\n2. Palestinians look toward 2027. Al Jazeera reports that Palestinians in Gaza hope for peace and security in the new year, with many hoping to return to their homes. This was reported by Al Jazeera.\n\nFor the full source-backed dispatch, read the December 31, 2026 Gaza edition at dispatches.thebluefernco.com."
+}

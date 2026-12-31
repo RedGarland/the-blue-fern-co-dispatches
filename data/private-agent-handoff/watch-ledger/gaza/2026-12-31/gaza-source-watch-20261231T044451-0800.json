@@ -1,0 +1,250 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T044451-0800",
+  "scheduled_for": "2026-12-31T04:44:51-08:00",
+  "started_at": "2026-12-31T04:42:32-08:00",
+  "completed_at": "2026-12-31T12:45:31.424Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T03:49:53-08:00",
+    "end": "2026-12-31T12:45:31.424Z",
+    "basis": "Prior persisted observation close to current observation close; newly surfaced official report may cover earlier event dates."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "title": "Humanitarian Situation Report | 31 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Al-Aqsa Martyrs Hospital, Deir al Balah; Nasser Medical Complex, Khan Younis",
+      "source_type": "Official UN humanitarian situation report with attributed cluster data",
+      "classification": "follow-up",
+      "confidence": "high",
+      "finding_id": "gaza-20261231-ocha-hospital-generators",
+      "affected_population_system": "Al-Aqsa Martyrs Hospital lost its main generator and is relying on a lower-capacity substitute; Nasser Medical Complex lost one of three main generators. Critically ill and neonatal patients at risk.",
+      "supporting_passage": "smaller-capacity replacement generator",
+      "bounded_discovery_context": "Newly visible December 31 OCHA bulletin, not in 28 previous heartbeat finding arrays. Exact publication hour unavailable; retrospective reporting, not a confirmed hourly event. Facility-specific changes distinct from prior aggregate generator inventory and Rantisi restoration. OCHA attributes to Ministry of Health."
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "title": "Humanitarian Situation Report | 31 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip",
+      "source_type": "Official UN humanitarian situation report with attributed cluster data",
+      "classification": "follow-up",
+      "confidence": "high",
+      "finding_id": "gaza-20261231-ocha-wash-engine-oil",
+      "affected_population_system": "Public water and sanitation operations received under 10% of required generator oil and under 5% of total operational oil in 2026; oil changes possible at 60 of 150 facilities. Pumps and generators at risk.",
+      "supporting_passage": "less than 5 per cent",
+      "bounded_discovery_context": "Newly visible December 31 OCHA bulletin, not in 28 previous heartbeat finding arrays. Exact publication hour unavailable; retrospective reporting, not a confirmed hourly event. WASH Cluster annual quantified assessment; distinct from hospital generator count."
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "title": "Humanitarian Situation Report | 31 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Khan Younis and Deir al Balah displacement sites",
+      "source_type": "Official UN humanitarian situation report with attributed cluster data",
+      "classification": "follow-up",
+      "confidence": "high",
+      "finding_id": "gaza-20261231-ocha-middec-shelter-damage",
+      "affected_population_system": "Approximately 7,900 households across 63 sites affected; 1,370 shelters destroyed, 5,750 damaged, 140 households sleeping outdoors after December 16–17 rain.",
+      "supporting_passage": "140 households sleeping outside",
+      "bounded_discovery_context": "Newly visible December 31 OCHA bulletin, not in 28 previous heartbeat finding arrays. Exact publication hour unavailable; retrospective reporting, not a confirmed hourly event. Different earlier storm episode from December 28–30 flood update; newly retrieved cluster assessment.",
+      "event_date_start": "2026-12-16",
+      "event_date_end": "2026-12-17"
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "title": "Humanitarian Situation Report | 31 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": "2026-12-29",
+      "location": "Gaza Strip",
+      "source_type": "Official UN humanitarian situation report with attributed cluster data",
+      "classification": "follow-up",
+      "confidence": "high",
+      "finding_id": "gaza-20261231-ocha-winter-shelter-gap",
+      "affected_population_system": "As of December 28, only 14% of $283m winter shelter requirements delivered; approximately 177,200 tents still outside Gaza as of December 29.",
+      "supporting_passage": "177,200 tents remained",
+      "bounded_discovery_context": "Newly visible December 31 OCHA bulletin, not in 28 previous heartbeat finding arrays. Exact publication hour unavailable; retrospective reporting, not a confirmed hourly event. Updated shelter coverage and pipeline assessment, not a new delivery."
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "title": "Humanitarian Situation Report | 31 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": "2026-12-22",
+      "location": "Gaza Strip",
+      "source_type": "Official UN humanitarian situation report with attributed cluster data",
+      "classification": "new",
+      "confidence": "high",
+      "finding_id": "gaza-20261231-ocha-wfp-cash-assistance-cut",
+      "affected_population_system": "WFP announced on December 22 a planned January reduction in cash-assistance household coverage from about 100,000 to 65,000, plus reductions in some transfer amounts.",
+      "supporting_passage": "65,000",
+      "bounded_discovery_context": "Newly visible December 31 OCHA bulletin, not in 28 previous heartbeat finding arrays. Exact publication hour unavailable; retrospective reporting, not a confirmed hourly event. Newly retrieved quantified planned program cut; announcement predates observation and implementation not verified. OCHA attributes to WFP.",
+      "effective_month": "2027-01"
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "title": "Humanitarian Situation Report | 31 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip",
+      "source_type": "Official UN humanitarian situation report with attributed cluster data",
+      "classification": "follow-up",
+      "confidence": "high",
+      "finding_id": "gaza-20261231-ocha-aid-logistics",
+      "affected_population_system": "608 of 804 manifested humanitarian truckloads offloaded December 15–28; Egypt corridor 189 of 373. Offloading is not equivalent to delivery to recipients.",
+      "supporting_passage": "608 were offloaded",
+      "bounded_discovery_context": "Newly visible December 31 OCHA bulletin, not in 28 previous heartbeat finding arrays. Exact publication hour unavailable; retrospective reporting, not a confirmed hourly event. New two-week Logistics Cluster figures, not the prior Egyptian single-convoy report.",
+      "event_date_start": "2026-12-15",
+      "event_date_end": "2026-12-28"
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "title": "Humanitarian Situation Report | 31 December 2026",
+      "publisher": "UN OCHA OPT",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": "2026-12-27",
+      "location": "Jabalia and Khan Younis",
+      "source_type": "Official UN humanitarian situation report with attributed cluster data",
+      "classification": "follow-up",
+      "confidence": "high",
+      "finding_id": "gaza-20261231-ocha-stormwater-lagoon-risk",
+      "affected_population_system": "Abu Rashed lagoon in Jabalia at 94% capacity as of December 27; Al-Amal lagoon at 74% after generators failed at two major sewage pumping stations.",
+      "supporting_passage": "two major sewage pumping stations",
+      "bounded_discovery_context": "Newly visible December 31 OCHA bulletin, not in 28 previous heartbeat finding arrays. Exact publication hour unavailable; retrospective reporting, not a confirmed hourly event. New facility-specific water infrastructure assessment, distinct from generic flooding."
+    },
+    {
+      "canonical_source_url": "https://reliefweb.int/report/occupied-palestinian-territory/situational-analysis-patients-amputation-gaza-strip-december-2026",
+      "title": "Situational Analysis of Patients with Amputation in the Gaza Strip (December 2026)",
+      "publisher": "WHO (via ReliefWeb)",
+      "source_date": "2026-12-18",
+      "publication_date": "2026-12-20",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip",
+      "source_type": "Official WHO assessment republished by UN ReliefWeb",
+      "classification": "follow-up",
+      "confidence": "high",
+      "finding_id": "gaza-20261231-who-prosthetic-capacity",
+      "affected_population_system": "WHO reported 572 of 2,758 people with post-October 2023 amputations still in Gaza had received permanent prostheses (21%); current capacity implies almost six years to meet existing need. Rehabilitation beds increased from 140 to 203; 10 professionals versus at least 52 needed.",
+      "supporting_passage": "Inpatient rehabilitation beds have increased from 140 to 203",
+      "bounded_discovery_context": "Newly visible December 31 OCHA bulletin, not in 28 previous heartbeat finding arrays. Exact publication hour unavailable; retrospective reporting, not a confirmed hourly event. OCHA December 31 report surfaced WHO December 18 assessment; WHO text republished on ReliefWeb December 20. Earlier assessment, not a new hourly change.",
+      "corroborating_urls": [
+        "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026"
+      ]
+    },
+    {
+      "canonical_source_url": "https://www.aa.com.tr/en/middle-east/interview-580-gaza-patients-died-awaiting-medical-evacuation-in-2026-official/4176987",
+      "title": "INTERVIEW - 580 Gaza patients died awaiting medical evacuation in 2026: Official",
+      "publisher": "Anadolu Agency",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": null,
+      "location": "Gaza Strip; Rafah crossing",
+      "source_type": "Established news agency direct interview with named Gaza Health Ministry spokesperson",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "finding_id": "gaza-20261231-anadolu-rafah-medical-evacuation-throughput",
+      "affected_population_system": "Named ministry spokesperson reports Rafah medical evacuation three times weekly, 20–25 patients each trip; about 21,000 waiting, including 2,800 cancer patients, 5,200 children and more than 123 urgent cases. 580 waiting deaths in 2026 already appeared in previous heartbeat, not counted anew.",
+      "supporting_passage": "three times a week, with only 20 to 25 patients permitted to leave on each trip",
+      "bounded_discovery_context": "Direct interview dated December 31 newly retrieved; strengthens earlier ministry backlog report with distinct operational throughput and patient breakdown. Exact interview/publication time unknown; no inference of an increase since last hour."
+    }
+  ],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "success",
+      "url": "https://www.ochaopt.org/",
+      "note": "New December 31 situation report directly retrieved; prior heartbeat listed December 24 as latest."
+    },
+    "ocha_global": {
+      "status": "success",
+      "url": "https://www.unocha.org/",
+      "note": "December 30 bulletin already covered."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional home and situation report endpoint inaccessible; global accessible; WHO rehabilitation analysis recovered via ReliefWeb and OCHA."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza latest",
+      "WHO Gaza December 31 2026 health emergency"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 31 2026 WAFA killed injured airstrike",
+      "Gaza December 31 2026 aid crossing food water fuel",
+      "Gaza December 31 2026 displaced flooding shelter infrastructure",
+      "Gaza December 31 2026 ceasefire negotiations hostages detainees",
+      "Gaza December 31 2026 UNRWA UNICEF WFP ICRC humanitarian",
+      "Gaza December 31 2026 hospital ambulance medical evacuation",
+      "Gaza December 31 2026 latest site:english.wafa.ps",
+      "Gaza December 31 2026 latest site:aa.com.tr OR site:aljazeera.com",
+      "Gaza December 31 2026 aid humanitarian site:un.org OR site:reliefweb.int",
+      "غزة 31 ديسمبر 2026 إصابات مساعدات مستشفيات",
+      "Gaza December 31 2026 Palestine Red Crescent MSF civil defence",
+      "Gaza December 31 2026 Reuters AP ceasefire latest"
+    ],
+    "deduplication": "Retrieved all 24 December 30 and 4 December 31 preceding heartbeat files; screened finding arrays (December 31 complete records, December 30 IDs/titles and available affected-system fields). Older production not rescanned.",
+    "excluded": [
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178268",
+        "reason": "Previously recorded Bureij strike"
+      },
+      {
+        "url": "https://tribune.com.pk/story/2648277/israeli-airstrike-gunfire-injure-four-palestinians-in-gaza-city-in-fresh-ceasefire-violations",
+        "reason": "Previously recorded Al-Shati and Tuffah injuries"
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day",
+        "reason": "Previous flooding and displacement reports"
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says",
+        "reason": "Previous heartbeat excluded annual review; no separate new event"
+      },
+      {
+        "url": "https://www.aa.com.tr/en/middle-east/interview-580-gaza-patients-died-awaiting-medical-evacuation-in-2026-official/4176987",
+        "reason": "580 evacuation-wait deaths previously logged in prior heartbeat context; only specific throughput and patient breakdown retained."
+      }
+    ],
+    "limitations": [
+      "WHO regional remains inaccessible.",
+      "Official report gives date but not exact posting time; earlier assessment periods are not in-hour events.",
+      "December 30 dedup based on finding identifiers, titles and available fields; historical production and earlier days not independently checked.",
+      "Completion timestamp is observation close before persistence.",
+      "January cash cut scheduled for January, not necessarily January 1; effective_date should be interpreted at month granularity."
+    ],
+    "production_unchanged": true
+  }
+}

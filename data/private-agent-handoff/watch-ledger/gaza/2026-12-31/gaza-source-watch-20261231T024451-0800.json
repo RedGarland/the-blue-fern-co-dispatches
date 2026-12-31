@@ -1,0 +1,131 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T024451-0800",
+  "scheduled_for": "2026-12-31T02:44:51-08:00",
+  "started_at": "2026-12-31T02:45:41-08:00",
+  "completed_at": "2026-12-31T10:48:06.915+00:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T01:45:35-08:00",
+    "end": "2026-12-31T10:48:06.915+00:00",
+    "basis": "Previous persisted observation close; bounded adjacent Gaza-local date recall; older publication times explicitly distinguished from observation."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261230-merc-winter-vouchers-tarpaulins",
+      "canonical_source_url": "https://en.antaranews.com/news/452120/mer-c-provides-winter-aid-to-displaced-palestinians-in-gaza",
+      "title": "MER-C provides winter aid to displaced Palestinians in Gaza",
+      "publisher": "ANTARA News",
+      "source_date": "2026-12-30",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": "2026-12-31T09:48:00+07:00",
+      "event_date": null,
+      "event_time": null,
+      "location": "Gaza City, Gaza Strip",
+      "affected_population": "Displaced Palestinians in tent camps; beneficiary count unknown",
+      "affected_system": "Winter shelter and access to warm clothing",
+      "affected_population_system": "Displaced households; shelter repair and clothing access",
+      "supporting_passage": "each recipient set to receive a voucher worth 250 shekels and one tarpaulin",
+      "source_type": "Established national news agency reporting a named humanitarian organization's statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": "Discovered by following related article from targeted healthcare search; not in 26 prior heartbeats. Published December 30 18:48 PT, before hourly window; adjacent-date recall. ANTARA reports MER-C statement on Wednesday and preparation Saturday; exact delivery date, total beneficiaries and completion unverified. Underlying statement not separately retrieved.",
+      "corroborating_urls": []
+    },
+    {
+      "finding_id": "gaza-20261231-indonesia-medical-rotation-el-arish",
+      "canonical_source_url": "https://en.antaranews.com/news/452129/twenty-five-tni-medical-personnel-complete-gaza-relief-mission",
+      "title": "Twenty-five TNI medical personnel complete Gaza relief mission",
+      "publisher": "ANTARA News",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": "2026-12-31T10:14:00+07:00",
+      "event_date": "2026-12-24",
+      "event_time": null,
+      "location": "UAE Floating Hospital, El Arish Port, Egypt",
+      "affected_population": "Palestinian patients evacuated from Gaza",
+      "affected_system": "External medical care staffing continuity",
+      "affected_population_system": "Evacuated Palestinian patients; external hospital staffing rotation",
+      "supporting_passage": "The mission continued with the deployment of 25 medical personnel in the Patriot Husada VIII task force on December 24, 2026.",
+      "source_type": "Established national news agency reporting named diplomatic and medical mission details",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": "Newly discovered adjacent-date report via targeted health search; absent from 26 prior heartbeat findings. Published December 30 19:14 PT; replacement deployment December 24, outgoing team stopover December 29, exact return date unknown. Not an in-window event or verified capacity increase/decrease inside Gaza. Relevant to continuity of treatment for evacuees.",
+      "corroborating_urls": []
+    }
+  ],
+  "coverage_notes": {
+    "ocha_opt": {
+      "status": "success",
+      "url": "https://www.ochaopt.org/",
+      "note": "Latest homepage update December 24; no new update."
+    },
+    "ocha_global": {
+      "status": "success",
+      "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-occupied-palestinian-territory-yemen",
+      "note": "December 30 flooding bulletin already logged."
+    },
+    "who": {
+      "status": "degraded",
+      "regional_url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "global_url": "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "note": "Regional landing and report pages failed; global accessible; no new attributable WHO update found."
+    },
+    "primary_searches": [
+      "OCHA OPT Gaza updates",
+      "WHO Gaza Palestine December 31 2026 health evacuation"
+    ],
+    "supplementary_searches_used": 12,
+    "supplementary_searches_limit": 12,
+    "queries": [
+      "Gaza December 31 2026 killed injured displacement WAFA Anadolu",
+      "Gaza December 31 2026 aid crossings water fuel food",
+      "Gaza December 31 2026 hospital ambulance medical evacuation health",
+      "Gaza December 31 2026 ceasefire negotiations hostages detainees",
+      "Gaza December 31 2026 rain flooding shelter infrastructure",
+      "Gaza December 31 2026 UN UNICEF UNRWA WFP humanitarian",
+      "Gaza 31 December 2026 غزة اليوم إصابات مساعدات مستشفيات",
+      "Gaza December 31 2026 site:english.wafa.ps",
+      "Gaza December 31 2026 site:aa.com.tr",
+      "Gaza December 31 2026 site:reliefweb.int OR site:un.org OR site:icrc.org",
+      "Gaza December 31 2026 Rafah crossing aid medical team Indonesia",
+      "Gaza December 31 2026 Reuters AP Al Jazeera latest"
+    ],
+    "deduplication": "Read and screened all 24 December 30 and two December 31 previous heartbeat findings. Historical production and older records not independently rescanned.",
+    "excluded": [
+      {
+        "url": "https://tribune.com.pk/story/2648277/israeli-airstrike-gunfire-injure-four-palestinians-in-gaza-city-in-fresh-ceasefire-violations",
+        "reason": "Duplicate prior-hour Al-Shati and Tuffah findings."
+      },
+      {
+        "url": "https://english.wafa.ps/Pages/Details/178263",
+        "reason": "Prior daily casualty tally."
+      },
+      {
+        "url": "https://aa.com.tr/en/middle-east/displaced-palestinians-in-gaza-face-new-year-amid-fears-of-flooding-sewage-/4176674",
+        "reason": "Ongoing conditions and previous storm impacts; no separately dated material change established."
+      },
+      {
+        "url": "https://www.vaticannews.va/en/world/news/2026-12/winter-storms-deepen-humanitarian-crisis-in-gaza.html",
+        "reason": "Earlier December 30 reporting of cumulative flooding and winter impacts."
+      },
+      {
+        "url": "https://menatoday.info/news/hamas-urges-mediators-to-push-for-next-steps-under-ceasefire",
+        "reason": "Recycled-looking account with incompatible weekday/date references; no verified new negotiations change."
+      }
+    ],
+    "limitations": [
+      "WHO regional inaccessible; global page accessible.",
+      "Both findings are bounded recall discoveries, not confirmed developments within the hourly window.",
+      "MER-C original statement not separately retrieved; total recipients and exact delivery date unknown.",
+      "Medical rotation relates to external evacuation care and does not establish a net capacity change.",
+      "Completion denotes search observation close before persistence."
+    ],
+    "production_unchanged": true
+  }
+}

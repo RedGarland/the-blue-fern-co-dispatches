@@ -1,0 +1,73 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T224451-0800",
+  "scheduled_for": "2026-12-31T22:44:51-08:00",
+  "started_at": "2026-12-31T22:49:43-08:00",
+  "completed_at": "2027-01-01T06:51:11.368Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T21:49:41-08:00",
+    "end": "2027-01-01T06:51:11.368Z",
+    "basis": "Previous heartbeat completion to current observation close; adjacent Gaza-local date searched. Newly identified retrospective assessment, not a confirmed hourly event."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261231-ocha-flood-latrine-damage",
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "title": "Humanitarian Situation Report | 31 December 2026",
+      "publisher": "OCHA OPT",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": null,
+      "event_start_date": "2026-12-02",
+      "event_end_date": "2026-12-17",
+      "event_time": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "WASH Cluster reports 175 latrines damaged and 74 destroyed; 314 households assessed as needing water storage tanks between 2 and 17 December. Distinct sanitation infrastructure impact; earlier records covered shelter flooding, lagoon risk and oil shortages, not this assessment.",
+      "affected_population": "Flood-affected households; individual identities and total people affected unknown",
+      "affected_system": "Sanitation infrastructure and household water storage",
+      "exact_supporting_passage": "175 latrines were damaged and 74 destroyed, while 314 households were assessed by partners as needing water storage tanks between 2 and 17 December.",
+      "source_type": "Official UN humanitarian situation report citing WASH Cluster",
+      "classification": "new",
+      "confidence": "high",
+      "bounded_discovery_context": "OCHA mandatory homepage and December 31 report checked; distinct quantified WASH assessment identified on reviewing report text, absent from 22 same-day prior heartbeat findings. Report date predates hourly window or exact publication time unknown; assessment is retrospective recall, not hourly deterioration. Underlying cluster assessment not independently retrieved; date range pertains to assessment, individual damage dates unknown."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Homepage and December 31 report retrieved; no later report listed. https://www.ochaopt.org/",
+      "who_regional": "Emergency situation reports URL inaccessible. https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "who_global": "Emergency page accessible; WHO-targeted search did not surface newer directly verified update. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 22,
+    "prior_heartbeat_dates": [
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "Adjacent-date casualties, civil defence, WAFA and Reuters",
+      "Crossings and medical evacuation",
+      "Water, fuel, generators and health cluster",
+      "Displacement, UNICEF and UNRWA",
+      "WFP food access",
+      "Ceasefire, hostages and detention",
+      "Arabic adjacent-date casualties",
+      "Al Jazeera adjacent-date",
+      "WAFA adjacent-date",
+      "UNRWA #242",
+      "MSF and ICRC",
+      "Adjacent-date ambulance and water"
+    ],
+    "additional_source_access": "UNRWA report #242 URL inaccessible.",
+    "excluded": "Previously logged Tuffah rescue/body recovery, Halawa casualty reports, Khan Yunis child death, daily aggregate casualty update, Indonesian medical rotation, medical evacuation backlog/throughput, generator failures, dialysis supply warning, shelter and other previously logged assessments. No newly verified event occurring within the hourly window.",
+    "limitations": "WHO regional and UNRWA coverage unavailable. Search engine returned sparse or older results for some adjacent-date queries. Review bounded to 22 same-day heartbeat files, not historical production records or older dates. No approval, publication, production or schedule changes."
+  }
+}

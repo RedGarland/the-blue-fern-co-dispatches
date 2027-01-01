@@ -1,0 +1,104 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T064451-0800",
+  "scheduled_for": "2027-01-01T06:44:51-08:00",
+  "started_at": "2027-01-01T06:43:49-08:00",
+  "completed_at": "2027-01-01T14:45:31.104Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2027-01-01T05:46:03.873-08:00",
+    "end": "2027-01-01T14:45:31.104Z"
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178299",
+      "title": "Three Palestinians killed in Israeli strikes on central and southern Gaza",
+      "publisher": "WAFA",
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": "2027-01-01T16:02:00+02:00",
+      "source_updated_at": null,
+      "event_date": "2027-01-01",
+      "event_time": null,
+      "event_start_date": null,
+      "event_end_date": null,
+      "source_type": "Palestinian news agency citing its correspondent; established international reporting corroborates incident area",
+      "confidence": "medium",
+      "affected_system": "Civilian protection",
+      "corroborating_urls": [
+        "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+        "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/"
+      ],
+      "finding_id": "gaza-20270101-deir-al-balah-al-azayza-house-casualties-followup",
+      "location": "East of Deir al-Balah, central Gaza Strip",
+      "affected_population": "Two Palestinians reportedly killed; individual civilian status not independently verified",
+      "affected_population_system": "WAFA correspondent reports two fatalities in a strike on an al-Azayza family house. Al Jazeera reports a fatal house strike east of Deir al-Balah with a lower count; overlap with earlier Deir al-Balah deaths is unresolved. Do not count these as two additional deaths.",
+      "exact_supporting_passage": "two Palestinians were killed when Israeli warplanes bombed a house",
+      "classification": "follow-up",
+      "bounded_discovery_context": "WAFA article dated January 1, 16:02 local (06:02 PT assuming Palestinian local time), inside observation window. Earlier watch excluded unreconciled incident details; newly retrieved source identifies the residence and reports two deaths. Al Jazeera reports a house strike but one death; independent casualty reconciliation pending. Event hour unknown."
+    },
+    {
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178299",
+      "title": "Three Palestinians killed in Israeli strikes on central and southern Gaza",
+      "publisher": "WAFA",
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": "2027-01-01T16:02:00+02:00",
+      "source_updated_at": null,
+      "event_date": "2027-01-01",
+      "event_time": null,
+      "event_start_date": null,
+      "event_end_date": null,
+      "source_type": "Palestinian news agency citing its correspondent; established international reporting corroborates incident area",
+      "confidence": "medium",
+      "affected_system": "Civilian protection",
+      "corroborating_urls": [
+        "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+        "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/"
+      ],
+      "finding_id": "gaza-20270101-qarara-abdullah-raef-al-abadla-fatality",
+      "location": "Al-Mawasi area of al-Qarara, north of Khan Younis, southern Gaza Strip",
+      "affected_population": "Abdullah Raef al-Abadla, reported killed; age and civilian status not independently verified",
+      "affected_population_system": "WAFA reports a named fatality from a drone strike in al-Qarara; Al Jazeera and Reuters report a fatality in the same area. Prior December 31 record concerns a child reportedly killed by gunfire in Al-Mawasi, and prior January 1 watch excluded unconfirmed Qarara mentions. No additive aggregate casualty count inferred.",
+      "exact_supporting_passage": "Abdullah Raef al-Abadla, was killed in an Israeli drone strike",
+      "classification": "new",
+      "bounded_discovery_context": "WAFA full article dated 16:02 local (06:02 PT assuming Palestinian local time), after prior observation close. New named incident detail, corroborated at location level by Al Jazeera and Reuters index; event hour and independent identity confirmation unavailable. Previously excluded unconfirmed Qarara mention now substantiated."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Homepage and December 31 full situation report retrieved; no newer report listed. https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "who_regional": "Regional emergency reports endpoint inaccessible. https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "who_global": "Global emergency page accessible; no newer directly verified Gaza update surfaced. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 25,
+    "prior_heartbeat_dates": [
+      "2026-12-31",
+      "2027-01-01"
+    ],
+    "source_checks": [
+      "WAFA casualties",
+      "Al Jazeera civilian attacks",
+      "Anadolu medical evacuations",
+      "UNRWA aid report 242",
+      "PRCS MSF hospital fuel ambulance",
+      "WFP UNICEF crossings food",
+      "Qarara Zawaida Mazraa incidents",
+      "Ceasefire detention hostages ICRC",
+      "Displacement infrastructure municipal water",
+      "Arabic Qarara Zawaida Mazraa",
+      "ReliefWeb UN aid access",
+      "Reuters AP strike updates"
+    ],
+    "additional_source_access": "UNRWA report 242 direct retrieval failed. Reuters indexed updated summary accessible; AP syndicated body accessible.",
+    "excluded": "Repeated medical evacuation backlog, throughput and deaths, earlier casualty events, divergent aggregate totals, previously recorded disarmament deadline, stale or irrelevant results. No other verified new operational change.",
+    "limitations": "WHO regional and UNRWA coverage degraded; 25 previous heartbeats reviewed (Dec 31 05:44 through Jan 1 05:44); production and older records not rescanned. WAFA time interpreted as local Palestinian time. Event times unknown; publication within window, not proof of event occurrence within window. Completion timestamp immediately before persistence. No approval, publication or scheduling changes."
+  }
+}

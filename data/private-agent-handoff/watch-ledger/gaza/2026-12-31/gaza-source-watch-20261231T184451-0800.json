@@ -1,0 +1,49 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T184451-0800",
+  "scheduled_for": "2026-12-31T18:44:51-08:00",
+  "started_at": "2026-12-31T18:42:11-08:00",
+  "completed_at": "2027-01-01T02:43:11.174Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T17:50:23.717-08:00",
+    "end": "2027-01-01T02:43:11.174Z",
+    "basis": "Previous persisted observation close to current observation close; bounded same-day and source-local adjacent-date recall. Nominal scheduled time is later than actual observed start."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "December 31 report accessible and directly read; checked against earlier findings. https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "who_regional": "Direct regional situation reports URL returned inaccessible error: https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "who_global": "Global emergency page accessible, no new direct update identified in WHO-targeted search: https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 21,
+    "prior_heartbeat_dates": [
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "Overnight casualties WAFA Anadolu",
+      "Crossings aid water fuel hospital",
+      "Ceasefire detention negotiations Reuters AP",
+      "WAFA January 1",
+      "Anadolu January 1",
+      "UNRWA report 242",
+      "Arabic/English overnight casualties",
+      "Late evening hospital ambulance",
+      "UN UNICEF WFP",
+      "ICRC MSF",
+      "Al Jazeera January 1",
+      "UNRWA alternate domain search"
+    ],
+    "excluded": "OCHA priority generator failures, engine oil shortage, rehabilitation, shelter assistance, food assistance, logistics and disease surveillance already recorded in earlier heartbeats. Anadolu interview evacuation and dialysis information previously logged; Abbas election statement contains no new operational Gaza change. MSF UNICEF board statement is advocacy and does not establish changed civilian access or capacity; OHCHR year-end coverage repeats prior findings. Older casualty articles and stale search results excluded. No verified new in-window qualifying development or material same-day recall miss established.",
+    "limitations": "WHO regional remains inaccessible; UNRWA report 242 body not recovered through two targeted queries. Several adjacent-date searches produced stale/irrelevant results. All 18 earlier December 31 hourly records and final three December 30 records directly retrieved and screened; full historical ledger and production records not independently rescanned. Search completion timestamp recorded before persistence. No approval, publication or scheduling changes."
+  }
+}

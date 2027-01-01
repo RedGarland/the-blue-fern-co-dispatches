@@ -1,0 +1,324 @@
+[
+  {
+    "story_id": "gaza-story-2027-01-01-001",
+    "category": "conflict",
+    "generated_at": "2027-01-01T14:01:45.787106+00:00",
+    "title": "Civilian deaths reported in Gaza on New Year's Day",
+    "summary": "Middle East Eye reports further Israeli attacks in Gaza, including the death of a paramedic and relatives, according to the Palestinian Medical Relief Society. Other reports overlap, and no combined toll is established here.",
+    "story_scope": "core_gaza",
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2027-01-01-mee-gaza-rss-89978a52cf68"
+    ],
+    "source_ids": [
+      "gaza-2027-01-01-mee-gaza-rss-89978a52cf68"
+    ],
+    "source_urls": [
+      "https://www.middleeasteye.net/news/israel-kills-10-gaza-including-children-world-welcomes-new-year"
+    ],
+    "publisher_names": [
+      "Middle East Eye"
+    ],
+    "public_rendered": true,
+    "source_records": [
+      {
+        "source_record_id": "gaza-2027-01-01-mee-gaza-rss-89978a52cf68",
+        "source_id": "gaza-2027-01-01-mee-gaza-rss-89978a52cf68",
+        "url": "https://www.middleeasteye.net/news/israel-kills-10-gaza-including-children-world-welcomes-new-year",
+        "canonical_url": "https://www.middleeasteye.net/news/israel-kills-10-gaza-including-children-world-welcomes-new-year",
+        "publisher": "Middle East Eye",
+        "published_at": "2027-01-01T08:16:00+00:00",
+        "retrieved_at": "2027-01-01T14:00:43.471085+00:00",
+        "source_type": "reported_article",
+        "region_scope": "Gaza",
+        "dispatch_slug": "gaza",
+        "edition_date": "2027-01-01",
+        "title": "New Year civilian harm reported in Gaza",
+        "summary_or_snippet": "Middle East Eye cited the Palestinian Medical Relief Society regarding the death of a paramedic and relatives.",
+        "used_in_story_ids": [
+          "gaza-story-2027-01-01-001"
+        ]
+      }
+    ]
+  },
+  {
+    "story_id": "gaza-story-2027-01-01-010",
+    "category": "conflict",
+    "generated_at": "2027-01-01T14:01:45.787106+00:00",
+    "title": "Families call for access to medical care outside Gaza",
+    "summary": "Anadolu reports that relatives gathered outside Al-Aqsa Martyrs Hospital in Deir al-Balah to seek medical evacuation for sick children. Gaza's Health Ministry says approximately 5,200 children are awaiting permission to travel for treatment.",
+    "story_scope": "core_gaza",
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2027-01-01-anadolu-middle-east-56e829c6a164"
+    ],
+    "source_ids": [
+      "gaza-2027-01-01-anadolu-middle-east-56e829c6a164"
+    ],
+    "source_urls": [
+      "https://www.aa.com.tr/en/middle-east/gaza-families-plead-for-crossings-to-reopen-as-5-200-sick-children-await-treatment-abroad/4177603"
+    ],
+    "publisher_names": [
+      "Anadolu"
+    ],
+    "public_rendered": true,
+    "source_records": [
+      {
+        "source_record_id": "gaza-2027-01-01-anadolu-middle-east-56e829c6a164",
+        "source_id": "gaza-2027-01-01-anadolu-middle-east-56e829c6a164",
+        "url": "https://www.aa.com.tr/en/middle-east/gaza-families-plead-for-crossings-to-reopen-as-5-200-sick-children-await-treatment-abroad/4177603",
+        "canonical_url": "https://www.aa.com.tr/en/middle-east/gaza-families-plead-for-crossings-to-reopen-as-5-200-sick-children-await-treatment-abroad/4177603",
+        "publisher": "Anadolu",
+        "published_at": "2027-01-01",
+        "retrieved_at": "2027-01-01T14:00:43.471085+00:00",
+        "source_type": "reported_article",
+        "region_scope": "Gaza",
+        "dispatch_slug": "gaza",
+        "edition_date": "2027-01-01",
+        "title": "Families seek medical evacuation",
+        "summary_or_snippet": "Anadolu reported a protest by relatives of patients and attributed the child waiting-list estimate to Gaza's Health Ministry.",
+        "used_in_story_ids": [
+          "gaza-story-2027-01-01-010"
+        ]
+      }
+    ]
+  },
+  {
+    "story_id": "gaza-story-2027-01-01-007",
+    "category": "conflict",
+    "generated_at": "2027-01-01T14:01:45.787106+00:00",
+    "title": "Hospital reports injuries in Gaza City",
+    "summary": "Anadolu cites a medical source at Al-Shifa Hospital reporting injuries in Gaza City, including patients in critical condition. The report is dated December 31.",
+    "story_scope": "core_gaza",
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2027-01-01-anadolu-middle-east-0c79701652be"
+    ],
+    "source_ids": [
+      "gaza-2027-01-01-anadolu-middle-east-0c79701652be"
+    ],
+    "source_urls": [
+      "https://www.aa.com.tr/en/middle-east/israeli-airstrike-gunfire-injure-4-palestinians-in-gaza-city-in-fresh-ceasefire-violations/4176508"
+    ],
+    "publisher_names": [
+      "Anadolu"
+    ],
+    "public_rendered": true,
+    "source_records": [
+      {
+        "source_record_id": "gaza-2027-01-01-anadolu-middle-east-0c79701652be",
+        "source_id": "gaza-2027-01-01-anadolu-middle-east-0c79701652be",
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-airstrike-gunfire-injure-4-palestinians-in-gaza-city-in-fresh-ceasefire-violations/4176508",
+        "canonical_url": "https://www.aa.com.tr/en/middle-east/israeli-airstrike-gunfire-injure-4-palestinians-in-gaza-city-in-fresh-ceasefire-violations/4176508",
+        "publisher": "Anadolu",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2027-01-01T14:00:43.471085+00:00",
+        "source_type": "reported_article",
+        "region_scope": "Gaza",
+        "dispatch_slug": "gaza",
+        "edition_date": "2027-01-01",
+        "title": "Injuries reported in Gaza City",
+        "summary_or_snippet": "Anadolu attributed injuries and critical conditions to a hospital source.",
+        "used_in_story_ids": [
+          "gaza-story-2027-01-01-007"
+        ]
+      }
+    ]
+  },
+  {
+    "story_id": "gaza-story-2027-01-01-009",
+    "category": "conflict",
+    "generated_at": "2027-01-01T14:01:45.787106+00:00",
+    "title": "Overlapping reports of civilian harm in Gaza",
+    "summary": "Anadolu reports deaths and injuries in central and northern Gaza on December 30, including a man who died from earlier injuries. Its two reports describe overlapping events and should not be added together.",
+    "story_scope": "core_gaza",
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2027-01-01-anadolu-middle-east-f984b5ea3260",
+      "gaza-2027-01-01-anadolu-middle-east-7c93e21633c5"
+    ],
+    "source_ids": [
+      "gaza-2027-01-01-anadolu-middle-east-f984b5ea3260",
+      "gaza-2027-01-01-anadolu-middle-east-7c93e21633c5"
+    ],
+    "source_urls": [
+      "https://www.aa.com.tr/en/middle-east/3-palestinians-killed-11-injured-in-israeli-attacks-in-gaza-despite-ceasefire/4176171",
+      "https://www.aa.com.tr/en/middle-east/israeli-fire-kills-palestinian-injures-another-in-latest-gaza-ceasefire-violations/4175861"
+    ],
+    "publisher_names": [
+      "Anadolu"
+    ],
+    "public_rendered": true,
+    "source_records": [
+      {
+        "source_record_id": "gaza-2027-01-01-anadolu-middle-east-f984b5ea3260",
+        "source_id": "gaza-2027-01-01-anadolu-middle-east-f984b5ea3260",
+        "url": "https://www.aa.com.tr/en/middle-east/3-palestinians-killed-11-injured-in-israeli-attacks-in-gaza-despite-ceasefire/4176171",
+        "canonical_url": "https://www.aa.com.tr/en/middle-east/3-palestinians-killed-11-injured-in-israeli-attacks-in-gaza-despite-ceasefire/4176171",
+        "publisher": "Anadolu",
+        "published_at": "2026-12-30",
+        "retrieved_at": "2027-01-01T14:00:43.471085+00:00",
+        "source_type": "reported_article",
+        "region_scope": "Gaza",
+        "dispatch_slug": "gaza",
+        "edition_date": "2027-01-01",
+        "title": "Anadolu reports civilian harm in Gaza",
+        "summary_or_snippet": "Anadolu cited medical sources about deaths and injuries including a death from earlier injuries.",
+        "used_in_story_ids": [
+          "gaza-story-2027-01-01-009"
+        ]
+      },
+      {
+        "source_record_id": "gaza-2027-01-01-anadolu-middle-east-7c93e21633c5",
+        "source_id": "gaza-2027-01-01-anadolu-middle-east-7c93e21633c5",
+        "url": "https://www.aa.com.tr/en/middle-east/israeli-fire-kills-palestinian-injures-another-in-latest-gaza-ceasefire-violations/4175861",
+        "canonical_url": "https://www.aa.com.tr/en/middle-east/israeli-fire-kills-palestinian-injures-another-in-latest-gaza-ceasefire-violations/4175861",
+        "publisher": "Anadolu",
+        "published_at": "2026-12-30",
+        "retrieved_at": "2027-01-01T14:00:43.471085+00:00",
+        "source_type": "reported_article",
+        "region_scope": "Gaza",
+        "dispatch_slug": "gaza",
+        "edition_date": "2027-01-01",
+        "title": "Earlier injuries and further harm reported",
+        "summary_or_snippet": "Anadolu reported the same man's death and an injury in central Gaza; overlapping reporting.",
+        "used_in_story_ids": [
+          "gaza-story-2027-01-01-009"
+        ]
+      }
+    ]
+  },
+  {
+    "story_id": "gaza-story-2027-01-01-012",
+    "category": "conflict",
+    "generated_at": "2027-01-01T14:01:45.787106+00:00",
+    "title": "Harm reported at a displacement camp in northern Gaza",
+    "summary": "Middle East Eye, citing Al Jazeera, reports a woman died and others were injured at the Halawa displacement camp in northern Gaza on December 31.",
+    "story_scope": "core_gaza",
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2027-01-01-mee-gaza-rss-0165875c9da4"
+    ],
+    "source_ids": [
+      "gaza-2027-01-01-mee-gaza-rss-0165875c9da4"
+    ],
+    "source_urls": [
+      "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-quadcopter-attack-kills-woman-northern-gaza"
+    ],
+    "publisher_names": [
+      "Middle East Eye"
+    ],
+    "public_rendered": true,
+    "source_records": [
+      {
+        "source_record_id": "gaza-2027-01-01-mee-gaza-rss-0165875c9da4",
+        "source_id": "gaza-2027-01-01-mee-gaza-rss-0165875c9da4",
+        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-quadcopter-attack-kills-woman-northern-gaza",
+        "canonical_url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-quadcopter-attack-kills-woman-northern-gaza",
+        "publisher": "Middle East Eye",
+        "published_at": "2026-12-31T19:51:00+00:00",
+        "retrieved_at": "2027-01-01T14:00:43.471085+00:00",
+        "source_type": "reported_article",
+        "region_scope": "Gaza",
+        "dispatch_slug": "gaza",
+        "edition_date": "2027-01-01",
+        "title": "Displacement camp harm reported",
+        "summary_or_snippet": "Middle East Eye attributed the reported death and injuries at Halawa camp to Al Jazeera.",
+        "used_in_story_ids": [
+          "gaza-story-2027-01-01-012"
+        ]
+      }
+    ]
+  },
+  {
+    "story_id": "gaza-story-2027-01-01-004",
+    "category": "conflict",
+    "generated_at": "2027-01-01T14:01:45.787106+00:00",
+    "title": "Palestinian ministry reports hardship among women and girls",
+    "summary": "Anadolu reports that a December 30 Palestinian Ministry of Women's Affairs report estimates that women lead more than 86,000 Gaza households and about 702,000 women and girls face acute food insecurity. These are ministry estimates in a broader assessment, not new incidents.",
+    "story_scope": "other_gaza",
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2027-01-01-anadolu-middle-east-0a43b6d855d9"
+    ],
+    "source_ids": [
+      "gaza-2027-01-01-anadolu-middle-east-0a43b6d855d9"
+    ],
+    "source_urls": [
+      "https://www.aa.com.tr/en/middle-east/israel-s-genocidal-war-on-gaza-kills-over-12-500-women-displaces-1-million-women-and-girls/4176069"
+    ],
+    "publisher_names": [
+      "Anadolu"
+    ],
+    "public_rendered": true,
+    "source_records": [
+      {
+        "source_record_id": "gaza-2027-01-01-anadolu-middle-east-0a43b6d855d9",
+        "source_id": "gaza-2027-01-01-anadolu-middle-east-0a43b6d855d9",
+        "url": "https://www.aa.com.tr/en/middle-east/israel-s-genocidal-war-on-gaza-kills-over-12-500-women-displaces-1-million-women-and-girls/4176069",
+        "canonical_url": "https://www.aa.com.tr/en/middle-east/israel-s-genocidal-war-on-gaza-kills-over-12-500-women-displaces-1-million-women-and-girls/4176069",
+        "publisher": "Anadolu",
+        "published_at": "2026-12-30",
+        "retrieved_at": "2027-01-01T14:00:43.471085+00:00",
+        "source_type": "reported_article",
+        "region_scope": "Gaza",
+        "dispatch_slug": "gaza",
+        "edition_date": "2027-01-01",
+        "title": "Ministry assessment of women and girls in Gaza",
+        "summary_or_snippet": "Anadolu attributed household and food insecurity figures to the Palestinian Ministry of Women's Affairs report.",
+        "used_in_story_ids": [
+          "gaza-story-2027-01-01-004"
+        ]
+      }
+    ]
+  },
+  {
+    "story_id": "gaza-story-2027-01-01-003",
+    "category": "conflict",
+    "generated_at": "2027-01-01T14:01:45.787106+00:00",
+    "title": "Health ministry describes medical evacuation backlog",
+    "summary": "In a December 31 interview with Anadolu, Gaza Health Ministry spokesperson Zaher al-Wahidi said around 21,000 patients were waiting for treatment abroad, including cancer patients and children. The figures are ministry estimates, not independently established here.",
+    "story_scope": "other_gaza",
+    "included_in_public_summary": true,
+    "included_in_detail_dataset": false,
+    "source_record_ids": [
+      "gaza-2027-01-01-anadolu-middle-east-17630cd98a3f"
+    ],
+    "source_ids": [
+      "gaza-2027-01-01-anadolu-middle-east-17630cd98a3f"
+    ],
+    "source_urls": [
+      "https://www.aa.com.tr/en/middle-east/interview-580-gaza-patients-died-awaiting-medical-evacuation-in-2026-official/4176987"
+    ],
+    "publisher_names": [
+      "Anadolu"
+    ],
+    "public_rendered": true,
+    "source_records": [
+      {
+        "source_record_id": "gaza-2027-01-01-anadolu-middle-east-17630cd98a3f",
+        "source_id": "gaza-2027-01-01-anadolu-middle-east-17630cd98a3f",
+        "url": "https://www.aa.com.tr/en/middle-east/interview-580-gaza-patients-died-awaiting-medical-evacuation-in-2026-official/4176987",
+        "canonical_url": "https://www.aa.com.tr/en/middle-east/interview-580-gaza-patients-died-awaiting-medical-evacuation-in-2026-official/4176987",
+        "publisher": "Anadolu",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2027-01-01T14:00:43.471085+00:00",
+        "source_type": "reported_article",
+        "region_scope": "Gaza",
+        "dispatch_slug": "gaza",
+        "edition_date": "2027-01-01",
+        "title": "Health ministry interview on evacuation backlog",
+        "summary_or_snippet": "Anadolu interviewed the ministry spokesperson about patients waiting for evacuation.",
+        "used_in_story_ids": [
+          "gaza-story-2027-01-01-003"
+        ]
+      }
+    ]
+  }
+]

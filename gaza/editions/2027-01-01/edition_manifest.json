@@ -1,0 +1,33 @@
+{
+  "dispatch_name": "Dispatches From Gaza",
+  "dispatch_slug": "gaza",
+  "edition_date": "2027-01-01",
+  "generated_at": "2027-01-01T14:11:14.688160+00:00",
+  "public_url": "https://dispatches.thebluefernco.com/gaza/editions/2027-01-01/",
+  "template_version": "gaza-source-record-v1",
+  "source_count": 8,
+  "story_count": 7,
+  "source_adequacy_status": "limited_source_update",
+  "source_adequacy_label": "Limited-source update",
+  "publisher_count": 2,
+  "publishers": [
+    "Anadolu",
+    "Middle East Eye"
+  ],
+  "source_adequacy_warnings": [],
+  "allow_post_edition_date_sources": false,
+  "post_edition_date_sources_included": false,
+  "post_edition_date_source_count": 0,
+  "detail_artifacts_publicly_exposed": false,
+  "is_free_public": true,
+  "has_detail_tier": false,
+  "public_exposed": true,
+  "warnings": [],
+  "errors": [],
+  "free_public_artifacts": [
+    "/gaza/editions/2027-01-01/index.html",
+    "/gaza/editions/2027-01-01/curation_manifest.json",
+    "/gaza/editions/2027-01-01/edition_manifest.json",
+    "/gaza/editions/2027-01-01/sources_manifest.json"
+  ]
+}

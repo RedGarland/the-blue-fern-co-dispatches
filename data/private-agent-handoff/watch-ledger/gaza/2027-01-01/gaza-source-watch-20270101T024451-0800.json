@@ -1,0 +1,50 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T024451-0800",
+  "scheduled_for": "2027-01-01T02:44:51-08:00",
+  "started_at": "2027-01-01T02:42:03-08:00",
+  "completed_at": "2027-01-01T02:43:06-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2027-01-01T01:43:47.383-08:00",
+    "end": "2027-01-01T02:43:06-08:00",
+    "basis": "Prior heartbeat completion to current observation close; same-day recall screening for newly discovered developments; no unverified within-hour timing assumed."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "December 31 report accessible, no newer report found. https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "who_regional": "Direct access failed: https://www.emro.who.int/opt/",
+      "who_global": "Global emergency page accessible; no newer verified Gaza update found. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 8,
+    "prior_heartbeat_dates": [
+      "2026-12-31",
+      "2027-01-01"
+    ],
+    "source_checks": [
+      "UNRWA report 242",
+      "WAFA and Reuters casualty reports",
+      "Aid, crossings, food and water, WFP and UNICEF",
+      "Hospital fuel, ambulance and medical evacuation",
+      "Ceasefire, negotiations, detention and hostages",
+      "Displacement, infrastructure, UN, ICRC and MSF",
+      "Arabic Gaza coverage",
+      "WAFA English",
+      "Anadolu",
+      "Al Jazeera",
+      "Aggregate casualty cross-check in Arabic and English",
+      "ReliefWeb humanitarian updates"
+    ],
+    "additional_source_access": "UNRWA #242 landing page dated December 31 accessible but report body unavailable. https://www.unrwa.org/news-reports/reports/unrwa-situation-report-242-humanitarian-crisis-gaza-strip-and-west-bank",
+    "excluded": "Reuters updated 12 strike deaths repeats seven al-Tuffah, two Deir al-Balah and three vehicle deaths already captured. https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/ ; WAFA English headline of 15 deaths unsupported by body detailing only ten, and displayed publication time predates window. https://english.wafa.ps/Pages/Details/178292 ; Anadolu 5,200 children awaiting treatment and family protest repeat previously logged medical evacuation reporting (prior heartbeat exclusion notes); no new discrete capacity change. https://www.aa.com.tr/en/middle-east/gaza-families-plead-for-crossings-to-reopen-as-5-200-sick-children-await-treatment-abroad/4177603 ; earlier New Year's Eve deaths, OCHA assessments, ongoing displacement conditions and stale sources excluded.",
+    "limitations": "WHO regional and UNRWA substantive coverage remain degraded. Full historical heartbeat batch exceeded tool-call limit; eight successfully inspected heartbeats, including prior two January 1 records and six latest December 31 records. Historical production records not rescanned. Completion timestamp is observation close before persistence. No changes to production, approvals, publication or schedule."
+  }
+}

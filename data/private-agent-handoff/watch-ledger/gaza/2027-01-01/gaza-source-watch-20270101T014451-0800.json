@@ -1,0 +1,100 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T014451-0800",
+  "scheduled_for": "2027-01-01T01:44:51-08:00",
+  "started_at": "2027-01-01T01:42:24-08:00",
+  "completed_at": "2027-01-01T09:43:47.383Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2027-01-01T00:44:18.278-08:00",
+    "end": "2027-01-01T09:43:47.383Z",
+    "basis": "Previous heartbeat completion to observation close; newly discovered Gaza-local incidents, exact update and event times unverified."
+  },
+  "findings": [
+    {
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": "2027-01-01",
+      "event_time": null,
+      "event_start_date": null,
+      "event_end_date": null,
+      "affected_system": "Civilian protection",
+      "source_type": "Established news reporting citing medical sources",
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20270101-nuseirat-vehicle-strike-three-deaths",
+      "canonical_source_url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+      "title": "Israeli attacks in Gaza kill 14, including two children",
+      "publisher": "Al Jazeera",
+      "location": "Nuseirat refugee camp area, central Gaza Strip",
+      "affected_population_system": "Three people reported killed in a strike on a vehicle described as civilian by WAFA and Anadolu.",
+      "affected_population": "Three people killed; individual civilian status not independently verified",
+      "exact_supporting_passage": "According to medical sources, three people were killed.",
+      "bounded_discovery_context": "January 1 Al Jazeera full article; WAFA Arabic updated full article confirms three deaths in a civilian vehicle; Anadolu indexed body now substantiates previous unverified headline. Location direction differs between sources, so retained camp area only. Not in eight most recent reviewed heartbeats, including previous ten-death reconciliation. Publication/update hour and exact event time not verified; new discovery, not proven within hour.",
+      "corroborating_urls": [
+        "https://wafa.ps/news/2027/1/1/%D9%85%D8%AD%D8%AF%D8%AB-15-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7-8-%D9%85%D9%86%D9%87%D9%85-%D9%85%D9%86-%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D9%88%D8%A7%D8%AD%D8%AF-%D9%81%D9%8A-%D9%82%D8%B5%D9%81",
+        "https://mobil.aa.com.tr/en/middle-east/death-toll-from-israeli-attacks-in-gaza-rises-to-10-including-2-children-on-new-year-s-day/4177687",
+        "https://apnews.com/article/3f0e95770678ea3bff06f2b4313c986d"
+      ]
+    },
+    {
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": "2027-01-01T08:45:00+02:00",
+      "source_updated_at": null,
+      "event_date": "2027-01-01",
+      "event_time": null,
+      "event_start_date": null,
+      "event_end_date": null,
+      "affected_system": "Civilian protection",
+      "source_type": "Palestinian news agency, corroborated by Al Jazeera citing medical sources",
+      "classification": "new",
+      "confidence": "medium",
+      "finding_id": "gaza-20270101-jabalia-shooting-one-death",
+      "canonical_source_url": "https://wafa.ps/news/2027/1/1/%D9%85%D8%AD%D8%AF%D8%AB-15-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7-8-%D9%85%D9%86%D9%87%D9%85-%D9%85%D9%86-%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D9%88%D8%A7%D8%AD%D8%AF-%D9%81%D9%8A-%D9%82%D8%B5%D9%81",
+      "title": "\"محدث\" 15 شهيدا 8 منهم من عائلة واحد في قصف الاحتلال غزة ودير البلح",
+      "publisher": "WAFA",
+      "location": "Jabalia refugee camp, northern Gaza Strip",
+      "affected_population_system": "One Palestinian reportedly killed by Israeli forces' gunfire.",
+      "affected_population": "One Palestinian killed; individual civilian status not independently verified",
+      "exact_supporting_passage": "وفي شمال القطاع، استشهد مواطن بنيران قوات الاحتلال في مخيم جباليا.",
+      "bounded_discovery_context": "WAFA full Arabic article dated January 1, labeled updated but no distinct update timestamp; displayed original publication time predates window (assumed Gaza local). Al Jazeera full article independently reports same incident, AP indexed summary corroborates. Not included in previous reconciliation or other seven reviewed heartbeats. New discovery, exact event and update hour not verified.",
+      "corroborating_urls": [
+        "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+        "https://apnews.com/article/3f0e95770678ea3bff06f2b4313c986d"
+      ]
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "December 31 full report accessible; no newer report found. https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "who_regional": "Regional site inaccessible. https://www.emro.who.int/opt/",
+      "who_global": "Global emergency page accessible; no newer verified Gaza update found. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 8,
+    "prior_heartbeat_dates": [
+      "2026-12-31",
+      "2027-01-01"
+    ],
+    "source_checks": [
+      "Civilian casualties and military operations, English and Arabic",
+      "Crossings, medical evacuation, hospitals, fuel",
+      "Displacement, flooding, food, water, aid",
+      "Ceasefire, negotiations, detainees, hostages",
+      "UNRWA, WFP, UNICEF, PRCS, ICRC, MSF",
+      "WHO global and regional"
+    ],
+    "additional_source_access": "UNRWA #242 body unavailable; AP direct and syndicated pages inaccessible but indexed summary available; Anadolu indexed body available but direct page lacks substantive article.",
+    "excluded": "Prior casualty reconciliation, conflicting WAFA total of 15 and claim of eight family deaths (seven named), older OCHA assessments, older medical evacuation and aid reports; no other verified new changes. No aggregate fatality count asserted.",
+    "limitations": "WHO regional and UNRWA coverage materially degraded; eight most recent heartbeats reviewed after full batch exceeded tool limit. Historical production and earlier heartbeats not independently rescanned. Civilian status and exact within-hour timing not independently verified. No approvals, production, publishing, or scheduling changes. Completion is timestamp immediately before persistence."
+  }
+}

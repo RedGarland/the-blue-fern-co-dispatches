@@ -1,0 +1,94 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T084451-0800",
+  "scheduled_for": "2027-01-01T08:44:51-08:00",
+  "started_at": "2027-01-01T08:41:16-08:00",
+  "completed_at": "2027-01-01T16:43:06.871Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2027-01-01T07:42:59.567-08:00",
+    "end": "2027-01-01T16:43:06.871Z",
+    "basis": "Prior heartbeat completion to current observation close; earlier newly retrieved evidence labeled recall, not within-hour events."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20270101-economy-ministry-crossing-permit-freeze-denial",
+      "canonical_source_url": "https://safa.ps/post/428203",
+      "title": "الاقتصاد بغزة: المعابر تعمل كالمعتاد وإيقاف التنسيق اقتصر على حالات مرتبطة بالتهريب",
+      "publisher": "Safa",
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": "2027-01-01T14:40:00+02:00",
+      "source_updated_at": null,
+      "event_date": "2027-01-01",
+      "event_time": null,
+      "event_start_date": null,
+      "event_end_date": null,
+      "location": "Gaza Strip goods and humanitarian aid crossings",
+      "affected_population_system": "Gaza Ministry of National Economy denied an across-the-board freeze on humanitarian aid entry permits, stating goods and aid entry continues under existing procedures. It said earlier measures were limited to coordination suspension for one merchant and one institution. No independent throughput verification; not proof of unrestricted access.",
+      "affected_population": "Civilians relying on humanitarian aid and commercial goods",
+      "affected_system": "Crossing coordination and humanitarian supply access",
+      "exact_supporting_passage": "نفت صحة الأنباء المتداولة بشأن تجميد شامل لتصاريح إدخال المساعدات الإنسانية",
+      "source_type": "Local news agency reporting an attributed ministry statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": "Targeted crossing search and Arabic corroboration. Safa displays 14:40 Jerusalem time (04:40 PT); earlier than window, new recall. Same statement reported by Felesteen at 15:16 Jerusalem time and Shehab; underlying official statement and independent crossing data not obtained. Absent from eight January 1 prior heartbeat findings. No assertion that a general freeze occurred or that crossings are unrestricted.",
+      "corroborating_urls": [
+        "https://shehabnews.net/en/post?id=174838&slug=gaza-economy-ministry-denies-freezing-permits-for-goods-and-aid-entry",
+        "https://felesteen.news/post/193405/"
+      ]
+    },
+    {
+      "finding_id": "gaza-20270101-qarara-displacement-tent-strike-followup",
+      "canonical_source_url": "https://aa.com.tr/en/world/new-year-s-day-death-toll-from-israeli-attacks-in-gaza-rises-to-19/4177687",
+      "title": "New Year’s Day death toll from Israeli attacks in Gaza rises to 19",
+      "publisher": "Anadolu Agency",
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": "2027-01-01",
+      "event_time": null,
+      "event_start_date": null,
+      "event_end_date": null,
+      "location": "Qarara, north of Khan Younis, southern Gaza Strip",
+      "affected_population_system": "Anadolu reports two Palestinians killed and a woman injured in a strike on a tent sheltering displaced people. Earlier ledger includes one named Qarara fatality; overlap unresolved; do not count as two additional deaths.",
+      "affected_population": "Displaced people sheltering in a tent",
+      "affected_system": "Civilian protection and displacement shelter",
+      "exact_supporting_passage": "Two Palestinians were killed and a woman was injured in an Israeli strike on a tent sheltering displaced people in Qarara",
+      "source_type": "Established news agency citing medical sources in article",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": "Updated Anadolu full article retrieved; prior 06:44 heartbeat named a Qarara fatality, but did not report a displacement tent or injured woman. Exact update time unknown, no independent confirmation of tent strike retrieved; possible overlap with earlier incident. Exclude aggregate casualty total and do not infer additional fatalities.",
+      "corroborating_urls": []
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Homepage and December 31 situation report accessible; no newer report on homepage.",
+      "who_regional": "Situation report endpoint inaccessible.",
+      "who_global": "Global emergency page accessible; no new directly verified update surfaced."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 16,
+    "prior_heartbeat_dates": [
+      "2027-01-01",
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "Casualty reporting WAFA, Anadolu, Reuters, AP and Al Jazeera",
+      "Aid, crossings, displacement, food, water, fuel, hospital, ambulance and medical evacuation",
+      "Ceasefire, negotiations, detention and hostages",
+      "UNRWA report 242 and Arabic crossing clarification"
+    ],
+    "additional_source_access": "UNRWA #242 page title/date available; substantive report unavailable. Shehab direct open failed but indexed article and two Arabic reports available.",
+    "excluded": "Conflicting 17–19 aggregate casualty totals; previously recorded medical evacuation and attacks; unrelated/older material. No independently verified new hourly event.",
+    "limitations": "WHO regional and UNRWA substantive coverage degraded. Tool-call limit interrupted historical deduplication after 16 prior heartbeats, including all eight Jan 1 records; production not rescanned. No production, approvals, publication or schedule changes. Scheduled timestamp nominal; run began before scheduled time."
+  }
+}

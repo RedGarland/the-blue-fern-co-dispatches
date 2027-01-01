@@ -1,0 +1,49 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T174451-0800",
+  "scheduled_for": "2026-12-31T17:44:51-08:00",
+  "started_at": "2026-12-31T17:48:51-08:00",
+  "completed_at": "2026-12-31T17:50:23.717-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T16:46:58-08:00",
+    "end": "2026-12-31T17:50:23.717-08:00",
+    "basis": "Prior heartbeat observation close through current observation close; bounded same-day recall; publication dates in source-local time may be January 1."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "December 31 situation report retrieved; priority findings compared with prior watch records.",
+      "who_regional": "Regional endpoint inaccessible.",
+      "who_global": "Global emergency page accessible; no new direct update established."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 20,
+    "prior_heartbeat_dates": [
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "Evening casualties and strikes",
+      "Hospital ambulance fuel and evacuation",
+      "Aid crossings food water shelter",
+      "Ceasefire hostages detention Reuters AP",
+      "WAFA evening",
+      "Anadolu evening",
+      "UNRWA 242",
+      "UNICEF WFP ICRC MSF",
+      "Al Jazeera",
+      "Broad late news",
+      "UNRWA alternate discovery",
+      "Overnight Gaza news"
+    ],
+    "excluded": "Anadolu January 1 article on families' protest and 5,200 children awaiting treatment repeats backlog recorded in 04:44 heartbeat; protest occurred Thursday, not evidence of a change in access; full article unavailable. OCHA situation report and B'Tselem figures overlap earlier findings. April deadline confirmation previously recorded. WAFA daily casualty update previously recorded. Akhbar Palestine live dashboard carries overnight claims without sufficient independently traceable sourcing and with timestamps not established inside the observation window; excluded. Abbas election statement no operational Gaza change. Opinion, unrelated and stale reports excluded.",
+    "limitations": "WHO regional inaccessible; UNRWA 242 title/date only, body unavailable after direct and alternate lookup; Anadolu protest article body inaccessible beyond indexed excerpt. Searches returned some stale and irrelevant results; no verified qualifying new development. Twenty distinct recent heartbeat files directly reviewed (all 17 earlier December 31 scheduled slots plus final three December 30 slots); full historical ledger and production records not rescanned. Observation close recorded before persistence. No publication, approval or schedule changes."
+  }
+}

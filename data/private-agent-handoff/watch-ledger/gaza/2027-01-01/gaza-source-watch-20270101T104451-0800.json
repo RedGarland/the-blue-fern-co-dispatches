@@ -1,0 +1,90 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T104451-0800",
+  "scheduled_for": "2027-01-01T10:44:51-08:00",
+  "started_at": "2027-01-01T10:43:01-08:00",
+  "completed_at": "2027-01-01T18:45:30.465Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2027-01-01T09:49:36.594-08:00",
+    "end": "2027-01-01T18:45:30.465Z",
+    "basis": "Previous heartbeat completion to search close; same-day and adjacent-date recall. Source publication precedes window; event time unverified."
+  },
+  "findings": [
+    {
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": "2027-01-01T19:42:00+02:00",
+      "source_updated_at": null,
+      "event_date": "2027-01-01",
+      "event_time": null,
+      "event_start_date": null,
+      "event_end_date": null,
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178304",
+      "title": "Israeli strike kills Palestinian, injures several others in Deir al-Balah",
+      "publisher": "WAFA",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "finding_id": "gaza-20270101-deir-al-balah-city-drone-casualty-followup",
+      "location": "Deir al-Balah city, central Gaza Strip",
+      "affected_population_system": "Al-Aqsa Martyrs Hospital medical sources report a fatality and several injuries in a drone strike on the city. Identity of the specific victim and overlap with other Deir al-Balah reports not established; do not count as additional fatalities.",
+      "affected_population": "Palestinians killed or injured, individual civilian status not established",
+      "affected_system": "Civilian protection and emergency hospital care",
+      "exact_supporting_passage": "an Israeli combat drone targeted the city, claiming the life of a Palestinian and injuring several others.",
+      "source_type": "News agency citing hospital medical sources",
+      "corroborating_urls": [],
+      "bounded_discovery_context": "Direct WAFA article reached via related-news link on previously logged WAFA 178292; article published 09:42 PT, seven minutes before previous observation close. No separate matching finding in 34 reviewed prior heartbeats. Distinct report, not verified distinct event. Aggregate totals and inconsistent age/family counts excluded."
+    },
+    {
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": "2027-01-01T19:42:00+02:00",
+      "source_updated_at": null,
+      "event_date": "2027-01-01",
+      "event_time": null,
+      "event_start_date": null,
+      "event_end_date": null,
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178304",
+      "title": "Israeli strike kills Palestinian, injures several others in Deir al-Balah",
+      "publisher": "WAFA",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "finding_id": "gaza-20270101-tuffah-paramedic-death-occupation-followup",
+      "location": "Al-Tuffah, Gaza City, Gaza Strip",
+      "affected_population_system": "WAFA identifies Walid al-Khalili as a paramedic among the previously recorded family fatalities. Reuters independently reports he was a medic. Healthcare workforce loss is a substantive new detail; not an additional fatality. Impact on service capacity unknown.",
+      "affected_population": "Paramedic Walid al-Khalili",
+      "affected_system": "Healthcare workforce",
+      "exact_supporting_passage": "Walid Al-Khalili, a 37-year-old paramedic",
+      "source_type": "News agency report with established international wire corroboration",
+      "corroborating_urls": [
+        "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/"
+      ],
+      "bounded_discovery_context": "WAFA 178304 direct article and Reuters updated article. Prior heartbeats logged the family deaths and child rescue obstruction, not specifically healthcare worker occupation. Age differs across WAFA articles, omitted from factual summary. Retrospective recall; publication before prior observation close."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "December 31 situation report directly retrieved; no later report verified.",
+      "who_regional": "Regional emergency situation reports URL inaccessible.",
+      "who_global": "Global emergency page accessible; no new directly verified update retrieved."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 34,
+    "prior_heartbeat_dates": [
+      "2026-12-31",
+      "2027-01-01"
+    ],
+    "source_checks": [
+      "WAFA latest, hospital/ambulance/evacuation/PRCS/MSF, aid/crossings/food/water/WFP/UNICEF, shelter/flood/UNRWA, negotiations/detention/hostages, Al Jazeera/Anadolu, ReliefWeb/ICRC, UNRWA 242, school shelter, disarmament deadline, medical evacuation, Arabic health reporting"
+    ],
+    "additional_source_access": "UNRWA 242 title/date retrieved but report body unavailable.",
+    "excluded": "April 15 disarmament deadline, medical evacuation queue and throughput already recorded. Aggregate revised fatalities not treated as new deaths. School shelter report not admitted because event-level overlap remains unresolved.",
+    "limitations": "No verified new event or publication within the observation window. WHO regional and UNRWA report body unavailable. Initial bulk previous-day retrieval exceeded per-call tool limit; all 24 previous-day and 10 current-day heartbeats subsequently retrieved in batches. Production records not independently rescanned. No approvals, publication, production or schedule changes."
+  }
+}

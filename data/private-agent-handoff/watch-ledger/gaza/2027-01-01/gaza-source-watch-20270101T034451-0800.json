@@ -1,0 +1,107 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T034451-0800",
+  "scheduled_for": "2027-01-01T03:44:51-08:00",
+  "started_at": "2027-01-01T03:44:46-08:00",
+  "completed_at": "2027-01-01T03:45:48-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2027-01-01T02:43:06-08:00",
+    "end": "2027-01-01T03:45:48-08:00",
+    "basis": "Prior heartbeat completion through current observation close; same-day recall screening; earlier publication dates explicitly distinguished."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://safa.ps/post/428192/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A8%D9%84%D8%AF%D9%8A%D8%A7%D8%AA-%D8%BA%D8%B2%D8%A9-%D9%8A%D8%AF%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D9%82%D9%85-%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A%D8%A9-%D9%88%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA%D9%87%D8%A7-%D9%88%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AA%D9%88%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D9%84%D9%87%D8%A7",
+      "title": "اتحاد بلديات غزة يدين استهداف الطواقم البلدية ومركباتها ويطالب بتوفير الحماية لها",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": "2027-01-01T12:02:00+02:00",
+      "source_updated_at": null,
+      "event_date": "2027-01-01",
+      "event_time": null,
+      "event_start_date": null,
+      "event_end_date": null,
+      "source_type": "Local news agency quoting statement from Union of Gaza Strip Municipalities; corroborating reporting",
+      "confidence": "medium",
+      "finding_id": "gaza-20270101-nuseirat-municipal-workers-vehicle-followup",
+      "location": "Nuseirat, central Gaza Strip",
+      "affected_population_system": "Union of Gaza Strip Municipalities reports two municipal employees killed and a municipal vehicle struck. The union warns attacks threaten essential local services; no specific service outage or measured loss of capacity confirmed. These deaths are a subset of, not additional to, the previously logged three vehicle-strike deaths.",
+      "affected_population": "Two municipal employees",
+      "affected_system": "Municipal essential-service workforce and transport",
+      "exact_supporting_passage": "استشهاد اثنين من موظفي بلدية النصيرات، إثر استهداف مركبة تابعة للبلدية",
+      "classification": "follow-up",
+      "bounded_discovery_context": "Targeted Arabic search returned Safa statement dated January 1 at 12:02 Jerusalem time (02:02 PT), before this window; Sawa independently reports the same statement. Earlier heartbeat 01:44 recorded three deaths without municipal employment/vehicle identification. Original union statement not directly retrieved. New recall detail, not new deaths or verified within-hour event.",
+      "corroborating_urls": [
+        "https://palsawa.com/local/2027/01/01/%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%B7%D9%88%D8%A7%D9%82%D9%85-%D8%A8%D9%84%D8%AF%D9%8A%D8%A7%D8%AA-%D8%BA%D8%B2%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF",
+        "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"
+      ]
+    },
+    {
+      "canonical_source_url": "https://safa.ps/post/428192/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A8%D9%84%D8%AF%D9%8A%D8%A7%D8%AA-%D8%BA%D8%B2%D8%A9-%D9%8A%D8%AF%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D9%82%D9%85-%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A%D8%A9-%D9%88%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA%D9%87%D8%A7-%D9%88%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AA%D9%88%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D9%84%D9%87%D8%A7",
+      "title": "اتحاد بلديات غزة يدين استهداف الطواقم البلدية ومركباتها ويطالب بتوفير الحماية لها",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": "2027-01-01T12:02:00+02:00",
+      "source_updated_at": null,
+      "event_date": "2027-01-01",
+      "event_time": null,
+      "event_start_date": null,
+      "event_end_date": null,
+      "source_type": "Local news agency quoting statement from Union of Gaza Strip Municipalities; corroborating reporting",
+      "confidence": "medium",
+      "finding_id": "gaza-20270101-deir-al-balah-mayor-vehicle-fatality",
+      "location": "East/southeast of Deir al-Balah, central Gaza Strip",
+      "affected_population_system": "Union of Gaza Strip Municipalities reports a strike on the mayor's vehicle killed his son Ahmad Khalil Abu Samra. Raya distinguishes a later vehicle strike with one death and other injuries from an earlier two-death strike and prior-wound death. Al Jazeera and AP report the mayor's son's death. Exact number of injuries and any municipal service interruption remain unverified.",
+      "affected_population": "Mayor's son killed; other injuries reported but count unknown",
+      "affected_system": "Civilian protection and municipal transport",
+      "exact_supporting_passage": "واستهداف مركبة رئيس بلدية دير البلح، ما أدى إلى استشهاد نجله أحمد خليل أبو سمرة",
+      "classification": "new",
+      "bounded_discovery_context": "Arabic targeted search surfaced Safa reporting union statement published 02:02 PT, before observation start. Raya January 1 09:03 local lists this later vehicle strike separately from two earlier Deir al-Balah fatalities and death from prior wounds; Al Jazeera and AP corroborate mayor's son killed. Absent from nine reviewed recent heartbeats. New recall finding; exact timing and civilian status not independently verified. Do not add to published aggregate counts.",
+      "corroborating_urls": [
+        "https://www.raya.ps/news/1231747.html",
+        "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+        "https://apnews.com/article/3146a7e926615db6aff7d5af380fd843",
+        "https://palsawa.com/local/2027/01/01/%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%B7%D9%88%D8%A7%D9%82%D9%85-%D8%A8%D9%84%D8%AF%D9%8A%D8%A7%D8%AA-%D8%BA%D8%B2%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF"
+      ]
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Homepage and December 31 situation report accessible; no newer report listed. https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "who_regional": "Regional emergency reports URL inaccessible: https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "who_global": "Emergency page accessible; December 2026 text search returned no match. No newer Gaza update verified. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 9,
+    "prior_heartbeat_dates": [
+      "2026-12-31",
+      "2027-01-01"
+    ],
+    "source_checks": [
+      "WAFA casualty/shelter/mayor",
+      "Hospital ambulance fuel medical evacuation PRCS MSF",
+      "Aid crossings food water WFP UNICEF",
+      "Displacement flooding infrastructure UN OCHA",
+      "Ceasefire negotiations detention hostages",
+      "ReliefWeb UNRWA",
+      "Arabic casualties and shelters",
+      "April disarmament deadline",
+      "Deir al-Balah mayor vehicle strike",
+      "Arabic mayor vehicle and municipal staff",
+      "School shelter casualties",
+      "UNRWA WHO humanitarian update"
+    ],
+    "additional_source_access": "UNRWA report 242 direct URL inaccessible; Anadolu article body not returned. Reuters, AP, Al Jazeera and Safa reporting accessible or indexed.",
+    "excluded": "Previously recorded OCHA assessments, April 15 deadline, Nuseirat/Jabalia casualty events as new deaths, older New Year's Eve incidents. Al Jazeera school shelter and sniper details not independently reconciled against prior casualties; conflicting aggregate totals not admitted. No further verified change in aid, crossings, evacuation or hospital capacity.",
+    "limitations": "WHO regional and UNRWA substantive coverage degraded. Original municipal union statement not directly retrieved; two sources quote same statement. Exact timing of events not confirmed within observation window. Nine most recent heartbeats inspected; historical production records and older heartbeat records not rescanned. Observation completion before persistence. No changes to production, approvals, publication or schedules."
+  }
+}

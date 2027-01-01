@@ -1,0 +1,49 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T074451-0800",
+  "scheduled_for": "2027-01-01T07:44:51-08:00",
+  "started_at": "2027-01-01T07:40:36-08:00",
+  "completed_at": "2027-01-01T15:42:59.567Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2027-01-01T06:45:31.104-08:00",
+    "end": "2027-01-01T15:42:59.567Z"
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "December 31 situation report retrieved in full; no later report surfaced. https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "who_regional": "Regional emergency situation report endpoint inaccessible. https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "who_global": "Global conflict emergency page accessible; latest news and regional news examined, no new Gaza operational update verified. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "source_checks": [
+      "WAFA casualties and injuries",
+      "UN humanitarian aid crossings water fuel",
+      "PRCS hospitals ambulances evacuation",
+      "Reuters/AP ceasefire hostages detention",
+      "UNICEF/UNRWA displacement and infrastructure",
+      "Al Jazeera live updates",
+      "WAFA targeted domain",
+      "Anadolu targeted domain",
+      "UNRWA report 242",
+      "April 15 deadline reporting",
+      "UN News ICRC WFP humanitarian developments",
+      "UNRWA report 242 alternative ReliefWeb retrieval"
+    ],
+    "prior_heartbeats_reviewed": 31,
+    "prior_heartbeat_dates": [
+      "2026-12-31",
+      "2027-01-01"
+    ],
+    "additional_source_access": "UNRWA report 242 title and date accessible but substantive report body unavailable at https://www.unrwa.org/news-reports/reports/unrwa-situation-report-242-humanitarian-crisis-gaza-strip-and-west-bank. Alternative ReliefWeb search did not retrieve report body.",
+    "excluded": "Al Jazeera updated headline to 17 fatalities but exact update timestamp and reconciliation with previously logged incidents are unavailable; school-shelter deaths and sniper mention not admitted as distinct incidents because overlap and individual identities are unresolved. https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children. WAFA and Anadolu casualty reconciliation, medical evacuation backlog and throughput, and April 15 disarmament deadline already logged. OCHA retrospective operational details reviewed but no verified new within-window change; avoid recycling previously reviewed report. No other qualifying new development established.",
+    "limitations": "WHO regional and UNRWA substantive coverage degraded. All 31 available Dec 31–Jan 1 prior heartbeats were reviewed via successful batched reads after an initial over-limit call. Earlier dates and production records were not rescanned. Run began before nominal scheduled time; window begins at preceding heartbeat completion. Completion timestamp captured immediately before persistence. No approval, publication or schedule changes."
+  }
+}

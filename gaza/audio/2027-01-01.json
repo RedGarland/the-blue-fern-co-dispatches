@@ -1,0 +1,17 @@
+{
+  "dispatch_slug": "gaza",
+  "edition_date": "2027-01-01",
+  "generated_at": "2027-01-01T14:18:48.737379Z",
+  "audio_status": "audio_file_ready",
+  "audio_file": "2027-01-01.mp3",
+  "audio_url": "/gaza/audio/2027-01-01.mp3",
+  "audio_mime_type": "audio/mpeg",
+  "tts_provider": "openai",
+  "tts_model": "gpt-4o-mini-tts",
+  "tts_voice": "alloy",
+  "audio_duration_seconds": 109.848,
+  "audio_file_size_bytes": 1757568,
+  "transcript_url": "https://dispatches.thebluefernco.com/gaza/audio/2027-01-01-transcript.html",
+  "edition_url": "https://dispatches.thebluefernco.com/gaza/editions/2027-01-01/",
+  "script_text": "This is the Gaza Dispatch audio briefing for January 1, 2027.\n\nHere are the key source-backed developments from today's edition.\n\n1. Civilian deaths reported in Gaza on New Year's Day. Middle East Eye reports further Israeli attacks in Gaza, including the death of a paramedic and relatives, according to the Palestinian Medical Relief Society. This was reported by Middle East Eye.\n\n2. Families call for access to medical care outside Gaza. Anadolu reports that relatives gathered outside Al-Aqsa Martyrs Hospital in Deir al-Balah to seek medical evacuation for sick children. This was reported by Anadolu.\n\n3. Hospital reports injuries in Gaza City. Anadolu cites a medical source at Al-Shifa Hospital reporting injuries in Gaza City, including patients in critical condition. This was reported by Anadolu.\n\n4. Overlapping reports of civilian harm in Gaza. Anadolu reports deaths and injuries in central and northern Gaza on December 30, including a man who died from earlier injuries. This was reported by Anadolu.\n\n5. Harm reported at a displacement camp in northern Gaza. Middle East Eye, citing Al Jazeera, reports a woman died and others were injured at the Halawa displacement camp in northern Gaza on December 31. This was reported by Middle East Eye.\n\n6. Palestinian ministry reports hardship among women and girls. Anadolu reports that a December 30 Palestinian Ministry of Women's Affairs report estimates that women lead more than 86,000 Gaza households and about 702,000 women and girls face acute food insecurity. This was reported by Anadolu.\n\nFor the full source-backed dispatch, read the January 1, 2027 Gaza edition at dispatches.thebluefernco.com."
+}

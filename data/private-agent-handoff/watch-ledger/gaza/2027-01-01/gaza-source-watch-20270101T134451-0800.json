@@ -1,0 +1,62 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T134451-0800",
+  "scheduled_for": "2027-01-01T13:44:51-08:00",
+  "started_at": "2027-01-01T13:43:04-08:00",
+  "completed_at": "2027-01-01T21:45:14.186Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2027-01-01T12:49:15.088-08:00",
+    "end": "2027-01-01T21:45:14.186Z",
+    "basis": "Prior persisted completion to current observation close; earlier material screened for recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; December 31 report retrieved, no newer report found.",
+      "who_regional": "Emergency situation reports URL inaccessible.",
+      "who_global": "Global emergency page accessible; targeted WHO search did not surface a new verified update."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 18,
+    "prior_heartbeat_dates": [
+      "2027-01-01",
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "WAFA casualties",
+      "hospital/fuel/ambulance/evacuation",
+      "aid/crossings/food/water/displacement",
+      "ceasefire/negotiations/detainees/hostages",
+      "UNRWA/UNICEF/WFP",
+      "Reuters/AP/Al Jazeera",
+      "PRCS/MSF/ICRC",
+      "UNRWA report 242",
+      "ReliefWeb humanitarian updates",
+      "April 15 disarmament deadline",
+      "Arabic evening Gaza news",
+      "late evening news"
+    ],
+    "additional_source_access": "UNRWA index accessible, report 242 body inaccessible; Reuters and AP search summaries accessible; Al Jazeera and Euronews articles accessible.",
+    "excluded": "Repeated January 1 strike reports and inconsistent aggregate casualty totals; no distinct additional casualty event established. December 31 April 15 disarmament deadline previously excluded as repeat in 19:44 ledger. Medical evacuation queue arithmetic not a new operational change. No verified qualifying development after previous completion.",
+    "source_urls": [
+      "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "https://www.unrwa.org/crisis-category/gaza",
+      "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-242-humanitarian-crisis-gaza-strip-and-west-bank",
+      "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/",
+      "https://apnews.com/article/3146a7e926615db6aff7d5af380fd843",
+      "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+      "https://www.straitstimes.com/world/middle-east/israel-gives-board-of-peace-until-april-to-disarm-hamas-in-gaza",
+      "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne"
+    ],
+    "limitations": "WHO regional and UNRWA report-body gaps persist. All 13 earlier Jan 1 files and five late Dec 31 files verified; full Dec 31 batch exceeded connector call limit. Historical production records not rescanned; no production, publication, approval or schedule changes."
+  }
+}

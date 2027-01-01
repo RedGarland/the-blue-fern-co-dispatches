@@ -1,0 +1,78 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T054451-0800",
+  "scheduled_for": "2027-01-01T05:44:51-08:00",
+  "started_at": "2027-01-01T05:44:17-08:00",
+  "completed_at": "2027-01-01T13:46:03.873Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2027-01-01T04:43:36-08:00",
+    "end": "2027-01-01T13:46:03.873Z",
+    "basis": "Previous persisted observation close to current run close; bounded adjacent-date recall. No verified in-window publication timestamp for admitted follow-up."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20270101-tuffah-trapped-child-rescue-access-outcome-followup",
+      "canonical_source_url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+      "title": "Israeli attacks in Gaza kill 15, including two children",
+      "publisher": "Al Jazeera",
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": null,
+      "event_start_date": "2026-12-31",
+      "event_end_date": "2027-01-01",
+      "event_time": null,
+      "location": "Al-Tuffah neighborhood, Gaza City, Gaza Strip",
+      "affected_population_system": "Witnesses report that threats from Israeli drones prevented responders reaching a trapped four-year-old child, who was subsequently recovered dead. The child is part of the previously reported family fatalities, not an additional death. The effect of delayed access on survival is not independently established. Associated Press reporting carried by the Boston Globe says the Israeli military claimed the Gaza City and Deir al-Balah strikes targeted Hamas militants and was checking results; this does not establish the status of the deceased child or others.",
+      "affected_population": "Trapped four-year-old child and emergency responders",
+      "affected_system": "Emergency rescue access and civilian protection",
+      "exact_supporting_passage": "preventing them from accessing the bombed house to aid a four-year-old boy who was trapped. He was later recovered dead.",
+      "source_type": "Established news reporting citing witnesses and hospital; additional wire reporting quoting military",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": "Directly opened updated Al Jazeera article January 1. Earlier 20:44 and 21:44 Dec 31 records documented rescue withdrawal and recovery of six bodies; subsequent records documented family casualty totals but not this specific child outcome and rescue linkage. Exact article update and event times not verified; retrospective follow-up, not a new death. AP syndicated full body provides newly retrieved military response, distinct from Reuters' accessible version noting no immediate comment. No inference that rescue delay caused death.",
+      "corroborating_urls": [
+        "https://english.wafa.ps/Pages/Details/178292",
+        "https://www.bostonglobe.com/2027/01/01/world/israeli-strikes-kill-at-least-14-in-gaza-mideast-news/"
+      ]
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "December 31 report retrieved; no newer report identified in current search. https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "who_regional": "Regional emergency reports page inaccessible. https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "who_global": "Global emergency page accessible; WHO Health Cluster December 3 article surfaced but no new direct update verified. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "source_checks": [
+      "WAFA casualties",
+      "Reuters AP strikes negotiations",
+      "Hospital ambulance fuel medical evacuation",
+      "Aid crossings food water WFP UNICEF",
+      "Displacement flood infrastructure municipality",
+      "Detainees hostages ICRC",
+      "UNRWA report 242",
+      "Al Jazeera updates",
+      "Anadolu casualties",
+      "MSF PRCS humanitarian updates",
+      "Zawaida civilian casualty",
+      "UN humanitarian aid"
+    ],
+    "prior_heartbeats_reviewed": 17,
+    "prior_heartbeat_dates": [
+      "2026-12-31",
+      "2027-01-01"
+    ],
+    "additional_source_access": "UNRWA report 242 substantive body not obtained from targeted query. AP article direct open failed; Boston Globe syndicated AP coverage accessible. Reuters index described 18 deaths but accessible article version reported 12; WAFA headline 15 with body not reconciling total.",
+    "excluded": "Repeated casualty aggregates and previously logged Nuseirat/Jabalia/Deir al-Balah incidents; conflicting totals; Zawaida/Qarara indexed mentions lacking reconciled incident detail; previously reported evacuation figures; school shelter deaths pending incident reconciliation; previously logged April 15 disarmament deadline.",
+    "limitations": "WHO regional and UNRWA coverage degraded. Deduplication limited to 17 recent hourly records (Dec 31 12:44–Jan 1 04:44, excluding 11:44 and earlier); production not independently rescanned. No verified within-hour development. No approval, publication or schedule changes."
+  }
+}

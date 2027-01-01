@@ -1,0 +1,98 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T214451-0800",
+  "scheduled_for": "2026-12-31T21:44:51-08:00",
+  "started_at": "2026-12-31T21:48:36-08:00",
+  "completed_at": "2026-12-31T21:49:41-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T20:49:54.283-08:00",
+    "end": "2026-12-31T21:49:41-08:00",
+    "basis": "Previous persisted observation close through current search close; adjacent Gaza-local date checked. Source update at 21:26 PT is in window; event times not established."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.ajnet.me/news/2027/1/1/%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D9%84-6-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
+      "title": "في أولى ساعات العام الجديد.. شهداء ومصابون بقصف إسرائيلي على غزة",
+      "publisher": "Al Jazeera Arabic",
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": null,
+      "source_updated_at": "2027-01-01T08:26:00+03:00",
+      "event_date": "2027-01-01",
+      "event_time": null,
+      "source_type": "Established news reporting citing emergency services",
+      "confidence": "medium",
+      "corroborating_urls": [
+        "https://safa.ps/post/428168/7-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%B9%D9%84%D9%89-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9"
+      ],
+      "finding_id": "gaza-20261231-tuffah-shawa-body-recovery-followup",
+      "location": "Al-Tuffah, Gaza City",
+      "affected_population_system": "Emergency crews reportedly recovered six bodies, including two children, following the residential strike. This is a substantive follow-up to previously logged rescue access withdrawal, not a separate strike.",
+      "affected_population": "People killed in residential strike, including children",
+      "affected_system": "Emergency rescue and body recovery",
+      "exact_supporting_passage": "انتشلت طواقم الإسعاف والطوارئ جثامين 6 شهداء، بينهم طفلان",
+      "classification": "follow-up",
+      "bounded_discovery_context": "Arabic adjacent-date casualty search surfaced Al Jazeera report last updated Jan 1 08:26 Mecca (Dec 31 21:26 PT). Safa article ID 428168 now reports six deaths including two children, but its original publication time predates this window and revision time is unknown. Prior 20:44 heartbeat recorded withdrawal only. Recovery timing not confirmed within window; do not double count with aggregate fatalities."
+    },
+    {
+      "canonical_source_url": "https://www.ajnet.me/news/2027/1/1/%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D9%84-6-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
+      "title": "في أولى ساعات العام الجديد.. شهداء ومصابون بقصف إسرائيلي على غزة",
+      "publisher": "Al Jazeera Arabic",
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": null,
+      "source_updated_at": "2027-01-01T08:26:00+03:00",
+      "event_date": "2027-01-01",
+      "event_time": null,
+      "source_type": "Established news reporting citing emergency services",
+      "confidence": "medium",
+      "corroborating_urls": [
+        "https://safa.ps/post/428168/7-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%B9%D9%84%D9%89-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9"
+      ],
+      "finding_id": "gaza-20261231-deir-al-balah-west-strike-injuries",
+      "location": "West of Deir al-Balah, central Gaza Strip",
+      "affected_population_system": "An emergency services source and Al Jazeera correspondent reported people injured in an Israeli strike west of Deir al-Balah; number and identities not verified.",
+      "affected_population": "Injured Palestinians, exact count and civilian status not established",
+      "affected_system": "Emergency healthcare and civilian protection",
+      "exact_supporting_passage": "أفاد مصدر في الإسعاف والطوارئ ومراسل الجزيرة بإصابة عدد من الفلسطينيين",
+      "classification": "new",
+      "bounded_discovery_context": "Same Al Jazeera report updated 21:26 PT within window; event time not established. Safa reports a death in the same general area but independent confirmation of that fatality and exact incident identity are lacking, so no death asserted. No matching discrete event in 21 same-day heartbeats. Potential overlap with future aggregate casualty reports."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Homepage and Dec 31 report retrieved, no newer report listed. https://www.ochaopt.org/",
+      "who_regional": "Emergency situation reports URL returned inaccessible error. https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "who_global": "Global emergency page accessible; no new direct WHO update identified. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 21,
+    "prior_heartbeat_dates": [
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "Adjacent-date casualties and civil defence",
+      "Aid crossings water fuel",
+      "Hospitals ambulance evacuation",
+      "UNRWA UNICEF WFP displacement",
+      "Ceasefire hostages detention Reuters AP",
+      "WAFA Safa",
+      "ICRC MSF",
+      "UNRWA report 242",
+      "Arabic adjacent-date casualties",
+      "Reuters AP Al Jazeera overnight",
+      "UNRWA targeted report",
+      "Crossings ceasefire prisoners"
+    ],
+    "additional_source_access": "UNRWA report #242 page retrieved but report body missing; only title and date visible.",
+    "excluded": "Previously logged OCHA assessments, medical evacuation throughput, hospital generator failures, ceasefire deadline, earlier rescue withdrawal and overlapping casualty reports excluded. Older and irrelevant results excluded.",
+    "limitations": "Regional WHO unavailable; UNRWA report body unavailable. Same-day heartbeats reviewed, not earlier dates or historical production. Source update in window but exact event times unknown. No original emergency services statement independently retrieved. No production, approval, publication or schedule changes."
+  }
+}

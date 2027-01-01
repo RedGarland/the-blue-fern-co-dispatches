@@ -1,0 +1,99 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T044451-0800",
+  "scheduled_for": "2027-01-01T04:44:51-08:00",
+  "started_at": "2027-01-01T04:42:26-08:00",
+  "completed_at": "2027-01-01T04:43:36-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2027-01-01T03:45:48-08:00",
+    "end": "2027-01-01T04:43:36-08:00",
+    "basis": "Prior persisted observation close through current search close; same-day and adjacent-date bounded recall. Earlier reported assessments explicitly distinguished from in-window events."
+  },
+  "findings": [
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "title": "Humanitarian Situation Report | 31 December 2026",
+      "publisher": "OCHA OPT",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_time": null,
+      "location": "Gaza Strip",
+      "source_type": "Official UN humanitarian situation report",
+      "classification": "new",
+      "confidence": "high",
+      "corroborating_urls": [],
+      "finding_id": "gaza-20261231-ocha-flood-education-infrastructure-closures",
+      "event_date": null,
+      "event_start_date": "2026-12-16",
+      "event_end_date": "2026-12-17",
+      "affected_population_system": "Rain and flooding disrupted education for more than 31,700 learners; eight learning spaces closed completely. Partners reported 213 learning tents/classrooms damaged, 196 flooded and 49 unusable; categories may overlap.",
+      "affected_population": "More than 31,700 learners",
+      "affected_system": "Education infrastructure and functioning capacity",
+      "exact_supporting_passage": "over 31,700 learners unable to attend and eight learning spaces fully closed",
+      "bounded_discovery_context": "Direct OCHA report review, heavy rainfall section. Compared with all 27 December 31 and January 1 prior hourly records returned by the branch; previous flood findings concern shelter and WASH, not this measured educational disruption. Retrospective recall, not a new hourly event; no independent production deduplication."
+    },
+    {
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "title": "Humanitarian Situation Report | 31 December 2026",
+      "publisher": "OCHA OPT",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_time": null,
+      "location": "Gaza Strip",
+      "source_type": "Official UN humanitarian situation report",
+      "classification": "new",
+      "confidence": "high",
+      "corroborating_urls": [],
+      "finding_id": "gaza-20261231-ocha-flood-food-assistance-delivered",
+      "event_date": null,
+      "event_start_date": null,
+      "event_end_date": null,
+      "affected_population_system": "December flood response: over 9,000 families at 54 heavily flooded sites received high-energy biscuits. OCHA also reports distribution of over 18,000 food parcels, 4,000 cans of meat and 33 metric tons of flour to storm-affected families, mainly by bilateral government actors. Beneficiary overlap unknown.",
+      "affected_population": "Flood-affected families in Gaza",
+      "affected_system": "Emergency food access",
+      "exact_supporting_passage": "More than 9,000 families across 54 heavily flooded sites received high-energy biscuits in December.",
+      "bounded_discovery_context": "OCHA response activities, food security section. Distinct actual delivered food assistance compared with earlier WFP funding cuts, bread capacity, Egyptian convoy dispatch and shelter distributions in 27 prior heartbeats. December 2026 reported period; exact delivery days not specified. Retrospective recall, not confirmed in-hour event."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Homepage and December 31 report accessible; no newer report listed. https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "who_regional": "Both regional homepage and emergency reports URL inaccessible. https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "who_global": "Global emergency page accessible; no December 2026 text match or newer direct Gaza update verified. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 27,
+    "prior_heartbeat_dates": [
+      "2026-12-31",
+      "2027-01-01"
+    ],
+    "source_checks": [
+      "WAFA school shelter casualties",
+      "Hospital ambulance fuel evacuation PRCS MSF",
+      "Aid crossings food water WFP UNICEF",
+      "Displacement flooding infrastructure UN",
+      "Ceasefire negotiations detention hostages",
+      "UNRWA report 242",
+      "Arabic school shelter sniper injuries",
+      "Arabic hospital ambulance crossings water",
+      "ICRC UNRWA humanitarian aid",
+      "Reuters AP latest casualties",
+      "COGAT crossings medical evacuation",
+      "UN WHO hospital generators"
+    ],
+    "additional_source_access": "UNRWA homepage and report 242 page accessible, report body absent. Al Jazeera body accessible, AP and Anadolu direct article opens failed; AP and Reuters indexed reports available.",
+    "excluded": "Already logged casualty incidents, conflicting aggregate totals of 12–15, school-shelter deaths not independently reconciled against previous fatality reports, prior generator failures and medical evacuation throughput, routine or stale reports. No verified new in-hour event.",
+    "limitations": "WHO regional and UNRWA substantive coverage degraded. Reviewed 23 December 31 and four January 1 prior heartbeats (27 total); production records and older dates not independently rescanned. Findings are newly identified retrospective details; current observation closed before nominal schedule slot and persistence. No production, approval, publication or scheduling changes."
+  }
+}

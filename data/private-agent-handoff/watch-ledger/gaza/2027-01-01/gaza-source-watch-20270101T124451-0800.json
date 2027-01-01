@@ -1,0 +1,61 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T124451-0800",
+  "scheduled_for": "2027-01-01T12:44:51-08:00",
+  "started_at": "2027-01-01T12:47:48-08:00",
+  "completed_at": "2027-01-01T20:49:15.088Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2027-01-01T11:43:37.483-08:00",
+    "end": "2027-01-01T20:49:15.088Z",
+    "basis": "Prior persisted completion to current observation close; earlier evidence screened for recall without treating it as new within-hour events."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; Dec 31 situation report retrieved, no newer report surfaced.",
+      "who_regional": "Emergency situation reports URL inaccessible.",
+      "who_global": "Global emergency page accessible; two targeted WHO queries yielded no verified new Gaza health update."
+    },
+    "supplementary_searches": 11,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 12,
+    "prior_heartbeat_dates": [
+      "2027-01-01"
+    ],
+    "source_checks": [
+      "OCHA OPT search and Dec 31 report",
+      "WHO regional and global and targeted searches",
+      "WAFA/Anadolu casualties",
+      "hospital/fuel/ambulance/medical evacuation",
+      "aid/crossings/food/water/displacement",
+      "ceasefire/negotiations/detainees/hostages",
+      "UNRWA report 242",
+      "Al Jazeera latest",
+      "ICRC/MSF/PRCS",
+      "evening Palestinian news",
+      "WAFA domain",
+      "UNRWA domain",
+      "UN News domain"
+    ],
+    "additional_source_access": "UNRWA #242 page only title/date; report body missing. UN News domain blocked by robots.txt. Reuters, Guardian, WAFA, AP syndicated and Al Jazeera coverage accessible at least as search results.",
+    "excluded": "Repeated January 1 strikes and aggregate casualty totals (20 in Reuters and Al Jazeera; 18 in AP), without distinct newly verified casualty event. AP report about mayor's son duplicates 03:44 heartbeat; Khan Younis girl duplicates 09:44 heartbeat. Medical evacuation backlog, throughput, deaths while waiting were noted as previously covered in the 11:44 heartbeat; Clash Report adds arithmetic not an operational change. Guardian's historical detention context for paramedic is not a new detention event. Political condemnations excluded. No verified distinct development within window.",
+    "source_urls": [
+      "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-242-humanitarian-crisis-gaza-strip-and-west-bank",
+      "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/",
+      "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+      "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+      "https://abc7news.com/post/israel-gaza-war-news-today-stark-new-year-palestinians-strip-israeli-strikes-kill-least-18/20218738/",
+      "https://clashreport.com/focus/articles/21-000-waiting-60-75-a-week-how-long-gaza-s-medical-queue-would-take-bv8c65hleu7"
+    ],
+    "limitations": "Persistent WHO regional and UNRWA report-body gaps plus UN News robots restriction. All 12 earlier Jan 1 ledger files read; Dec 31 ledger not reread, prior run's exclusion notes used for older items. Production records not rescanned; no changes to production, publication, approvals or schedule."
+  }
+}

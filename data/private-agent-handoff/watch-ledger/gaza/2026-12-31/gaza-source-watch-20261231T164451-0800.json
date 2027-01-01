@@ -1,0 +1,97 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T164451-0800",
+  "scheduled_for": "2026-12-31T16:44:51-08:00",
+  "started_at": "2026-12-31T16:45:43-08:00",
+  "completed_at": "2026-12-31T16:46:58-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T15:47:52-08:00",
+    "end": "2026-12-31T16:46:58-08:00",
+    "basis": "Prior heartbeat observation close through current observation close; bounded same-day recall, not asserted hourly event timing."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261231-afp-disarmament-deadline-public-confirmation",
+      "canonical_source_url": "https://www.dailysabah.com/world/mid-east/israel-sets-april-15-deadline-for-hamas-disarmament-threatens-escalation",
+      "title": "Israel sets April 15 deadline for Hamas disarmament, threatens escalation",
+      "publisher": "Agence France-Presse via Daily Sabah",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": "2026-12-31T20:09:00+03:00",
+      "event_date": "2026-12-31",
+      "event_date_start": null,
+      "event_date_end": null,
+      "location": "Gaza Strip; statement made to Israeli Army Radio",
+      "affected_population_system": "Ceasefire implementation and risk of renewed hostilities; Israeli defense minister publicly confirmed an April 15, 2027 disarmament deadline and threatened freedom of military action thereafter.",
+      "affected_population": "Gaza residents potentially exposed to renewed hostilities",
+      "affected_system": "Ceasefire and disarmament negotiations",
+      "exact_supporting_passage": "from that date, the State of Israel will have the right to act by any means it judges necessary",
+      "source_type": "Established wire reporting quoting a named government official",
+      "classification": "follow-up",
+      "confidence": "high",
+      "bounded_discovery_context": "Same-day AFP report published 09:09 PT, before the hourly window. December 26 JNS report had already reported the deadline; new recall item is December 31 direct public confirmation, not a new deadline, actual military operation, or agreed Board timetable. Minister's statement independently reported by Israel National News; no official transcript obtained. No matching finding in the 40 reviewed Dec 30–31 watch files.",
+      "corroborating_urls": [
+        "https://www.israelnationalnews.com/news/440107",
+        "https://www.jns.org/news/israel-news/israel-sets-april-15-date-for-hamas-disarmament-with-idf-prepared-to-act"
+      ]
+    },
+    {
+      "finding_id": "gaza-20261231-ocha-emergency-shelter-assistance-delivered-dec15-28",
+      "canonical_source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "title": "Humanitarian Situation Report | 31 December 2026",
+      "publisher": "UN OCHA",
+      "source_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "publication_timestamp": null,
+      "event_date": null,
+      "event_date_start": "2026-12-15",
+      "event_date_end": "2026-12-28",
+      "location": "Gaza Strip",
+      "affected_population_system": "Shelter Cluster partners reported delivering emergency shelter assistance to about 19,140 households across 254 sites, including 2,298 tents distributed. Actual assistance delivered, distinct from previously logged winter funding and pipeline gaps.",
+      "affected_population": "Approximately 19,140 assisted households",
+      "affected_system": "Emergency shelter access",
+      "exact_supporting_passage": "Shelter Cluster partners reached about 19,140 households with emergency shelter assistance across 254 sites.",
+      "source_type": "Official UN humanitarian situation report",
+      "classification": "new",
+      "confidence": "high",
+      "bounded_discovery_context": "Same-day OCHA report recovered through mandatory check and final UN humanitarian search. Newly recorded realized delivery assessment for December 15–28, not a confirmed hourly event. Do not sum with other shelter assistance figures; household overlap possible. No matching finding in 40 reviewed Dec 30–31 watch files.",
+      "corroborating_urls": []
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Homepage and December 31 situation report accessible.",
+      "who_regional": "Regional endpoint inaccessible.",
+      "who_global": "Global emergency page accessible; no distinct new direct update retrieved."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 40,
+    "prior_heartbeat_dates": [
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "WAFA evening casualties",
+      "Hospital ambulance fuel medical evacuation",
+      "Ceasefire crossings hostages detainees",
+      "Aid water food displacement",
+      "UNRWA 242",
+      "UNICEF WFP ICRC MSF",
+      "Anadolu evening",
+      "Reuters AP civilian impact",
+      "April deadline confirmation",
+      "Al Jazeera evening",
+      "UNRWA alternate index",
+      "UN humanitarian daily briefing"
+    ],
+    "excluded": "Previously recorded Halawa and Khan Yunis fatalities, dialysis, medical evacuation backlog, Indonesian medical rotation, OCHA generator, flood, WASH, food aid, rehabilitation, and health surveillance assessments; general ongoing conditions; opinion; old IPC report; West Bank-only reports. April deadline itself previously reported December 26; only direct confirmation recorded.",
+    "limitations": "WHO regional endpoint and Courthouse News article inaccessible; UNRWA 242 direct page accessible only as title/date without report body. No event or publication confirmed inside the hourly window; two same-day recall findings. Historical production records not independently rescanned. Observation close recorded before persistence. No publication, approval or schedule changes."
+  }
+}

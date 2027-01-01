@@ -1,0 +1,68 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T234451-0800",
+  "scheduled_for": "2026-12-31T23:44:51-08:00",
+  "started_at": "2026-12-31T23:45:00-08:00",
+  "completed_at": "2027-01-01T07:47:29.920Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T22:51:11.368-08:00",
+    "end": "2027-01-01T07:47:29.920Z",
+    "basis": "Previous same-day heartbeat completion to current observation close. Adjacent Gaza-local date included; article update time converted from Mecca UTC+3 to Pacific UTC-8."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20270101-aljazeera-tuffah-deir-al-balah-casualty-update-1030",
+      "canonical_source_url": "https://www.ajnet.me/news/2027/1/1/%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D9%84-6-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
+      "title": "غزة في أولى ساعات العام الجديد.. 10 شهداء بقصف إسرائيلي وحماس تدين",
+      "publisher": "Al Jazeera Arabic",
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": null,
+      "source_updated_at": "2027-01-01T10:30:00+03:00",
+      "event_date": "2027-01-01",
+      "event_start_date": null,
+      "event_end_date": null,
+      "event_time": null,
+      "location": "Gaza City (al-Tuffah) and Deir al-Balah, Gaza Strip",
+      "affected_population_system": "Updated hospital-source aggregate reports 10 Palestinians killed, including two children and two women, across Gaza City and Deir al-Balah since dawn. Article reports seven killed in the al-Tuffah residential strike, and a correspondent describes one fatality and three injuries, two serious, arriving at a Deir al-Balah hospital following strikes on a gathering in a densely populated area. The article also retains an earlier inconsistent subtotal of seven across both cities. Do not sum the figures or treat all ten as additional fatalities; event-level overlap and reconciliation remain uncertain.",
+      "affected_population": "Palestinians including children and women; civilian status of every individual not independently established",
+      "affected_system": "Civilian protection and emergency hospital care",
+      "exact_supporting_passage": "أفادت مصادر في مستشفيات غزة باستشهاد 10 فلسطينيين، بينهم طفلان وامرأتان، بنيران قوات الاحتلال الإسرائيلي في مدينتي غزة ودير البلح منذ فجر اليوم الجمعة.",
+      "source_type": "Established news reporting citing hospital sources and on-site correspondent",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": "Directly revisited article logged at 21:44 scheduled run for six recovered bodies in al-Tuffah and unquantified injuries west of Deir al-Balah. Latest visible article update 10:30 Mecca January 1 = 23:30 Pacific December 31, inside window. Updated lead and headline report ten aggregate fatalities, with newly specific hospital arrival reporting. Internal subtotal conflict and possible overlap with earlier reports preclude independent confirmation or incremental casualty calculation. Original hospital statements not independently retrieved. One combined follow-up record avoids double counting."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Homepage and December 31 report accessible; no later report listed. https://www.ochaopt.org/",
+      "who_regional": "Regional situation reports endpoint inaccessible via web retrieval. https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "who_global": "Global emergency page accessible; no newer directly verified Gaza update surfaced. WHO December 18 rehabilitation assessment available on ReliefWeb and already logged."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 23,
+    "prior_heartbeat_dates": [
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "Adjacent-date English and Arabic casualty, military and aid coverage",
+      "Hospital, ambulance, fuel and evacuation",
+      "UNRWA, WFP, UNICEF water and shelter",
+      "Crossings, ceasefire, negotiations, hostages and detention",
+      "MSF, ICRC, PRCS",
+      "Reuters, AP, WAFA, Safa, Anadolu and Al Jazeera",
+      "UNRWA report #242 and OCHA UN humanitarian access"
+    ],
+    "additional_source_access": "UNRWA index and report #242 landing page accessible, but substantive report body not returned. https://www.unrwa.org/news-reports/reports/unrwa-situation-report-242-humanitarian-crisis-gaza-strip-and-west-bank",
+    "excluded": "Previously logged OCHA assessments, WHO rehabilitation, medical evacuation interview, WAFA daily casualties and older or insufficiently traceable search results. Earlier al-Tuffah and Deir al-Balah details retained only as context to updated aggregate.",
+    "limitations": "WHO regional and UNRWA report-body coverage remain degraded; adjacent-date search returns sparse results. Deduplication bounded to 23 same-day prior heartbeats, not historical production records or earlier dates. started_at uses supplied run context; completed_at is timestamp immediately before persistence. No publication, approval, production or schedule changes."
+  }
+}

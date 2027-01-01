@@ -1,0 +1,72 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T204451-0800",
+  "scheduled_for": "2026-12-31T20:44:51-08:00",
+  "started_at": "2026-12-31T20:48:39-08:00",
+  "completed_at": "2026-12-31T20:49:54.283-08:00",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T19:41:52-08:00",
+    "end": "2026-12-31T20:49:54.283-08:00",
+    "basis": "Previous persisted observation close through this search close; bounded adjacent Gaza-local date recall. Earlier publication explicitly distinguished from in-window occurrence."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20261231-tuffah-shawa-rescue-access-withdrawal",
+      "canonical_source_url": "https://safa.ps/post/428168/شهيد-ومصابون-بقصف-إسرائيلي-استهدف-منزلاً-في-مدينة-غزة",
+      "title": "شهيد ومصابون بقصف إسرائيلي استهدف منزلاً في مدينة غزة",
+      "publisher": "Palestinian Press Agency (Safa)",
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": "2027-01-01T00:10:00+02:00",
+      "event_date": null,
+      "event_time": null,
+      "location": "Near al-Shawa Square, al-Tuffah neighborhood, Gaza City",
+      "affected_population_system": "People awaiting rescue following a reported residential strike; Gaza Civil Defence rescue access disrupted. Number and status of people awaiting rescue not independently confirmed.",
+      "affected_population": "People at the struck residence; identities and numbers unverified",
+      "affected_system": "Civil Defence emergency rescue access",
+      "supporting_passage": "أعلنت المديرية العامة للدفاع المدني في قطاع غزة انسحاب طواقمها من مكان استهداف المنزل القريب من ساحة الشوا، بسبب القصف المستمر وإطلاق النار",
+      "exact_supporting_passage": "أعلنت المديرية العامة للدفاع المدني في قطاع غزة انسحاب طواقمها من مكان استهداف المنزل القريب من ساحة الشوا، بسبب القصف المستمر وإطلاق النار",
+      "source_type": "Local news agency quoting Gaza Civil Defence statement",
+      "classification": "new",
+      "confidence": "medium",
+      "bounded_discovery_context": "Arabic adjacent-date casualty query surfaced the article; direct article retrieval confirmed explicit attribution to Civil Defence, which announced that crews withdrew because of continuing shelling and gunfire without extracting any injured person. Published 14:10 PT December 31, before the current hourly window; newly retrieved recall item, not a confirmed hourly change. Distinct from earlier logged Tuffah gunfire injury to a displaced person. No casualty tally asserted; possible overlap with aggregate reports. No independent original Civil Defence statement retrieved.",
+      "corroborating_urls": []
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Homepage and December 31 situation report retrieved; no newer report listed. https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "who_regional": "Regional homepage and emergency situation reports inaccessible. https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "who_global": "Global emergency page accessible; WHO-targeted search did not establish new direct WHO update. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 20,
+    "prior_heartbeat_dates": [
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "Casualties displacement",
+      "Hospital ambulance evacuation fuel",
+      "Aid crossing water food shelter",
+      "Ceasefire negotiations detention hostages",
+      "WAFA",
+      "Anadolu",
+      "UNRWA UNICEF WFP ICRC MSF",
+      "Overnight casualty reports",
+      "Arabic casualty reporting",
+      "Reuters AP Al Jazeera",
+      "Humanitarian crossings and medical evacuation",
+      "Detainees ceasefire military civilian impact"
+    ],
+    "additional_source_access": "UNRWA report #242 direct URL inaccessible on this run.",
+    "excluded": "AP New Year reporting describes existing conditions without a new discrete operational change. Anadolu syndicated four-injury report repeats earlier heartbeat. Abbas statement repeats priorities without concrete ceasefire or negotiation change. OCHA and other previously recorded assessments not repeated; irrelevant and stale reports excluded.",
+    "limitations": "WHO regional and UNRWA report-body failures persist. Same-day ledger reviewed, not historical production or earlier-date ledgers. Safa rescue-access claim attributed to Civil Defence, original statement not independently obtained. Publication predates observation window; event date unverified. No production, approval, publication or schedule changes."
+  }
+}

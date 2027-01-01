@@ -1,0 +1,64 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T154451-0800",
+  "scheduled_for": "2027-01-01T15:44:51-08:00",
+  "started_at": "2027-01-01T15:46:46-08:00",
+  "completed_at": "2027-01-01T23:48:38.958Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2027-01-01T14:43:02.125-08:00",
+    "end": "2027-01-01T23:48:38.958Z",
+    "basis": "Previous persisted observation close to this run's search close; same-day and adjacent-date recall; no unverified within-hour event times assumed."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; homepage and December 31 report accessible; no newer situation report listed.",
+      "who_regional": "Regional landing page, news and emergency situation report URLs inaccessible.",
+      "who_global": "Global emergency page accessible; no December 2026 matching text or new Gaza-specific update identified; mandatory search returned previously reported evacuation backlog."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 21,
+    "prior_heartbeat_dates": [
+      "2027-01-01",
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "Gaza casualties WAFA Reuters",
+      "hospital ambulance fuel evacuation PRCS",
+      "aid crossings food water WFP UNICEF",
+      "displacement flooding infrastructure UNRWA",
+      "ceasefire negotiations detainees hostages",
+      "UNRWA report 242",
+      "WAFA Safa Quds evening",
+      "Arabic evening casualties hospital crossing",
+      "UN humanitarian",
+      "MSF ICRC ReliefWeb",
+      "Al Jazeera AP evening",
+      "WAFA site-specific evening"
+    ],
+    "additional_source_access": "UNRWA #242 title and date accessible but body absent; Reuters summary and WAFA latest news and article text accessible. Several batched targeted searches returned sparse relevant results.",
+    "excluded": "Reuters and WAFA casualty reports overlap earlier recorded events; no additive casualty claim. WAFA detention report concerns a Bethlehem-area resident with no demonstrated Gaza-specific connection. WAFA vice president interview describes previously agreed but unimplemented liaison arrangements and criticism of Board of Peace; no newly implemented or altered ceasefire provision established. Medical evacuation numbers and OCHA December 31 material previously reported; MSF advocacy excluded.",
+    "source_urls": [
+      "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "https://www.emro.who.int/opt",
+      "https://www.emro.who.int/opt/news/index.html",
+      "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-242-humanitarian-crisis-gaza-strip-and-west-bank",
+      "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/",
+      "https://english.wafa.ps/Pages/LastNews",
+      "https://english.wafa.ps/Pages/Details/178304",
+      "https://english.wafa.ps/Pages/Details/178307",
+      "https://english.wafa.ps/Pages/Details/178305",
+      "https://mobil.aa.com.tr/en/middle-east/gaza-families-plead-for-crossings-to-reopen-as-5-200-sick-children-await-treatment-abroad/4177603"
+    ],
+    "limitations": "Persistent WHO regional and UNRWA report body access gaps. All 15 earlier January 1 heartbeats and six most recent December 31 heartbeats parsed; earlier December 31 files and production records not independently rescanned. No new qualifying finding established by bounded search; not evidence that no events occurred. No production, publication, approval or scheduling changes."
+  }
+}

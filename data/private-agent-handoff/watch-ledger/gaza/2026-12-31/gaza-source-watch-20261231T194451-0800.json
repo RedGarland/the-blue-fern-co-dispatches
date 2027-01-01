@@ -1,0 +1,49 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20261231T194451-0800",
+  "scheduled_for": "2026-12-31T19:44:51-08:00",
+  "started_at": "2026-12-31T19:41:13-08:00",
+  "completed_at": "2026-12-31T19:41:52-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2026-12-31",
+    "start": "2026-12-31T18:43:11.174-08:00",
+    "end": "2026-12-31T19:41:52-08:00",
+    "basis": "Previous persisted observation close through current search close, including bounded Gaza-local adjacent-date recall. Nominal scheduled slot later than actual start."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Homepage and December 31 situation report retrieved; latest report remains December 31. https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "who_regional": "Regional home and emergency situation report URLs inaccessible on direct retry. https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "who_global": "Global emergency page accessible; targeted WHO Gaza search returned no new direct WHO update. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 19,
+    "prior_heartbeat_dates": [
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "Casualties and displacement adjacent date",
+      "Aid, crossing, water, fuel, hospital and evacuation",
+      "UNRWA UNICEF WFP",
+      "Ceasefire, hostage, detention and negotiations",
+      "WAFA adjacent date",
+      "Anadolu adjacent date",
+      "Al Jazeera Reuters AP",
+      "UNRWA report 242",
+      "Arabic overnight casualty reporting",
+      "MSF ICRC medical access",
+      "Crossings aid fuel water shelter",
+      "Detention hostage and military operations"
+    ],
+    "additional_source_access": "UNRWA reports index accessible, but directly linked report #242 returned title and publication date only: https://www.unrwa.org/news-reports/reports/unrwa-situation-report-242-humanitarian-crisis-gaza-strip-and-west-bank",
+    "excluded": "OCHA December 31 and Anadolu medical evacuation assessment repeat previously recorded findings. Arab48 January 1 live coverage repeats Halawa camp and Al-Mawasi deaths and older incidents; anonymous press-source injury and military movement entries lack sufficient substantiation of new civilian impact. Youm7 January 1 interview gives general ongoing conditions without a specific new operational change. AFP disarmament deadline repeat; stale or irrelevant results excluded. No verified new in-window development or material recall miss established.",
+    "limitations": "Persistent WHO regional and UNRWA report-body access gaps materially degrade coverage. Nineteen preceding same-day heartbeat files directly retrieved; historical production and earlier dates not independently rescanned. Search close timestamp precedes ledger persistence. No production, approval, publication or schedule change."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T004451-0800",
+  "scheduled_for": "2027-01-01T00:44:51-08:00",
+  "started_at": "2027-01-01T00:42:39-08:00",
+  "completed_at": "2027-01-01T08:44:18.278Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2026-12-31T23:47:29.920-08:00",
+    "end": "2027-01-01T08:44:18.278Z",
+    "basis": "Previous heartbeat completion to current run observation close; adjacent Gaza local dates included; older newly discovered material labeled recall."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20270101-tuffah-deir-al-balah-nine-new-strike-deaths-one-earlier-wounds-reconciliation",
+      "canonical_source_url": "https://english.wafa.ps/Pages/Details/178292",
+      "title": "Ten Palestinians killed in Israeli attacks across Gaza",
+      "publisher": "WAFA",
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": "2027-01-01T08:50:00+02:00",
+      "source_updated_at": null,
+      "event_date": "2027-01-01",
+      "event_time": null,
+      "event_start_date": null,
+      "event_end_date": null,
+      "location": "Al-Tuffah, Gaza City; Deir al-Balah and east of Deir al-Balah, Gaza Strip",
+      "affected_population_system": "WAFA attributes seven deaths in the al-Tuffah family home strike to Al-Shifa Medical Complex and two deaths in Deir al-Balah to Al-Aqsa Martyrs Hospital; it separately reports Mahmoud al-Najjar died of prior gunshot wounds. Reuters quotes a health ministry spokesperson reporting nine deaths in two fresh strikes. This clarifies the earlier aggregate of ten deaths; it is not ten additional deaths.",
+      "affected_population": "Palestinians killed and injured, including children and women; individual civilian status not independently verified",
+      "affected_system": "Civilian protection and emergency hospital care",
+      "exact_supporting_passage": "Meanwhile, Palestinian youth Mahmoud al-Najjar succumbed to wounds sustained after being shot by Israeli forces east of Deir al-Balah.",
+      "source_type": "News agency citing named hospitals; corroborating established international wire citing ministry spokesperson",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "bounded_discovery_context": "WAFA publication time shown as 08:50 Gaza local January 1 (22:50 PT Dec 31), predating current window and newly retrieved; Reuters syndicated timestamp 02:50 EST January 1 (23:50 PT Dec 31), within window, corroborates nine fresh strike deaths. Anadolu indexed body separately distinguishes nine fresh attack deaths and one earlier-wound death, but direct mobile page returned a conflicting 13-death headline without substantive body or verified update time; no 13-death assertion admitted. Prior 23:44 heartbeat reported ten aggregate fatalities with inconsistent subtotals, without separate earlier-wound death. One reconciliation record avoids double counting; original hospital statements not directly retrieved.",
+      "corroborating_urls": [
+        "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/",
+        "https://www.marketscreener.com/news/israeli-strikes-kill-nine-in-gaza-palestinian-health-officials-say-ce7959d9dd80f620",
+        "https://mobil.aa.com.tr/en/middle-east/israeli-attacks-kill-9-palestinians-including-2-children-in-gaza-on-new-year-s-day/4177687"
+      ]
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "December 31 report accessible; no newer report surfaced. https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "who_regional": "Regional situation reports endpoint inaccessible. https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "who_global": "Global emergency page accessible; no newer directly verified Gaza update surfaced. https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt"
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 24,
+    "prior_heartbeat_dates": [
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "English and Arabic casualty and military coverage",
+      "Aid, crossings, fuel, water, shelter and food",
+      "Hospital, ambulance, medical evacuation, WHO, ICRC, PRCS and MSF",
+      "Ceasefire, negotiations, hostages and detention",
+      "UNRWA report 242",
+      "Reuters, WAFA, Al Jazeera and Anadolu"
+    ],
+    "additional_source_access": "UNRWA report 242 title and publication date accessible but substantive body absent. Anadolu direct mobile page inconsistent with indexed text.",
+    "excluded": "Already recorded OCHA assessments and casualty reports; unverified Anadolu headline of 13 deaths; older and irrelevant results; no independent new negotiation, crossing, aid or health capacity changes verified.",
+    "limitations": "WHO regional and UNRWA substantive coverage degraded. Deduplication bounded to all 24 previous local-day heartbeats, not production or earlier dates. WAFA date conversion assumes Gaza local time. Start timestamp supplied by run context precedes nominal scheduled time; completion is timestamp immediately before persistence. No production, publication, approval or schedule changes."
+  }
+}

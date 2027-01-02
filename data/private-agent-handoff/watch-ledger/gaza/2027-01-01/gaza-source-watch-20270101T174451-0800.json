@@ -1,0 +1,59 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T174451-0800",
+  "scheduled_for": "2027-01-01T17:44:51-08:00",
+  "started_at": "2027-01-01T17:40:12-08:00",
+  "completed_at": "2027-01-02T01:41:26.431Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2027-01-01T16:43:34.855-08:00",
+    "end": "2027-01-02T01:41:26.431Z",
+    "basis": "Previous persisted completion through current search close; supplementary same-day and adjacent Gaza-local-date recall; no within-window event verified."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; December 31 report body accessible; no newer report surfaced.",
+      "who_regional": "Regional emergency situation reports URL inaccessible.",
+      "who_global": "Global emergency page accessible; no new dated Gaza development surfaced in targeted search."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 17,
+    "prior_heartbeat_dates": [
+      "2027-01-01"
+    ],
+    "source_checks": [
+      "UNRWA 242",
+      "WAFA January 2 casualties",
+      "hospital ambulance fuel evacuation",
+      "aid crossings water food WFP UNICEF",
+      "ceasefire negotiations hostages detention",
+      "displacement flooding infrastructure",
+      "adjacent-date bilingual casualties health",
+      "Arabic adjacent-date strikes hospital crossings",
+      "adjacent-date Al Jazeera Anadolu Reuters",
+      "PRCS MSF hospital aid",
+      "UN humanitarian update",
+      "ReliefWeb humanitarian health UNRWA"
+    ],
+    "additional_source_access": "UNRWA 242 page accessible but body absent; WAFA latest index accessible, no fresh Gaza item after previously reviewed January 1 reports.",
+    "excluded": "Previously recorded January 1 strike incidents and inconsistent aggregate tolls; previously reported medical evacuation backlog and restrictions; prior meningitis finding; political condemnation without substantive change; older reports and derivative evacuation arithmetic. No verified novel development.",
+    "source_urls": [
+      "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-242-humanitarian-crisis-gaza-strip-and-west-bank",
+      "https://english.wafa.ps/Pages/LastNews",
+      "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/",
+      "https://apnews.com/article/3146a7e926615db6aff7d5af380fd843",
+      "https://clashreport.com/focus/articles/21-000-waiting-60-75-a-week-how-long-gaza-s-medical-queue-would-take-bv8c65hleu7"
+    ],
+    "limitations": "WHO regional and UNRWA report body access remain degraded. All 17 earlier January 1 heartbeat contents parsed after one transient retry; December 31 heartbeat contents and historical production not independently rescanned. No publication, approval, production or scheduling changes."
+  }
+}

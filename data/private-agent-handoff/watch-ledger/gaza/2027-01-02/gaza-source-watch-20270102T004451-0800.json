@@ -1,0 +1,59 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270102T004451-0800",
+  "scheduled_for": "2027-01-02T00:44:51-08:00",
+  "started_at": "2027-01-02T00:42:34-08:00",
+  "completed_at": "2027-01-02T00:44:38-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-02",
+    "start": "2027-01-01T23:43:52-08:00",
+    "end": "2027-01-02T00:44:38-08:00",
+    "basis": "Prior persisted completion through current search completion; January 1–2 Gaza-local dates included for recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; December 31 situation report accessible, no newer report listed.",
+      "who_regional": "Emergency situation reports URL inaccessible.",
+      "who_global": "Emergency page and latest news accessible; no newer Gaza release surfaced."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "source_checks": [
+      "January 2 casualties WAFA Reuters AFP",
+      "January 2 aid crossings food water fuel",
+      "January 2 hospitals ambulance evacuation disease",
+      "January 2 displacement flooding infrastructure",
+      "January 2 ceasefire negotiations detention hostages",
+      "UNRWA situation report 242",
+      "January 2 casualty and aid updates",
+      "January 2 WAFA",
+      "January 2 Anadolu",
+      "January 1 UNICEF ICRC MSF WFP",
+      "January 2 UN News",
+      "January 2 medical relief civil defence water"
+    ],
+    "prior_heartbeats_reviewed": 24,
+    "prior_heartbeat_dates": [
+      "2027-01-01"
+    ],
+    "additional_source_access": "UNRWA #242 page contains title and publication date only; UN News blocked by robots.txt. Several targeted search results were stale or unrelated to Gaza.",
+    "excluded": "January 1 casualty stories from Al Jazeera, WAFA, Anadolu and other outlets repeat recorded incidents; varying totals not added. January 2 syndication repeats January 1 events. Renewed Iran hostilities and West Bank restrictions do not establish a new Gaza-specific civilian impact. December 31 OCHA report previously reviewed. No distinct new qualifying development verified.",
+    "source_urls": [
+      "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-242-humanitarian-crisis-gaza-strip-and-west-bank",
+      "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+      "https://english.wafa.ps/Pages/Details/178299",
+      "https://www.timesofisrael.com/15-palestinians-said-killed-by-idf-strikes-in-gaza-including-at-least-two-children/",
+      "https://english.wafa.ps/Pages/Details/178308"
+    ],
+    "limitations": "WHO regional, UNRWA report body and UN News access gaps materially reduce coverage. All 24 January 1 heartbeats reviewed; December 31 and historical production records not independently rescanned. No approvals, publication, production or schedule changes."
+  }
+}

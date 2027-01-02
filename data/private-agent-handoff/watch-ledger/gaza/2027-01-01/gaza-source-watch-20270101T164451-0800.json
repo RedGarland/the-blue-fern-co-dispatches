@@ -1,0 +1,88 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T164451-0800",
+  "scheduled_for": "2027-01-01T16:44:51-08:00",
+  "started_at": "2027-01-01T16:40:41-08:00",
+  "completed_at": "2027-01-02T00:43:34.855Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2027-01-01T15:48:38.958-08:00",
+    "end": "2027-01-02T00:43:34.855Z",
+    "basis": "Prior persisted completion instant converted from UTC to Pacific; same-day/adjacent-date supplementary recall. Earlier publication newly discovered, not a verified within-window event."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20270101-moh-meningitis-eightfold-post-storm-healthcare-burden",
+      "canonical_source_url": "https://almamlakatv.com/ar/news/%D8%B5%D8%AD%D8%A9-%D8%BA%D8%B2%D8%A9-17-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%85%D9%86%D8%B0-%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%D8%8C-%D9%88%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-21-%D8%A3%D9%84%D9%81-%D9%85%D8%B1%D9%8A%D8%B6-%D9%88%D9%85%D8%B5%D8%A7%D8%A8-%D8%A8%D8%AD%D8%A7%D8%AC%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D8%AC-%D8%AE%D8%A7%D8%B1%D8%AC-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+      "title": "\"صحة غزة\": 17 شهيدا جراء القصف الإسرائيلي وأكثر من 21 ألف مريض ومصاب بحاجة إلى العلاج خارج قطاع غزة",
+      "publisher": "Al Mamlaka TV",
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": null,
+      "event_time": null,
+      "event_start_date": null,
+      "event_end_date": null,
+      "location": "Gaza Strip",
+      "affected_population_system": "Gaza health ministry spokesperson Khalil al-Daqran reported meningitis cases, particularly among children, were more than eight times their pre-storm level, alongside hospitals unable to meet increased demand. Exact periods, counts, diagnostic criteria and independent verification of ratio unavailable.",
+      "affected_population": "Children and other patients with meningitis in Gaza",
+      "affected_system": "Hospital capacity, infectious disease care, water and sanitation related health risks",
+      "exact_supporting_passage": "حالات الإصابة بالسحايا، خاصة بين الأطفال، ارتفعت إلى أكثر من 8 أضعاف مقارنة بالفترة التي سبقت المنخفض الجوي",
+      "source_type": "Established broadcaster interviewing named Gaza health ministry spokesperson",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "corroborating_urls": [
+        "https://almamlakatv.com/ar/news/%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%BA%D8%A7%D8%AB%D8%A9-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D8%A8%D8%BA%D8%B2%D8%A9-%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D9%83%D8%A8%D9%8A%D8%B1%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D9%86-%D9%81%D9%8A-%D8%BA%D8%B1%D9%81-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A5%D9%85%D9%83%D8%A7%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D8%AA%D8%AA%D9%86%D8%A7%D9%82%D8%B5-%D9%8A%D9%88%D9%85%D9%8A%D8%A7",
+        "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026"
+      ],
+      "bounded_discovery_context": "Arabic adjacent-date casualty/hospital search surfaced January 1 interview with displayed creation time 15:23 (timezone not explicit). Related Al Mamlaka interview with Palestinian Medical Relief Society Gaza director describes pediatric meningitis burden but does not validate the ratio. OCHA December 31 report documents 556 hospitalized meningitis patients through December 19 and a decline in suspected viral meningitis from 57 to 38 in its last reported week; periods and definitions differ, so no verified reversal of the OCHA trend is asserted. No matching finding ID or subject among 16 January 1 and eight late December 31 heartbeats reviewed. Earlier December 31 and production records not fully checked. Recall only, not a within-hour occurrence."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; December 31 situation report accessible; no newer report surfaced.",
+      "who_regional": "Regional OPT landing page inaccessible.",
+      "who_global": "Global emergency page accessible; no new Gaza-specific report identified. Latest linked updates predate observation."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 24,
+    "prior_heartbeat_dates": [
+      "2027-01-01",
+      "2026-12-31"
+    ],
+    "source_checks": [
+      "UNRWA 242",
+      "WHO site-specific health search",
+      "WAFA casualties",
+      "Aid crossings water fuel displacement",
+      "Ceasefire detention hostages",
+      "Hospital ambulance PRCS",
+      "Adjacent date WAFA/Safa casualties",
+      "Arabic adjacent-date hospital and casualties",
+      "UN UNICEF WFP ICRC MSF",
+      "Meningitis Daqran English",
+      "Meningitis Daqran Arabic",
+      "Adjacent-date humanitarian hospital strike"
+    ],
+    "additional_source_access": "UNRWA report #242 title and date only; WAFA latest listing accessible; Al Mamlaka interviews accessible. Several batched searches returned sparse relevant results.",
+    "excluded": "Previously logged New Year casualties, aggregate toll differences, medical evacuation backlog, political condemnation without substantive changes, unrelated Iran developments. No independently verified within-window event.",
+    "source_urls": [
+      "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "https://www.emro.who.int/opt/",
+      "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-242-humanitarian-crisis-gaza-strip-and-west-bank",
+      "https://english.wafa.ps/Pages/LastNews",
+      "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/",
+      "https://almamlakatv.com/ar/news/%D8%B5%D8%AD%D8%A9-%D8%BA%D8%B2%D8%A9-17-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%85%D9%86%D8%B0-%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%D8%8C-%D9%88%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-21-%D8%A3%D9%84%D9%81-%D9%85%D8%B1%D9%8A%D8%B6-%D9%88%D9%85%D8%B5%D8%A7%D8%A8-%D8%A8%D8%AD%D8%A7%D8%AC%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D8%AC-%D8%AE%D8%A7%D8%B1%D8%AC-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+      "https://almamlakatv.com/ar/news/%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%BA%D8%A7%D8%AB%D8%A9-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D8%A8%D8%BA%D8%B2%D8%A9-%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D9%83%D8%A8%D9%8A%D8%B1%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D9%86-%D9%81%D9%8A-%D8%BA%D8%B1%D9%81-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A5%D9%85%D9%83%D8%A7%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D8%AA%D8%AA%D9%86%D8%A7%D9%82%D8%B5-%D9%8A%D9%88%D9%85%D9%8A%D8%A7"
+    ],
+    "limitations": "WHO regional and UNRWA report body inaccessible. All 16 earlier January 1 records and eight late December 31 records parsed; attempt to retrieve all 24 December 31 files exceeded connector call limit. Historical production not rescanned. The eightfold figure is an attributed claim, not independently corroborated. No publication, approval, production or scheduling changes."
+  }
+}

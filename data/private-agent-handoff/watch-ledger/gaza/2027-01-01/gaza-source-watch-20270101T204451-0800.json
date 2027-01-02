@@ -1,0 +1,58 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T204451-0800",
+  "scheduled_for": "2027-01-01T20:44:51-08:00",
+  "started_at": "2027-01-01T20:42:15-08:00",
+  "completed_at": "2027-01-02T04:43:28.350Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2027-01-01T19:42:28.273-08:00",
+    "end": "2027-01-02T04:43:28.350Z",
+    "basis": "Previous persisted completion through current observation close; bounded same-day and adjacent Gaza-local date recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Searched first; homepage and December 31 report accessible; no newer report listed.",
+      "who_regional": "Emergency situation reports URL inaccessible.",
+      "who_global": "Emergency page accessible; no newer dated Gaza update surfaced in bounded check."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 20,
+    "prior_heartbeat_dates": [
+      "2027-01-01"
+    ],
+    "source_checks": [
+      "January 1–2 casualty reporting WAFA Reuters AP",
+      "Aid crossings displacement UNRWA UN",
+      "Hospitals ambulances fuel evacuations PRCS MSF",
+      "Food water sanitation infrastructure UNICEF WFP",
+      "Ceasefire negotiations hostages detention",
+      "January 2 military civilian impact",
+      "UNRWA report 242",
+      "WAFA January 2 injuries",
+      "Al Jazeera January 1 updates",
+      "Humanitarian aid hospital changes",
+      "Detention hostages Rafah ceasefire",
+      "Civil defence shelter flooding water aid"
+    ],
+    "additional_source_access": "UNRWA #242 title and publication date accessible; substantive report body absent. OCHA full report, Reuters and Al Jazeera current reporting available. Several targeted queries yielded overlapping rather than new material.",
+    "excluded": "Previously logged January 1 casualty incidents and aggregate toll, trapped child rescue access, medic death, municipal workforce and transport impacts, Deir al-Balah and Qarara incidents, medical evacuation backlog, December 31 humanitarian report and political statements without verified new ceasefire implementation. Military claims about combatant identities not treated as new civilian casualties. No newly verified within-window event.",
+    "source_urls": [
+      "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-242-humanitarian-crisis-gaza-strip-and-west-bank",
+      "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/",
+      "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+      "https://www.timesofisrael.com/15-palestinians-said-killed-by-idf-strikes-in-gaza-including-at-least-two-children/"
+    ],
+    "limitations": "Persistent WHO regional and UNRWA body retrieval failures materially reduce primary-source coverage. All 20 prior January 1 heartbeats fetched and reviewed; December 31 and historical production records not independently rescanned. No publication, approval, schedule or production changes."
+  }
+}

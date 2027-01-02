@@ -1,0 +1,64 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270102T034451-0800",
+  "scheduled_for": "2027-01-02T03:44:51-08:00",
+  "started_at": "2027-01-02T03:46:32-08:00",
+  "completed_at": "2027-01-02T03:47:38-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-02",
+    "start": "2027-01-02T02:44:07-08:00",
+    "end": "2027-01-02T03:47:38-08:00",
+    "basis": "Previous persisted completion through current search completion; January 1–2 source-date recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; homepage and December 31 report retrieved; no later report listed.",
+      "who_regional": "Country page and emergency situation reports both inaccessible.",
+      "who_global": "Emergency page accessible; latest news inspected; no new Gaza release in window."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "source_checks": [
+      "Jan 2 civilian casualties WAFA Anadolu Reuters AP",
+      "Jan 2 hospital ambulance fuel evacuation Rafah",
+      "Jan 2 aid crossings food water displacement flood",
+      "Jan 2 ceasefire negotiations detainees hostages",
+      "UNRWA January situation reports",
+      "ReliefWeb Jan 2 humanitarian",
+      "Jan 2 exact-date casualties hospital",
+      "2 January exact-date aid attack",
+      "WAFA Jan 2",
+      "PRCS MSF ICRC UNICEF WFP Jan 2",
+      "Anadolu Jan 2",
+      "Jan 2 paramedic PMRS new incident"
+    ],
+    "prior_heartbeats_reviewed": 3,
+    "prior_heartbeat_ids": [
+      "gaza-source-watch-20270102T004451-0800",
+      "gaza-source-watch-20270102T014451-0800",
+      "gaza-source-watch-20270102T024451-0800"
+    ],
+    "additional_source_access": "UNRWA report #242 title/date only; UN News inaccessible. Several targeted results stale or unrelated.",
+    "excluded": "January 1 casualty incidents repeated in Reuters/AP/Anadolu and AFP syndication; AFP Jakarta Post publication 2027-01-02T09:48:24+07:00 predates this observation window. WAFA girl wounded in Khan Younis published January 1. PCHR January 1 field report provides specific rescue-access disruption at the al-Khalili home and other earlier incidents, but publication and events predate the current window; not asserted as newly occurring or newly published. No independently verified new qualifying event or material follow-up within window.",
+    "source_urls": [
+      "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "https://www.emro.who.int/opt/",
+      "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-242-humanitarian-crisis-gaza-strip-and-west-bank",
+      "https://news.un.org/",
+      "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/",
+      "https://apnews.com/article/3146a7e926615db6aff7d5af380fd843",
+      "https://www.thejakartapost.com/world/2027/01/02/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children",
+      "https://english.wafa.ps/Pages/Details/178302",
+      "https://pchrgaza.org/israel-begins-the-new-year-by-continuing-its-genocide-in-the-gaza-strip/"
+    ],
+    "limitations": "January 2 prior heartbeats independently reviewed; January 1 and earlier ledger and historical production not independently rescanned. Exact publication times often unavailable; no_findings does not establish absence of events. Completion timestamp records search completion immediately before persistence. No production, publication, approvals or schedule changes."
+  }
+}

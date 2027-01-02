@@ -1,0 +1,84 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T184451-0800",
+  "scheduled_for": "2027-01-01T18:44:51-08:00",
+  "started_at": "2027-01-01T18:47:54-08:00",
+  "completed_at": "2027-01-02T02:49:38.620Z",
+  "status": "DEGRADED",
+  "outcome": "findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2027-01-01T17:41:26.431-08:00",
+    "end": "2027-01-02T02:49:38.620Z",
+    "basis": "Previous persisted completion to current search close; adjacent Gaza-local dates and same-day recall screened. No verified within-hour event."
+  },
+  "findings": [
+    {
+      "finding_id": "gaza-20270101-al-sanafour-residential-shelling-two-injuries-recall",
+      "canonical_source_url": "https://www.aljazeera.net/news/2027/1/1/%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D9%84-6-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
+      "title": "في أول أيام العام الجديد.. 20 شهيدا بنيران الاحتلال في غزة وحماس تطالب الوسطاء بالتدخل",
+      "publisher": "Al Jazeera Arabic",
+      "source_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "publication_timestamp": null,
+      "source_updated_at": null,
+      "event_date": "2027-01-01",
+      "event_time": null,
+      "event_start_date": null,
+      "event_end_date": null,
+      "location": "Al-Sanafour area, west of Salah al-Din Street, eastern Gaza City, Gaza Strip",
+      "affected_population_system": "Medical sources reported two injured people arriving at Al-Shifa Medical Complex after artillery shells struck residents' homes. Civilian status not independently verified; no additional aggregate count inferred.",
+      "affected_population": "Residents of eastern Gaza City; two injured patients reported",
+      "affected_system": "Residential infrastructure and emergency healthcare",
+      "exact_supporting_passage": "وأفادت مصادر طبية بوصول إصابتين إلى مجمع الشفاء الطبي، جراء سقوط قذائف مدفعية على منازل المواطنين غربي شارع صلاح الدين، في منطقة السنافور شرقي مدينة غزة.",
+      "source_type": "Established broadcaster citing medical sources",
+      "classification": "follow-up",
+      "confidence": "medium",
+      "corroborating_urls": [],
+      "bounded_discovery_context": "Twelfth targeted search in Arabic surfaced dated Al Jazeera full article; medical sources described a geographically specific residential shelling incident not explicitly recorded in 18 earlier January 1 and eight late December 31 heartbeat findings. Exact publication/update and event hours unavailable; recall only, not independently confirmed distinct casualties or verified in-window event. Earlier production records not independently reviewed."
+    }
+  ],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; homepage and December 31 report body accessible; no newer report listed.",
+      "who_regional": "Emergency situation reports URL inaccessible.",
+      "who_global": "Global emergency page accessible; no newer dated Gaza development surfaced in targeted search."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 26,
+    "prior_heartbeat_dates": [
+      "2026-12-31",
+      "2027-01-01"
+    ],
+    "source_checks": [
+      "WAFA January 2 casualties",
+      "aid crossings food water UN",
+      "hospital ambulance fuel evacuation",
+      "displacement flooding infrastructure",
+      "ceasefire negotiations hostages detention",
+      "UNRWA 242",
+      "WAFA targeted January 2",
+      "ReliefWeb humanitarian health",
+      "Reuters AP January 2",
+      "UNICEF WFP ICRC MSF",
+      "crossing evacuation ceasefire January 2",
+      "Arabic January 2 casualties hospitals crossings"
+    ],
+    "additional_source_access": "UNRWA 242 title/date accessible, report body absent. AP syndicated report accessible; earlier casualty incidents repeated.",
+    "excluded": "Overlapping January 1 aggregate death tolls and reported strike incidents; previously recorded west Deir al-Balah injuries, meningitis and evacuation backlog; regional Iran escalation without documented new Gaza impact; political statements without substantive change; unverified video description with possible incident/date mismatch.",
+    "source_urls": [
+      "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-242-humanitarian-crisis-gaza-strip-and-west-bank",
+      "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/",
+      "https://www.opb.org/article/2027/01/01/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
+      "https://www.aljazeera.net/news/2027/1/1/%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D9%84-6-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A"
+    ],
+    "limitations": "WHO regional and UNRWA body unavailable; 18 January 1 and eight late December 31 heartbeats reviewed. Earlier December 31 and historical production records not independently rescanned. No approval, publication, scheduling or production changes."
+  }
+}

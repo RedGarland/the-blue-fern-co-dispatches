@@ -1,0 +1,59 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270101T194451-0800",
+  "scheduled_for": "2027-01-01T19:44:51-08:00",
+  "started_at": "2027-01-01T19:40:58-08:00",
+  "completed_at": "2027-01-02T03:42:28.273Z",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-01",
+    "start": "2027-01-01T18:49:38.620-08:00",
+    "end": "2027-01-02T03:42:28.273Z",
+    "basis": "Previous persisted completion to current search close; adjacent Gaza-local dates and same-day recall screened."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Checked first; December 31 full report accessible; no newer report surfaced.",
+      "who_regional": "Emergency situation reports URL inaccessible.",
+      "who_global": "Emergency page accessible; no newer dated Gaza report surfaced."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "prior_heartbeats_reviewed": 19,
+    "prior_heartbeat_dates": [
+      "2027-01-01"
+    ],
+    "source_checks": [
+      "WAFA January 2 casualties",
+      "hospital fuel ambulance health ministry",
+      "UNRWA 242",
+      "WFP UNICEF aid water shelter",
+      "PRCS ICRC evacuation detention",
+      "crossings ceasefire Reuters AP",
+      "WAFA exact date",
+      "ReliefWeb humanitarian update",
+      "January 2 latest attacks aid hospitals",
+      "Arabic January 2 casualties hospitals crossings",
+      "UN humanitarian aid",
+      "January 2 latest humanitarian medical aid"
+    ],
+    "additional_source_access": "UNRWA #242 title/date accessible but body absent. AP syndicated report accessible. WHO regional remained inaccessible.",
+    "excluded": "Previously recorded January 1 casualty incidents, aggregate death tolls with unresolved overlap, municipal worker casualties, crossing-permit denial, medical evacuation backlog, historical humanitarian summaries and political statements without substantive ceasefire changes. January 2 syndication of earlier Reuters report does not establish a new event.",
+    "source_urls": [
+      "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-242-humanitarian-crisis-gaza-strip-and-west-bank",
+      "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/",
+      "https://abc7chicago.com/post/israel-gaza-war-news-today-stark-new-year-palestinians-strip-israeli-strikes-kill-least-18/20218738/",
+      "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-31-december-2026",
+      "https://www.aa.com.tr/en/middle-east/israeli-strikes-kill-2-municipal-workers-deir-al-balah-mayor-s-son-in-central-gaza/4178144"
+    ],
+    "limitations": "WHO regional and UNRWA report body unavailable; all 19 January 1 prior heartbeats reviewed; December 31 complete review attempted but exceeded connector call budget, so not counted; historical production records not independently rescanned. No approval, publication, scheduling or production changes."
+  }
+}

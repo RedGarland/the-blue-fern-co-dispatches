@@ -1,0 +1,61 @@
+{
+  "schema_version": "bluefern.watch_run.v1",
+  "dispatch": "gaza",
+  "watch_name": "Gaza Source Watch",
+  "run_id": "gaza-source-watch-20270102T014451-0800",
+  "scheduled_for": "2027-01-02T01:44:51-08:00",
+  "started_at": "2027-01-02T01:45:00-08:00",
+  "completed_at": "2027-01-02T01:45:53-08:00",
+  "status": "DEGRADED",
+  "outcome": "no_findings",
+  "search_window": {
+    "timezone": "America/Los_Angeles",
+    "observation_date": "2027-01-02",
+    "start": "2027-01-02T00:44:38-08:00",
+    "end": "2027-01-02T01:45:53-08:00",
+    "basis": "Previous persisted completion to current search completion; January 1–2 publication dates included for recall."
+  },
+  "findings": [],
+  "coverage_notes": {
+    "mandatory_sources": {
+      "ocha_opt": "Search and homepage checked first; December 31 situation report opened, no newer report listed.",
+      "who_regional": "Emergency situation reports URL inaccessible.",
+      "who_global": "Emergency page and latest news inspected; no newer Gaza release surfaced."
+    },
+    "supplementary_searches": 12,
+    "supplementary_search_cap": 12,
+    "source_checks": [
+      "Jan 2 civilian casualties and strikes",
+      "Jan 2 aid crossings food water displacement",
+      "Jan 2 hospitals ambulances evacuation fuel",
+      "Jan 2 ceasefire negotiations hostages detainees",
+      "Jan 2 infrastructure shelter flooding",
+      "UNRWA Gaza situation report",
+      "UN News Gaza humanitarian",
+      "UNICEF WFP ICRC PRCS",
+      "Reuters AP Al Jazeera",
+      "WAFA Anadolu civilians",
+      "ReliefWeb MSF humanitarian",
+      "Palestine Red Crescent health ministry"
+    ],
+    "prior_heartbeats_reviewed": 1,
+    "prior_heartbeat_dates": [
+      "2027-01-02"
+    ],
+    "prior_heartbeat_id": "gaza-source-watch-20270102T004451-0800",
+    "additional_source_access": "UNRWA report #242 retrieved without substantive report body; UN News blocked by robots.txt. Search results included stale and geographically unrelated reporting.",
+    "excluded": "January 1 casualty coverage in Al Jazeera, Reuters and AP and January 2 Reuters syndication repeat incidents identified in the immediately prior heartbeat. Divergent aggregate casualty totals do not establish a distinct new incident. Medical evacuation queue projections and January 1 reporting of December 31 family protest are not verified as new within this window. December 31 OCHA situation report was reviewed in previous run. Iran hostilities and West Bank incidents lacked documented new Gaza-specific civilian impacts.",
+    "source_urls": [
+      "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+      "https://www.who.int/emergencies/situations/conflict-in-Israel-and-oPt",
+      "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-242-humanitarian-crisis-gaza-strip-and-west-bank",
+      "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+      "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/",
+      "https://apnews.com/article/3146a7e926615db6aff7d5af380fd843",
+      "https://www.aa.com.tr/en/middle-east/gaza-families-plead-for-crossings-to-reopen-as-5-200-sick-children-await-treatment-abroad/4177603",
+      "https://www.dawn.com/news/2055335/israeli-strikes-in-gaza-kill-20-highest-daily-toll-under-new-regime"
+    ],
+    "limitations": "Primary-source access gaps persist. Only immediately preceding persisted heartbeat independently read in this run; earlier January 1 ledger review relied on its coverage notes. Production records not independently rescanned. Publication timestamps often lack exact times; no distinct new qualifying development verified. No approvals, publication, production or schedule changes."
+  }
+}
